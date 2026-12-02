@@ -1,0 +1,1738 @@
+{
+  "chapter": 10,
+  "title": "Qalqalah",
+  "bookPages": "113-122",
+  "sheet": {
+    "title": "Qalqalah: free the trapped sound.",
+    "subtitle": "A visual guide to the five Qalqalah letters, the two kinds of sukūn and the two degrees · Book pp. 113-122",
+    "coreIdeaLabel": "THE ONE RULE TO REMEMBER",
+    "coreIdea": "Qalqalah happens only on **ق ط ب ج د** when the letter has **sukūn**: release the trapped sound at the letter's own makhraj with **no jaw movement**. Stop on it -> **Major**; middle of the word or linked to the next word -> **Minor**.",
+    "coreIdeaNote": "Mnemonic قُطْبُ جَدٍّ. Qalqalah is a state between a vowel and sukūn; a vowelled Qalqalah letter gets none.",
+    "sections": [
+      {
+        "heading": "What Qalqalah is",
+        "bookPages": "114-115",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "THE FIVE LETTERS",
+                "kicker": "mnemonic",
+                "ar": "قُطْبُ جَدٍّ",
+                "translit": "quṭbu jadd",
+                "caption": "ق ط ب ج د -- the only letters that take Qalqalah"
+              },
+              {
+                "title": "THE WORD",
+                "kicker": "shaking / disturbance",
+                "ar": "قَلْقَلَةٌ",
+                "translit": "qalqalah",
+                "caption": "like a boiling pan: not still, not moving -- between **sukūn** and a **vowel**"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "Feature",
+              "Vowel",
+              "Qalqalah",
+              "Sukūn"
+            ],
+            "rows": [
+              [
+                "Articulators",
+                "part",
+                "**part**",
+                "collide"
+              ],
+              [
+                "Jaw / lips",
+                "vowel gesture (open, round, lower)",
+                "**no vowel gesture**; release at the letter's makhraj",
+                "no movement"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Each letter releases at its own makhraj: بْ at the lips, دْ at the alveolar ridge. Never at the start of a word (words cannot start with sukūn)."
+          }
+        ]
+      },
+      {
+        "heading": "Two kinds of sukūn",
+        "bookPages": "116",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ORIGINAL SUKŪN",
+                "kicker": "السُّكُونُ الأَصْلِيُّ",
+                "ar": "فَٱهْبِطْ",
+                "quran": "7:13",
+                "translit": "fahbiṭ",
+                "caption": "sukūn is written -> Qalqalah **always**, stop or continue"
+              },
+              {
+                "title": "TEMPORARY SUKŪN",
+                "kicker": "السُّكُونُ العَارِضُ",
+                "ar": "ٱلْفَلَقِ",
+                "quran": "113:1",
+                "translit": "al-falaq",
+                "caption": "sukūn only when you **stop** on the word -> continue = **no** Qalqalah"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Two degrees",
+        "bookPages": "117-118",
+        "note": "Degree = the amount of air released after the sound.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "MAJOR",
+                "kicker": "stop, with shaddah",
+                "ar": "بِٱلْحَقِّ",
+                "quran": "50:19",
+                "translit": "bil-ḥaqq",
+                "caption": "end of word, you **stop**"
+              },
+              {
+                "title": "MAJOR",
+                "kicker": "stop, no shaddah",
+                "ar": "ٱلْوَدُودُ",
+                "quran": "85:14",
+                "translit": "al-wadūd",
+                "caption": "end of word, you **stop**"
+              },
+              {
+                "title": "MINOR",
+                "kicker": "middle of word",
+                "ar": "عَبْدِهِۦ",
+                "quran": "53:10",
+                "translit": "ʿabdihī",
+                "caption": "original sukūn inside the word"
+              },
+              {
+                "title": "MINOR",
+                "kicker": "end, linked",
+                "ar": "لَقَدْ خَلَقْنَا",
+                "quran": "95:4",
+                "translit": "laqad khalaqnā",
+                "caption": "دْ ends the word but you read on"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Cautions",
+        "bookPages": "118",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Only ق ط ب ج د -- and keep it a release, not a vowel",
+            "text": "No Qalqalah on the ʿayn of naʿbudu, the kāf of wastakbara or the tāʾ of al-ʾatqā. Do not let neighbouring letters colour it: khalaqnā is not read with a vowel on the qāf, nor ʿabdihī with a vowel on the bāʾ. Not stopping on bil-ḥaqq or takdhīb = no Qalqalah at all."
+          }
+        ]
+      },
+      {
+        "heading": "Decide in three steps",
+        "bookPages": "116-118",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Letter?",
+                "text": "Is it ق ط ب ج د? Any other letter -> no Qalqalah."
+              },
+              {
+                "title": "Sukūn?",
+                "text": "Written sukūn = always. Vowelled at the end = only if you stop. Vowelled mid-word = never."
+              },
+              {
+                "title": "Degree?",
+                "text": "Stopping on it -> **Major**. Middle of word, or end of word linked on -> **Minor**."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercisePages": "121-122",
+    "exerciseTitle": "Use it on the discussion.",
+    "exerciseIntro": "Check letter, sukūn and degree. Key: p. 178. Task 2's printed key uses a different āyah; this guide applies the chapter's rules.",
+    "exerciseTips": [
+      {
+        "title": "Vowelled = nothing",
+        "text": "A Qalqalah letter with a vowel, or with shaddah plus a vowel, gets no Qalqalah while you keep reading."
+      },
+      {
+        "title": "Tanwīn fatḥah on a stop",
+        "text": "Stopping on ḥisābā (78:36) turns the tanwīn into ā, so the ب stays vowelled: no Qalqalah."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "pages": "121",
+        "task": "True or false: five statements on Chapter 10.",
+        "method": "Use the five letters, two kinds of sukūn and two degrees. Qalqalah lies between vowel and sukūn; errors do not change meaning.",
+        "example": {
+          "ar": "قُطْبُ جَدٍّ",
+          "translit": "quṭbu jadd",
+          "note": "Key: 1 True; 2 False (only these five letters); 3 False (Major and Minor); 4 False (between vowel and sukūn); 5 False (a subtle mistake that does not change the meaning)."
+        }
+      },
+      {
+        "exercise": 2,
+        "pages": "121",
+        "task": "Find both Qalqalah cases. Which can be dropped, and when?",
+        "method": "Mark every ق ط ب ج د with sukūn: written sukūn stays; a vowelled letter at the end only counts when you stop there.",
+        "example": {
+          "ar": "تَقْوَى",
+          "quran": "22:32",
+          "translit": "taqwā",
+          "note": "قْ has original sukūn in the middle of the word -> Minor Qalqalah, always."
+        },
+        "contrast": {
+          "ar": "ٱلْقُلُوبِ",
+          "quran": "22:32",
+          "translit": "al-qulūb",
+          "note": "ب gets Qalqalah (Major) only if you stop here; it is dropped when you continue."
+        }
+      },
+      {
+        "exercise": 3,
+        "pages": "121",
+        "task": "Does the āyah contain Qalqalah? Name two other rules in it.",
+        "method": "Every ق ط ب ج د here carries a vowel or shaddah with a vowel, and the stop on tanwīn fatḥah gives ā. Then scan the nūn and tanwīn for Chapter 8 rules.",
+        "example": {
+          "ar": "جَزَآءً مِّن رَّبِّكَ عَطَآءً حِسَابًا",
+          "quran": "78:36",
+          "translit": "jazāʾam mir rabbika ʿaṭāʾan ḥisābā",
+          "note": "No Qalqalah. Other rules (answers vary): tanwīn before م = Idghām with ghunnah; نْ before ر = Idghām without ghunnah."
+        }
+      },
+      {
+        "exercise": "4.1-4.2",
+        "pages": "122",
+        "task": "Do these āyāt contain (possible) Qalqalah?",
+        "method": "Check written sukūn everywhere. At any word where you actually stop, check whether its last consonant becomes a sākin Qalqalah letter.",
+        "example": {
+          "ar": "لَن يَبْعَثَ",
+          "quran": "40:34",
+          "translit": "lay yabʿatha",
+          "note": "بْ in يَبْعَثَ: original sukūn -> Qalqalah (Minor). قُلْتُمْ and بَعْدِهِۦ have no sākin Qalqalah letter."
+        },
+        "contrast": {
+          "ar": "حَدَآئِقَ وَأَعْنَٰبًا",
+          "quran": "78:32",
+          "translit": "ḥadāʾiqa wa ʾaʿnābā",
+          "note": "No Qalqalah when joined and stopping only at the end (stop gives ā). A forced stop on the first word would give its ق Major."
+        }
+      },
+      {
+        "exercise": "4.3-4.5",
+        "pages": "122",
+        "task": "Do these āyāt contain (possible) Qalqalah?",
+        "method": "Look at the last letter of each word: a ق ط ب ج د there gets Major Qalqalah only if you stop on that word.",
+        "example": {
+          "ar": "ٱلْأَعْرَجِ حَرَجٌ",
+          "quran": "48:17",
+          "translit": "al-ʾaʿraji ḥaraj",
+          "note": "ج in حَرَجٌ, ٱلْأَعْرَجِ, حَرَجٌ: Qalqalah ONLY if you stop at these words."
+        },
+        "contrast": {
+          "ar": "مِن كُلِّ فَجٍّ عَمِيقٍ",
+          "quran": "22:27",
+          "translit": "min kulli fajjin ʿamīq",
+          "note": "Also bil-ḥajj and fajj in 22:27, and al-ḥaqq in 40:75: only on a stop."
+        }
+      },
+      {
+        "exercise": "Challenge",
+        "pages": "122",
+        "task": "Recite Sūrah At-Tāriq, then compare your Qalqalah with a recitation.",
+        "method": "On a verse-end stop, Major only when the final consonant is ق ط ب ج د: verses 1, 2, 3, 5, 6, 7. Minor on sākin Qalqalah letters inside words. (No key; worked from the chapter.)",
+        "example": {
+          "ar": "وَٱلطَّارِقِ",
+          "quran": "86:1",
+          "translit": "waṭ-ṭāriq",
+          "note": "Stop -> ق gets Major Qalqalah (temporary sukūn)."
+        },
+        "contrast": {
+          "ar": "ذَاتِ ٱلرَّجْعِ",
+          "quran": "86:11",
+          "translit": "dhāti r-rajʿ",
+          "note": "جْ: original sukūn mid-word -> Minor. The final ع gets sukūn on the stop but is not a Qalqalah letter."
+        }
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch10-c001",
+      "front": {
+        "ar": "قَلْقَلَةٌ",
+        "en": "What does the word literally mean?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Shaking / disturbance** -- Arabs used it for a boiling pan: not still, yet not moving."
+      },
+      "translit": "qalqalah",
+      "tags": [
+        "concept"
+      ],
+      "source": "p. 114"
+    },
+    {
+      "id": "ch10-c002",
+      "front": {
+        "ar": "",
+        "en": "Qalqalah as a tajweed term"
+      },
+      "back": {
+        "ar": "",
+        "en": "A sound **between complete sukūn** (pure consonant) **and a vowel**."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "p. 114"
+    },
+    {
+      "id": "ch10-c003",
+      "front": {
+        "ar": "",
+        "en": "Why do some letters need Qalqalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "With sukūn their articulation point closes completely, so the sound is imprisoned and no longer distinguishable. Qalqalah frees it."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "p. 114"
+    },
+    {
+      "id": "ch10-c004",
+      "front": {
+        "ar": "قُطْبُ جَدٍّ",
+        "en": "What does this mnemonic give you?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The five **Qalqalah letters**: ق ط ب ج د."
+      },
+      "translit": "quṭbu jadd",
+      "tags": [
+        "letters"
+      ],
+      "source": "p. 114"
+    },
+    {
+      "id": "ch10-c005",
+      "front": {
+        "ar": "",
+        "en": "How do you perform Qalqalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Release the sound trapped at the letter's articulation point, like a vowelled letter but **without** adding the mouth/jaw gesture of a vowel."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "p. 114"
+    },
+    {
+      "id": "ch10-c006",
+      "front": {
+        "ar": "",
+        "en": "What does Qalqalah share with a **vowel**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Parting of the two articulators.**"
+      },
+      "tags": [
+        "mechanism"
+      ],
+      "source": "p. 115"
+    },
+    {
+      "id": "ch10-c007",
+      "front": {
+        "ar": "",
+        "en": "What does Qalqalah share with **sukūn**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No jaw movement** -- only the trapped sound is released."
+      },
+      "tags": [
+        "mechanism"
+      ],
+      "source": "p. 115"
+    },
+    {
+      "id": "ch10-c008",
+      "front": {
+        "ar": "",
+        "en": "Vowel mechanism: what moves for fatḥah, ḍammah, kasrah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Fatḥah opens the jaw, ḍammah rounds the lips, kasrah lowers the jaw. Qalqalah has none of this."
+      },
+      "tags": [
+        "mechanism"
+      ],
+      "source": "p. 115"
+    },
+    {
+      "id": "ch10-c009",
+      "front": {
+        "ar": "",
+        "en": "Where is the sound released for بْ and for دْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "بْ at the **lips**; دْ at the **alveolar ridge** (tongue tip). Each letter releases at its own makhraj, so the mouth shape differs."
+      },
+      "tags": [
+        "mechanism",
+        "caution"
+      ],
+      "source": "p. 115"
+    },
+    {
+      "id": "ch10-c010",
+      "front": {
+        "ar": "",
+        "en": "Can Qalqalah come at the beginning of a word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Never** -- it needs sukūn and Arabic words cannot start with sukūn. Middle or end only."
+      },
+      "tags": [
+        "condition"
+      ],
+      "source": "p. 115"
+    },
+    {
+      "id": "ch10-c011",
+      "front": {
+        "ar": "",
+        "en": "When can Qalqalah be applied?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Only when a **Qalqalah letter has sukūn** (original or temporary)."
+      },
+      "tags": [
+        "condition"
+      ],
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-c012",
+      "front": {
+        "ar": "السُّكُونُ الأَصْلِيُّ",
+        "en": "Original sukūn"
+      },
+      "back": {
+        "ar": "",
+        "en": "Sukūn written on the letter; not affected by stopping or continuing -> Qalqalah **always**."
+      },
+      "tags": [
+        "sukun"
+      ],
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-c013",
+      "front": {
+        "ar": "السُّكُونُ العَارِضُ",
+        "en": "Temporary sukūn"
+      },
+      "back": {
+        "ar": "",
+        "en": "Appears only when you **stop** on a word and disappears if you continue -> Qalqalah only on a stop."
+      },
+      "tags": [
+        "sukun"
+      ],
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-c014",
+      "front": {
+        "ar": "قَالَ فَٱهْبِطْ مِنْهَا",
+        "en": "Qalqalah on the ط?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Yes, always** -- original sukūn, whether you stop or link to the next word."
+      },
+      "quran": "7:13",
+      "translit": "qāla fahbiṭ minhā",
+      "tags": [
+        "sukun",
+        "original"
+      ],
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-c015",
+      "front": {
+        "ar": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+        "en": "Qalqalah on the final ق?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Only if you stop** on ٱلْفَلَقِ (temporary sukūn). Keep reading -> no Qalqalah at all."
+      },
+      "quran": "113:1",
+      "translit": "qul ʾaʿūdhu birabbi l-falaq",
+      "tags": [
+        "sukun",
+        "temporary"
+      ],
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-c016",
+      "front": {
+        "ar": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ",
+        "en": "Which Qalqalah letters, and when?"
+      },
+      "back": {
+        "ar": "",
+        "en": "قْ in أُقْسِمُ: original sukūn, always. د in ٱلْبَلَدِ: only when you stop."
+      },
+      "quran": "90:1",
+      "translit": "lā ʾuqsimu bihādha l-balad",
+      "tags": [
+        "sukun"
+      ],
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-c017",
+      "front": {
+        "ar": "كَذَٰلِكَ نَطْبَعُ عَلَىٰ قُلُوبِ ٱلْمُعْتَدِينَ",
+        "en": "Which Qalqalah letters, and when?"
+      },
+      "back": {
+        "ar": "",
+        "en": "طْ in نَطْبَعُ: original sukūn, always. ب in قُلُوبِ: only if you stop at that word."
+      },
+      "quran": "10:74",
+      "translit": "kadhālika naṭbaʿu ʿalā qulūbi l-muʿtadīn",
+      "tags": [
+        "sukun"
+      ],
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-c018",
+      "front": {
+        "ar": "أَطْ أَدْ أَبْ",
+        "en": "How do you check your Qalqalah with these?"
+      },
+      "back": {
+        "ar": "",
+        "en": "They must sound **clearly different**. A muffled sound with no audible difference = the sound is not released enough."
+      },
+      "translit": "ʾaṭ ʾad ʾab",
+      "tags": [
+        "practice"
+      ],
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-c019",
+      "front": {
+        "ar": "",
+        "en": "How many degrees of Qalqalah, and what is a 'degree'?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Two: **Major** and **Minor**. Degree = the amount of air released after the sound."
+      },
+      "tags": [
+        "degree"
+      ],
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-c020",
+      "front": {
+        "ar": "",
+        "en": "Major Qalqalah -- conditions"
+      },
+      "back": {
+        "ar": "",
+        "en": "At the **end** of a word, you **stop** at that word; the letter may have shaddah or not."
+      },
+      "tags": [
+        "degree",
+        "major"
+      ],
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-c021",
+      "front": {
+        "ar": "",
+        "en": "Minor Qalqalah -- conditions"
+      },
+      "back": {
+        "ar": "",
+        "en": "In the **middle** of a word, or at the **end** of a word **linked** to the next word."
+      },
+      "tags": [
+        "degree",
+        "minor"
+      ],
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-c022",
+      "front": {
+        "ar": "",
+        "en": "Why is Qalqalah weakest in the middle of recitation?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The released air is slightly overshadowed by the sounds that follow; on a stop nothing follows."
+      },
+      "tags": [
+        "degree"
+      ],
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-c023",
+      "front": {
+        "ar": "بِٱلْحَقِّ",
+        "en": "You stop here. Degree on the ق?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Major** -- end of the word, you stop; the shaddah does not prevent it."
+      },
+      "quran": "50:19",
+      "translit": "bil-ḥaqq",
+      "tags": [
+        "major"
+      ],
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-c024",
+      "front": {
+        "ar": "قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ",
+        "en": "You stop at the last word. Degree on the ج?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Major** -- ج with shaddah at the end, and you stop."
+      },
+      "quran": "2:189",
+      "translit": "qul hiya mawāqītu lin-nāsi wal-ḥajj",
+      "tags": [
+        "major"
+      ],
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-c025",
+      "front": {
+        "ar": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ",
+        "en": "Stopping at the end of the āyah: degree on the final د?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Major** -- end of the word, no shaddah, you stop."
+      },
+      "quran": "85:14",
+      "translit": "wa huwa l-ghafūru l-wadūd",
+      "tags": [
+        "major"
+      ],
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-c026",
+      "front": {
+        "ar": "بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى تَكْذِيبٍ",
+        "en": "Where is Qalqalah (stopping at the end)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Final ب of تَكْذِيبٍ: **Major**. The كْ has sukūn but ك is not a Qalqalah letter."
+      },
+      "quran": "85:19",
+      "translit": "bali lladhīna kafarū fī takdhīb",
+      "tags": [
+        "major",
+        "caution"
+      ],
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-c027",
+      "front": {
+        "ar": "لَقَدْ خَلَقْنَا",
+        "en": "Degree on the دْ of لَقَدْ (you read on)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Minor** -- it ends the word with sukūn, but you do not stop, so it is in the middle of speech."
+      },
+      "quran": "95:4",
+      "translit": "laqad khalaqnā",
+      "tags": [
+        "minor"
+      ],
+      "source": "pp. 117-118"
+    },
+    {
+      "id": "ch10-c028",
+      "front": {
+        "ar": "فِىٓ أَحْسَنِ تَقْوِيمٍ",
+        "en": "Degree on the قْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Minor** -- original sukūn in the middle of the word (the final م is not a Qalqalah letter)."
+      },
+      "quran": "95:4",
+      "translit": "fī ʾaḥsani taqwīm",
+      "tags": [
+        "minor"
+      ],
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-c029",
+      "front": {
+        "ar": "فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ",
+        "en": "Degree on the بْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Minor** -- original sukūn in the middle of the word."
+      },
+      "quran": "53:10",
+      "translit": "fa ʾawḥā ʾilā ʿabdihī",
+      "tags": [
+        "minor"
+      ],
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-c030",
+      "front": {
+        "ar": "",
+        "en": "No stop at bil-ḥaqq, wal-ḥajj, al-wadūd, takdhīb -- which degree?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**None at all.** No stop -> no temporary sukūn -> no Qalqalah."
+      },
+      "tags": [
+        "temporary",
+        "caution"
+      ],
+      "source": "p. 118"
+    },
+    {
+      "id": "ch10-c031",
+      "front": {
+        "ar": "خَلَقْنَا",
+        "en": "Common mistake on the قْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Letting the neighbouring letters colour it into a vowel (sounding like خَلَقَنَا). Release the sound, add no vowel."
+      },
+      "quran": "95:4",
+      "translit": "khalaqnā",
+      "tags": [
+        "caution",
+        "minor"
+      ],
+      "source": "p. 118"
+    },
+    {
+      "id": "ch10-c032",
+      "front": {
+        "ar": "عَبْدِهِۦ",
+        "en": "Common mistake on the بْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Pronouncing it like a kasrah (عَبِدِهِۦ) under the influence of the next letter. Keep it sākin with a clean release."
+      },
+      "quran": "53:10",
+      "translit": "ʿabdihī",
+      "tags": [
+        "caution",
+        "minor"
+      ],
+      "source": "p. 118"
+    },
+    {
+      "id": "ch10-c033",
+      "front": {
+        "ar": "",
+        "en": "Qalqalah on a letter outside ق ط ب ج د?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A **mistake**. It does not change the meaning, but letter characteristics must not be added where they are not required."
+      },
+      "tags": [
+        "caution"
+      ],
+      "source": "p. 118"
+    },
+    {
+      "id": "ch10-c034",
+      "front": {
+        "ar": "إِيَّاكَ نَعْبُدُ",
+        "en": "Should the عْ get Qalqalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No** -- ع is not a Qalqalah letter; bouncing it is a common mistake."
+      },
+      "quran": "1:5",
+      "translit": "ʾiyyāka naʿbudu",
+      "tags": [
+        "caution"
+      ],
+      "source": "p. 118"
+    },
+    {
+      "id": "ch10-c035",
+      "front": {
+        "ar": "إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ",
+        "en": "Should the كْ get Qalqalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No** -- ك is not a Qalqalah letter, even with sukūn."
+      },
+      "quran": "2:34",
+      "translit": "ʾillā ʾiblīsa ʾabā wastakbara",
+      "tags": [
+        "caution"
+      ],
+      "source": "p. 118"
+    },
+    {
+      "id": "ch10-c036",
+      "front": {
+        "ar": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى",
+        "en": "Should the تْ get Qalqalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No** -- ت is not ط; it is not a Qalqalah letter."
+      },
+      "quran": "92:17",
+      "translit": "wa sayujannabuha l-ʾatqā",
+      "tags": [
+        "caution"
+      ],
+      "source": "p. 118"
+    },
+    {
+      "id": "ch10-c037",
+      "front": {
+        "ar": "لَخَٰطِـِٔينَ",
+        "en": "Qalqalah on the ط?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No** -- the ط is vowelled (kasrah). Vowelled Qalqalah letters get none."
+      },
+      "quran": "12:91",
+      "translit": "lakhāṭiʾīn",
+      "tags": [
+        "vowelled"
+      ],
+      "source": "p. 119"
+    },
+    {
+      "id": "ch10-c038",
+      "front": {
+        "ar": "قَالَ أَبُوهُمْ",
+        "en": "Qalqalah on the ب?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No** -- the ب has ḍammah."
+      },
+      "quran": "12:94",
+      "translit": "qāla ʾabūhum",
+      "tags": [
+        "vowelled"
+      ],
+      "source": "p. 119"
+    },
+    {
+      "id": "ch10-c039",
+      "front": {
+        "ar": "وَتَصَدَّقْ عَلَيْنَآ",
+        "en": "Qalqalah on the قْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Yes, always** -- original sukūn applies anywhere in the word (here Minor, as you read on)."
+      },
+      "quran": "12:88",
+      "translit": "wa taṣaddaq ʿalaynā",
+      "tags": [
+        "original"
+      ],
+      "source": "p. 119"
+    },
+    {
+      "id": "ch10-c040",
+      "front": {
+        "ar": "أَفَتَطْمَعُونَ",
+        "en": "Qalqalah on the طْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Yes, always** -- original sukūn in the middle of the word (Minor)."
+      },
+      "quran": "2:75",
+      "translit": "ʾafataṭmaʿūna",
+      "tags": [
+        "original",
+        "minor"
+      ],
+      "source": "p. 120"
+    },
+    {
+      "id": "ch10-c041",
+      "front": {
+        "ar": "قَالَ لَا تَثْرِيبَ",
+        "en": "Qalqalah on the final ب?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Only when stopping** at تَثْرِيبَ (temporary sukūn, end of word only)."
+      },
+      "quran": "12:92",
+      "translit": "qāla lā tathrīb",
+      "tags": [
+        "temporary"
+      ],
+      "source": "p. 120"
+    },
+    {
+      "id": "ch10-c042",
+      "front": {
+        "ar": "",
+        "en": "Qalqalah is situational -- what decides it?"
+      },
+      "back": {
+        "ar": "",
+        "en": "First check the sukūn. **Original sukūn:** a final Qalqalah letter is Major when you stop and Minor when linked. **Temporary sukūn:** Major on a stop, none when you continue."
+      },
+      "tags": [
+        "degree"
+      ],
+      "source": "p. 118"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch10-q001",
+      "prompt": {
+        "en": "What does the word Qalqalah literally mean?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Shaking / disturbance"
+        },
+        {
+          "en": "Nasal sound"
+        },
+        {
+          "en": "Heaviness"
+        },
+        {
+          "en": "Lengthening"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Qalqalah = shaking/disturbance, like a boiling pan (Ghunnah is the nasal sound, Tafkhīm heaviness, Madd lengthening).",
+      "source": "p. 114"
+    },
+    {
+      "id": "ch10-q002",
+      "prompt": {
+        "en": "Which set is the Qalqalah letters?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ق ط ب ج د"
+        },
+        {
+          "en": "ق ط ب ج ك"
+        },
+        {
+          "en": "ق ت ب ج د"
+        },
+        {
+          "en": "ق ط ب ع د"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The mnemonic قُطْبُ جَدٍّ holds exactly ق ط ب ج د; ك, ت and ع are common wrong additions.",
+      "source": "p. 114"
+    },
+    {
+      "id": "ch10-q003",
+      "prompt": {
+        "en": "Qalqalah is a state between...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "a vowel and sukūn"
+        },
+        {
+          "en": "original sukūn and temporary sukūn"
+        },
+        {
+          "en": "shaddah and sukūn"
+        },
+        {
+          "en": "Ghunnah and Madd"
+        }
+      ],
+      "correct": 0,
+      "explanation": "It parts the articulators like a vowel but has no jaw movement like sukūn (key, Task 1.4).",
+      "source": "p. 115"
+    },
+    {
+      "id": "ch10-q004",
+      "prompt": {
+        "en": "What does Qalqalah share with a vowelled letter?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Parting of the two articulators"
+        },
+        {
+          "en": "Jaw movement"
+        },
+        {
+          "en": "Rounding of the lips"
+        },
+        {
+          "en": "Collision of the two articulators"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Both part the articulators. Qalqalah adds no fatḥah jaw opening, ḍammah lip rounding or kasrah jaw lowering; the articulators still part to release the letter.",
+      "source": "p. 115"
+    },
+    {
+      "id": "ch10-q005",
+      "prompt": {
+        "en": "Where is the trapped sound of دْ released?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "At the alveolar ridge (tongue tip)"
+        },
+        {
+          "en": "At the lips"
+        },
+        {
+          "en": "In the throat"
+        },
+        {
+          "en": "In the nose"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Each letter releases at its own makhraj; د is the tongue tip on the alveolar ridge, ب is the lips.",
+      "source": "p. 115"
+    },
+    {
+      "id": "ch10-q006",
+      "prompt": {
+        "en": "Where in a word can Qalqalah never occur?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "At the beginning"
+        },
+        {
+          "en": "In the middle"
+        },
+        {
+          "en": "At the end when stopping"
+        },
+        {
+          "en": "At the end when linking"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Qalqalah needs sukūn and Arabic words cannot start with sukūn.",
+      "source": "p. 115"
+    },
+    {
+      "id": "ch10-q007",
+      "prompt": {
+        "en": "When does the ط get Qalqalah?",
+        "ar": "قَالَ فَٱهْبِطْ مِنْهَا"
+      },
+      "quran": "7:13",
+      "options": [
+        {
+          "en": "Always -- stop or continue"
+        },
+        {
+          "en": "Only if you stop on فَٱهْبِطْ"
+        },
+        {
+          "en": "Never -- it is followed by م"
+        },
+        {
+          "en": "Only when you continue"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The sukūn is written (original sukūn), so stopping or continuing makes no difference.",
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-q008",
+      "prompt": {
+        "en": "When does the final ق get Qalqalah?",
+        "ar": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ"
+      },
+      "quran": "113:1",
+      "options": [
+        {
+          "en": "Only if you stop on ٱلْفَلَقِ"
+        },
+        {
+          "en": "Always"
+        },
+        {
+          "en": "Never -- it has kasrah"
+        },
+        {
+          "en": "Only when you continue to the next āyah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stopping creates a temporary sukūn; continue reading and there is no Qalqalah.",
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-q009",
+      "prompt": {
+        "en": "Which letter gets Qalqalah even when you continue reading?",
+        "ar": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ"
+      },
+      "quran": "90:1",
+      "options": [
+        {
+          "en": "The ق of أُقْسِمُ"
+        },
+        {
+          "en": "The د of ٱلْبَلَدِ"
+        },
+        {
+          "en": "The ب of بِهَٰذَا"
+        },
+        {
+          "en": "None of them"
+        }
+      ],
+      "correct": 0,
+      "explanation": "قْ has original sukūn; the د only gets temporary sukūn on a stop; the ب has kasrah.",
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-q010",
+      "prompt": {
+        "en": "How do you know your Qalqalah is right when saying أَطْ أَدْ أَبْ?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "The three sound clearly different"
+        },
+        {
+          "en": "The three sound the same, short and muffled"
+        },
+        {
+          "en": "Each is lengthened for 2 counts"
+        },
+        {
+          "en": "Each ends with a light vowel"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A muffled sound with no audible difference means the sound is not released enough.",
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-q011",
+      "prompt": {
+        "en": "How many degrees of Qalqalah does the book teach?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Two (Major and Minor)"
+        },
+        {
+          "en": "One"
+        },
+        {
+          "en": "Three"
+        },
+        {
+          "en": "Five, one per letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Major and Minor, depending on where the letter comes and whether you stop (key, Task 1.3).",
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-q012",
+      "prompt": {
+        "en": "You stop here. Which degree on the ق?",
+        "ar": "وَجَآءَتْ سَكْرَةُ ٱلْمَوْتِ بِٱلْحَقِّ"
+      },
+      "quran": "50:19",
+      "options": [
+        {
+          "en": "Major"
+        },
+        {
+          "en": "Minor"
+        },
+        {
+          "en": "None -- shaddah blocks Qalqalah"
+        },
+        {
+          "en": "Minor, because of the shaddah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "End of the word and you stop -> Major; the letter may have shaddah or not.",
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-q013",
+      "prompt": {
+        "en": "Stopping at the end of the āyah: degree on the final د?",
+        "ar": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ"
+      },
+      "quran": "85:14",
+      "options": [
+        {
+          "en": "Major"
+        },
+        {
+          "en": "Minor"
+        },
+        {
+          "en": "None -- it has ḍammah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The stop gives a temporary sukūn at the end of the word -> Major Qalqalah.",
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-q014",
+      "prompt": {
+        "en": "Which degree on the ق?",
+        "ar": "فِىٓ أَحْسَنِ تَقْوِيمٍ"
+      },
+      "quran": "95:4",
+      "options": [
+        {
+          "en": "Minor"
+        },
+        {
+          "en": "Major"
+        },
+        {
+          "en": "None"
+        },
+        {
+          "en": "Only when stopping on تَقْوِيمٍ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "قْ has original sukūn in the middle of the word -> Minor, always.",
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-q015",
+      "prompt": {
+        "en": "You read on without stopping. Degree on the د of لَقَدْ?",
+        "ar": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ"
+      },
+      "quran": "95:4",
+      "options": [
+        {
+          "en": "Minor"
+        },
+        {
+          "en": "Major -- it is at the end of the word"
+        },
+        {
+          "en": "None -- end-of-word Qalqalah needs a stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Original sukūn at the end of a word linked to the next word -> Minor; Major needs a stop.",
+      "source": "pp. 117-118"
+    },
+    {
+      "id": "ch10-q016",
+      "prompt": {
+        "en": "Which degree on the ب?",
+        "ar": "فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ مَآ أَوْحَىٰ"
+      },
+      "quran": "53:10",
+      "options": [
+        {
+          "en": "Minor"
+        },
+        {
+          "en": "Major"
+        },
+        {
+          "en": "None"
+        },
+        {
+          "en": "Only when stopping on عَبْدِهِۦ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "بْ has original sukūn in the middle of the word -> Minor.",
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-q017",
+      "prompt": {
+        "en": "You do NOT stop at وَٱلْحَجِّ. Qalqalah on the ج?",
+        "ar": "قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ"
+      },
+      "quran": "2:189",
+      "options": [
+        {
+          "en": "None at all"
+        },
+        {
+          "en": "Minor"
+        },
+        {
+          "en": "Major, because of the shaddah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "No stop -> no temporary sukūn -> no Qalqalah of any degree.",
+      "source": "p. 118"
+    },
+    {
+      "id": "ch10-q018",
+      "prompt": {
+        "en": "Which vowel-colouring mistake does the book warn against on the قْ here?",
+        "ar": "خَلَقْنَا"
+      },
+      "quran": "95:4",
+      "options": [
+        {
+          "en": "Colouring it into a vowel, like خَلَقَنَا"
+        },
+        {
+          "en": "Giving it Major Qalqalah"
+        },
+        {
+          "en": "Adding ghunnah to the ن"
+        },
+        {
+          "en": "Lengthening the لَ for 2 counts"
+        }
+      ],
+      "correct": 0,
+      "explanation": "In Minor Qalqalah the letter must not be affected by the letters before or after it.",
+      "source": "p. 118"
+    },
+    {
+      "id": "ch10-q019",
+      "prompt": {
+        "en": "Should the عْ get Qalqalah?",
+        "ar": "إِيَّاكَ نَعْبُدُ"
+      },
+      "quran": "1:5",
+      "options": [
+        {
+          "en": "No -- ع is not a Qalqalah letter"
+        },
+        {
+          "en": "Yes -- every sākin letter gets it"
+        },
+        {
+          "en": "Yes, Minor -- it is in the middle of the word"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Only ق ط ب ج د take Qalqalah; bouncing the ع is one of the book's highlighted mistakes.",
+      "source": "p. 118"
+    },
+    {
+      "id": "ch10-q020",
+      "prompt": {
+        "en": "The سْ and كْ have sukūn. Qalqalah on them?",
+        "ar": "إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ"
+      },
+      "quran": "2:34",
+      "options": [
+        {
+          "en": "Neither"
+        },
+        {
+          "en": "Only the كْ"
+        },
+        {
+          "en": "Both"
+        },
+        {
+          "en": "Only the سْ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Neither is a Qalqalah letter; bouncing the ك is a mistake the book highlights.",
+      "source": "p. 118"
+    },
+    {
+      "id": "ch10-q021",
+      "prompt": {
+        "en": "Should the تْ get Qalqalah?",
+        "ar": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى"
+      },
+      "quran": "92:17",
+      "options": [
+        {
+          "en": "No -- ت is not a Qalqalah letter"
+        },
+        {
+          "en": "Yes, Minor -- it has original sukūn"
+        },
+        {
+          "en": "Yes, Major -- it is near the end of the āyah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ت is not ط; Qalqalah on any letter outside ق ط ب ج د is a mistake.",
+      "source": "p. 118"
+    },
+    {
+      "id": "ch10-q022",
+      "prompt": {
+        "en": "Applying Qalqalah to a non-Qalqalah letter is...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "A mistake, though it does not change the meaning"
+        },
+        {
+          "en": "A clear mistake that changes the meaning"
+        },
+        {
+          "en": "Allowed as Minor Qalqalah"
+        },
+        {
+          "en": "Required whenever the letter has sukūn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The book: these mistakes do not change the meaning, but adding letter characteristics that are not required is still a mistake (key, Task 1.5: False).",
+      "source": "p. 118"
+    },
+    {
+      "id": "ch10-q023",
+      "prompt": {
+        "en": "Qalqalah on the ط?",
+        "ar": "لَخَٰطِـِٔينَ"
+      },
+      "quran": "12:91",
+      "options": [
+        {
+          "en": "No -- the ط is vowelled"
+        },
+        {
+          "en": "Yes, Minor"
+        },
+        {
+          "en": "Yes, Major"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Qalqalah needs sukūn; a vowelled Qalqalah letter gets none.",
+      "source": "p. 119"
+    },
+    {
+      "id": "ch10-q024",
+      "prompt": {
+        "en": "Qalqalah on the ط?",
+        "ar": "أَفَتَطْمَعُونَ"
+      },
+      "quran": "2:75",
+      "options": [
+        {
+          "en": "Yes, always (Minor) -- original sukūn"
+        },
+        {
+          "en": "Only if you stop on the word"
+        },
+        {
+          "en": "No -- it is in the middle of the word"
+        },
+        {
+          "en": "Yes, Major"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Original sukūn: always applied, anywhere in the word; mid-word -> Minor.",
+      "source": "p. 120"
+    },
+    {
+      "id": "ch10-q025",
+      "prompt": {
+        "en": "Statement: 'Qalqalah is always applied on letters with sukūn.'",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "False -- only on ق ط ب ج د"
+        },
+        {
+          "en": "True"
+        },
+        {
+          "en": "False -- only on letters with shaddah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Answer key Task 1.2: false; sukūn alone is not enough, it must be one of the five letters.",
+      "source": "p. 178"
+    },
+    {
+      "id": "ch10-q026",
+      "prompt": {
+        "en": "Which Qalqalah case can be dropped, and when?",
+        "ar": "وَمَن يُعَظِّمْ شَعَٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقْوَى ٱلْقُلُوبِ"
+      },
+      "quran": "22:32",
+      "options": [
+        {
+          "en": "The ب of ٱلْقُلُوبِ, if you keep reading"
+        },
+        {
+          "en": "The ق of تَقْوَى, if you keep reading"
+        },
+        {
+          "en": "The ق of ٱلْقُلُوبِ, if you stop"
+        },
+        {
+          "en": "Neither can be dropped"
+        }
+      ],
+      "correct": 0,
+      "explanation": "قْ in تَقْوَى has original sukūn (always, Minor); the final ب only gets Qalqalah on a stop.",
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-q027",
+      "prompt": {
+        "en": "Does this āyah contain Qalqalah?",
+        "ar": "جَزَآءً مِّن رَّبِّكَ عَطَآءً حِسَابًا"
+      },
+      "quran": "78:36",
+      "options": [
+        {
+          "en": "No -- its Qalqalah letters are all vowelled"
+        },
+        {
+          "en": "Yes -- the ب of رَّبِّكَ (shaddah)"
+        },
+        {
+          "en": "Yes -- the ط of عَطَآءً"
+        },
+        {
+          "en": "Yes -- the ب of حِسَابًا when stopping"
+        }
+      ],
+      "correct": 0,
+      "explanation": "No Qalqalah letter has sukūn; stopping on حِسَابًا gives ā, so the ب keeps its fatḥah.",
+      "source": "p. 178"
+    },
+    {
+      "id": "ch10-q028",
+      "prompt": {
+        "en": "Where is the Qalqalah?",
+        "ar": "حَتَّىٰٓ إِذَا هَلَكَ قُلْتُمْ لَن يَبْعَثَ ٱللَّهُ مِنۢ بَعْدِهِۦ رَسُولًا"
+      },
+      "quran": "40:34",
+      "options": [
+        {
+          "en": "The ب of يَبْعَثَ"
+        },
+        {
+          "en": "The ق of قُلْتُمْ"
+        },
+        {
+          "en": "The د of بَعْدِهِۦ"
+        },
+        {
+          "en": "There is none"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Only بْ in يَبْعَثَ is a Qalqalah letter with sukūn; the ق and د are vowelled (key, Task 4.2).",
+      "source": "p. 178"
+    },
+    {
+      "id": "ch10-q029",
+      "prompt": {
+        "en": "Read the two words together, stopping only at the end of the fragment. Is there Qalqalah?",
+        "ar": "حَدَآئِقَ وَأَعْنَٰبًا"
+      },
+      "quran": "78:32",
+      "options": [
+        {
+          "en": "None"
+        },
+        {
+          "en": "The ق of حَدَآئِقَ"
+        },
+        {
+          "en": "The ب of وَأَعْنَٰبًا on a stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Joined, the ق is vowelled; stopping on tanwīn fatḥah gives ā, so the ب stays vowelled (key p. 178, Task 4.1, assumes this reading). A forced stop on the first word would give its ق Major Qalqalah.",
+      "source": "p. 116"
+    },
+    {
+      "id": "ch10-q030",
+      "prompt": {
+        "en": "When do the ج letters get Qalqalah?",
+        "ar": "لَّيْسَ عَلَى ٱلْأَعْمَىٰ حَرَجٌ وَلَا عَلَى ٱلْأَعْرَجِ حَرَجٌ"
+      },
+      "quran": "48:17",
+      "options": [
+        {
+          "en": "Only if you stop at those words"
+        },
+        {
+          "en": "Always"
+        },
+        {
+          "en": "Never"
+        },
+        {
+          "en": "Only while continuing past those words"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Each ج ends a word with a vowel: temporary sukūn, so Qalqalah only on a stop (key, Task 4.3).",
+      "source": "p. 178"
+    },
+    {
+      "id": "ch10-q031",
+      "prompt": {
+        "en": "You stop at عَمِيقٍ. Which degree on the ق?",
+        "ar": "مِن كُلِّ فَجٍّ عَمِيقٍ"
+      },
+      "quran": "22:27",
+      "options": [
+        {
+          "en": "Major"
+        },
+        {
+          "en": "Minor"
+        },
+        {
+          "en": "None -- it has tanwīn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "End of the word and you stop -> temporary sukūn -> Major (key, Task 4.5: only in case of stopping).",
+      "source": "p. 178"
+    },
+    {
+      "id": "ch10-q032",
+      "prompt": {
+        "en": "Qalqalah in this āyah?",
+        "ar": "ذَٰلِكُم بِمَا كُنتُمْ تَفْرَحُونَ فِى ٱلْأَرْضِ بِغَيْرِ ٱلْحَقِّ"
+      },
+      "quran": "40:75",
+      "options": [
+        {
+          "en": "The ق of ٱلْحَقِّ, only when stopping"
+        },
+        {
+          "en": "The ق of ٱلْحَقِّ, always"
+        },
+        {
+          "en": "The ب of بِغَيْرِ"
+        },
+        {
+          "en": "None"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ٱلْحَقِّ ends with a vowelled ق: Qalqalah only in case of stopping (key, Task 4.4).",
+      "source": "p. 178"
+    }
+  ]
+}

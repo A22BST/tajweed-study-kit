@@ -1,0 +1,1996 @@
+{
+  "chapter": 12,
+  "title": "Heavy & Light Letters",
+  "bookPages": "135-146",
+  "sheet": {
+    "kicker": "TAJWEED / CHAPTER 12",
+    "title": "Heavy or light? Ask the letter.",
+    "subtitle": "Tafkhīm and Tarqīq: the 7 heavy letters, 3 hybrids, and the rules of alif, lām and rā · Book pp. 135-146",
+    "coreIdeaLabel": "THE ONE RULE TO REMEMBER",
+    "coreIdea": "**7 letters are always heavy** (خُصَّ ضَغْطٍ قِظْ), **3 are hybrid** (ا ل ر), the other 19 are always light. Alif copies the letter before it, lām is light except in the name Allāh, rā is heavy unless one of **4 cases** makes it light.",
+    "coreIdeaNote": "Heavy/light is part of the letter itself: getting it wrong can change the meaning (a clear mistake, Ch 1).",
+    "sections": [
+      {
+        "heading": "Three groups of letters",
+        "bookPages": "136",
+        "blocks": [
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "Group",
+              "Letters",
+              "Behaviour"
+            ],
+            "rows": [
+              [
+                "Heavy (Tafkhīm) · 7",
+                "خ ص ض غ ط ق ظ",
+                "always heavy (\"full-mouth\")"
+              ],
+              [
+                "Hybrid · 3",
+                "ا ل ر",
+                "heavy or light by context"
+              ],
+              [
+                "Light (Tarqīq) · 19",
+                "the rest of the alphabet",
+                "always light (\"empty-mouth\")"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Two degrees of heaviness",
+        "bookPages": "137",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "LEAST HEAVY",
+                "kicker": "heavy letter + kasrah",
+                "ar": "صِرَٰطَ",
+                "quran": "1:7",
+                "translit": "ṣirāṭa",
+                "caption": "close to a light letter"
+              },
+              {
+                "title": "HEAVIEST",
+                "kicker": "heavy letter + alif",
+                "ar": "ٱلطَّآمَّةُ",
+                "quran": "79:34",
+                "translit": "aṭ-ṭāmmatu",
+                "caption": "full, highest intensity"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Do not round the lips",
+            "text": "Tafkhīm comes from inside: raise the **back of the tongue** so the mouth is hollow. Rounded lips are the most common beginner mistake."
+          }
+        ]
+      },
+      {
+        "heading": "Alif copies the letter before it",
+        "bookPages": "138",
+        "note": "Alif only -- hamzah is always light. Madd or shaddah change nothing.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "HEAVY ALIF",
+                "kicker": "after a heavy letter",
+                "ar": "ٱلضَّآلِّينَ",
+                "quran": "1:7",
+                "translit": "aḍ-ḍāllīna",
+                "caption": "ض before -> heavy, \"a\" as in car"
+              },
+              {
+                "title": "LIGHT ALIF",
+                "kicker": "after a light letter",
+                "ar": "إِيَّاكَ",
+                "quran": "1:5",
+                "translit": "ʾiyyāka",
+                "caption": "يّ before -> light, \"a\" as in cat"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Rā: heavy unless one of 4 cases",
+        "bookPages": "139-140",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "1 KASRAH",
+                "kicker": "rā has kasrah",
+                "ar": "رِزْقًا",
+                "quran": "2:22",
+                "translit": "rizqan",
+                "caption": "always light"
+              },
+              {
+                "title": "2 SUKŪN",
+                "kicker": "original kasrah before, light letter after",
+                "ar": "فِرْعَوْنَ",
+                "quran": "2:49",
+                "translit": "firʿawna",
+                "caption": "same word"
+              },
+              {
+                "title": "3 STOP",
+                "kicker": "kasrah + sukūn + rā",
+                "ar": "حِجْرٍ",
+                "quran": "89:5",
+                "translit": "ḥijr",
+                "caption": "when stopping"
+              },
+              {
+                "title": "4 STOP",
+                "kicker": "yāʾ sākinah + rā",
+                "ar": "خَبِيرٌ",
+                "quran": "2:234",
+                "translit": "khabīr",
+                "caption": "when stopping"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "Still heavy when rā…",
+              "Example"
+            ],
+            "rows": [
+              [
+                "has fatḥah or ḍammah",
+                "taraka, maʿrūfan"
+              ],
+              [
+                "has sukūn after fatḥah / ḍammah",
+                "ʾarbaʿatan, al-qurbā"
+              ],
+              [
+                "has sukūn + heavy letter after it (same word)",
+                "mirṣādan, qirṭāsin"
+              ],
+              [
+                "has sukūn after Hamzat al-Waṣl",
+                "irtābū, irjiʿū"
+              ],
+              [
+                "stop: sukūn before it, fatḥah/ḍammah before that",
+                "wal-fajr, ʿashr"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Lām: light, except in the name Allāh",
+        "bookPages": "141, 143",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "HEAVY LĀM",
+                "kicker": "Allāh after fatḥah / ḍammah",
+                "ar": "سُبْحَٰنَكَ ٱللَّهُمَّ",
+                "quran": "10:10",
+                "translit": "subḥānakal-lāhumma",
+                "caption": "also when starting with it"
+              },
+              {
+                "title": "LIGHT LĀM",
+                "kicker": "after kasrah or tanwīn",
+                "ar": "قُلِ ٱللَّهُ",
+                "quran": "4:127",
+                "translit": "qulil-lāhu",
+                "caption": "every other lām is light"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercisePages": "145-146",
+    "exerciseTitle": "Use it on the discussion.",
+    "exerciseIntro": "For every letter ask: one of the 7? always heavy. Alif? look at the letter before. Lām? only Allāh can be heavy. Rā? check the 4 light cases, otherwise heavy.",
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "pages": "145",
+        "task": "Choose the correct answer: the letters of tafkhīm are…",
+        "method": "The seven always-heavy letters, plus the one hybrid that is heavy by origin. Lām and alif are light by origin and only turn heavy in context.",
+        "example": {
+          "ar": "خُصَّ ضَغْطٍ قِظْ",
+          "translit": "khuṣṣa ḍaghṭin qiẓ",
+          "note": "Answer **e**: خُصَّ ضَغْطٍ قِظْ + ر."
+        }
+      },
+      {
+        "exercise": "2 (alif, lām)",
+        "pages": "145",
+        "task": "Decide if the highlighted letter is heavy, light, or can be both.",
+        "method": "Alif: look only at the letter before it. Lām: light unless it is the lām of Allāh after fatḥah or ḍammah.",
+        "example": {
+          "ar": "سُبْحَٰنَكَ ٱللَّهُمَّ",
+          "quran": "10:10",
+          "translit": "subḥānakal-lāhumma",
+          "note": "Lām after fatḥah -> **heavy**."
+        },
+        "contrast": {
+          "ar": "ٱلْحَمْدُ لِلَّهِ",
+          "quran": "1:2",
+          "translit": "al-ḥamdu lillāhi",
+          "note": "Lām after kasrah -> **light**."
+        }
+      },
+      {
+        "exercise": "2 (rā)",
+        "pages": "145",
+        "task": "Same task for the highlighted rā.",
+        "method": "Run the 4 light cases: kasrah on rā? sukūn with original kasrah before and light letter after? (stopping cases need a pause.) None fits -> heavy.",
+        "example": {
+          "ar": "مِرْصَادًا",
+          "quran": "78:21",
+          "translit": "mirṣādan",
+          "note": "Heavy ص follows the rā -> **heavy** (so are zurtumu and qirṭāsin)."
+        },
+        "contrast": {
+          "ar": "رِزْقًا",
+          "quran": "2:22",
+          "translit": "rizqan",
+          "note": "Rā with kasrah -> **light**."
+        }
+      },
+      {
+        "exercise": "2 (tricky)",
+        "pages": "145",
+        "task": "The two items that need care.",
+        "method": "firqin: the key accepts both. al-qurʾānu: the alif follows a hamzah, which is light.",
+        "example": {
+          "ar": "فِرْقٍ",
+          "quran": "26:63",
+          "translit": "firqin",
+          "note": "Answer key: **heavy or light**."
+        },
+        "contrast": {
+          "ar": "ٱلْقُرْءَانُ",
+          "quran": "2:185",
+          "translit": "al-qurʾānu",
+          "note": "Light alif per pp. 138, 144 (the key prints \"Heavy\")."
+        }
+      },
+      {
+        "exercise": 3,
+        "pages": "146",
+        "task": "To pronounce qāla, which mouth shape is correct?",
+        "method": "Heaviness is made inside the mouth (back of the tongue raised, mouth hollow), never by rounding the lips.",
+        "example": {
+          "ar": "قَالَ",
+          "quran": "2:30",
+          "translit": "qāla",
+          "note": "Answer **a**: open mouth, lips not rounded."
+        }
+      },
+      {
+        "exercise": "Challenge",
+        "pages": "146",
+        "task": "Mark the light and heavy letters in Maryam 16 and 59, then recite.",
+        "method": "Circle the 7 heavy letters first, then judge each ا ل ر with its rule; everything else is light.",
+        "example": {
+          "ar": "مَكَانًا شَرْقِيًّا",
+          "quran": "19:16",
+          "translit": "makānan sharqiyyan",
+          "note": "Alif after ك light; ر after fatḥah heavy; ق heavy."
+        },
+        "contrast": {
+          "ar": "أَضَاعُوا۟ ٱلصَّلَوٰةَ",
+          "quran": "19:59",
+          "translit": "ʾaḍāʿuṣ-ṣalāta",
+          "note": "ض, ص heavy; alif after ض heavy; lām light."
+        }
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch12-c001",
+      "front": {
+        "ar": "",
+        "en": "What do **Tafkhīm** and **Tarqīq** mean?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tafkhīm** = heaviness of a letter (\"full-mouth\"); **Tarqīq** = lightness (\"empty-mouth\")."
+      },
+      "tags": [
+        "terms"
+      ],
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-c002",
+      "front": {
+        "ar": "",
+        "en": "Why is heavy/light more than a matter of style?"
+      },
+      "back": {
+        "ar": "",
+        "en": "It is an inherent characteristic of the letter: getting it wrong can change the meaning, so it counts as a **clear mistake** (Ch 1)."
+      },
+      "tags": [
+        "terms"
+      ],
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-c003",
+      "front": {
+        "ar": "",
+        "en": "The three categories of Arabic letters (with counts)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** 7 (always heavy) · **Hybrid** 3 (ا ل ر, heavy or light) · **Light** 19 (always light)."
+      },
+      "tags": [
+        "categories"
+      ],
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-c004",
+      "front": {
+        "ar": "",
+        "en": "The seven heavy letters and their mnemonic?"
+      },
+      "back": {
+        "ar": "",
+        "en": "خ ص ض غ ط ق ظ, remembered as **خُصَّ ضَغْطٍ قِظْ**. They are always pronounced with tafkhīm."
+      },
+      "tags": [
+        "heavy-letters"
+      ],
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-c005",
+      "front": {
+        "ar": "وَٱلضُّحَىٰ",
+        "en": "Which letter makes this word heavy?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The **ض** -- one of the seven always-heavy letters (خُصَّ ضَغْطٍ قِظْ)."
+      },
+      "quran": "93:1",
+      "translit": "waḍ-ḍuḥā",
+      "tags": [
+        "heavy-letters"
+      ],
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-c006",
+      "front": {
+        "ar": "غَيْرِ ٱلْمَغْضُوبِ",
+        "en": "Heavy letters in these two words?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**غ** (twice) and **ض**. The rā in the first word has a kasrah, so it is light."
+      },
+      "quran": "1:7",
+      "translit": "ghayril-maghḍūbi",
+      "tags": [
+        "heavy-letters"
+      ],
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-c007",
+      "front": {
+        "ar": "",
+        "en": "How many degrees of heaviness does the book teach?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Two** main degrees: least heavy (with kasrah) and heaviest (followed by alif). Strictly there are five, but these two are the most noticeable."
+      },
+      "tags": [
+        "degrees"
+      ],
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-c008",
+      "front": {
+        "ar": "صِرَٰطَ",
+        "en": "Degree of the ص here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Least heavy** -- a heavy letter with **kasrah** sits at the lowest degree, close to a light letter."
+      },
+      "quran": "1:7",
+      "translit": "ṣirāṭa",
+      "tags": [
+        "degrees"
+      ],
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-c009",
+      "front": {
+        "ar": "ٱلْقِيَٰمَةِ",
+        "en": "Degree of the ق here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Least heavy** -- ق carries a kasrah."
+      },
+      "quran": "2:85",
+      "translit": "al-qiyāmati",
+      "tags": [
+        "degrees"
+      ],
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-c010",
+      "front": {
+        "ar": "ٱلْقَارِعَةُ",
+        "en": "Degree of the ق here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heaviest** -- ق is followed by alif, the highest degree of fullness."
+      },
+      "quran": "101:1",
+      "translit": "al-qāriʿatu",
+      "tags": [
+        "degrees"
+      ],
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-c011",
+      "front": {
+        "ar": "صَٰبِرُونَ",
+        "en": "Degree of the ص here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heaviest** -- ص is followed by (small) alif."
+      },
+      "quran": "8:65",
+      "translit": "ṣābirūna",
+      "tags": [
+        "degrees"
+      ],
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-c012",
+      "front": {
+        "ar": "",
+        "en": "Most common beginner mistake when making a letter heavy?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Rounding the lips.** Tafkhīm is not made with the lips -- keep them unrounded (book example: khayrun)."
+      },
+      "tags": [
+        "caution",
+        "mouth"
+      ],
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-c013",
+      "front": {
+        "ar": "",
+        "en": "How is tafkhīm actually produced?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Make the mouth **hollow** inside: raise the **back of the tongue**, giving a concave tongue, so the sound fills the mouth."
+      },
+      "tags": [
+        "mouth"
+      ],
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-c014",
+      "front": {
+        "ar": "",
+        "en": "The three hybrid letters?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ا ل ر** -- they can be heavy or light depending on context."
+      },
+      "tags": [
+        "hybrid"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c015",
+      "front": {
+        "ar": "",
+        "en": "Rule for alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Alif **follows the letter before it**: after a heavy letter it is heavy (/ɑ/ as in \"car\"), after a light letter it is light (/æ/ as in \"cat\")."
+      },
+      "tags": [
+        "alif"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c016",
+      "front": {
+        "ar": "",
+        "en": "Do the alif rules apply to hamzah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No.** They apply to alif only. Hamzah is a **light** letter and can never be heavy."
+      },
+      "tags": [
+        "alif",
+        "caution"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c017",
+      "front": {
+        "ar": "يُخَٰدِعُونَ",
+        "en": "Is the alif heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** -- the letter before it, خ, is one of the seven heavy letters."
+      },
+      "quran": "2:9",
+      "translit": "yukhādiʿūna",
+      "tags": [
+        "alif"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c018",
+      "front": {
+        "ar": "نَادَىٰ",
+        "en": "Is the alif heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light** -- ن before it is a light letter."
+      },
+      "quran": "19:3",
+      "translit": "nādā",
+      "tags": [
+        "alif"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c019",
+      "front": {
+        "ar": "ٱلضَّآلِّينَ",
+        "en": "The alif has Madd and the ض has shaddah. Heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** -- Madd or a shaddah before the alif changes nothing; it still follows the ض."
+      },
+      "quran": "1:7",
+      "translit": "aḍ-ḍāllīna",
+      "tags": [
+        "alif"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c020",
+      "front": {
+        "ar": "إِيَّاكَ",
+        "en": "Is the alif heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light** -- the letter before it, يّ, is light (the shaddah does not matter)."
+      },
+      "quran": "1:5",
+      "translit": "ʾiyyāka",
+      "tags": [
+        "alif"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c021",
+      "front": {
+        "ar": "ٱلْقُرْءَانُ",
+        "en": "Is the alif heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light** -- it follows a hamzah, and hamzah is always light."
+      },
+      "quran": "2:185",
+      "translit": "al-qurʾānu",
+      "tags": [
+        "alif"
+      ],
+      "source": "p. 144"
+    },
+    {
+      "id": "ch12-c022",
+      "front": {
+        "ar": "مَقَامَ",
+        "en": "Is the alif heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** -- it follows ق."
+      },
+      "quran": "55:46",
+      "translit": "maqāma",
+      "tags": [
+        "alif"
+      ],
+      "source": "p. 144"
+    },
+    {
+      "id": "ch12-c023",
+      "front": {
+        "ar": "",
+        "en": "Default state of rā?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy.** It becomes light only in **4 cases**; anything outside those four stays heavy."
+      },
+      "tags": [
+        "ra"
+      ],
+      "source": "pp. 139-140"
+    },
+    {
+      "id": "ch12-c024",
+      "front": {
+        "ar": "رِجَالٌ",
+        "en": "Light rā case 1?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Rā has a **kasrah** -- light regardless of context."
+      },
+      "quran": "7:46",
+      "translit": "rijālun",
+      "tags": [
+        "ra",
+        "ra-light"
+      ],
+      "source": "p. 139"
+    },
+    {
+      "id": "ch12-c025",
+      "front": {
+        "ar": "",
+        "en": "Light rā case 2: three conditions?"
+      },
+      "back": {
+        "ar": "",
+        "en": "(1) rā has **sukūn**, (2) the letter before has an **original kasrah** in the same word, (3) the letter after is a **light** letter."
+      },
+      "tags": [
+        "ra",
+        "ra-light"
+      ],
+      "source": "p. 139"
+    },
+    {
+      "id": "ch12-c026",
+      "front": {
+        "ar": "فِرْعَوْنَ",
+        "en": "Why is this rā light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Case 2: rā sākinah, ف before has an original kasrah, and ع after is light."
+      },
+      "quran": "2:49",
+      "translit": "firʿawna",
+      "tags": [
+        "ra",
+        "ra-light"
+      ],
+      "source": "p. 139"
+    },
+    {
+      "id": "ch12-c027",
+      "front": {
+        "ar": "حِجْرٍ",
+        "en": "Stopping here: rā heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light** (case 3): rā sākinah at the end, the letter before has sukūn, and the one before that has kasrah."
+      },
+      "quran": "89:5",
+      "translit": "ḥijr",
+      "tags": [
+        "ra",
+        "ra-light",
+        "stopping"
+      ],
+      "source": "p. 139"
+    },
+    {
+      "id": "ch12-c028",
+      "front": {
+        "ar": "خَبِيرٌ",
+        "en": "Stopping here: rā heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light** (case 4): the rā gets a temporary sukūn and is preceded by an unvowelled yāʾ."
+      },
+      "quran": "2:234",
+      "translit": "khabīr",
+      "tags": [
+        "ra",
+        "ra-light",
+        "stopping"
+      ],
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-c029",
+      "front": {
+        "ar": "بَصِيرٌ",
+        "en": "Reading on without stopping: rā heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** -- the rā keeps its ḍammah, so case 4 (stopping after yāʾ sākinah) does not apply."
+      },
+      "quran": "2:110",
+      "translit": "baṣīrun",
+      "tags": [
+        "ra",
+        "ra-heavy"
+      ],
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-c030",
+      "front": {
+        "ar": "ٱلسِّحْرَ",
+        "en": "Stop vs. continue: the rā?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Continue:** fatḥah on rā -> heavy. **Stop:** sukūn, sākin ح before, kasrah before that -> **light** (case 3)."
+      },
+      "quran": "2:102",
+      "translit": "as-siḥra",
+      "tags": [
+        "ra",
+        "stopping"
+      ],
+      "source": "p. 139"
+    },
+    {
+      "id": "ch12-c031",
+      "front": {
+        "ar": "",
+        "en": "Five situations where rā stays heavy?"
+      },
+      "back": {
+        "ar": "",
+        "en": "(1) fatḥah/ḍammah on it; (2) sukūn after fatḥah/ḍammah; (3) sukūn + heavy letter after it in the same word; (4) sukūn after Hamzat al-Waṣl; (5) stopping, sukūn before it, fatḥah/ḍammah before that."
+      },
+      "tags": [
+        "ra",
+        "ra-heavy"
+      ],
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-c032",
+      "front": {
+        "ar": "تَرَكَ",
+        "en": "Why is this rā heavy?"
+      },
+      "back": {
+        "ar": "",
+        "en": "It has a **fatḥah** (heavy case 1)."
+      },
+      "quran": "2:180",
+      "translit": "taraka",
+      "tags": [
+        "ra",
+        "ra-heavy"
+      ],
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-c033",
+      "front": {
+        "ar": "ٱلْقُرْبَىٰ",
+        "en": "Why is this rā heavy?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Rā sākinah after a **ḍammah** (heavy case 2)."
+      },
+      "quran": "2:83",
+      "translit": "al-qurbā",
+      "tags": [
+        "ra",
+        "ra-heavy"
+      ],
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-c034",
+      "front": {
+        "ar": "مِرْصَادًا",
+        "en": "Kasrah before a rā sākinah -- yet heavy. Why?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A **heavy letter (ص) follows it in the same word** (heavy case 3), so light case 2 fails its third condition."
+      },
+      "quran": "78:21",
+      "translit": "mirṣādan",
+      "tags": [
+        "ra",
+        "ra-heavy",
+        "caution"
+      ],
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-c035",
+      "front": {
+        "ar": "ٱرْجِعُوٓا۟",
+        "en": "You start with an \"i\" sound here, but the rā is…?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** (case 4): rā sākinah after **Hamzat al-Waṣl**. That kasrah is not an original kasrah of the word."
+      },
+      "quran": "12:81",
+      "translit": "irjiʿū",
+      "tags": [
+        "ra",
+        "ra-heavy",
+        "caution"
+      ],
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-c036",
+      "front": {
+        "ar": "وَٱلْفَجْرِ",
+        "en": "Stopping here: rā heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** (case 5): temporary sukūn, ج before is sākin, and the letter before that (ف) has fatḥah."
+      },
+      "quran": "89:1",
+      "translit": "wal-fajr",
+      "tags": [
+        "ra",
+        "ra-heavy",
+        "stopping"
+      ],
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-c037",
+      "front": {
+        "ar": "",
+        "en": "Original sukūn vs. temporary sukūn?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Original**: written in the word. **Temporary**: comes only from stopping at the end of a word. Rā cases 3, 4 and heavy case 5 depend on it."
+      },
+      "tags": [
+        "ra",
+        "stopping"
+      ],
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-c038",
+      "front": {
+        "ar": "",
+        "en": "Rule for lām?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Lām is **light in the entire Qurʾān** (like English \"l\" in \"look\") -- with one exception: the Honored Word اللّٰه."
+      },
+      "tags": [
+        "lam"
+      ],
+      "source": "p. 141"
+    },
+    {
+      "id": "ch12-c039",
+      "front": {
+        "ar": "",
+        "en": "Lām in the name Allāh: when heavy, when light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** after fatḥah or ḍammah (or when you start with it); **light** after kasrah or tanwīn (Ch 7)."
+      },
+      "tags": [
+        "lam",
+        "allah"
+      ],
+      "source": "pp. 141-143"
+    },
+    {
+      "id": "ch12-c040",
+      "front": {
+        "ar": "قُلِ ٱللَّهُ",
+        "en": "Lām of Allāh here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light** -- a kasrah comes right before it."
+      },
+      "quran": "4:127",
+      "translit": "qulil-lāhu",
+      "tags": [
+        "lam",
+        "allah"
+      ],
+      "source": "p. 143"
+    },
+    {
+      "id": "ch12-c041",
+      "front": {
+        "ar": "قَوْمًا ۙ ٱللَّهُ",
+        "en": "Lām of Allāh here (reading on)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light** -- the tanwīn before it is pronounced when reading on, so the lām is light (Ch 7)."
+      },
+      "quran": "7:164",
+      "translit": "qawmanil-lāhu",
+      "tags": [
+        "lam",
+        "allah"
+      ],
+      "source": "p. 143"
+    },
+    {
+      "id": "ch12-c042",
+      "front": {
+        "ar": "سُبْحَٰنَكَ ٱللَّهُمَّ",
+        "en": "Lām of Allāh here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** -- fatḥah on كَ before it."
+      },
+      "quran": "10:10",
+      "translit": "subḥānakal-lāhumma",
+      "tags": [
+        "lam",
+        "allah"
+      ],
+      "source": "p. 145"
+    },
+    {
+      "id": "ch12-c043",
+      "front": {
+        "ar": "لِلْحَىِّ",
+        "en": "Is the lām heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light** -- every lām outside the name Allāh is light."
+      },
+      "quran": "20:111",
+      "translit": "lil-ḥayyi",
+      "tags": [
+        "lam"
+      ],
+      "source": "p. 141"
+    },
+    {
+      "id": "ch12-c044",
+      "front": {
+        "ar": "",
+        "en": "Which letters are light, and how should you learn them?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The rest of the alphabet (the majority). Learn only the 7 heavy + 3 hybrid letters; every other letter is automatically light."
+      },
+      "tags": [
+        "light-letters"
+      ],
+      "source": "p. 141"
+    },
+    {
+      "id": "ch12-c045",
+      "front": {
+        "ar": "",
+        "en": "What is \"disassociating\" letters?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Pronouncing each heavy and light letter correctly when they stand side by side, **without one colouring the next**."
+      },
+      "tags": [
+        "disassociating"
+      ],
+      "source": "p. 142"
+    },
+    {
+      "id": "ch12-c046",
+      "front": {
+        "ar": "خَلَقَ",
+        "en": "What makes this word tricky?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A **light** ل sits between two **heavy** letters (خ, ق); keep the ل light."
+      },
+      "quran": "96:2",
+      "translit": "khalaqa",
+      "tags": [
+        "disassociating"
+      ],
+      "source": "p. 142"
+    },
+    {
+      "id": "ch12-c047",
+      "front": {
+        "ar": "نَصِيرٍ",
+        "en": "What makes this word tricky?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A **heavy** ص is surrounded by **light** letters; keep the ن and ي light."
+      },
+      "quran": "2:107",
+      "translit": "naṣīrin",
+      "tags": [
+        "disassociating"
+      ],
+      "source": "p. 142"
+    },
+    {
+      "id": "ch12-c048",
+      "front": {
+        "ar": "وَٱلْمُطَلَّقَٰتُ",
+        "en": "What makes this word tricky?"
+      },
+      "back": {
+        "ar": "",
+        "en": "You keep **switching** heavy and light: ط and ق heavy, م and ل light."
+      },
+      "quran": "2:228",
+      "translit": "wal-muṭallaqātu",
+      "tags": [
+        "disassociating"
+      ],
+      "source": "p. 142"
+    },
+    {
+      "id": "ch12-c049",
+      "front": {
+        "ar": "",
+        "en": "The 5-step drill for hard heavy/light words?"
+      },
+      "back": {
+        "ar": "",
+        "en": "(1) say the target letter alone, (2) it with the next letter, (3) the letter before alone, (4) both parts with a short pause, (5) the whole word with the same sounds."
+      },
+      "tags": [
+        "disassociating"
+      ],
+      "source": "p. 142"
+    },
+    {
+      "id": "ch12-c050",
+      "front": {
+        "ar": "",
+        "en": "Task 1: why is ر listed with the letters of tafkhīm but not ل and ا?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Answer **e** (خُصَّ ضَغْطٍ قِظْ + ر): rā is heavy **by origin** and only light in certain cases; lām and alif are light by origin."
+      },
+      "tags": [
+        "ra",
+        "exercise"
+      ],
+      "source": "p. 178"
+    },
+    {
+      "id": "ch12-c051",
+      "front": {
+        "ar": "فِرْقٍ",
+        "en": "Rā here (Task 2)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Answer key: **heavy or light** both accepted. Kasrah before, sukūn on rā, and a heavy ق after it -- but the ق itself carries kasrah."
+      },
+      "quran": "26:63",
+      "translit": "firqin",
+      "tags": [
+        "ra",
+        "exercise"
+      ],
+      "source": "p. 178"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch12-q001",
+      "prompt": {
+        "en": "Which category does ر belong to?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Always heavy"
+        },
+        {
+          "en": "Hybrid (heavy or light)"
+        },
+        {
+          "en": "Always light"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ا ل ر are the three hybrid letters; ر is heavy by default with four light cases.",
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-q002",
+      "prompt": {
+        "en": "How many letters are always heavy?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "5"
+        },
+        {
+          "en": "7"
+        },
+        {
+          "en": "10"
+        },
+        {
+          "en": "3"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Seven: خ ص ض غ ط ق ظ (خُصَّ ضَغْطٍ قِظْ). 3 is the hybrid count, 10 = heavy + hybrid.",
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-q003",
+      "prompt": {
+        "en": "Which letter is NOT one of the seven heavy letters?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "غ (ghayn)"
+        },
+        {
+          "en": "ع (ʿayn)"
+        },
+        {
+          "en": "ظ (ẓāʾ)"
+        },
+        {
+          "en": "ق (qāf)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ع looks like غ but is a light letter. The seven are خ ص ض غ ط ق ظ.",
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-q004",
+      "prompt": {
+        "en": "A heavy letter is at its LOWEST degree of heaviness when it…",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "has kasrah"
+        },
+        {
+          "en": "is followed by alif"
+        },
+        {
+          "en": "has shaddah"
+        },
+        {
+          "en": "has ḍammah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "With kasrah it is least heavy, close to a light letter; followed by alif it is heaviest.",
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-q005",
+      "prompt": {
+        "en": "Degree of heaviness of the ط?",
+        "ar": "ٱلطَّآمَّةُ"
+      },
+      "quran": "79:34",
+      "options": [
+        {
+          "en": "Heaviest (followed by alif)"
+        },
+        {
+          "en": "Least heavy (kasrah)"
+        },
+        {
+          "en": "Light"
+        },
+        {
+          "en": "Hybrid -- depends on the letter before"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ط is followed by alif -> highest degree of tafkhīm.",
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-q006",
+      "prompt": {
+        "en": "Degree of heaviness of the ط?",
+        "ar": "طِينًا"
+      },
+      "quran": "17:61",
+      "options": [
+        {
+          "en": "Heaviest (followed by alif)"
+        },
+        {
+          "en": "Least heavy (kasrah)"
+        },
+        {
+          "en": "Light"
+        },
+        {
+          "en": "Hybrid -- depends on the letter before"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ط carries a kasrah -> lowest degree of heaviness.",
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-q007",
+      "prompt": {
+        "en": "Which is a MISTAKE when applying tafkhīm?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Rounding the lips"
+        },
+        {
+          "en": "Raising the back of the tongue"
+        },
+        {
+          "en": "Making the mouth hollow inside"
+        },
+        {
+          "en": "Letting the sound fill the mouth"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The book's main caution: no lip rounding. Heaviness comes from the raised back of the tongue and a hollow mouth.",
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-q008",
+      "prompt": {
+        "en": "To pronounce this word, which mouth shape is correct?",
+        "ar": "قَالَ"
+      },
+      "quran": "2:30",
+      "options": [
+        {
+          "en": "Open, lips not rounded"
+        },
+        {
+          "en": "Lips rounded forward"
+        },
+        {
+          "en": "Lips closed"
+        },
+        {
+          "en": "Lips spread in a smile"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Task 3, answer a: proper shape = no rounding; the heaviness is made inside the mouth.",
+      "source": "p. 146"
+    },
+    {
+      "id": "ch12-q009",
+      "prompt": {
+        "en": "The alif here is…",
+        "ar": "قَالَ"
+      },
+      "quran": "2:30",
+      "options": [
+        {
+          "en": "Heavy"
+        },
+        {
+          "en": "Light"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif follows the letter before it: ق is heavy, so the alif is heavy.",
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-q010",
+      "prompt": {
+        "en": "The alif here is…",
+        "ar": "نَادَىٰ"
+      },
+      "quran": "19:3",
+      "options": [
+        {
+          "en": "Heavy"
+        },
+        {
+          "en": "Light"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The letter before the alif is ن, a light letter -> light alif.",
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-q011",
+      "prompt": {
+        "en": "The alif (with Madd) here is…",
+        "ar": "ٱلضَّآلِّينَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "Heavy -- it follows ض"
+        },
+        {
+          "en": "Light -- Madd makes it light"
+        },
+        {
+          "en": "Light -- shaddah blocks the rule"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Madd and shaddah have no effect: the alif follows ض and is heavy.",
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-q012",
+      "prompt": {
+        "en": "Can hamzah (ء) ever be heavy?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "No -- hamzah is always light"
+        },
+        {
+          "en": "Yes, after a heavy letter"
+        },
+        {
+          "en": "Yes, when followed by alif"
+        },
+        {
+          "en": "Only with fatḥah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The alif rules apply to alif only; hamzah is a light letter and never heavy.",
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-q013",
+      "prompt": {
+        "en": "The alif after the hamzah is…",
+        "ar": "ٱلْقُرْءَانُ"
+      },
+      "quran": "2:185",
+      "options": [
+        {
+          "en": "Heavy"
+        },
+        {
+          "en": "Light"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif follows the letter before it; hamzah is a light letter, so the alif is light (the poster lists this word under light alif).",
+      "source": "p. 144"
+    },
+    {
+      "id": "ch12-q014",
+      "prompt": {
+        "en": "The alif (after ʿayn) is…",
+        "ar": "ٱلْعَٰلَمِينَ"
+      },
+      "quran": "1:2",
+      "options": [
+        {
+          "en": "Heavy"
+        },
+        {
+          "en": "Light"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ع is a light letter, so the alif after it is light (Task 2).",
+      "source": "p. 178"
+    },
+    {
+      "id": "ch12-q015",
+      "prompt": {
+        "en": "The خ here is…",
+        "ar": "خَٰلِدِينَ"
+      },
+      "quran": "2:162",
+      "options": [
+        {
+          "en": "Heavy -- heaviest degree (followed by alif)"
+        },
+        {
+          "en": "Heavy -- least degree"
+        },
+        {
+          "en": "Light"
+        },
+        {
+          "en": "Hybrid"
+        }
+      ],
+      "correct": 0,
+      "explanation": "خ is always heavy; followed by alif it is at the heaviest degree.",
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-q016",
+      "prompt": {
+        "en": "The rā here is…",
+        "ar": "رِزْقًا"
+      },
+      "quran": "2:22",
+      "options": [
+        {
+          "en": "Light -- it has kasrah"
+        },
+        {
+          "en": "Heavy -- default"
+        },
+        {
+          "en": "Light -- followed by a light letter"
+        },
+        {
+          "en": "Heavy -- followed by ز"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Light case 1: a rā with kasrah is always light.",
+      "source": "p. 139"
+    },
+    {
+      "id": "ch12-q017",
+      "prompt": {
+        "en": "The rā sākinah here is…",
+        "ar": "شِرْعَةً"
+      },
+      "quran": "5:48",
+      "options": [
+        {
+          "en": "Light -- original kasrah before, light letter after"
+        },
+        {
+          "en": "Heavy -- rā is heavy by default"
+        },
+        {
+          "en": "Heavy -- it has sukūn"
+        },
+        {
+          "en": "Light -- only when stopping"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Light case 2: all three conditions met (sukūn, original kasrah before in the same word, light ع after).",
+      "source": "p. 139"
+    },
+    {
+      "id": "ch12-q018",
+      "prompt": {
+        "en": "The rā sākinah here is…",
+        "ar": "مِرْصَادًا"
+      },
+      "quran": "78:21",
+      "options": [
+        {
+          "en": "Heavy -- a heavy letter follows it in the same word"
+        },
+        {
+          "en": "Light -- kasrah before it"
+        },
+        {
+          "en": "Light -- it has sukūn"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Heavy case 3: ص after the rā is heavy, so light case 2 fails its third condition.",
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-q019",
+      "prompt": {
+        "en": "The rā sākinah here is…",
+        "ar": "قِرْطَاسٍ"
+      },
+      "quran": "6:7",
+      "options": [
+        {
+          "en": "Heavy -- a heavy letter follows it in the same word"
+        },
+        {
+          "en": "Light -- kasrah before it"
+        },
+        {
+          "en": "Light -- it has sukūn"
+        },
+        {
+          "en": "Heavy -- because of tanwīn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ق before has kasrah, but the ط after the rā is heavy -> heavy rā (Task 2 answer: heavy).",
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-q020",
+      "prompt": {
+        "en": "Starting at this word, the rā sākinah is…",
+        "ar": "ٱرْتَابُوٓا۟"
+      },
+      "quran": "24:50",
+      "options": [
+        {
+          "en": "Heavy -- it follows Hamzat al-Waṣl"
+        },
+        {
+          "en": "Light -- you start with a kasrah"
+        },
+        {
+          "en": "Light -- a light letter follows"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Heavy case 4: rā sākinah after Hamzat al-Waṣl stays heavy; that kasrah is not an original kasrah of the word.",
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-q021",
+      "prompt": {
+        "en": "The rā sākinah here is…",
+        "ar": "زُرْتُمُ"
+      },
+      "quran": "102:2",
+      "options": [
+        {
+          "en": "Heavy -- sukūn after ḍammah"
+        },
+        {
+          "en": "Light -- followed by light ت"
+        },
+        {
+          "en": "Light -- default"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Heavy case 2: rā sākinah preceded by ḍammah (Task 2 answer: heavy).",
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-q022",
+      "prompt": {
+        "en": "The rā sākinah here is…",
+        "ar": "مَرْيَمَ"
+      },
+      "quran": "19:16",
+      "options": [
+        {
+          "en": "Heavy -- sukūn after fatḥah"
+        },
+        {
+          "en": "Light -- followed by light ي"
+        },
+        {
+          "en": "Light -- kasrah later in the word"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Heavy case 2: rā sākinah preceded by fatḥah (م). The light letter after it does not matter without a kasrah before.",
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-q023",
+      "prompt": {
+        "en": "Stopping on this word, the rā is…",
+        "ar": "ٱلسِّحْرَ"
+      },
+      "quran": "2:102",
+      "options": [
+        {
+          "en": "Light -- sukūn before it, kasrah before that"
+        },
+        {
+          "en": "Heavy -- it has fatḥah"
+        },
+        {
+          "en": "Heavy -- default"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 0,
+      "explanation": "When stopping the rā gets sukūn; ح before is sākin and س before that has kasrah -> light case 3. (Reading on, its fatḥah makes it heavy.)",
+      "source": "p. 139"
+    },
+    {
+      "id": "ch12-q024",
+      "prompt": {
+        "en": "Stopping on this word, the rā is…",
+        "ar": "وَٱلْفَجْرِ"
+      },
+      "quran": "89:1",
+      "options": [
+        {
+          "en": "Heavy -- sukūn before it, fatḥah before that"
+        },
+        {
+          "en": "Light -- it has kasrah"
+        },
+        {
+          "en": "Light -- sukūn before it"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Heavy case 5: when stopping, the kasrah is gone; ج is sākin and ف before it has fatḥah. (Reading on, the kasrah makes it light.)",
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-q025",
+      "prompt": {
+        "en": "Stopping on this word, the rā is…",
+        "ar": "عَشْرٍ"
+      },
+      "quran": "89:2",
+      "options": [
+        {
+          "en": "Heavy -- sukūn before it, fatḥah before that"
+        },
+        {
+          "en": "Light -- it has kasratān"
+        },
+        {
+          "en": "Light -- after a light letter"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Heavy case 5: ش is sākin and ع before it has fatḥah; the tanwīn kasrah disappears when stopping.",
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-q026",
+      "prompt": {
+        "en": "Stopping on this word, the rā is…",
+        "ar": "بِخَيْرٍ"
+      },
+      "quran": "2:106",
+      "options": [
+        {
+          "en": "Light -- preceded by an unvowelled yāʾ"
+        },
+        {
+          "en": "Heavy -- fatḥah on خ"
+        },
+        {
+          "en": "Heavy -- default"
+        },
+        {
+          "en": "Light -- it has kasrah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Light case 4: rā with temporary sukūn after yāʾ sākinah.",
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-q027",
+      "prompt": {
+        "en": "Reading on WITHOUT stopping, the rā is…",
+        "ar": "خَبِيرٌ"
+      },
+      "quran": "2:234",
+      "options": [
+        {
+          "en": "Heavy -- it has ḍammah"
+        },
+        {
+          "en": "Light -- yāʾ sākinah before it"
+        },
+        {
+          "en": "Light -- kasrah on ب"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Case 4 applies only when stopping. Reading on, the rā keeps its ḍammah -> heavy.",
+      "source": "p. 140"
+    },
+    {
+      "id": "ch12-q028",
+      "prompt": {
+        "en": "The lām of the name Allāh here is…",
+        "ar": "ٱلْحَمْدُ لِلَّهِ"
+      },
+      "quran": "1:2",
+      "options": [
+        {
+          "en": "Light -- kasrah before it"
+        },
+        {
+          "en": "Heavy -- always in Allāh"
+        },
+        {
+          "en": "Heavy -- after ḍammah"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The lām of Allāh is light after kasrah (لِ). Task 2 answer: light.",
+      "source": "p. 143"
+    },
+    {
+      "id": "ch12-q029",
+      "prompt": {
+        "en": "The lām of the Honored Word here is…",
+        "ar": "سُبْحَٰنَكَ ٱللَّهُمَّ"
+      },
+      "quran": "10:10",
+      "options": [
+        {
+          "en": "Heavy -- fatḥah before it"
+        },
+        {
+          "en": "Light -- lām is always light"
+        },
+        {
+          "en": "Light -- shaddah"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 0,
+      "explanation": "After fatḥah (كَ) the lām of the Honored Word is heavy. Task 2 answer: heavy.",
+      "source": "p. 143"
+    },
+    {
+      "id": "ch12-q030",
+      "prompt": {
+        "en": "The lām in this word is…",
+        "ar": "لِلْحَىِّ"
+      },
+      "quran": "20:111",
+      "options": [
+        {
+          "en": "Light"
+        },
+        {
+          "en": "Heavy -- the word has a shaddah"
+        },
+        {
+          "en": "Heavy -- like the name Allāh"
+        },
+        {
+          "en": "Either, by choice"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lām is light everywhere in the Qurʾān except in the name Allāh.",
+      "source": "p. 141"
+    },
+    {
+      "id": "ch12-q031",
+      "prompt": {
+        "en": "Task 1: according to the book, the letters of tafkhīm are…",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "خُصَّ ضَغْطٍ قِظْ only"
+        },
+        {
+          "en": "خُصَّ ضَغْطٍ قِظْ + ل ا ر"
+        },
+        {
+          "en": "خُصَّ ضَغْطٍ قِظْ + ل ر"
+        },
+        {
+          "en": "خُصَّ ضَغْطٍ قِظْ + ر"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Answer e: the seven + ر, because rā is heavy by origin; lām and alif are light by origin.",
+      "source": "p. 145"
+    },
+    {
+      "id": "ch12-q032",
+      "prompt": {
+        "en": "What is the pronunciation challenge in this word?",
+        "ar": "نَصِيرٍ"
+      },
+      "quran": "2:107",
+      "options": [
+        {
+          "en": "A heavy ص among light letters"
+        },
+        {
+          "en": "A light letter between two heavy letters"
+        },
+        {
+          "en": "Constant switching between heavy and light"
+        },
+        {
+          "en": "No heavy letter at all"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The book uses this word for a heavy letter surrounded by light ones; khalaqa is the opposite case.",
+      "source": "p. 142"
+    },
+    {
+      "id": "ch12-q033",
+      "prompt": {
+        "en": "Step 1 of the book's drill for separating heavy and light letters?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Say the target letter on its own"
+        },
+        {
+          "en": "Say the whole word quickly"
+        },
+        {
+          "en": "Say the letter before it"
+        },
+        {
+          "en": "Pause before the word"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Steps: letter alone -> with next letter -> letter before alone -> both parts with a pause -> whole word.",
+      "source": "p. 142"
+    },
+    {
+      "id": "ch12-q034",
+      "prompt": {
+        "en": "Light letters are best learned by…",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Knowing the 10 heavy and hybrid letters; all others are light"
+        },
+        {
+          "en": "Memorising all 19 light letters"
+        },
+        {
+          "en": "Their makhraj only"
+        },
+        {
+          "en": "Looking for kasrah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The book recommends studying only the heavy and hybrid groups; any other letter is light.",
+      "source": "p. 141"
+    }
+  ]
+}

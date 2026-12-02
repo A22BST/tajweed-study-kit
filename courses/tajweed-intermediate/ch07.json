@@ -1,0 +1,1860 @@
+{
+  "chapter": 7,
+  "title": "Lām Sākinah",
+  "bookPages": "75-86",
+  "sheet": {
+    "kicker": "TAJWEED / CHAPTER 07",
+    "title": "Lām sākinah: sun or moon?",
+    "subtitle": "A visual guide to the lām of the definite article and the lām of the Honored Word · Book pp. 75-86",
+    "coreIdeaLabel": "THE ONE RULE TO REMEMBER",
+    "coreIdea": "For ٱلْ, look at the **letter after** the lām: a moon letter -> lām pronounced (**Moon Lām**); a sun letter -> lām silent, next letter doubled (**Sun Lām**). For ٱللَّه, look at the **vowel before**: fatḥah or ḍammah -> **heavy** /l/; kasrah or tanwīn -> **light** /l/.",
+    "coreIdeaNote": "Lām Sākinah = a lām with sukūn. Elsewhere it is a plain /l/ as in 'list'.",
+    "sections": [
+      {
+        "heading": "The definite article ٱلْ",
+        "bookPages": "76",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The article is an extra lām sākinah added to a noun. Arabic cannot start with a sākin, so **Hamzat al-Waṣl** (read with fatḥah) is put before it: قَلَمٌ -> لْقَلَمُ -> ٱلْقَلَمُ (indefinite -> can't start with sukūn -> definite)."
+          }
+        ]
+      },
+      {
+        "heading": "Moon Lām vs Sun Lām",
+        "bookPages": "77-78",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "MOON LĀM",
+                "kicker": "Lām Qamaryyah",
+                "ar": "ٱلْكِتَٰبُ",
+                "quran": "2:2",
+                "translit": "al-kitāb",
+                "caption": "lām **pronounced** clearly, no assimilation",
+                "note": "Muṣḥaf: sukūn on the lām, no shaddah on the next letter."
+              },
+              {
+                "title": "SUN LĀM",
+                "kicker": "Lām Shamsyyah",
+                "ar": "ٱلصَّمَدُ",
+                "quran": "112:2",
+                "translit": "aṣ-ṣamad",
+                "caption": "lām **not pronounced**: fully assimilated into the next letter",
+                "note": "Muṣḥaf: bare lām (no symbol), shaddah on the next letter."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "Feature",
+              "Moon letters (14)",
+              "Sun letters (14)"
+            ],
+            "rows": [
+              [
+                "Letters",
+                "أ ب غ ح ج ك و خ ف ع ق ي م ه",
+                "ط ث ص ر ت ض ذ ن د س ظ ز ش ل"
+              ],
+              [
+                "Memory aid",
+                "إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ",
+                "any letter not in the moon mnemonic"
+              ],
+              [
+                "Prime example",
+                "al-qamar = the moon",
+                "ash-shams = the sun"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Reading on: Hamzat al-Waṣl and Sun Lām both drop",
+        "bookPages": "79",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "SUN LĀM",
+                "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+                "quran": "1:4",
+                "translit": "māliki yawmi-d-dīn",
+                "caption": "read as yawmid-dīn"
+              },
+              {
+                "title": "SUN LĀM",
+                "ar": "وَٱلشَّمْسِ وَضُحَىٰهَا",
+                "quran": "91:1",
+                "translit": "wa-sh-shamsi wa-ḍuḥāhā",
+                "caption": "wa + shams, lām and hamzah silent"
+              },
+              {
+                "title": "SUN + MOON",
+                "ar": "ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ",
+                "quran": "9:36",
+                "translit": "dhālika-d-dīnu-l-qayyim",
+                "caption": "first lām silent, second lām pronounced"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Exception: the article cannot be removed",
+            "text": "Normally the article is extra: an-nās -> nās. In alladhī, allatī, alladhīna, allāʾī (and ٱللَّه) the Sun Lām is an integral part of the word: there is no لَذِى or لَتِى."
+          }
+        ]
+      },
+      {
+        "heading": "Lām of the Honored Word ٱللَّه",
+        "bookPages": "80-82",
+        "note": "One theory: إِلَٰه + ٱلْ, Hamzat al-Qaṭʿ dropped -> two lāms; the first (article) is a Sun Lām, so only the second is discussed.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "HEAVY /l/",
+                "kicker": "tafkhīm · mufakhkham",
+                "ar": "خَلَقَ ٱللَّهُ",
+                "quran": "71:15",
+                "translit": "khalaqa-llāhu",
+                "caption": "after **fatḥah** or **ḍammah**, or when you start at ٱللَّه; like /l/ in 'luck'"
+              },
+              {
+                "title": "LIGHT /l/",
+                "kicker": "tarqīq · muraqqaq",
+                "ar": "مَن يَهْدِ ٱللَّهُ",
+                "quran": "7:178",
+                "translit": "man yahdi-llāhu",
+                "caption": "after **kasrah** or **tanwīn** while reading on; like /l/ in 'list'"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Start at ٱللَّه = heavy",
+            "text": "The kasrah/tanwīn rule works only if you read on from the word before. If you start at ٱللَّه, Hamzat al-Waṣl takes fatḥah, so the lām is heavy. With لِ (لِلَّهِ) the lām is light."
+          }
+        ]
+      }
+    ],
+    "exercisePages": "85-86",
+    "exerciseTitle": "Use it on the discussion.",
+    "exerciseIntro": "Four tasks and a challenge question. Answer key: book p. 177.",
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "pages": "85",
+        "task": "True or false: six statements about Lām Sākinah.",
+        "method": "Test each statement against one rule: Moon/Sun Lām and their shapes (pp. 77-78), the non-removable article (p. 79), the Honored Word (pp. 80-82). Words like 'always' and 'cannot' usually hide the exception.",
+        "example": {
+          "ar": "ٱلَّذِى",
+          "quran": "67:1",
+          "translit": "alladhī",
+          "note": "Statement 4 ('the article is always extra') is **false**: here it is part of the word. Key: 1 T (except Allāh), 2 T, 3 T, 4 F, 5 T, 6 F (Sun Lām is always followed by shaddah)."
+        }
+      },
+      {
+        "exercise": 2,
+        "pages": "85",
+        "task": "Give the two ways to pronounce ٱللَّه in this āyah, and why they differ.",
+        "method": "Ask: do I start at ٱللَّه, or read on from أَحَدٌ? Starting: Hamzat al-Waṣl takes fatḥah, so the lām is heavy. Reading on: the tanwīn is pronounced right before it, so the lām is light.",
+        "example": {
+          "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ",
+          "quran": "112:1-2",
+          "translit": "qul huwa-llāhu aḥaduni-llāhu-ṣ-ṣamad",
+          "note": "Reading on: tanwīn before the second ٱللَّه -> **light** lām."
+        },
+        "contrast": {
+          "ar": "ٱللَّهُ ٱلصَّمَدُ",
+          "quran": "112:2",
+          "translit": "allāhu-ṣ-ṣamad",
+          "note": "Starting at it: **heavy** lām."
+        }
+      },
+      {
+        "exercise": 3,
+        "pages": "86",
+        "task": "The article appears once with sukūn and once with no symbol. Why, and does it change the pronunciation?",
+        "method": "Read the shape: bare lām + shaddah on the next letter = Sun Lām (silent); sukūn on the lām and no shaddah = Moon Lām (pronounced). Yes, the shape tells you how to read it.",
+        "example": {
+          "ar": "وَٱللَّهُ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "quran": "5:76",
+          "translit": "wa-llāhu huwa-s-samīʿu-l-ʿalīm",
+          "note": "ٱلسَّمِيعُ: **Sun Lām** (س is a sun letter). ٱلْعَلِيمُ: **Moon Lām** (ع is a moon letter)."
+        }
+      },
+      {
+        "exercise": 4,
+        "pages": "86",
+        "task": "Sort ten words into Sun Lām and Moon Lām, then read them.",
+        "method": "Find the letter right after ٱل (ignore a prefix like بِ). In إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ -> Moon: say the lām. Otherwise Sun: skip the lām and double the next letter.",
+        "example": {
+          "ar": "ٱلظَّٰلِمِينَ",
+          "quran": "2:35",
+          "translit": "aẓ-ẓālimīn",
+          "note": "Sun: aẓ-ẓālimīn, ad-dīn, an-nāẓirīn, aṣ-ṣāliḥāt."
+        },
+        "contrast": {
+          "ar": "ٱلْجَٰهِلِينَ",
+          "quran": "7:199",
+          "translit": "al-jāhilīn",
+          "note": "Moon: al-malāʾikah, al-barq, al-ʾākhir, al-jāhilīn, al-khayrāt, bil-maʿrūf."
+        }
+      },
+      {
+        "exercise": "Challenge",
+        "pages": "86",
+        "task": "لِ + ٱللَّه = لِلَّهِ: why does the word seem to lose a letter?",
+        "method": "Recall the makeup of ٱللَّه: its first lām belongs to the article and is a Sun Lām, never pronounced. When a particle is added, the article (with its Hamzat al-Waṣl) is removed and the particle's lām is added.",
+        "example": {
+          "ar": "لِلَّهِ",
+          "quran": "2:22",
+          "translit": "lillāhi",
+          "note": "Only the pronounced lām stays; after the kasrah of لِ it is **light**."
+        }
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch07-c001",
+      "front": {
+        "ar": "",
+        "en": "What is Lām Sākinah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "An unvowelled lām: it carries **sukūn**. This chapter covers the lām added to the beginning of nouns."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "p. 76"
+    },
+    {
+      "id": "ch07-c002",
+      "front": {
+        "ar": "",
+        "en": "How is Lām Sākinah normally pronounced?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Like the English /l/ in 'list'. Extra care is needed only for the **definite article** ٱلْ and the **Honored Word** ٱللَّه."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "p. 76"
+    },
+    {
+      "id": "ch07-c003",
+      "front": {
+        "ar": "",
+        "en": "Why does the definite article begin with Hamzat al-Waṣl?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Arabic cannot start with a sākin, so Hamzat al-Waṣl is put before the lām: قَلَمٌ -> لْقَلَمُ -> ٱلْقَلَمُ."
+      },
+      "tags": [
+        "concept",
+        "hamzat-al-wasl"
+      ],
+      "source": "p. 76"
+    },
+    {
+      "id": "ch07-c004",
+      "front": {
+        "ar": "",
+        "en": "Which vowel does the Hamzat al-Waṣl of ٱلْ take when you start with it?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Fatḥah** (Chapter 6): ٱلْ is read 'al-'."
+      },
+      "tags": [
+        "hamzat-al-wasl"
+      ],
+      "source": "p. 81"
+    },
+    {
+      "id": "ch07-c005",
+      "front": {
+        "ar": "",
+        "en": "Lām Qamaryyah (Moon Lām)"
+      },
+      "back": {
+        "ar": "",
+        "en": "The lām of the article is **clearly pronounced**, with no assimilation. It happens before the 14 moon letters."
+      },
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "pp. 76-77"
+    },
+    {
+      "id": "ch07-c006",
+      "front": {
+        "ar": "",
+        "en": "Lām Shamsyyah (Sun Lām)"
+      },
+      "back": {
+        "ar": "",
+        "en": "The lām of the article is **not pronounced**: it is fully assimilated (fused) into the next letter. It happens before the 14 sun letters."
+      },
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "pp. 76-77"
+    },
+    {
+      "id": "ch07-c007",
+      "front": {
+        "ar": "",
+        "en": "The 14 moon letters?"
+      },
+      "back": {
+        "ar": "",
+        "en": "أ ب غ ح ج ك و خ ف ع ق ي م ه"
+      },
+      "tags": [
+        "moon-lam",
+        "letters"
+      ],
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-c008",
+      "front": {
+        "ar": "",
+        "en": "Mnemonic that holds the 14 moon letters?"
+      },
+      "back": {
+        "ar": "إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ",
+        "en": "Every letter of this phrase triggers Moon Lām."
+      },
+      "tags": [
+        "moon-lam",
+        "letters"
+      ],
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-c009",
+      "front": {
+        "ar": "",
+        "en": "The 14 sun letters?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ط ث ص ر ت ض ذ ن د س ظ ز ش ل"
+      },
+      "tags": [
+        "sun-lam",
+        "letters"
+      ],
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-c010",
+      "front": {
+        "ar": "",
+        "en": "Quick way to know the sun letters?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Memorize the moon mnemonic إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ: any letter **not** in it is a sun letter."
+      },
+      "tags": [
+        "sun-lam",
+        "letters"
+      ],
+      "source": "p. 78"
+    },
+    {
+      "id": "ch07-c011",
+      "front": {
+        "ar": "",
+        "en": "Why are they called 'moon letters'?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Like stars in the presence of the moon, they shine clearly: the lām before them is heard."
+      },
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-c012",
+      "front": {
+        "ar": "",
+        "en": "Why are they called 'sun letters'?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Like stars in the presence of the sun, they disappear: the lām before them is not heard."
+      },
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-c013",
+      "front": {
+        "ar": "",
+        "en": "Prime example word for Moon Lām?"
+      },
+      "back": {
+        "ar": "ٱلْقَمَرُ",
+        "en": "al-qamar = 'the moon' (ق is a moon letter)."
+      },
+      "quran": "54:1",
+      "translit": "al-qamar",
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "p. 78"
+    },
+    {
+      "id": "ch07-c014",
+      "front": {
+        "ar": "",
+        "en": "Prime example word for Sun Lām?"
+      },
+      "back": {
+        "ar": "ٱلشَّمْسُ",
+        "en": "ash-shams = 'the sun' (ش is a sun letter)."
+      },
+      "quran": "75:9",
+      "translit": "ash-shams",
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "p. 78"
+    },
+    {
+      "id": "ch07-c015",
+      "front": {
+        "ar": "",
+        "en": "How does Moon Lām look in the Muṣḥaf?"
+      },
+      "back": {
+        "ar": "ٱلْكِتَٰبُ",
+        "en": "**Sukūn** on the lām, and **no shaddah** on the letter after it (al-kitāb)."
+      },
+      "tags": [
+        "moon-lam",
+        "mushaf"
+      ],
+      "source": "p. 78",
+      "quran": "2:2"
+    },
+    {
+      "id": "ch07-c016",
+      "front": {
+        "ar": "",
+        "en": "How does Sun Lām look in the Muṣḥaf?"
+      },
+      "back": {
+        "ar": "ٱلصَّمَدُ",
+        "en": "The lām has **no sukūn or any symbol**, and the next letter **always has shaddah** (aṣ-ṣamad)."
+      },
+      "tags": [
+        "sun-lam",
+        "mushaf"
+      ],
+      "source": "p. 78",
+      "quran": "112:2"
+    },
+    {
+      "id": "ch07-c017",
+      "front": {
+        "ar": "ٱلْكِتَٰبُ",
+        "en": "Sun or Moon Lām?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Moon Lām** -- ك is a moon letter; say the lām: al-kitāb."
+      },
+      "quran": "2:2",
+      "translit": "al-kitāb",
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-c018",
+      "front": {
+        "ar": "ٱلْحَمْدُ",
+        "en": "Sun or Moon Lām?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Moon Lām** -- ح is a moon letter: al-ḥamd."
+      },
+      "quran": "1:2",
+      "translit": "al-ḥamd",
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-c019",
+      "front": {
+        "ar": "ٱلْمَلَٰٓئِكَةِ",
+        "en": "Sun or Moon Lām?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Moon Lām** -- م is a moon letter: al-malāʾikah."
+      },
+      "quran": "2:31",
+      "translit": "al-malāʾikah",
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-c020",
+      "front": {
+        "ar": "ٱلْأَرْضِ",
+        "en": "Sun or Moon Lām?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Moon Lām** -- the hamzah (أ) is a moon letter: al-ʾarḍ."
+      },
+      "quran": "2:284",
+      "translit": "al-ʾarḍ",
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-c021",
+      "front": {
+        "ar": "ٱلصَّلَوٰةَ",
+        "en": "Sun or Moon Lām?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sun Lām** -- ص is a sun letter; the lām is silent and ص is doubled: aṣ-ṣalāh."
+      },
+      "quran": "2:3",
+      "translit": "aṣ-ṣalāh",
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-c022",
+      "front": {
+        "ar": "ٱلدِّينِ",
+        "en": "Sun or Moon Lām?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sun Lām** -- د is a sun letter: ad-dīn."
+      },
+      "quran": "1:4",
+      "translit": "ad-dīn",
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-c023",
+      "front": {
+        "ar": "ٱلضَّآلِّينَ",
+        "en": "Sun or Moon Lām?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sun Lām** -- ض is a sun letter: aḍ-ḍāllīn."
+      },
+      "quran": "1:7",
+      "translit": "aḍ-ḍāllīn",
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-c024",
+      "front": {
+        "ar": "ٱلرَّحِيمِ",
+        "en": "Sun or Moon Lām?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sun Lām** -- ر is a sun letter: ar-raḥīm."
+      },
+      "quran": "1:3",
+      "translit": "ar-raḥīm",
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-c025",
+      "front": {
+        "ar": "ٱلصِّرَٰطَ",
+        "en": "Is the lām pronounced?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No** -- Sun Lām: bare lām, shaddah on ص. Read: aṣ-ṣirāṭ."
+      },
+      "quran": "1:6",
+      "translit": "aṣ-ṣirāṭ",
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "p. 83"
+    },
+    {
+      "id": "ch07-c026",
+      "front": {
+        "ar": "أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+        "en": "Is the lām of ٱلْكَوْثَرَ pronounced?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Yes** -- Moon Lām: sukūn on the lām, no shaddah on ك. Read: aʿṭaynāka-l-kawthar."
+      },
+      "quran": "108:1",
+      "translit": "aʿṭaynāka-l-kawthar",
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "p. 84"
+    },
+    {
+      "id": "ch07-c027",
+      "front": {
+        "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+        "en": "Join these words, then stop at the end of the āyah. How do you read them?"
+      },
+      "back": {
+        "ar": "",
+        "en": "māliki yawmi-d-dīn -- Hamzat al-Waṣl **and** the Sun Lām are both dropped while you read on."
+      },
+      "quran": "1:4",
+      "translit": "māliki yawmi-d-dīn",
+      "tags": [
+        "sun-lam",
+        "hamzat-al-wasl"
+      ],
+      "source": "p. 79"
+    },
+    {
+      "id": "ch07-c028",
+      "front": {
+        "ar": "وَٱلشَّمْسِ وَضُحَىٰهَا",
+        "en": "How is this read?"
+      },
+      "back": {
+        "ar": "",
+        "en": "wa-sh-shamsi wa-ḍuḥāhā -- the hamzah and lām of ٱلْ are silent; وَ joins straight onto the doubled ش."
+      },
+      "quran": "91:1",
+      "translit": "wa-sh-shamsi wa-ḍuḥāhā",
+      "tags": [
+        "sun-lam",
+        "hamzat-al-wasl"
+      ],
+      "source": "p. 79"
+    },
+    {
+      "id": "ch07-c029",
+      "front": {
+        "ar": "ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ",
+        "en": "Which lām is pronounced when reading on?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Only the lām of ٱلْقَيِّمُ (Moon Lām). The lām of ٱلدِّينُ is a Sun Lām; both hamzahs drop: dhālika-d-dīnu-l-qayyim."
+      },
+      "quran": "9:36",
+      "translit": "dhālika-d-dīnu-l-qayyim",
+      "tags": [
+        "sun-lam",
+        "moon-lam"
+      ],
+      "source": "p. 79"
+    },
+    {
+      "id": "ch07-c030",
+      "front": {
+        "ar": "",
+        "en": "What do you usually get when you remove ٱلْ from a noun?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The indefinite noun: an-nās 'the people' -> nās 'people'. Sun and Moon Lām are normally an extra part of the noun."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "p. 79"
+    },
+    {
+      "id": "ch07-c031",
+      "front": {
+        "ar": "",
+        "en": "Exception: in which words is the Sun Lām an integral part of the word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "alladhī, allatī, alladhīna, allāʾī (\"who\"/\"which\") -- and the Honored Word ٱللَّه. Removing the article gives no real word."
+      },
+      "tags": [
+        "exception",
+        "sun-lam"
+      ],
+      "source": "p. 79"
+    },
+    {
+      "id": "ch07-c032",
+      "front": {
+        "ar": "ٱلَّذِى",
+        "en": "Meaning, and can ٱلْ be removed?"
+      },
+      "back": {
+        "ar": "",
+        "en": "'The one who' (masc.). **No** -- لَذِى does not exist; the article is part of the word."
+      },
+      "quran": "67:1",
+      "translit": "alladhī",
+      "tags": [
+        "exception"
+      ],
+      "source": "p. 79"
+    },
+    {
+      "id": "ch07-c033",
+      "front": {
+        "ar": "ٱلَّتِى",
+        "en": "Meaning, and can ٱلْ be removed?"
+      },
+      "back": {
+        "ar": "",
+        "en": "'The one who' (fem.). **No** -- لَتِى does not exist."
+      },
+      "quran": "2:24",
+      "translit": "allatī",
+      "tags": [
+        "exception"
+      ],
+      "source": "p. 79"
+    },
+    {
+      "id": "ch07-c034",
+      "front": {
+        "ar": "ٱلَّٰٓـِٔى",
+        "en": "Meaning, and can ٱلْ be removed?"
+      },
+      "back": {
+        "ar": "",
+        "en": "'The ones who' (fem. plural). **No** -- the article is an integral part of the word."
+      },
+      "quran": "33:4",
+      "translit": "allāʾī",
+      "tags": [
+        "exception"
+      ],
+      "source": "p. 79"
+    },
+    {
+      "id": "ch07-c035",
+      "front": {
+        "ar": "",
+        "en": "Makeup of the Honored Word ٱللَّه (one theory)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "إِلَٰه + ٱلْ; Hamzat al-Qaṭʿ was dropped, leaving two lāms: the article's lām and the lām of إِلَٰه."
+      },
+      "tags": [
+        "honored-word"
+      ],
+      "source": "p. 80"
+    },
+    {
+      "id": "ch07-c036",
+      "front": {
+        "ar": "",
+        "en": "In ٱللَّه, what kind of lām is the first lām?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A **Sun Lām**: the letter after it is lām (a sun letter), so it is fused into the second lām."
+      },
+      "tags": [
+        "honored-word",
+        "sun-lam"
+      ],
+      "source": "p. 80"
+    },
+    {
+      "id": "ch07-c037",
+      "front": {
+        "ar": "",
+        "en": "Caution: does 'derived' mean words existed before Allāh?"
+      },
+      "back": {
+        "ar": "",
+        "en": "No. Scholars only try to understand the makeup of the word."
+      },
+      "tags": [
+        "honored-word"
+      ],
+      "source": "p. 80"
+    },
+    {
+      "id": "ch07-c038",
+      "front": {
+        "ar": "",
+        "en": "Which lām of ٱللَّه has two pronunciations?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Only the **second lām**; the first is dropped like any Sun Lām."
+      },
+      "tags": [
+        "honored-word"
+      ],
+      "source": "p. 80"
+    },
+    {
+      "id": "ch07-c039",
+      "front": {
+        "ar": "",
+        "en": "The two ways to pronounce the lām of ٱللَّه?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy/dark** /l/ (tafkhīm, 'full-mouth', as in 'luck') or **light** /l/ (tarqīq, 'empty-mouth', as in 'list')."
+      },
+      "tags": [
+        "honored-word"
+      ],
+      "source": "p. 80"
+    },
+    {
+      "id": "ch07-c040",
+      "front": {
+        "ar": "",
+        "en": "What decides heavy or light lām in ٱللَّه?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The letter (vowel) coming **before** it."
+      },
+      "tags": [
+        "honored-word"
+      ],
+      "source": "p. 80"
+    },
+    {
+      "id": "ch07-c041",
+      "front": {
+        "ar": "",
+        "en": "When is the lām of ٱللَّه mufakhkham (heavy)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "When it is preceded by **fatḥah** or **ḍammah** -- including when you start at ٱللَّه (Hamzat al-Waṣl takes fatḥah)."
+      },
+      "tags": [
+        "honored-word",
+        "heavy"
+      ],
+      "source": "pp. 80-81"
+    },
+    {
+      "id": "ch07-c042",
+      "front": {
+        "ar": "",
+        "en": "When is the lām of ٱللَّه muraqqaq (light)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "When it is preceded by **kasrah** or any **tanwīn** and you keep on reading."
+      },
+      "tags": [
+        "honored-word",
+        "light"
+      ],
+      "source": "p. 81"
+    },
+    {
+      "id": "ch07-c043",
+      "front": {
+        "ar": "خَلَقَ ٱللَّهُ",
+        "en": "Heavy or light lām in ٱللَّه?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** -- fatḥah on ق before it: khalaqa-llāhu."
+      },
+      "quran": "71:15",
+      "translit": "khalaqa-llāhu",
+      "tags": [
+        "honored-word",
+        "heavy"
+      ],
+      "source": "p. 81"
+    },
+    {
+      "id": "ch07-c044",
+      "front": {
+        "ar": "كَذَٰلِكَ يُضِلُّ ٱللَّهُ مَن يَشَآءُ",
+        "en": "Heavy or light lām in ٱللَّه?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** -- ḍammah on لّ before it: yuḍillu-llāhu."
+      },
+      "quran": "74:31",
+      "translit": "kadhālika yuḍillu-llāhu man yashāʾu",
+      "tags": [
+        "honored-word",
+        "heavy"
+      ],
+      "source": "p. 81"
+    },
+    {
+      "id": "ch07-c045",
+      "front": {
+        "ar": "ٱللَّهُ ٱلصَّمَدُ",
+        "en": "You start reciting here. Heavy or light lām?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** -- starting at ٱللَّه, Hamzat al-Waṣl takes fatḥah: allāhu-ṣ-ṣamad."
+      },
+      "quran": "112:2",
+      "translit": "allāhu-ṣ-ṣamad",
+      "tags": [
+        "honored-word",
+        "heavy"
+      ],
+      "source": "p. 81"
+    },
+    {
+      "id": "ch07-c046",
+      "front": {
+        "ar": "مَن يَهْدِ ٱللَّهُ",
+        "en": "Heavy or light lām in ٱللَّه?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light** -- kasrah on د before it: man yahdi-llāhu."
+      },
+      "quran": "7:178",
+      "translit": "man yahdi-llāhu",
+      "tags": [
+        "honored-word",
+        "light"
+      ],
+      "source": "p. 81"
+    },
+    {
+      "id": "ch07-c047",
+      "front": {
+        "ar": "لِمَ تَعِظُونَ قَوْمًا ٱللَّهُ",
+        "en": "Reading on: heavy or light lām in ٱللَّه?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light** -- tanwīn before it (you keep on reading)."
+      },
+      "quran": "7:164",
+      "translit": "lima taʿiẓūna qawmani-llāhu",
+      "tags": [
+        "honored-word",
+        "light"
+      ],
+      "source": "p. 81"
+    },
+    {
+      "id": "ch07-c048",
+      "front": {
+        "ar": "لِّلَّهِ مَا فِى",
+        "en": "Heavy or light lām?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light** -- the preposition لِ puts a kasrah before the lām: lillāhi."
+      },
+      "quran": "2:284",
+      "translit": "lillāhi mā fī",
+      "tags": [
+        "honored-word",
+        "light"
+      ],
+      "source": "p. 82"
+    },
+    {
+      "id": "ch07-c049",
+      "front": {
+        "ar": "",
+        "en": "Caution: when do the kasrah/tanwīn rules for ٱللَّه NOT apply?"
+      },
+      "back": {
+        "ar": "",
+        "en": "When you **start** at ٱللَّه: then it is preceded by the fatḥah of Hamzat al-Waṣl, so the lām is heavy."
+      },
+      "tags": [
+        "honored-word",
+        "caution"
+      ],
+      "source": "p. 82"
+    },
+    {
+      "id": "ch07-c050",
+      "front": {
+        "ar": "",
+        "en": "Why does لِ + ٱللَّه give لِلَّهِ, as if a letter was lost?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The first lām of ٱللَّه is a Sun Lām, never pronounced; adding the particle removes the article, and the particle's lām is added."
+      },
+      "tags": [
+        "honored-word",
+        "challenge"
+      ],
+      "source": "p. 177"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch07-q001",
+      "prompt": {
+        "en": "Which lām is this?",
+        "ar": "ٱلْكِتَٰبُ"
+      },
+      "quran": "2:2",
+      "options": [
+        {
+          "en": "Moon Lām -- the lām is pronounced"
+        },
+        {
+          "en": "Sun Lām -- the lām is assimilated"
+        },
+        {
+          "en": "Lām of the Honored Word"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ك is a moon letter; the lām carries sukūn and ك has no shaddah.",
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-q002",
+      "prompt": {
+        "en": "Which lām is this?",
+        "ar": "ٱلرَّحِيمِ"
+      },
+      "quran": "1:3",
+      "options": [
+        {
+          "en": "Moon Lām -- the lām is pronounced"
+        },
+        {
+          "en": "Sun Lām -- the lām is assimilated"
+        },
+        {
+          "en": "Lām of the Honored Word"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ر is a sun letter: bare lām, shaddah on ر, read ar-raḥīm.",
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-q003",
+      "prompt": {
+        "en": "Which lām is this?",
+        "ar": "ٱلْحَمْدُ"
+      },
+      "quran": "1:2",
+      "options": [
+        {
+          "en": "Moon Lām -- the lām is pronounced"
+        },
+        {
+          "en": "Sun Lām -- the lām is assimilated"
+        },
+        {
+          "en": "Lām of the Honored Word"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ح is in the moon mnemonic إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ.",
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-q004",
+      "prompt": {
+        "en": "Which lām is this?",
+        "ar": "ٱلضَّآلِّينَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "Moon Lām -- the lām is pronounced"
+        },
+        {
+          "en": "Sun Lām -- the lām is assimilated"
+        },
+        {
+          "en": "Lām of the Honored Word"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ض is a sun letter: read aḍ-ḍāllīn.",
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-q005",
+      "prompt": {
+        "en": "Sun or Moon Lām?",
+        "ar": "ٱلْبَرْقُ"
+      },
+      "quran": "2:20",
+      "options": [
+        {
+          "en": "Moon Lām"
+        },
+        {
+          "en": "Sun Lām"
+        },
+        {
+          "en": "Neither: the lām is part of the word"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ب is a moon letter (sukūn on the lām): al-barq.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch07-q006",
+      "prompt": {
+        "en": "Sun or Moon Lām?",
+        "ar": "ٱلنَّٰظِرِينَ"
+      },
+      "quran": "2:69",
+      "options": [
+        {
+          "en": "Moon Lām"
+        },
+        {
+          "en": "Sun Lām"
+        },
+        {
+          "en": "Neither: the lām is part of the word"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ن is a sun letter (shaddah on ن): an-nāẓirīn. Answer key p. 177.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch07-q007",
+      "prompt": {
+        "en": "Sun or Moon Lām?",
+        "ar": "ٱلْخَيْرَٰتِ"
+      },
+      "quran": "2:148",
+      "options": [
+        {
+          "en": "Moon Lām"
+        },
+        {
+          "en": "Sun Lām"
+        },
+        {
+          "en": "Neither: the lām is part of the word"
+        }
+      ],
+      "correct": 0,
+      "explanation": "خ is a moon letter: al-khayrāt.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch07-q008",
+      "prompt": {
+        "en": "Sun or Moon Lām?",
+        "ar": "ٱلصَّٰلِحَٰتِ"
+      },
+      "quran": "2:25",
+      "options": [
+        {
+          "en": "Moon Lām"
+        },
+        {
+          "en": "Sun Lām"
+        },
+        {
+          "en": "Neither: the lām is part of the word"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ص is a sun letter: aṣ-ṣāliḥāt.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch07-q009",
+      "prompt": {
+        "en": "Sun or Moon Lām?",
+        "ar": "بِٱلْمَعْرُوفِ"
+      },
+      "quran": "3:104",
+      "options": [
+        {
+          "en": "Moon Lām"
+        },
+        {
+          "en": "Sun Lām"
+        },
+        {
+          "en": "No lām rule: بِ comes first"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Look at the letter after the lām, not the prefix بِ: م is a moon letter (bil-maʿrūf).",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch07-q010",
+      "prompt": {
+        "en": "Sun or Moon Lām?",
+        "ar": "ٱلْـَٔاخِرِ"
+      },
+      "quran": "2:8",
+      "options": [
+        {
+          "en": "Moon Lām"
+        },
+        {
+          "en": "Sun Lām"
+        },
+        {
+          "en": "Neither: the lām is part of the word"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The letter after the lām is a hamzah (أ), a moon letter: al-ʾākhir.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch07-q011",
+      "prompt": {
+        "en": "Sun or Moon Lām?",
+        "ar": "ٱلظَّٰلِمِينَ"
+      },
+      "quran": "2:35",
+      "options": [
+        {
+          "en": "Moon Lām"
+        },
+        {
+          "en": "Sun Lām"
+        },
+        {
+          "en": "Neither: the lām is part of the word"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ظ is a sun letter: aẓ-ẓālimīn.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch07-q012",
+      "prompt": {
+        "en": "Which group contains only moon letters?"
+      },
+      "options": [
+        {
+          "en": "ب ج ك ق"
+        },
+        {
+          "en": "ب ت ك ق"
+        },
+        {
+          "en": "ج ش ك م"
+        },
+        {
+          "en": "ل م ن ه"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ت, ش, ل and ن are sun letters; ب ج ك ق are all in إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ.",
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-q013",
+      "prompt": {
+        "en": "Which of these is a sun letter?"
+      },
+      "options": [
+        {
+          "en": "م"
+        },
+        {
+          "en": "ن"
+        },
+        {
+          "en": "ه"
+        },
+        {
+          "en": "ي"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ن is a sun letter; م, ه and ي are in the moon mnemonic.",
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-q014",
+      "prompt": {
+        "en": "Which of these is a moon letter?"
+      },
+      "options": [
+        {
+          "en": "ج"
+        },
+        {
+          "en": "ز"
+        },
+        {
+          "en": "ذ"
+        },
+        {
+          "en": "ض"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ج is in حَجَّكَ; ز, ذ and ض are sun letters.",
+      "source": "p. 77"
+    },
+    {
+      "id": "ch07-q015",
+      "prompt": {
+        "en": "How is a Sun Lām written in the Muṣḥaf?"
+      },
+      "options": [
+        {
+          "en": "Bare lām; shaddah on the next letter"
+        },
+        {
+          "en": "Sukūn on the lām; no shaddah on the next letter"
+        },
+        {
+          "en": "Sukūn on the lām; shaddah on the next letter"
+        },
+        {
+          "en": "Bare lām; no shaddah on the next letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sun Lām: no sukūn or any symbol on the lām, and the next letter always has shaddah.",
+      "source": "p. 78"
+    },
+    {
+      "id": "ch07-q016",
+      "prompt": {
+        "en": "The lām of ٱلْ has a sukūn on it. What does that tell you?"
+      },
+      "options": [
+        {
+          "en": "Moon Lām: pronounce the lām"
+        },
+        {
+          "en": "Sun Lām: skip the lām"
+        },
+        {
+          "en": "Pause here"
+        },
+        {
+          "en": "Heavy lām"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A written sukūn on the article's lām (and no shaddah after) marks Moon Lām.",
+      "source": "p. 78"
+    },
+    {
+      "id": "ch07-q017",
+      "prompt": {
+        "en": "Join these words, then stop at the end of the āyah. How do you read them?",
+        "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ"
+      },
+      "quran": "1:4",
+      "options": [
+        {
+          "en": "māliki yawmi-d-dīn"
+        },
+        {
+          "en": "māliki yawmi al-dīn"
+        },
+        {
+          "en": "māliki yawmi-l-dīn"
+        },
+        {
+          "en": "māliki yawmi ad-dīn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Reading on, Hamzat al-Waṣl and the Sun Lām are both dropped: yawmid-dīn.",
+      "source": "p. 79"
+    },
+    {
+      "id": "ch07-q018",
+      "prompt": {
+        "en": "Reading on, which lām is pronounced?",
+        "ar": "ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ"
+      },
+      "quran": "9:36",
+      "options": [
+        {
+          "en": "Only the lām of ٱلْقَيِّمُ"
+        },
+        {
+          "en": "Only the lām of ٱلدِّينُ"
+        },
+        {
+          "en": "Both lāms"
+        },
+        {
+          "en": "Neither lām"
+        }
+      ],
+      "correct": 0,
+      "explanation": "د is a sun letter (lām silent); ق is a moon letter (lām pronounced): dhālika-d-dīnu-l-qayyim.",
+      "source": "p. 79"
+    },
+    {
+      "id": "ch07-q019",
+      "prompt": {
+        "en": "In which word is the Sun Lām an integral part that cannot be removed?"
+      },
+      "options": [
+        {
+          "en": "alladhīna (the ones who)"
+        },
+        {
+          "en": "an-nās (the people)"
+        },
+        {
+          "en": "al-kitāb (the book)"
+        },
+        {
+          "en": "aṣ-ṣalāh (the prayer)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "alladhīna (like alladhī, allatī, allāʾī) cannot be broken down; an-nās -> nās can.",
+      "source": "p. 79"
+    },
+    {
+      "id": "ch07-q020",
+      "prompt": {
+        "en": "True or false: the definite article ٱلْ is always an extra addition to the noun."
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        },
+        {
+          "en": "True, except before moon letters"
+        }
+      ],
+      "correct": 1,
+      "explanation": "False: in some words (alladhī, allatī, alladhīna, allāʾī and ٱللَّه) it is an integral part of the word.",
+      "source": "p. 79"
+    },
+    {
+      "id": "ch07-q021",
+      "prompt": {
+        "en": "True or false: in certain cases a Sun Lām is not followed by a letter with shaddah."
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        },
+        {
+          "en": "True, when you stop"
+        }
+      ],
+      "correct": 1,
+      "explanation": "False: a Sun Lām is always followed by a letter with shaddah.",
+      "source": "p. 78"
+    },
+    {
+      "id": "ch07-q022",
+      "prompt": {
+        "en": "True or false: in certain cases the definite article is completely dropped and not pronounced."
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        },
+        {
+          "en": "Only with Moon Lām"
+        }
+      ],
+      "correct": 0,
+      "explanation": "True: reading on into a Sun Lām word, both Hamzat al-Waṣl and the lām drop (yawmid-dīn).",
+      "source": "p. 79"
+    },
+    {
+      "id": "ch07-q023",
+      "prompt": {
+        "en": "Outside the article and ٱللَّه, a lām sākinah sounds like the /l/ in ..."
+      },
+      "options": [
+        {
+          "en": "'list' (light)"
+        },
+        {
+          "en": "'luck' (heavy)"
+        },
+        {
+          "en": "nothing: it is silent"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Normally Lām Sākinah is a plain light /l/ as in 'list'; the Honored Word is the exception.",
+      "source": "p. 76"
+    },
+    {
+      "id": "ch07-q024",
+      "prompt": {
+        "en": "In ٱللَّه, which lām is a Sun Lām?"
+      },
+      "options": [
+        {
+          "en": "The first lām (from the article)"
+        },
+        {
+          "en": "The second lām (from إِلَٰه)"
+        },
+        {
+          "en": "Both lāms"
+        },
+        {
+          "en": "Neither lām"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The article's lām is followed by lām, a sun letter, so it is fused into the second lām.",
+      "source": "p. 80"
+    },
+    {
+      "id": "ch07-q025",
+      "prompt": {
+        "en": "Heavy or light lām in ٱللَّه?",
+        "ar": "خَلَقَ ٱللَّهُ"
+      },
+      "quran": "71:15",
+      "options": [
+        {
+          "en": "Heavy (mufakhkham)"
+        },
+        {
+          "en": "Light (muraqqaq)"
+        },
+        {
+          "en": "Not pronounced"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Fatḥah before it -> heavy /l/.",
+      "source": "p. 81"
+    },
+    {
+      "id": "ch07-q026",
+      "prompt": {
+        "en": "Heavy or light lām in ٱللَّه?",
+        "ar": "يُضِلُّ ٱللَّهُ"
+      },
+      "quran": "74:31",
+      "options": [
+        {
+          "en": "Heavy (mufakhkham)"
+        },
+        {
+          "en": "Light (muraqqaq)"
+        },
+        {
+          "en": "Not pronounced"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ḍammah before it -> heavy /l/.",
+      "source": "p. 81"
+    },
+    {
+      "id": "ch07-q027",
+      "prompt": {
+        "en": "Heavy or light lām in ٱللَّه?",
+        "ar": "مَن يَهْدِ ٱللَّهُ"
+      },
+      "quran": "7:178",
+      "options": [
+        {
+          "en": "Heavy (mufakhkham)"
+        },
+        {
+          "en": "Light (muraqqaq)"
+        },
+        {
+          "en": "Not pronounced"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kasrah on د before it -> light /l/.",
+      "source": "p. 81"
+    },
+    {
+      "id": "ch07-q028",
+      "prompt": {
+        "en": "Reading on: heavy or light lām in ٱللَّه?",
+        "ar": "قَوْمًا ٱللَّهُ"
+      },
+      "quran": "7:164",
+      "options": [
+        {
+          "en": "Heavy (mufakhkham)"
+        },
+        {
+          "en": "Light (muraqqaq)"
+        },
+        {
+          "en": "Not pronounced"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanwīn before it and you keep reading -> light /l/.",
+      "source": "p. 81"
+    },
+    {
+      "id": "ch07-q029",
+      "prompt": {
+        "en": "Heavy or light lām?",
+        "ar": "لِّلَّهِ مَا فِى"
+      },
+      "quran": "2:284",
+      "options": [
+        {
+          "en": "Heavy (mufakhkham)"
+        },
+        {
+          "en": "Light (muraqqaq)"
+        },
+        {
+          "en": "Not pronounced"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The preposition لِ adds a kasrah before the lām -> light.",
+      "source": "p. 82"
+    },
+    {
+      "id": "ch07-q030",
+      "prompt": {
+        "en": "You START reciting at this word. Heavy or light lām?",
+        "ar": "ٱللَّهُ ٱلصَّمَدُ"
+      },
+      "quran": "112:2",
+      "options": [
+        {
+          "en": "Heavy: Hamzat al-Waṣl takes fatḥah"
+        },
+        {
+          "en": "Light: Hamzat al-Waṣl takes kasrah"
+        },
+        {
+          "en": "Light: the tanwīn of the previous āyah counts"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Starting at ٱللَّه, the lām is preceded by the fatḥah of Hamzat al-Waṣl -> heavy.",
+      "source": "p. 81"
+    },
+    {
+      "id": "ch07-q031",
+      "prompt": {
+        "en": "Reading on without stopping, how is the second ٱللَّه pronounced?",
+        "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ"
+      },
+      "quran": "112:1-2",
+      "options": [
+        {
+          "en": "Light /l/: tanwīn of أَحَدٌ comes before it"
+        },
+        {
+          "en": "Heavy /l/: fatḥah of Hamzat al-Waṣl"
+        },
+        {
+          "en": "Heavy /l/: ḍammah of أَحَدٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Reading on, the tanwīn is pronounced before ٱللَّه, so the lām is light (Task 2, key p. 177).",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch07-q032",
+      "prompt": {
+        "en": "Why does the lām in ٱلسَّمِيعُ have no symbol while ٱلْعَلِيمُ has a sukūn?",
+        "ar": "وَٱللَّهُ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ"
+      },
+      "quran": "5:76",
+      "options": [
+        {
+          "en": "ٱلسَّمِيعُ has a Sun Lām (silent); ٱلْعَلِيمُ has a Moon Lām (pronounced)"
+        },
+        {
+          "en": "ٱلسَّمِيعُ has a Moon Lām; ٱلْعَلِيمُ has a Sun Lām"
+        },
+        {
+          "en": "Only a spelling difference; both lāms are pronounced"
+        },
+        {
+          "en": "The sukūn marks a place to pause"
+        }
+      ],
+      "correct": 0,
+      "explanation": "س is a sun letter, ع a moon letter; the shape tells you the pronunciation (Task 3, key p. 177).",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch07-q033",
+      "prompt": {
+        "en": "Heavy or light lām in ٱللَّه?",
+        "ar": "رَّسُولُ ٱللَّهِ"
+      },
+      "quran": "48:29",
+      "options": [
+        {
+          "en": "Heavy (mufakhkham)"
+        },
+        {
+          "en": "Light (muraqqaq)"
+        },
+        {
+          "en": "Not pronounced"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ḍammah on the lām of رَسُولُ before it -> heavy.",
+      "source": "p. 80"
+    },
+    {
+      "id": "ch07-q034",
+      "prompt": {
+        "en": "Heavy or light lām in ٱللَّه?",
+        "ar": "بِسْمِ ٱللَّهِ"
+      },
+      "quran": "1:1",
+      "options": [
+        {
+          "en": "Heavy (mufakhkham)"
+        },
+        {
+          "en": "Light (muraqqaq)"
+        },
+        {
+          "en": "Not pronounced"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kasrah on م before it -> light.",
+      "source": "p. 81"
+    },
+    {
+      "id": "ch07-q035",
+      "prompt": {
+        "en": "The heavy (dark) lām is called ..."
+      },
+      "options": [
+        {
+          "en": "Mufakhkham (tafkhīm)"
+        },
+        {
+          "en": "Muraqqaq (tarqīq)"
+        },
+        {
+          "en": "Lām Qamaryyah"
+        },
+        {
+          "en": "Lām Shamsyyah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tafkhīm = 'full-mouth' (heavy); tarqīq = 'empty-mouth' (light).",
+      "source": "p. 80"
+    },
+    {
+      "id": "ch07-q036",
+      "prompt": {
+        "en": "لِ + ٱللَّه = لِلَّهِ. Why does a letter seem to be lost?"
+      },
+      "options": [
+        {
+          "en": "The article's lām is a Sun Lām (never pronounced), so the article drops when لِ is added"
+        },
+        {
+          "en": "The second lām is a Moon Lām and is dropped"
+        },
+        {
+          "en": "لِ always deletes the first letter of any noun"
+        },
+        {
+          "en": "The shaddah is removed because the lām becomes light"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Challenge question, key p. 177: the first lām is a Sun Lām, so the article is removed and the lām of لِ is added.",
+      "source": "p. 177"
+    }
+  ]
+}

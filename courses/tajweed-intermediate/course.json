@@ -1,0 +1,24 @@
+{
+  "id": "tajweed-intermediate",
+  "title": "Learners' Handbook of Tajweed (Intermediate)",
+  "author": "Drs. Islam Fekry",
+  "translitStyle": "macron",
+  "chapters": [
+    { "n": 1, "title": "Basic Concepts", "bookPages": "1-8" },
+    { "n": 2, "title": "Qurʾānic Symbols", "bookPages": "9-30" },
+    { "n": 3, "title": "Stopping & Resuming", "bookPages": "31-42" },
+    { "n": 4, "title": "Madd I", "bookPages": "43-50" },
+    { "n": 5, "title": "Madd II", "bookPages": "51-64" },
+    { "n": 6, "title": "Hamzah", "bookPages": "65-74" },
+    { "n": 7, "title": "Lām Sākinah", "bookPages": "75-86" },
+    { "n": 8, "title": "Nūn Sākinah", "bookPages": "87-102" },
+    { "n": 9, "title": "Mīm Sākinah", "bookPages": "103-112" },
+    { "n": 10, "title": "Qalqalah", "bookPages": "113-122" },
+    { "n": 11, "title": "Assimilation", "bookPages": "123-134" },
+    { "n": 12, "title": "Heavy & Light Letters", "bookPages": "135-146" },
+    { "n": 13, "title": "Iltiqāʾ As-Sākinain", "bookPages": "147-154" },
+    { "n": 14, "title": "Disjointed Letters", "bookPages": "155-162" },
+    { "n": 15, "title": "Important Comparisons", "bookPages": "163-168" },
+    { "n": 16, "title": "Special Cases", "bookPages": "169-174" }
+  ]
+}

@@ -1,0 +1,1996 @@
+{
+  "chapter": 6,
+  "title": "Hamzah",
+  "bookPages": "65-74",
+  "sheet": {
+    "kicker": "TAJWEED / CHAPTER 06",
+    "title": "Hamzah: cut it or connect it.",
+    "subtitle": "A visual guide to **Hamzat al-Qaṭʿ** and **Hamzat al-Waṣl** · Book pp. 65-74",
+    "coreIdeaLabel": "THE ONE RULE TO REMEMBER",
+    "coreIdea": "**Hamzat al-Qaṭʿ** (أ إ ؤ ئ ء) is **always pronounced**. **Hamzat al-Waṣl** (ٱ) is pronounced **only when you start** at its word; when you read on from the word before, it is **dropped**.",
+    "coreIdeaNote": "Starting on ٱ? Article ٱلْ -> fatḥah. The four nouns -> kasrah. Verbs -> look at the 3rd letter: ḍammah -> ḍammah, otherwise kasrah (5 exceptions).",
+    "sections": [
+      {
+        "heading": "The two kinds of hamzah",
+        "bookPages": "66-68",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "HAMZAT AL-QAṬʿ",
+                "kicker": "cutting hamzah · always pronounced",
+                "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ",
+                "quran": "2:156",
+                "translit": "qālū innā lillāhi",
+                "caption": "Read on from قَالُوا and the hamzah of إِنَّا is **still pronounced**.",
+                "note": "Has its own vowel or sukūn; shapes أ إ ؤ ئ ـئـ ء."
+              },
+              {
+                "title": "HAMZAT AL-WAṢL",
+                "kicker": "connecting hamzah · ٱ with small ص, no vowel",
+                "ar": "حَجَّ ٱلْبَيْتَ",
+                "quran": "2:158",
+                "translit": "ḥajja l-bayta",
+                "caption": "Read on: ٱ is **dropped**, ٱلْبَيْتَ begins with ل. Start at it: **al-bayta**.",
+                "note": "Only at the start of a word; most often in the article ٱلْ."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Shapes of Hamzat al-Qaṭʿ",
+        "bookPages": "66",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "أ",
+                "kicker": "fatḥah, ḍammah, sukūn",
+                "ar": "شَأْنٍ",
+                "quran": "55:29",
+                "translit": "shaʾnin"
+              },
+              {
+                "title": "إ",
+                "kicker": "kasrah",
+                "ar": "إِبْرَٰهِيمَ",
+                "quran": "9:114",
+                "translit": "ibrāhīma"
+              },
+              {
+                "title": "ؤ",
+                "kicker": "on wāw",
+                "ar": "يُؤْمِنُونَ",
+                "quran": "2:3",
+                "translit": "yuʾminūna"
+              },
+              {
+                "title": "ئ / ـئـ",
+                "kicker": "on yāʾ · mid-word",
+                "ar": "يُبْدِئُ",
+                "quran": "85:13",
+                "translit": "yubdiʾu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Starting on Hamzat al-Waṣl: which vowel?",
+        "bookPages": "68-69",
+        "note": "Muṣḥaf word -> how you start it. Verbal nouns (ٱسْتِكْبَارًا) also take kasrah.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "ARTICLE ٱلْ",
+                "kicker": "-> fatḥah",
+                "ar": "ٱلْبَيْتَ",
+                "quran": "2:158",
+                "caption": "start: اَلْبَيْتَ **al-bayta**"
+              },
+              {
+                "title": "THE 4 NOUNS",
+                "kicker": "-> kasrah",
+                "ar": "ٱبْنَ",
+                "quran": "4:157",
+                "caption": "start: اِبْنَ **ibna**",
+                "note": "ism, ibn, imraʾah, ithnān"
+              },
+              {
+                "title": "VERB · 3RD ḌAMMAH",
+                "kicker": "-> ḍammah",
+                "ar": "ٱدْعُ",
+                "quran": "16:125",
+                "caption": "start: اُدْعُ **udʿu**"
+              },
+              {
+                "title": "VERB · 3RD FATḤAH/KASRAH",
+                "kicker": "-> kasrah",
+                "ar": "ٱقْتَرَبَتِ",
+                "quran": "54:1",
+                "caption": "start: اِقْتَرَبَتِ **iqtarabati**"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Exceptions and cautions",
+        "bookPages": "69-70",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "FIVE EXCEPTIONS",
+                "kicker": "3rd letter ḍammah, yet start with kasrah",
+                "rows": [
+                  {
+                    "label": "ibnū",
+                    "ar": "ٱبْنُوا۟",
+                    "quran": "18:21",
+                    "translit": ""
+                  },
+                  {
+                    "label": "iqḍū",
+                    "ar": "ٱقْضُوٓا۟",
+                    "quran": "10:71",
+                    "translit": ""
+                  },
+                  {
+                    "label": "imshū",
+                    "ar": "ٱمْشُوا۟",
+                    "quran": "38:6",
+                    "translit": ""
+                  }
+                ]
+              },
+              {
+                "title": "FIVE EXCEPTIONS (cont.)",
+                "kicker": "started with kasrah",
+                "rows": [
+                  {
+                    "label": "kasrah",
+                    "ar": "ٱئْتُونِى",
+                    "quran": "46:4",
+                    "translit": ""
+                  },
+                  {
+                    "label": "kasrah",
+                    "ar": "ٱئْتُوا۟",
+                    "quran": "20:64",
+                    "translit": ""
+                  }
+                ],
+                "note": "The 3rd-letter test has no sukūn case for these verbs."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Only when starting",
+            "text": "These rules apply only when you begin at the word. Knowing a verb's starting vowel is **not** permission to restart anywhere mid-āyah: the book gives these starts for necessity or a teacher's test."
+          }
+        ]
+      },
+      {
+        "heading": "Method for any hamzah",
+        "bookPages": "67-70",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Spot",
+                "text": "ٱ (small ص, no vowel) = Waṣl. Any other hamzah = Qaṭʿ: always say it."
+              },
+              {
+                "title": "Reading on?",
+                "text": "Drop ٱ completely; link the previous vowel to the next letter."
+              },
+              {
+                "title": "Starting a noun?",
+                "text": "ٱلْ -> **a**. ism, ibn, imraʾah, ithnān -> **i**."
+              },
+              {
+                "title": "Starting a verb?",
+                "text": "3rd letter ḍammah -> **u**; fatḥah/kasrah -> **i**. Check the 5 exceptions."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercisePages": "73-74",
+    "exerciseTitle": "Use it on the discussion.",
+    "exerciseIntro": "First label each hamzah (Qaṭʿ or Waṣl), then ask: am I starting here or reading on? Answers checked against the key, pp. 176-177.",
+    "exerciseTips": [
+      {
+        "title": "Qaṭʿ",
+        "text": "has a vowel or sukūn on/under it: **always** pronounced."
+      },
+      {
+        "title": "Waṣl",
+        "text": "plain ٱ: silent when reading on, voiced only when starting."
+      },
+      {
+        "title": "Verbs",
+        "text": "count ٱ as letter 1 and read the vowel on letter **3**."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": "1 (Q1)",
+        "pages": "73",
+        "task": "Find and identify every hamzah in Al-Qiyāmah 75:26-30.",
+        "method": "Go word by word. A hamzah with its own vowel or sukūn (إ أ ئ) is **Qaṭʿ**; a bare ٱ is **Waṣl**. Key: 4 Qaṭʿ (idhā, annahu, ilā, yawmaʾidhin) and 6 Waṣl.",
+        "example": {
+          "ar": "إِذَا بَلَغَتِ ٱلتَّرَاقِىَ",
+          "quran": "75:26",
+          "translit": "idhā balaghati t-tarāqiya",
+          "note": "إِذَا = Qaṭʿ with kasrah (said); ٱلتَّرَاقِىَ = Waṣl (dropped after بَلَغَتِ)."
+        },
+        "contrast": {
+          "ar": "وَٱلْتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ",
+          "quran": "75:29",
+          "translit": "wa ltaffati s-sāqu bis-sāqi",
+          "note": "Three Waṣl hamzahs, all silent because a word or letter comes before each."
+        }
+      },
+      {
+        "exercise": "1 (Q2-3)",
+        "pages": "73",
+        "task": "Best way to recite āyah 27; two ways to say ٱلتَّرَاقِىَ.",
+        "method": "Āyah 27: pause briefly at the small **س** (no breath), then رَاقٍ. ٱلتَّرَاقِىَ: stopping on it gives a Natural Madd of **2 counts**; reading on, the yāʾ carries fatḥah, so no Madd (Ch 4-5).",
+        "example": {
+          "ar": "مَنْ ۜ رَاقٍ",
+          "quran": "75:27",
+          "translit": "man / rāq",
+          "note": "Short silent pause at ۜ without taking a breath."
+        },
+        "contrast": {
+          "ar": "ٱلتَّرَاقِىَ",
+          "quran": "75:26",
+          "translit": "at-tarāqī (stop) / t-tarāqiya (read on)",
+          "note": "Stop: 2-count Madd. Read on: no Madd."
+        }
+      },
+      {
+        "exercise": 2,
+        "pages": "73",
+        "task": "Decide which words have Hamzat al-Waṣl and which Hamzat al-Qaṭʿ; pronounce them.",
+        "method": "One word can hold **both**: ٱ of the article (Waṣl) plus a voweled hamzah inside (Qaṭʿ). Key, Waṣl: aṣ-ṣābiʾūna, al-injīla, al-ākhiri, bil-maʿrūfi. Every other hamzah is Qaṭʿ.",
+        "example": {
+          "ar": "وَٱلْإِنجِيلَ",
+          "quran": "3:3",
+          "translit": "wal-injīla",
+          "note": "Both: ٱ (Waṣl, silent) + إِ (Qaṭʿ, said)."
+        },
+        "contrast": {
+          "ar": "لَبِئْسَ",
+          "quran": "5:62",
+          "translit": "labiʾsa",
+          "note": "Qaṭʿ only: hamzah on a yāʾ seat in mid-word."
+        }
+      },
+      {
+        "exercise": 3,
+        "pages": "74",
+        "task": "How do you start reciting at ٱرْكُضْ? (Book says Sūrah Hūd; the āyah is Ṣād 38:42.)",
+        "method": "It is a verb. Count ٱ (1), ر (2), ك (3): the 3rd letter has **ḍammah**, so start with **ḍammah**.",
+        "example": {
+          "ar": "ٱرْكُضْ بِرِجْلِكَ",
+          "quran": "38:42",
+          "translit": "urkuḍ birijlika",
+          "note": "Started as اُرْكُضْ."
+        }
+      },
+      {
+        "exercise": 4,
+        "pages": "74",
+        "task": "Which short vowel does Hamzat al-Waṣl take at the start of these verbs?",
+        "method": "Vowel on the 3rd letter: ḍammah -> **ḍammah**; fatḥah or kasrah -> **kasrah**. Key: only ٱشْكُرُوا and ٱدْخُلُوا take ḍammah; the other eight take kasrah.",
+        "example": {
+          "ar": "ٱدْخُلُوا۟",
+          "quran": "2:58",
+          "translit": "udkhulū",
+          "note": "3rd letter خُ has ḍammah -> اُدْخُلُوا."
+        },
+        "contrast": {
+          "ar": "ٱشْمَأَزَّتْ",
+          "quran": "39:45",
+          "translit": "ishmaʾazzat",
+          "note": "3rd letter مَ has fatḥah -> kasrah: اِشْمَأَزَّتْ."
+        }
+      },
+      {
+        "exercise": "Challenge",
+        "pages": "74",
+        "task": "Recite the five passages in one breath, then pausing at each āyah or stop sign; compare.",
+        "method": "Reading on, every ٱ is silent. After a pause, the next word starts on its ٱ: apply the noun/verb rule (istikbāran i, idfaʿ i, ʾtūnī i by exception, alladhīna a, iqraʾ i).",
+        "example": {
+          "ar": "ٱدْفَعْ",
+          "quran": "41:34",
+          "translit": "dfaʿ (read on) / idfaʿ (start)",
+          "note": "Target verb only: Waṣl dropped when connected; kasrah when starting (3rd letter فَ)."
+        },
+        "contrast": {
+          "ar": "ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى",
+          "quran": "46:4",
+          "translit": "",
+          "note": "Exception verb: 3rd letter has ḍammah, yet started with kasrah: اِئْتُونِي."
+        }
+      }
+    ],
+    "exerciseFooter": "Poster pp. 71-72: Qaṭʿ = always pronounced; Waṣl = pronounced when starting, dropped when keeping on."
+  },
+  "cards": [
+    {
+      "id": "ch06-c001",
+      "front": {
+        "ar": "",
+        "en": "Is hamzah the same as alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No.** Hamzah is a consonant (first letter of the alphabet); alif is a long vowel / Madd letter."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "p. 66"
+    },
+    {
+      "id": "ch06-c002",
+      "front": {
+        "ar": "",
+        "en": "What are the two types of hamzah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Hamzat al-Qaṭʿ** هَمْزَةُ الْقَطْعِ and **Hamzat al-Waṣl** هَمْزَةُ الْوَصْلِ."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "p. 66"
+    },
+    {
+      "id": "ch06-c003",
+      "front": {
+        "ar": "هَمْزَةُ الْقَطْعِ",
+        "en": "What does the name mean?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**\"Cutting hamzah\"** -- the sound is produced by stopping / cutting the air."
+      },
+      "translit": "hamzatu l-qaṭʿ",
+      "tags": [
+        "qat",
+        "term"
+      ],
+      "source": "p. 66"
+    },
+    {
+      "id": "ch06-c004",
+      "front": {
+        "ar": "هَمْزَةُ الْوَصْلِ",
+        "en": "What does the name mean?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**\"Connecting hamzah\"**. The small ص on top stands for صِلَة, 'connection'."
+      },
+      "translit": "hamzatu l-waṣl",
+      "tags": [
+        "wasl",
+        "term"
+      ],
+      "source": "p. 67"
+    },
+    {
+      "id": "ch06-c005",
+      "front": {
+        "ar": "",
+        "en": "When is Hamzat al-Qaṭʿ pronounced?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Always** -- whether you start at its word or read on from the word before. This includes all its shapes."
+      },
+      "tags": [
+        "qat"
+      ],
+      "source": "p. 67"
+    },
+    {
+      "id": "ch06-c006",
+      "front": {
+        "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ",
+        "en": "Reading straight on from قَالُوا: is the hamzah of إِنَّا said?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Yes.** It is Hamzat al-Qaṭʿ, pronounced on every occasion."
+      },
+      "quran": "2:156",
+      "translit": "qālū innā lillāhi",
+      "tags": [
+        "qat"
+      ],
+      "source": "p. 67"
+    },
+    {
+      "id": "ch06-c007",
+      "front": {
+        "ar": "وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُهْتَدُونَ",
+        "en": "Which hamzahs are pronounced here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The Qaṭʿ hamzahs of أُولَٰئِكَ (أُ and ئ), even after وَ. The ٱ of ٱلْمُهْتَدُونَ is Waṣl and is dropped."
+      },
+      "quran": "2:157",
+      "tags": [
+        "qat",
+        "wasl"
+      ],
+      "source": "p. 67"
+    },
+    {
+      "id": "ch06-c008",
+      "front": {
+        "ar": "شَأْنٍ",
+        "en": "Which shape does the hamzah take here, and why?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**أ** -- a hamzah with fatḥah, ḍammah or sukūn sits on top of alif."
+      },
+      "quran": "55:29",
+      "translit": "shaʾnin",
+      "tags": [
+        "qat",
+        "shapes"
+      ],
+      "source": "p. 66"
+    },
+    {
+      "id": "ch06-c009",
+      "front": {
+        "ar": "إِبْرَٰهِيمَ",
+        "en": "Which shape does the hamzah take here, and why?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**إ** -- a hamzah with kasrah is written under the alif."
+      },
+      "quran": "9:114",
+      "translit": "ibrāhīma",
+      "tags": [
+        "qat",
+        "shapes"
+      ],
+      "source": "p. 66"
+    },
+    {
+      "id": "ch06-c010",
+      "front": {
+        "ar": "يُؤْمِنُونَ",
+        "en": "What is the sign on the wāw?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Hamzat al-Qaṭʿ written on a wāw (**ؤ**) -- still a hamzah, always pronounced."
+      },
+      "quran": "2:3",
+      "translit": "yuʾminūna",
+      "tags": [
+        "qat",
+        "shapes"
+      ],
+      "source": "p. 66"
+    },
+    {
+      "id": "ch06-c011",
+      "front": {
+        "ar": "يُبْدِئُ",
+        "en": "What is the sign at the end of the word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Hamzat al-Qaṭʿ on a yāʾ (**ئ**, seat ى) -- pronounced."
+      },
+      "quran": "85:13",
+      "translit": "yubdiʾu",
+      "tags": [
+        "qat",
+        "shapes"
+      ],
+      "source": "p. 66"
+    },
+    {
+      "id": "ch06-c012",
+      "front": {
+        "ar": "وَبِئْرٍ",
+        "en": "Is there a hamzah in this word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Yes** -- Hamzat al-Qaṭʿ in the middle of the word, shape **ـئـ** (a yāʾ seat)."
+      },
+      "quran": "22:45",
+      "translit": "wa biʾrin",
+      "tags": [
+        "qat",
+        "shapes"
+      ],
+      "source": "p. 66"
+    },
+    {
+      "id": "ch06-c013",
+      "front": {
+        "ar": "",
+        "en": "What does Hamzat al-Waṣl look like in the Muṣḥaf?"
+      },
+      "back": {
+        "ar": "",
+        "en": "An alif with a small **ص** on top (ٱ) and **no vowel mark**. (Urdu/Turkish Muṣḥafs leave out the small ص.)"
+      },
+      "tags": [
+        "wasl",
+        "symbol"
+      ],
+      "source": "p. 67"
+    },
+    {
+      "id": "ch06-c014",
+      "front": {
+        "ar": "",
+        "en": "Why is no vowel mark written on Hamzat al-Waṣl?"
+      },
+      "back": {
+        "ar": "",
+        "en": "It is **dropped far more often than pronounced**; a mark would suggest it is always read."
+      },
+      "tags": [
+        "wasl"
+      ],
+      "source": "p. 70"
+    },
+    {
+      "id": "ch06-c015",
+      "front": {
+        "ar": "",
+        "en": "Where in a word can Hamzat al-Waṣl occur?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Only at the beginning** -- never in the middle or at the end. Most common: the article ٱلْ."
+      },
+      "tags": [
+        "wasl"
+      ],
+      "source": "p. 67"
+    },
+    {
+      "id": "ch06-c016",
+      "front": {
+        "ar": "",
+        "en": "When is Hamzat al-Waṣl pronounced?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Only when you start** at its word. Reading on from the word before, it is **completely dropped**."
+      },
+      "tags": [
+        "wasl"
+      ],
+      "source": "p. 67"
+    },
+    {
+      "id": "ch06-c017",
+      "front": {
+        "ar": "ٱلْبَيْتَ",
+        "en": "You start reading at this word. How?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**al-bayta** -- definite noun: ٱلْ always takes fatḥah (اَلْبَيْتَ)."
+      },
+      "quran": "2:158",
+      "translit": "al-bayta",
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-c018",
+      "front": {
+        "ar": "فَمَنْ حَجَّ ٱلْبَيْتَ",
+        "en": "Reading straight through: what is the first sound of ٱلْبَيْتَ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ل** -- the Waṣl hamzah is dropped: **ḥajja l-bayta**."
+      },
+      "quran": "2:158",
+      "translit": "fa man ḥajja l-bayta",
+      "tags": [
+        "wasl"
+      ],
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-c019",
+      "front": {
+        "ar": "أَوِ ٱعْتَمَرَ",
+        "en": "How is ٱعْتَمَرَ said when reading on, and when starting at it?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Reading on: **awi ʿtamara** (no hamzah at all). Starting: **iʿtamara** (اِعْتَمَرَ)."
+      },
+      "quran": "2:158",
+      "translit": "awi ʿtamara",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-c020",
+      "front": {
+        "ar": "",
+        "en": "Starting on Hamzat al-Waṣl: what do you decide first?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Whether the word is a **noun or a verb** -- each has its own rule for the vowel."
+      },
+      "tags": [
+        "wasl",
+        "method"
+      ],
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-c021",
+      "front": {
+        "ar": "",
+        "en": "Indefinite noun beginning with ٱ: which vowel when starting?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Always **kasrah**. Only four such nouns in the Qurʾān: **ism, ibn, imraʾah, ithnān** (e.g. ٱبْنَ -> ibna)."
+      },
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-c022",
+      "front": {
+        "ar": "",
+        "en": "Definite noun (with ٱلْ): which vowel when starting?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Always **fatḥah** -- pronounced اَلْ (**al-**)."
+      },
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-c023",
+      "front": {
+        "ar": "ٱسْمُهُۥٓ",
+        "en": "How do you start at this word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ismuhū** -- one of the four nouns: kasrah (اِسْمُهُ)."
+      },
+      "quran": "61:6",
+      "translit": "ismuhū",
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-c024",
+      "front": {
+        "ar": "ٱبْنَ",
+        "en": "How do you start at this word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ibna** -- one of the four nouns: kasrah (اِبْنَ)."
+      },
+      "quran": "4:157",
+      "translit": "ibna",
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-c025",
+      "front": {
+        "ar": "ٱمْرَأَتُ",
+        "en": "How do you start at this word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**imraʾatu** -- one of the four nouns: kasrah (اِمْرَأَتُ)."
+      },
+      "quran": "12:30",
+      "translit": "imraʾatu",
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-c026",
+      "front": {
+        "ar": "ٱثْنَانِ",
+        "en": "How do you start at this word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ithnāni** -- one of the four nouns: kasrah (اِثْنَانِ)."
+      },
+      "quran": "5:106",
+      "translit": "ithnāni",
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-c027",
+      "front": {
+        "ar": "",
+        "en": "Verb beginning with ٱ: what do you check to choose the starting vowel?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The vowel on the **3rd letter** (ٱ = 1st), however many letters the verb has."
+      },
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-c028",
+      "front": {
+        "ar": "",
+        "en": "Verb: 3rd letter has ḍammah. Starting vowel?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ḍammah** (اُ)."
+      },
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-c029",
+      "front": {
+        "ar": "",
+        "en": "Verb: 3rd letter has fatḥah or kasrah. Starting vowel?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kasrah** (اِ) -- for both cases."
+      },
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-c030",
+      "front": {
+        "ar": "",
+        "en": "Verbs beginning with Hamzat al-Waṣl: is there a 3rd-letter sukūn case?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No.** The book's 3rd-letter test has cases for ḍammah, fatḥah and kasrah only; such verbs with sukūn on letter 3 do not exist."
+      },
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-c031",
+      "front": {
+        "ar": "ٱدْعُ",
+        "en": "How do you start at this verb?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**udʿu** -- 3rd letter ع has ḍammah -> ḍammah (اُدْعُ)."
+      },
+      "quran": "16:125",
+      "translit": "udʿu",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-c032",
+      "front": {
+        "ar": "ٱنظُرْ",
+        "en": "How do you start at this verb?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**unẓur** -- 3rd letter ظ has ḍammah -> ḍammah (اُنْظُرْ)."
+      },
+      "quran": "4:50",
+      "translit": "unẓur",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-c033",
+      "front": {
+        "ar": "ٱضْطُرَّ",
+        "en": "How do you start at this verb?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**uḍṭurra** -- 3rd letter ط has ḍammah -> ḍammah (اُضْطُرَّ)."
+      },
+      "quran": "2:173",
+      "translit": "uḍṭurra",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-c034",
+      "front": {
+        "ar": "ٱقْتَرَبَتِ",
+        "en": "How do you start at this verb?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**iqtarabati** -- 3rd letter ت has fatḥah -> kasrah (اِقْتَرَبَتِ)."
+      },
+      "quran": "54:1",
+      "translit": "iqtarabati",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-c035",
+      "front": {
+        "ar": "ٱذْهَبُوا۟",
+        "en": "How do you start at this verb?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**idhhabū** -- 3rd letter ه has fatḥah -> kasrah (اِذْهَبُوا)."
+      },
+      "quran": "12:87",
+      "translit": "idhhabū",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-c036",
+      "front": {
+        "ar": "ٱرْجِعُوٓا۟",
+        "en": "How do you start at this verb?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**irjiʿū** -- 3rd letter ج has kasrah -> kasrah (اِرْجِعُوا)."
+      },
+      "quran": "12:81",
+      "translit": "irjiʿū",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-c037",
+      "front": {
+        "ar": "ٱهْدِنَا",
+        "en": "How do you start at this verb?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ihdinā** -- 3rd letter د has kasrah -> kasrah (اِهْدِنَا)."
+      },
+      "quran": "1:6",
+      "translit": "ihdinā",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-c038",
+      "front": {
+        "ar": "ٱسْتِغْفَارُ",
+        "en": "Verbal noun with Hamzat al-Waṣl: how do you start?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**istighfāru** -- verbal nouns follow the verb rule and start with **kasrah**."
+      },
+      "quran": "9:114",
+      "translit": "istighfāru",
+      "tags": [
+        "wasl",
+        "verbal-noun"
+      ],
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-c039",
+      "front": {
+        "ar": "ٱسْتِكْبَارًا",
+        "en": "How do you start at this word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**istikbāran** -- a verbal noun: kasrah (اِسْتِكْبَارًا)."
+      },
+      "quran": "35:43",
+      "translit": "istikbāran",
+      "tags": [
+        "wasl",
+        "verbal-noun"
+      ],
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-c040",
+      "front": {
+        "ar": "",
+        "en": "Which five verbs are exceptions to the 3rd-letter rule?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ibnū, iqḍū, imshū** and the two 'bring' verbs **ʾtūnī, ʾtū** (18:21, 10:71, 38:6, 46:4, 20:64): ḍammah on the 3rd letter, yet they start with **kasrah**."
+      },
+      "tags": [
+        "wasl",
+        "exception"
+      ],
+      "source": "p. 70"
+    },
+    {
+      "id": "ch06-c041",
+      "front": {
+        "ar": "ٱبْنُوا۟",
+        "en": "How do you start at this verb?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ibnū** -- exception: 3rd letter has ḍammah, but it starts with kasrah (اِبْنُوا)."
+      },
+      "quran": "18:21",
+      "translit": "ibnū",
+      "tags": [
+        "wasl",
+        "exception"
+      ],
+      "source": "p. 70"
+    },
+    {
+      "id": "ch06-c042",
+      "front": {
+        "ar": "ٱقْضُوٓا۟",
+        "en": "How do you start at this verb?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**iqḍū** -- exception: kasrah, not ḍammah (اِقْضُوا)."
+      },
+      "quran": "10:71",
+      "translit": "iqḍū",
+      "tags": [
+        "wasl",
+        "exception"
+      ],
+      "source": "p. 70"
+    },
+    {
+      "id": "ch06-c043",
+      "front": {
+        "ar": "ٱمْشُوا۟",
+        "en": "How do you start at this verb?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**imshū** -- exception: kasrah, not ḍammah (اِمْشُوا)."
+      },
+      "quran": "38:6",
+      "translit": "imshū",
+      "tags": [
+        "wasl",
+        "exception"
+      ],
+      "source": "p. 70"
+    },
+    {
+      "id": "ch06-c044",
+      "front": {
+        "ar": "ٱئْتُونِى",
+        "en": "Which vowel does ٱ take when you start here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kasrah** (اِئْتُونِي) -- one of the five exceptions, though the 3rd letter ت has ḍammah."
+      },
+      "quran": "46:4",
+      "tags": [
+        "wasl",
+        "exception"
+      ],
+      "source": "p. 70"
+    },
+    {
+      "id": "ch06-c045",
+      "front": {
+        "ar": "ٱئْتُوا۟",
+        "en": "Which vowel does ٱ take when you start here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kasrah** (اِئْتُوا) -- exception verb; do not follow the ḍammah on ت."
+      },
+      "quran": "20:64",
+      "tags": [
+        "wasl",
+        "exception"
+      ],
+      "source": "p. 70"
+    },
+    {
+      "id": "ch06-c046",
+      "front": {
+        "ar": "",
+        "en": "Caution: does knowing a verb's starting vowel let you restart anywhere mid-āyah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No.** These isolated starts are for when you are forced (an emergency) or tested by your teacher; otherwise restart at a suitable place (Ch 3)."
+      },
+      "tags": [
+        "caution"
+      ],
+      "source": "p. 70"
+    },
+    {
+      "id": "ch06-c047",
+      "front": {
+        "ar": "",
+        "en": "Do the starting rules of Hamzat al-Waṣl apply when you read on from the word before?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No.** Reading on, ٱ is dropped completely, so none of these rules apply."
+      },
+      "tags": [
+        "wasl",
+        "remember"
+      ],
+      "source": "p. 70"
+    },
+    {
+      "id": "ch06-c048",
+      "front": {
+        "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟",
+        "en": "Reading on: is the ٱ of ٱذْكُرُوا pronounced?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No** -- dropped when keeping on: ...isrāʾīla dhkurū."
+      },
+      "quran": "2:40",
+      "translit": "yā banī isrāʾīla dhkurū",
+      "tags": [
+        "wasl"
+      ],
+      "source": "p. 72"
+    },
+    {
+      "id": "ch06-c049",
+      "front": {
+        "ar": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+        "en": "Starting here: which hamzahs are said?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Both Qaṭʿ hamzahs (إِ، أَ). The ٱ of ٱلْكَوْثَرَ is Waṣl and drops after أَعْطَيْنَاكَ."
+      },
+      "quran": "108:1",
+      "translit": "innā aʿṭaynāka l-kawthara",
+      "tags": [
+        "qat",
+        "wasl"
+      ],
+      "source": "p. 71"
+    },
+    {
+      "id": "ch06-c050",
+      "front": {
+        "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+        "en": "Which hamzah is said in mid-reading, and which is dropped?"
+      },
+      "back": {
+        "ar": "",
+        "en": "أَحَدٌ: Qaṭʿ, said even while keeping on. ٱللَّهُ: Waṣl, dropped after هُوَ."
+      },
+      "quran": "112:1",
+      "translit": "qul huwa llāhu aḥad",
+      "tags": [
+        "qat",
+        "wasl"
+      ],
+      "source": "p. 71"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch06-q001",
+      "prompt": {
+        "en": "Which type of hamzah is at the start of ٱلْفِرَاقُ?",
+        "ar": "وَظَنَّ أَنَّهُ ٱلْفِرَاقُ"
+      },
+      "quran": "75:28",
+      "options": [
+        {
+          "en": "Hamzat al-Waṣl"
+        },
+        {
+          "en": "Hamzat al-Qaṭʿ with fatḥah"
+        },
+        {
+          "en": "Hamzat al-Qaṭʿ with kasrah"
+        },
+        {
+          "en": "No hamzah: it is a Madd alif"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A bare ٱ (small ص, no vowel) is Hamzat al-Waṣl; here it is dropped after أَنَّهُ.",
+      "source": "p. 176"
+    },
+    {
+      "id": "ch06-q002",
+      "prompt": {
+        "en": "Which hamzah is in أَنَّهُ?",
+        "ar": "وَظَنَّ أَنَّهُ ٱلْفِرَاقُ"
+      },
+      "quran": "75:28",
+      "options": [
+        {
+          "en": "Hamzat al-Waṣl"
+        },
+        {
+          "en": "Hamzat al-Qaṭʿ with fatḥah"
+        },
+        {
+          "en": "Hamzat al-Qaṭʿ with kasrah"
+        },
+        {
+          "en": "Hamzat al-Qaṭʿ with ḍammah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "أَ carries its own fatḥah: Hamzat al-Qaṭʿ, pronounced even after وَظَنَّ (answer key p. 176).",
+      "source": "p. 176"
+    },
+    {
+      "id": "ch06-q003",
+      "prompt": {
+        "en": "What is the hamzah in يَوْمَئِذٍ?",
+        "ar": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمَسَاقُ"
+      },
+      "quran": "75:30",
+      "options": [
+        {
+          "en": "Hamzat al-Waṣl, dropped"
+        },
+        {
+          "en": "Hamzat al-Qaṭʿ with kasrah"
+        },
+        {
+          "en": "Hamzat al-Qaṭʿ with fatḥah"
+        },
+        {
+          "en": "There is no hamzah in this word"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ئِ is a hamzah on a yāʾ seat with kasrah: Qaṭʿ, always pronounced (answer key p. 177).",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q004",
+      "prompt": {
+        "en": "How many hamzahs in this āyah are Hamzat al-Waṣl?",
+        "ar": "وَٱلْتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ"
+      },
+      "quran": "75:29",
+      "options": [
+        {
+          "en": "None"
+        },
+        {
+          "en": "One"
+        },
+        {
+          "en": "Two"
+        },
+        {
+          "en": "Three"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ٱلْتَفَّتِ، ٱلسَّاقُ، بِٱلسَّاقِ all have Hamzat al-Waṣl, and all are silent here because something comes before each.",
+      "source": "p. 176"
+    },
+    {
+      "id": "ch06-q005",
+      "prompt": {
+        "en": "What is the best way to recite this āyah?",
+        "ar": "وَقِيلَ مَنْ ۜ رَاقٍ"
+      },
+      "quran": "75:27",
+      "options": [
+        {
+          "en": "Pause briefly at the small س without taking a breath, then read رَاقٍ"
+        },
+        {
+          "en": "Stop at مَنْ, take a breath, then start at رَاقٍ"
+        },
+        {
+          "en": "Read مَنْ رَاقٍ straight through with no pause"
+        },
+        {
+          "en": "Stop at مَنْ and do not continue"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The small س marks a short silent pause without breath before رَاقٍ (answer key p. 177).",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q006",
+      "prompt": {
+        "en": "How does ٱلتَّرَاقِىَ end if you stop on it?",
+        "ar": "إِذَا بَلَغَتِ ٱلتَّرَاقِىَ"
+      },
+      "quran": "75:26",
+      "options": [
+        {
+          "en": "With a Natural Madd of 2 counts (at-tarāqī)"
+        },
+        {
+          "en": "With fatḥah on the yāʾ (at-tarāqiya)"
+        },
+        {
+          "en": "With a Madd of 4-5 counts"
+        },
+        {
+          "en": "With sukūn on the qāf (at-tarāq)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stopping removes the yāʾ's fatḥah, leaving a Madd letter: Natural Madd, 2 counts. Reading on, the fatḥah is said and there is no Madd.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q007",
+      "prompt": {
+        "en": "Which word contains ONLY Hamzat al-Waṣl?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "bil-maʿrūfi (2:178)"
+        },
+        {
+          "en": "labiʾsa (5:62)"
+        },
+        {
+          "en": "akhṭaʾnā (2:286)"
+        },
+        {
+          "en": "taftaʾu (12:85)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "bil-maʿrūfi has only the ٱ of the article; the others have voweled hamzahs (Qaṭʿ) on a yāʾ seat, an alif and a wāw.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q008",
+      "prompt": {
+        "en": "What does this word contain?",
+        "ar": "وَٱلْإِنجِيلَ"
+      },
+      "quran": "3:3",
+      "options": [
+        {
+          "en": "Both: Hamzat al-Waṣl and Hamzat al-Qaṭʿ"
+        },
+        {
+          "en": "Hamzat al-Waṣl only"
+        },
+        {
+          "en": "Hamzat al-Qaṭʿ only"
+        },
+        {
+          "en": "No hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ٱ of the article = Waṣl (silent after وَ); إِ = Qaṭʿ with kasrah (said). The key lists it under both.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q009",
+      "prompt": {
+        "en": "What does this word contain?",
+        "ar": "مَلَٰٓئِكَةٌ"
+      },
+      "quran": "17:95",
+      "options": [
+        {
+          "en": "Hamzat al-Qaṭʿ only"
+        },
+        {
+          "en": "Hamzat al-Waṣl only"
+        },
+        {
+          "en": "Both types"
+        },
+        {
+          "en": "No hamzah: ئ is a Madd letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "No ٱ at the start; the ئ in the middle is Hamzat al-Qaṭʿ (shape ـئـ).",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q010",
+      "prompt": {
+        "en": "What does this word contain?",
+        "ar": "وَٱلصَّٰبِـُٔونَ"
+      },
+      "quran": "5:69",
+      "options": [
+        {
+          "en": "Both: Hamzat al-Waṣl and Hamzat al-Qaṭʿ"
+        },
+        {
+          "en": "Hamzat al-Waṣl only"
+        },
+        {
+          "en": "Hamzat al-Qaṭʿ only"
+        },
+        {
+          "en": "No hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ٱ of the article is Waṣl; the hamzah with ḍammah before وُ is Qaṭʿ. The key lists it in both groups.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q011",
+      "prompt": {
+        "en": "Which hamzah is in يُؤْفَكُونَ?",
+        "ar": "يُؤْفَكُونَ"
+      },
+      "quran": "5:75",
+      "options": [
+        {
+          "en": "Hamzat al-Qaṭʿ on a wāw"
+        },
+        {
+          "en": "Hamzat al-Waṣl"
+        },
+        {
+          "en": "No hamzah: the wāw is a Madd letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ؤْ is a hamzah with sukūn written on wāw: Qaṭʿ, pronounced (yuʾfakūna).",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q012",
+      "prompt": {
+        "en": "You start reciting at ٱرْكُضْ. Which vowel does the hamzah take?",
+        "ar": "ٱرْكُضْ بِرِجْلِكَ"
+      },
+      "quran": "38:42",
+      "options": [
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "None: it stays silent"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Verb; 3rd letter كُ has ḍammah -> start with ḍammah: urkuḍ (answer key p. 177).",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q013",
+      "prompt": {
+        "en": "Starting at this verb, Hamzat al-Waṣl takes:",
+        "ar": "ٱشْمَأَزَّتْ"
+      },
+      "quran": "39:45",
+      "options": [
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Ḍammah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "3rd letter مَ has fatḥah -> kasrah: ishmaʾazzat. Fatḥah on letter 3 never gives fatḥah on ٱ.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q014",
+      "prompt": {
+        "en": "Starting at this verb, Hamzat al-Waṣl takes:",
+        "ar": "ٱدْخُلُوا۟"
+      },
+      "quran": "2:58",
+      "options": [
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Fatḥah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "3rd letter خُ has ḍammah -> ḍammah: udkhulū (answer key p. 177).",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q015",
+      "prompt": {
+        "en": "Starting at this verb, Hamzat al-Waṣl takes:",
+        "ar": "ٱغْفِرْ"
+      },
+      "quran": "7:151",
+      "options": [
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "3rd letter فِ has kasrah -> kasrah: ighfir.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q016",
+      "prompt": {
+        "en": "Starting at this verb, Hamzat al-Waṣl takes:",
+        "ar": "ٱرْتَضَىٰ"
+      },
+      "quran": "72:27",
+      "options": [
+        {
+          "en": "Fatḥah, like the 3rd letter"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "3rd letter تَ has fatḥah -> kasrah: irtaḍā. Fatḥah and kasrah on letter 3 both give kasrah.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q017",
+      "prompt": {
+        "en": "Starting at this verb, Hamzat al-Waṣl takes:",
+        "ar": "ٱصْطَفَىٰهُ"
+      },
+      "quran": "2:247",
+      "options": [
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Fatḥah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "3rd letter طَ has fatḥah -> kasrah: iṣṭafāhu.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q018",
+      "prompt": {
+        "en": "Starting at this verb, Hamzat al-Waṣl takes:",
+        "ar": "ٱسْتَزَلَّهُمُ"
+      },
+      "quran": "3:155",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Kasrah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "3rd letter تَ has fatḥah -> kasrah: istazallahumu.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch06-q019",
+      "prompt": {
+        "en": "Starting at this verb, Hamzat al-Waṣl takes:",
+        "ar": "ٱمْشُوا۟"
+      },
+      "quran": "38:6",
+      "options": [
+        {
+          "en": "Ḍammah, because the 3rd letter has ḍammah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Fatḥah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ٱمْشُوا is one of the five exception verbs: ḍammah on letter 3, but it starts with kasrah (imshū).",
+      "source": "p. 70"
+    },
+    {
+      "id": "ch06-q020",
+      "prompt": {
+        "en": "Starting at ٱئْتُونِى, Hamzat al-Waṣl takes:",
+        "ar": "ٱئْتُونِى بِكِتَٰبٍ"
+      },
+      "quran": "46:4",
+      "options": [
+        {
+          "en": "Ḍammah, because ت has ḍammah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Fatḥah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ٱئْتُونِي is one of the five exceptions: started with kasrah.",
+      "source": "p. 70"
+    },
+    {
+      "id": "ch06-q021",
+      "prompt": {
+        "en": "Starting at this noun, Hamzat al-Waṣl takes:",
+        "ar": "ٱثْنَانِ"
+      },
+      "quran": "5:106",
+      "options": [
+        {
+          "en": "Fatḥah, like the article"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ٱثْنَانِ is one of the four indefinite nouns, which always take kasrah: ithnāni.",
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-q022",
+      "prompt": {
+        "en": "Starting at ٱلَّذِينَ, Hamzat al-Waṣl takes:",
+        "ar": "ٱلَّذِينَ يُنفِقُونَ"
+      },
+      "quran": "3:134",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "It begins with the article ٱلْ, which always takes fatḥah: alladhīna.",
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-q023",
+      "prompt": {
+        "en": "After pausing at the end of the previous āyah, you start here with:",
+        "ar": "ٱسْتِكْبَارًا فِى ٱلْأَرْضِ"
+      },
+      "quran": "35:43",
+      "options": [
+        {
+          "en": "Kasrah: a verbal noun follows the kasrah rule"
+        },
+        {
+          "en": "Fatḥah: it is a noun, like ٱلْ"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "No vowel: the hamzah is never pronounced"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Verbal nouns such as ٱسْتِكْبَارًا start with kasrah: istikbāran.",
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-q024",
+      "prompt": {
+        "en": "Starting at a verb that begins with ٱ, which letter's vowel do you check?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "The 3rd letter (ٱ counts as the 1st)"
+        },
+        {
+          "en": "The 2nd letter, right after ٱ"
+        },
+        {
+          "en": "The last letter"
+        },
+        {
+          "en": "The letter with shaddah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Always the 3rd letter, whatever the verb's length (p. 69).",
+      "source": "p. 69"
+    },
+    {
+      "id": "ch06-q025",
+      "prompt": {
+        "en": "How many indefinite nouns in the Qurʾān start with kasrah on Hamzat al-Waṣl (per the book)?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Three"
+        },
+        {
+          "en": "Four"
+        },
+        {
+          "en": "Five"
+        },
+        {
+          "en": "Six"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Four: ism, ibn, imraʾah, ithnān. (Five is the number of exception verbs.)",
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-q026",
+      "prompt": {
+        "en": "How many verbs are exceptions to the 3rd-letter rule?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Three"
+        },
+        {
+          "en": "Four"
+        },
+        {
+          "en": "Five"
+        },
+        {
+          "en": "Seven"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Five: ibnū, iqḍū, imshū, ʾtūnī, ʾtū (18:21, 10:71, 38:6, 46:4, 20:64) -- all start with kasrah.",
+      "source": "p. 70"
+    },
+    {
+      "id": "ch06-q027",
+      "prompt": {
+        "en": "What is the small sign on top of Hamzat al-Waṣl (ٱ)?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "A small ص, from صِلَة 'connection'"
+        },
+        {
+          "en": "A small س, the saktah pause sign"
+        },
+        {
+          "en": "A sukūn: the alif is silent"
+        },
+        {
+          "en": "A Madd sign: lengthen it"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The little ص stands for صِلَة, marking a connecting hamzah.",
+      "source": "p. 67"
+    },
+    {
+      "id": "ch06-q028",
+      "prompt": {
+        "en": "Reading straight through, what is the first sound of ٱلْبَيْتَ?",
+        "ar": "فَمَنْ حَجَّ ٱلْبَيْتَ"
+      },
+      "quran": "2:158",
+      "options": [
+        {
+          "en": "a (al-bayta)"
+        },
+        {
+          "en": "i (il-bayta)"
+        },
+        {
+          "en": "l (ḥajja l-bayta)"
+        },
+        {
+          "en": "b (ḥajja bayta)"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The Waṣl hamzah is dropped when reading on, so the word begins with ل.",
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-q029",
+      "prompt": {
+        "en": "How is this read when continuing from أَوِ?",
+        "ar": "أَوِ ٱعْتَمَرَ"
+      },
+      "quran": "2:158",
+      "options": [
+        {
+          "en": "awi ʿtamara"
+        },
+        {
+          "en": "awi iʿtamara"
+        },
+        {
+          "en": "aw iʿtamara"
+        },
+        {
+          "en": "aw aʿtamara"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzat al-Waṣl drops; the kasrah of أَوِ joins straight onto ع. iʿtamara is only for starting at the word.",
+      "source": "p. 68"
+    },
+    {
+      "id": "ch06-q030",
+      "prompt": {
+        "en": "Which shape does Hamzat al-Qaṭʿ take when it has kasrah?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "",
+          "ar": "إ"
+        },
+        {
+          "en": "",
+          "ar": "أ"
+        },
+        {
+          "en": "",
+          "ar": "ؤ"
+        },
+        {
+          "en": "",
+          "ar": "ٱ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "With kasrah the hamzah is written under the alif (إ), as in إِبْرَٰهِيمَ. أ is for fatḥah, ḍammah or sukūn; ٱ is Waṣl.",
+      "source": "p. 66"
+    },
+    {
+      "id": "ch06-q031",
+      "prompt": {
+        "en": "Reading on from يَٰبَنِىٓ إِسْرَٰٓءِيلَ, the ٱ of ٱذْكُرُوا is:",
+        "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟"
+      },
+      "quran": "2:40",
+      "options": [
+        {
+          "en": "Dropped"
+        },
+        {
+          "en": "Pronounced with ḍammah"
+        },
+        {
+          "en": "Pronounced with kasrah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzat al-Waṣl is pronounced only when starting; keeping on, it drops: isrāʾīla dhkurū. (Starting, it would take ḍammah.)",
+      "source": "p. 72"
+    },
+    {
+      "id": "ch06-q032",
+      "prompt": {
+        "en": "Is the hamzah of أَحَدٌ pronounced when you read the āyah without stopping?",
+        "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ"
+      },
+      "quran": "112:1",
+      "options": [
+        {
+          "en": "Yes: Hamzat al-Qaṭʿ is always pronounced"
+        },
+        {
+          "en": "No: it drops after a preceding word"
+        },
+        {
+          "en": "Only if you stop before it"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Qaṭʿ is pronounced whether starting or keeping on. Only the Waṣl hamzah of ٱللَّهُ drops here.",
+      "source": "p. 71"
+    },
+    {
+      "id": "ch06-q033",
+      "prompt": {
+        "en": "Where can Hamzat al-Waṣl occur in a word?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Only at the beginning"
+        },
+        {
+          "en": "At the beginning or in the middle"
+        },
+        {
+          "en": "Anywhere, like Hamzat al-Qaṭʿ"
+        },
+        {
+          "en": "Only at the end"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Never in the middle or at the end; most often in the article ٱلْ.",
+      "source": "p. 67"
+    },
+    {
+      "id": "ch06-q034",
+      "prompt": {
+        "en": "According to the book's caution, when should you start at a word with Hamzat al-Waṣl mid-āyah?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Only if you have to (an emergency) or when tested by your teacher"
+        },
+        {
+          "en": "Whenever you like, now that you know the rules"
+        },
+        {
+          "en": "Never, under any circumstances"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The starting rules are not a licence to start there; use them when forced or when tested.",
+      "source": "p. 70"
+    }
+  ]
+}

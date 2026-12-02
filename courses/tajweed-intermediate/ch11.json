@@ -1,0 +1,2062 @@
+{
+  "chapter": 11,
+  "title": "Assimilation",
+  "bookPages": "123-134",
+  "sheet": {
+    "kicker": "TAJWEED / CHAPTER 11",
+    "title": "No sukūn sign? Merge it.",
+    "subtitle": "A visual guide to assimilating identical and similar letters · Book pp. 123-134",
+    "coreIdeaLabel": "THE ONE RULE TO REMEMBER",
+    "coreIdea": "A sākin letter with **no sukūn sign**, followed by a letter with **shaddah**, is assimilated: skip the first letter and pronounce the second one doubled.",
+    "sections": [
+      {
+        "heading": "Sukūn: with a sign or without one",
+        "bookPages": "124",
+        "note": "Sukūn sign = Iẓhār (pronounce fully); no sign = a special rule. Exception: natural Madd letters have no sign yet get Iẓhār.",
+        "blocks": [
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "Letters with sukūn and no sign",
+              "What happens",
+              "Taught in"
+            ],
+            "rows": [
+              [
+                "Sun Lām",
+                "Full assimilation (Idghām Shamsī)",
+                "Ch 7"
+              ],
+              [
+                "Nūn / Mīm Sākinah",
+                "Idghām, Ikhfāʾ (merging) or Iqlāb (conversion)",
+                "Ch 8-9"
+              ],
+              [
+                "Identical letters",
+                "Full assimilation (Idghām)",
+                "this chapter"
+              ],
+              [
+                "Similar letters",
+                "Full or partial assimilation (Idghām)",
+                "this chapter"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Identical letters: the same letter twice",
+        "bookPages": "125-126",
+        "note": "Same letter, even with a different diacritic (ك كَ). First one sākin -> only the second is heard, with shaddah.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "BETWEEN TWO WORDS",
+                "kicker": "full",
+                "ar": "يُسْرِف فِّى",
+                "quran": "17:33",
+                "translit": "yusrif fī",
+                "caption": "ف with no sign -> one **ف with shaddah**"
+              },
+              {
+                "title": "WITHIN ONE WORD",
+                "kicker": "full",
+                "ar": "يُدْرِككُّمُ",
+                "quran": "4:78",
+                "translit": "yudrikkumu",
+                "caption": "ك + كّ -> one doubled ك"
+              },
+              {
+                "title": "NOT: FIRST HAS A VOWEL",
+                "kicker": "no assimilation",
+                "ar": "بِبَعْضٍ",
+                "quran": "4:150",
+                "translit": "bibaʿḍin",
+                "caption": "first ب has kasrah, not sukūn"
+              },
+              {
+                "title": "NOT: MADD و / ى",
+                "kicker": "no assimilation",
+                "ar": "فِى يُوسُفَ",
+                "quran": "12:7",
+                "translit": "fī yūsufa",
+                "caption": "Madd ى has a different makhraj from يُ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Similar letters: 8 cases of full assimilation",
+        "bookPages": "127-129",
+        "note": "Similar = sharing the makhraj or a characteristic. The sākin first letter disappears into the second (shaddah).",
+        "blocks": [
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "#",
+              "Pair",
+              "Becomes",
+              "Where it occurs",
+              "Book example"
+            ],
+            "rows": [
+              [
+                "1",
+                "ت + ط",
+                "طّ",
+                "between two words only",
+                "wa qālaṭ ṭāʾifatun (3:72)"
+              ],
+              [
+                "2",
+                "ذ + ظ",
+                "ظّ",
+                "between two words; only 2 cases",
+                "ʾiẓ ẓalamtum (43:39), ʾiẓ ẓalamū (4:64)"
+              ],
+              [
+                "3",
+                "ب + م",
+                "مّ",
+                "the only case",
+                "irkam maʿanā (11:42)"
+              ],
+              [
+                "4",
+                "ق + ك",
+                "كّ",
+                "the only case",
+                "ʾalam nakhlukkum (77:20)"
+              ],
+              [
+                "5",
+                "د + ت",
+                "تّ",
+                "between two words and in one word",
+                "qat tabayyana (2:256), ʿabattum (109:4)"
+              ],
+              [
+                "6",
+                "ت + د",
+                "دّ",
+                "between two words; only 2 instances",
+                "ʾathqalad daʿawā (7:189)"
+              ],
+              [
+                "7",
+                "ل + ر",
+                "رّ",
+                "between two words only",
+                "bar rafaʿahu (4:158)"
+              ],
+              [
+                "8",
+                "ث + ذ",
+                "ذّ",
+                "the only case",
+                "yalhadh dhālika (7:176)"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Partial assimilation: ط + ت",
+        "bookPages": "130",
+        "note": "ط is too strong to vanish: begin ط (no Qalqalah), release the sound as ت. Both letters are heard partially.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ط + ت",
+                "kicker": "partial",
+                "ar": "لَئِنۢ بَسَطتَ",
+                "quran": "5:28",
+                "translit": "laʾim basaṭta",
+                "caption": "ط begun, released as **ت**"
+              },
+              {
+                "title": "ط + ت",
+                "kicker": "partial",
+                "ar": "مَا فَرَّطتُمْ",
+                "quran": "12:80",
+                "translit": "mā farraṭtum",
+                "caption": "no Qalqalah on ط"
+              },
+              {
+                "title": "ط + ت",
+                "kicker": "partial",
+                "ar": "أَحَطتُ",
+                "quran": "27:22",
+                "translit": "ʾaḥaṭtu",
+                "caption": "ط keeps its heaviness, ت follows"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Spot it, then check",
+        "bookPages": "130-134",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Two signs, one exception, one caution",
+            "text": "Full assimilation: the letter has **no diacritic** and the next letter has **shaddah**. Partial ط + ت has no shaddah on ت. Stop on the first word (irkab) and there is no assimilation: pronounce its last letter fully."
+          }
+        ]
+      }
+    ],
+    "exercisePages": "133-134",
+    "exerciseTitle": "Use it on the discussion.",
+    "exerciseIntro": "The book's steps: study the two new cases (identical and similar letters), revise the first two (Sun Lām, Ch 7; Nūn/Mīm Sākinah, Ch 8-9), and use the poster to remember the combinations.",
+    "exerciseGuide": [
+      {
+        "exercise": 1,
+        "pages": "133",
+        "task": "Match each āyah with its condition(s): a Sun Lām, b Nūn/Mīm, c identical letters, d similar letters, e no assimilation. More than one may apply.",
+        "method": "Find every sākin letter with no sign. Article lām -> a; nūn/mīm sākinah -> b; same letter next -> c; one of the 9 pairs -> d. Several can apply together. A sukūn sign means Iẓhār.",
+        "example": {
+          "ar": "قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ",
+          "quran": "2:256",
+          "translit": "qat tabayyanar-rushdu minal-ghayyi",
+          "note": "**d + a**: د into تّ (similar letters) and the Sun Lām of ar-rushdu."
+        },
+        "contrast": {
+          "ar": "قَدْ جَآءَتْكُم مَّوْعِظَةٌ",
+          "quran": "10:57",
+          "translit": "qad jāʾatkum mawʿiẓatun",
+          "note": "**c + b**: mīm sākinah into mīm (identical letters and Mīm Sākinah Idghām). The د of qad has a sukūn sign: no assimilation there."
+        }
+      },
+      {
+        "exercise": "2 (items 1-4)",
+        "pages": "134",
+        "task": "Does the āyah contain assimilation? What kind? If none, why not?",
+        "method": "Look for two identical letters in a row. Assimilate only if the first has no sign and the second has shaddah. If the first carries a vowel (or is a Madd letter), there is no assimilation.",
+        "example": {
+          "ar": "فَمَا رَبِحَت تِّجَٰرَتُهُمْ",
+          "quran": "2:16",
+          "translit": "famā rabiḥat tijāratuhum",
+          "note": "**Identical letters**: ت with no sign merges into تّ."
+        },
+        "contrast": {
+          "ar": "وَظِلَٰلُهُم بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ",
+          "quran": "13:15",
+          "translit": "wa ẓilāluhum bil-ghuduwwi wal-ʾāṣāli",
+          "note": "**None**: the first و has kasrah, so it cannot be assimilated into the next و."
+        }
+      },
+      {
+        "exercise": "2 (items 5-8)",
+        "pages": "134",
+        "task": "Same questions for the remaining āyāt.",
+        "method": "Different letters: check the pair against the 9 similar-letter cases. ط + ت is the only partial one. One āyah can combine a Nūn Sākinah rule with similar letters.",
+        "example": {
+          "ar": "بِمَا عَقَّدتُّمُ ٱلْأَيْمَٰنَ",
+          "quran": "5:89",
+          "translit": "bimā ʿaqqattumul-ʾaymāna",
+          "note": "**Similar letters**: د into تّ inside one word."
+        },
+        "contrast": {
+          "ar": "لَئِنۢ بَسَطتَ",
+          "quran": "5:28",
+          "translit": "laʾim basaṭta",
+          "note": "**Nūn Sākinah + similar letters**: nūn before ب (Iqlāb), then ط + ت partial."
+        }
+      },
+      {
+        "exercise": 3,
+        "pages": "134",
+        "task": "Mention two signs through which we can identify a case of assimilation easily.",
+        "method": "1. The letter has no diacritic on it. 2. The letter after it has shaddah. These identify full assimilation; the partial ط + ت case is an exception to the shaddah test.",
+        "example": {
+          "ar": "ٱذْهَب بِّكِتَٰبِى",
+          "quran": "27:28",
+          "translit": "idhhab bikitābī",
+          "note": "ب with no sign + بِّ with shaddah -> assimilation (identical letters)."
+        },
+        "contrast": {
+          "ar": "قَدْ جَآءَتْكُم",
+          "quran": "10:57",
+          "translit": "qad jāʾatkum",
+          "note": "دْ shows a sukūn sign and ج has no shaddah -> Iẓhār, no assimilation."
+        }
+      }
+    ],
+    "exerciseFooter": "Answer key: book p. 178."
+  },
+  "cards": [
+    {
+      "id": "ch11-c001",
+      "front": {
+        "ar": "",
+        "en": "What is the default articulation of any letter in the Qurʾān?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhār** -- a clear, full pronunciation of the letter."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "p. 124"
+    },
+    {
+      "id": "ch11-c002",
+      "front": {
+        "ar": "",
+        "en": "When can a letter be assimilated or merged?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Only when it has sukūn.**"
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "p. 124"
+    },
+    {
+      "id": "ch11-c003",
+      "front": {
+        "ar": "",
+        "en": "In an Arabic Muṣḥaf, a letter with sukūn appears in which two states?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**With the sukūn symbol** (بْ) or **without any symbol** (ب)."
+      },
+      "tags": [
+        "concept",
+        "sukun"
+      ],
+      "source": "p. 124"
+    },
+    {
+      "id": "ch11-c004",
+      "front": {
+        "ar": "",
+        "en": "A letter shows the sukūn symbol. What does that tell you?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhār** -- the letter is fully and completely pronounced."
+      },
+      "tags": [
+        "sukun"
+      ],
+      "source": "p. 124"
+    },
+    {
+      "id": "ch11-c005",
+      "front": {
+        "ar": "",
+        "en": "A letter (not a Natural Madd letter) has sukūn but no sukūn symbol. What does that tell you?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A special rule applies: **Idghām, Ikhfāʾ or Iqlāb**."
+      },
+      "tags": [
+        "sukun"
+      ],
+      "source": "p. 124"
+    },
+    {
+      "id": "ch11-c006",
+      "front": {
+        "ar": "",
+        "en": "Letters with sukūn and no symbol come in which four categories?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sun Lām**, **Nūn/Mīm Sākinah**, **identical letters**, **similar letters**."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "p. 124"
+    },
+    {
+      "id": "ch11-c007",
+      "front": {
+        "ar": "",
+        "en": "Sun Lām: which kind of assimilation, and what is it called?"
+      },
+      "back": {
+        "ar": "إِدْغَامٌ شَمْسِيٌّ",
+        "en": "**Full assimilation** -- Idghām Shamsī (Chapter 7)."
+      },
+      "tags": [
+        "concept",
+        "sun-lam"
+      ],
+      "source": "p. 124"
+    },
+    {
+      "id": "ch11-c008",
+      "front": {
+        "ar": "",
+        "en": "Nūn/Mīm Sākinah with no symbol: which three outcomes?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Assimilation (Idghām)**, **merging (Ikhfāʾ)** or **conversion (Iqlāb)** -- Chapters 8 and 9."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "p. 124"
+    },
+    {
+      "id": "ch11-c009",
+      "front": {
+        "ar": "",
+        "en": "Exception: which letters have sukūn without the symbol, yet are pronounced fully?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Natural Madd letters** -- we apply Iẓhār on them."
+      },
+      "tags": [
+        "exception",
+        "sukun"
+      ],
+      "source": "p. 124"
+    },
+    {
+      "id": "ch11-c010",
+      "front": {
+        "ar": "",
+        "en": "Does the 'no sukūn symbol' sign work the same in every Muṣḥaf?"
+      },
+      "back": {
+        "ar": "",
+        "en": "No -- **Urdu and Turkish Muṣḥafs** apply different rules here. The book follows the Arabic Muṣḥaf."
+      },
+      "tags": [
+        "caution",
+        "sukun"
+      ],
+      "source": "p. 124"
+    },
+    {
+      "id": "ch11-c011",
+      "front": {
+        "ar": "",
+        "en": "What are identical letters?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**The exact same letter**, even with a different diacritic (e.g. ك and كَ)."
+      },
+      "tags": [
+        "identical"
+      ],
+      "source": "p. 125"
+    },
+    {
+      "id": "ch11-c012",
+      "front": {
+        "ar": "",
+        "en": "What are similar letters?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Letters that share **the point of articulation (makhraj)** or **a characteristic** -- e.g. ت and ط share the makhraj but differ in characteristics."
+      },
+      "tags": [
+        "similar"
+      ],
+      "source": "p. 125"
+    },
+    {
+      "id": "ch11-c013",
+      "front": {
+        "ar": "",
+        "en": "Two identical letters follow each other and the first has sukūn. How are they read?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The first is **fully assimilated**: only the second is pronounced, **with shaddah**."
+      },
+      "tags": [
+        "identical"
+      ],
+      "source": "p. 125"
+    },
+    {
+      "id": "ch11-c014",
+      "front": {
+        "ar": "فَلَا يُسْرِف فِّى ٱلْقَتْلِ",
+        "en": "What happens to the first ف?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Identical letters, full assimilation**: ف (no sign) merges into فِّ -- one f with shaddah."
+      },
+      "quran": "17:33",
+      "translit": "falā yusrif fil-qatli",
+      "tags": [
+        "identical"
+      ],
+      "source": "p. 125"
+    },
+    {
+      "id": "ch11-c015",
+      "front": {
+        "ar": "وَقَد دَّخَلُوا۟",
+        "en": "Which rule applies to the د of قَد?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Identical letters, full assimilation**: د into دَّ, read as one doubled d."
+      },
+      "quran": "5:61",
+      "translit": "wa qad dakhalū",
+      "tags": [
+        "identical"
+      ],
+      "source": "p. 125"
+    },
+    {
+      "id": "ch11-c016",
+      "front": {
+        "ar": "وَمَن يُكْرِههُّنَّ",
+        "en": "Where is the assimilation, and what kind?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Identical letters within one word**: ه (no sign) into هُّ."
+      },
+      "quran": "24:33",
+      "translit": "wa may yukrihhunna",
+      "tags": [
+        "identical"
+      ],
+      "source": "p. 125"
+    },
+    {
+      "id": "ch11-c017",
+      "front": {
+        "ar": "يُدْرِككُّمُ ٱلْمَوْتُ",
+        "en": "Where is the assimilation, and what kind?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Identical letters within one word**: ك (no sign) into كُّ."
+      },
+      "quran": "4:78",
+      "translit": "yudrikkumul-mawtu",
+      "tags": [
+        "identical"
+      ],
+      "source": "p. 125"
+    },
+    {
+      "id": "ch11-c018",
+      "front": {
+        "ar": "",
+        "en": "Where can identical-letter assimilation happen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Between two words** (yusrif fī) and **within one word** (yudrikkumu)."
+      },
+      "tags": [
+        "identical"
+      ],
+      "source": "p. 125"
+    },
+    {
+      "id": "ch11-c019",
+      "front": {
+        "ar": "",
+        "en": "Assimilation between two words -- what if you stop at the first word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No assimilation**: you pronounce the first word fully, with Iẓhār."
+      },
+      "tags": [
+        "caution",
+        "stopping"
+      ],
+      "source": "p. 125"
+    },
+    {
+      "id": "ch11-c020",
+      "front": {
+        "ar": "",
+        "en": "Caution: the two cases where identical letters are NOT assimilated?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. **The first letter has no sukūn.** 2. **The two letters are و or ى** (the first is a Madd letter)."
+      },
+      "tags": [
+        "caution",
+        "identical"
+      ],
+      "source": "p. 126"
+    },
+    {
+      "id": "ch11-c021",
+      "front": {
+        "ar": "نُؤْمِنُ بِبَعْضٍ",
+        "en": "Two ب in a row. Assimilated?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No** -- the first ب has kasrah, not sukūn."
+      },
+      "quran": "4:150",
+      "translit": "nuʾminu bibaʿḍin",
+      "tags": [
+        "caution",
+        "identical"
+      ],
+      "source": "p. 126"
+    },
+    {
+      "id": "ch11-c022",
+      "front": {
+        "ar": "مِنۢ بَعْدِ إِكْرَٰهِهِنَّ",
+        "en": "Two ه in a row. Assimilated?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No** -- the first ه has kasrah, not sukūn (compare yukrihhunna in the same āyah)."
+      },
+      "quran": "24:33",
+      "translit": "mim baʿdi ʾikrāhihinna",
+      "tags": [
+        "caution",
+        "identical"
+      ],
+      "source": "p. 126"
+    },
+    {
+      "id": "ch11-c023",
+      "front": {
+        "ar": "فِى يُوسُفَ",
+        "en": "ى then يُ. Assimilated?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No** -- this ى is a Madd letter, pronounced at a different makhraj from the consonant يُ."
+      },
+      "quran": "12:7",
+      "translit": "fī yūsufa",
+      "tags": [
+        "caution",
+        "identical"
+      ],
+      "source": "p. 126"
+    },
+    {
+      "id": "ch11-c024",
+      "front": {
+        "ar": "ءَامَنُوا۟ وَعَمِلُوا۟",
+        "en": "و then وَ. Assimilated?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No** -- the first و is a Madd letter, at a different makhraj from the consonant وَ."
+      },
+      "quran": "11:23",
+      "translit": "ʾāmanū wa ʿamilū",
+      "tags": [
+        "caution",
+        "identical"
+      ],
+      "source": "p. 126"
+    },
+    {
+      "id": "ch11-c025",
+      "front": {
+        "ar": "",
+        "en": "Why are a Madd و/ى and a following و/ى not treated as identical?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Same letter, different sound**: as a Madd letter it differs from the līn letter / semi-vowel (like the 'u' in 'university' vs 'umbrella')."
+      },
+      "tags": [
+        "caution",
+        "identical"
+      ],
+      "source": "p. 126"
+    },
+    {
+      "id": "ch11-c026",
+      "front": {
+        "ar": "",
+        "en": "Two similar letters follow each other, the first with sukūn. What happens?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Full or partial assimilation**, depending on the strength of the first letter; the second takes shaddah."
+      },
+      "tags": [
+        "similar"
+      ],
+      "source": "p. 127"
+    },
+    {
+      "id": "ch11-c027",
+      "front": {
+        "ar": "",
+        "en": "How many cases of similar-letter assimilation does the book list?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**8 cases of full assimilation and 1 case of partial assimilation.**"
+      },
+      "tags": [
+        "similar"
+      ],
+      "source": "p. 127"
+    },
+    {
+      "id": "ch11-c028",
+      "front": {
+        "ar": "وَقَالَت طَّآئِفَةٌ",
+        "en": "Which similar-letter case is this?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ت + ط** (case 1): ت fully assimilated into طّ. Only between two words."
+      },
+      "quran": "3:72",
+      "translit": "wa qālaṭ ṭāʾifatun",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "p. 127"
+    },
+    {
+      "id": "ch11-c029",
+      "front": {
+        "ar": "إِذ ظَّلَمْتُمْ",
+        "en": "Which similar-letter case is this?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ذ + ظ** (case 2): ذ fully assimilated into ظّ. Only two cases in the Qurʾān (also ʾiẓ ẓalamū, 4:64)."
+      },
+      "quran": "43:39",
+      "translit": "ʾiẓ ẓalamtum",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "p. 127"
+    },
+    {
+      "id": "ch11-c030",
+      "front": {
+        "ar": "يَٰبُنَىَّ ٱرْكَب مَّعَنَا",
+        "en": "How is irkab maʿanā read when connected?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ب + م** (case 3): ب fully assimilated into مّ. The only case of this kind in the Qurʾān."
+      },
+      "quran": "11:42",
+      "translit": "yā bunayya-rkam maʿanā",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "p. 128"
+    },
+    {
+      "id": "ch11-c031",
+      "front": {
+        "ar": "",
+        "en": "Margin question: reverse ب + م to م + ب. What would we call that rule?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfāʾ Shafawī** -- the Ikhfāʾ of Mīm Sākinah before ب (Chapter 9), not assimilation."
+      },
+      "tags": [
+        "similar",
+        "review"
+      ],
+      "source": "p. 128"
+    },
+    {
+      "id": "ch11-c032",
+      "front": {
+        "ar": "أَلَمْ نَخْلُقكُّم",
+        "en": "Which similar-letter case is this?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ق + ك** (case 4): ق fully assimilated into كّ. The only case of this kind."
+      },
+      "quran": "77:20",
+      "translit": "ʾalam nakhlukkum",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "p. 128"
+    },
+    {
+      "id": "ch11-c033",
+      "front": {
+        "ar": "قَد تَّبَيَّنَ",
+        "en": "Which similar-letter case is this?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**د + ت** (case 5): د fully assimilated into تّ, between two words."
+      },
+      "quran": "2:256",
+      "translit": "qat tabayyana",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "p. 128"
+    },
+    {
+      "id": "ch11-c034",
+      "front": {
+        "ar": "مَّا عَبَدتُّمْ",
+        "en": "Which similar-letter case is this, and where?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**د + ت** (case 5) **within one word**: د into تّ."
+      },
+      "quran": "109:4",
+      "translit": "mā ʿabattum",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "p. 128"
+    },
+    {
+      "id": "ch11-c035",
+      "front": {
+        "ar": "أَثْقَلَت دَّعَوَا",
+        "en": "Which similar-letter case is this?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ت + د** (case 6): ت fully assimilated into دّ. Only between two words; only two instances in the Qurʾān."
+      },
+      "quran": "7:189",
+      "translit": "ʾathqalad daʿawā",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "p. 129"
+    },
+    {
+      "id": "ch11-c036",
+      "front": {
+        "ar": "بَل رَّفَعَهُ",
+        "en": "Which similar-letter case is this?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ل + ر** (case 7): ل fully assimilated into رّ. Only between two words."
+      },
+      "quran": "4:158",
+      "translit": "bar rafaʿahu",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "p. 129"
+    },
+    {
+      "id": "ch11-c037",
+      "front": {
+        "ar": "يَلْهَث ۚ ذَّٰلِكَ",
+        "en": "Which similar-letter case is this?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ث + ذ** (case 8): ث fully assimilated into ذّ when you keep reading. The only case of this kind."
+      },
+      "quran": "7:176",
+      "translit": "yalhadh dhālika",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "p. 129"
+    },
+    {
+      "id": "ch11-c038",
+      "front": {
+        "ar": "",
+        "en": "Which similar-letter cases occur both between two words and within one word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**د + ت** (qat tabayyana / ʿabattum) and the partial case **ط + ت**."
+      },
+      "tags": [
+        "similar"
+      ],
+      "source": "pp. 128-130"
+    },
+    {
+      "id": "ch11-c039",
+      "front": {
+        "ar": "",
+        "en": "Which full cases have only one instance in the Qurʾān? Which have two?"
+      },
+      "back": {
+        "ar": "",
+        "en": "One: **ب + م, ق + ك, ث + ذ**. Two: **ذ + ظ, ت + د**."
+      },
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "pp. 127-129"
+    },
+    {
+      "id": "ch11-c040",
+      "front": {
+        "ar": "",
+        "en": "Which is the one case of partial assimilation?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ط + ت** -- both letters are still pronounced, but only partially."
+      },
+      "tags": [
+        "similar",
+        "partial"
+      ],
+      "source": "p. 130"
+    },
+    {
+      "id": "ch11-c041",
+      "front": {
+        "ar": "",
+        "en": "Why can ط not be fully assimilated into ت?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Because of **how strong the characteristics of ط are**."
+      },
+      "tags": [
+        "similar",
+        "partial"
+      ],
+      "source": "p. 130"
+    },
+    {
+      "id": "ch11-c042",
+      "front": {
+        "ar": "",
+        "en": "How is partial assimilation performed?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Start pronouncing **ط (with no Qalqalah)**, then release the sound as you would for **ت**."
+      },
+      "tags": [
+        "similar",
+        "partial"
+      ],
+      "source": "p. 130"
+    },
+    {
+      "id": "ch11-c043",
+      "front": {
+        "ar": "لَئِنۢ بَسَطتَ",
+        "en": "How is ط + ت read here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Partial assimilation**: begin ط without Qalqalah, release as ت."
+      },
+      "quran": "5:28",
+      "translit": "laʾim basaṭta",
+      "tags": [
+        "similar",
+        "partial"
+      ],
+      "source": "p. 130"
+    },
+    {
+      "id": "ch11-c044",
+      "front": {
+        "ar": "مَا فَرَّطتُمْ",
+        "en": "Which kind of assimilation?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Partial assimilation (ط + ت)**: ط is not lost, no Qalqalah, released as ت."
+      },
+      "quran": "12:80",
+      "translit": "mā farraṭtum",
+      "tags": [
+        "similar",
+        "partial"
+      ],
+      "source": "p. 130"
+    },
+    {
+      "id": "ch11-c045",
+      "front": {
+        "ar": "أَحَطتُ",
+        "en": "Which kind of assimilation?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Partial assimilation (ط + ت)** inside one word."
+      },
+      "quran": "27:22",
+      "translit": "ʾaḥaṭtu",
+      "tags": [
+        "similar",
+        "partial"
+      ],
+      "source": "p. 130"
+    },
+    {
+      "id": "ch11-c046",
+      "front": {
+        "ar": "",
+        "en": "Caution: emergency stop at irkab (11:42) -- how do you read the ب?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Fully pronounced.** The ب merges into مّ only when you connect to the next word."
+      },
+      "tags": [
+        "caution",
+        "stopping"
+      ],
+      "source": "p. 130"
+    },
+    {
+      "id": "ch11-c047",
+      "front": {
+        "ar": "",
+        "en": "Two signs through which we identify full assimilation easily?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. **The letter has no diacritic on it.** 2. **The letter after it has shaddah.** (Partial ط + ت: no shaddah on ت.)"
+      },
+      "tags": [
+        "signs"
+      ],
+      "source": "p. 134"
+    },
+    {
+      "id": "ch11-c048",
+      "front": {
+        "ar": "لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَٰحِدٍ",
+        "en": "Which conditions apply (Discussion Task 1)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Identical letters + Nūn Sākinah assimilation** -- ن into نَّ."
+      },
+      "quran": "2:61",
+      "translit": "lan naṣbira ʿalā ṭaʿāmiw wāḥidin",
+      "tags": [
+        "discussion",
+        "identical"
+      ],
+      "source": "p. 133"
+    },
+    {
+      "id": "ch11-c049",
+      "front": {
+        "ar": "فَمَا رَبِحَت تِّجَٰرَتُهُمْ",
+        "en": "Assimilation? Which kind?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Identical letters**: ت (no sign) into تِّ."
+      },
+      "quran": "2:16",
+      "translit": "famā rabiḥat tijāratuhum",
+      "tags": [
+        "discussion",
+        "identical"
+      ],
+      "source": "p. 134"
+    },
+    {
+      "id": "ch11-c050",
+      "front": {
+        "ar": "وَظِلَٰلُهُم بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ",
+        "en": "Two و in a row. Assimilation?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**None** -- the first و has kasrah, so it cannot be assimilated."
+      },
+      "quran": "13:15",
+      "translit": "wa ẓilāluhum bil-ghuduwwi wal-ʾāṣāli",
+      "tags": [
+        "discussion",
+        "caution"
+      ],
+      "source": "p. 134"
+    },
+    {
+      "id": "ch11-c051",
+      "front": {
+        "ar": "وَقُل رَّبِّ زِدْنِى عِلْمًا",
+        "en": "Assimilation? Which kind?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Similar letters**: ل into رّ (case 7)."
+      },
+      "quran": "20:114",
+      "translit": "wa qur rabbi zidnī ʿilmā",
+      "tags": [
+        "discussion",
+        "similar"
+      ],
+      "source": "p. 134"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch11-q001",
+      "prompt": {
+        "en": "What happens to the first ف here?",
+        "ar": "يُسْرِف فِّى"
+      },
+      "quran": "17:33",
+      "options": [
+        {
+          "en": "Identical letters -- full assimilation"
+        },
+        {
+          "en": "Similar letters -- full assimilation"
+        },
+        {
+          "en": "Similar letters -- partial assimilation"
+        },
+        {
+          "en": "No assimilation -- pronounce both ف"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Same letter twice, the first with no sign -> fully assimilated; one ف with shaddah.",
+      "source": "p. 125"
+    },
+    {
+      "id": "ch11-q002",
+      "prompt": {
+        "en": "Which rule applies to the د of قَد?",
+        "ar": "قَد تَّبَيَّنَ"
+      },
+      "quran": "2:256",
+      "options": [
+        {
+          "en": "Identical letters -- full assimilation"
+        },
+        {
+          "en": "Similar letters -- full assimilation"
+        },
+        {
+          "en": "Similar letters -- partial assimilation"
+        },
+        {
+          "en": "No assimilation (Iẓhār)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "د + ت is a similar-letter pair (case 5): د disappears into تّ.",
+      "source": "p. 128"
+    },
+    {
+      "id": "ch11-q003",
+      "prompt": {
+        "en": "Which rule applies to ط + ت here?",
+        "ar": "أَحَطتُ"
+      },
+      "quran": "27:22",
+      "options": [
+        {
+          "en": "Similar letters -- full assimilation into ت"
+        },
+        {
+          "en": "Similar letters -- partial assimilation"
+        },
+        {
+          "en": "Qalqalah on ط, no assimilation"
+        },
+        {
+          "en": "Identical letters -- full assimilation"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ط + ت is the one partial case: begin ط without Qalqalah, release as ت.",
+      "source": "p. 130"
+    },
+    {
+      "id": "ch11-q004",
+      "prompt": {
+        "en": "Two ب follow each other. What happens?",
+        "ar": "بِبَعْضٍ"
+      },
+      "quran": "4:150",
+      "options": [
+        {
+          "en": "Identical letters -- full assimilation"
+        },
+        {
+          "en": "No assimilation -- the first ب has a vowel"
+        },
+        {
+          "en": "Identical letters -- partial assimilation"
+        },
+        {
+          "en": "No assimilation -- the letters are in one word"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Assimilation needs a sākin first letter; this ب has kasrah.",
+      "source": "p. 126"
+    },
+    {
+      "id": "ch11-q005",
+      "prompt": {
+        "en": "Is the ى of فِى assimilated into يُ?",
+        "ar": "فِى يُوسُفَ"
+      },
+      "quran": "12:7",
+      "options": [
+        {
+          "en": "Yes -- identical letters, read with one يّ"
+        },
+        {
+          "en": "No -- the first ى is a Madd letter"
+        },
+        {
+          "en": "No -- the first ى has kasrah"
+        },
+        {
+          "en": "Yes -- similar letters, partial"
+        }
+      ],
+      "correct": 1,
+      "explanation": "A Madd ى is pronounced at a different makhraj from the consonant يُ, so they are not treated as identical.",
+      "source": "p. 126"
+    },
+    {
+      "id": "ch11-q006",
+      "prompt": {
+        "en": "Is the و of ءَامَنُوا۟ assimilated into وَ?",
+        "ar": "ءَامَنُوا۟ وَعَمِلُوا۟"
+      },
+      "quran": "11:23",
+      "options": [
+        {
+          "en": "Yes -- identical letters, full assimilation"
+        },
+        {
+          "en": "Yes -- similar letters"
+        },
+        {
+          "en": "No -- the first و is a Madd letter"
+        },
+        {
+          "en": "No -- the first و has a sukūn sign"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Second caution case: Madd و/ى followed by the same letter is not assimilated.",
+      "source": "p. 126"
+    },
+    {
+      "id": "ch11-q007",
+      "prompt": {
+        "en": "How is this read when you keep reading?",
+        "ar": "ٱرْكَب مَّعَنَا"
+      },
+      "quran": "11:42",
+      "options": [
+        {
+          "en": "ب fully, then م (Iẓhār)"
+        },
+        {
+          "en": "ب fully assimilated into مّ"
+        },
+        {
+          "en": "ب hidden with ghunnah (Ikhfāʾ Shafawī)"
+        },
+        {
+          "en": "ب begun, then released as م (partial)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ب + م is similar-letter case 3, full assimilation; the only case in the Qurʾān.",
+      "source": "p. 128"
+    },
+    {
+      "id": "ch11-q008",
+      "prompt": {
+        "en": "You make an emergency stop at irkab (11:42). How is the ب read?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Fully pronounced"
+        },
+        {
+          "en": "Still assimilated into م"
+        },
+        {
+          "en": "Changed into a hidden mīm"
+        },
+        {
+          "en": "Dropped completely"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Assimilation between two words only happens when you connect them; stopping keeps the ب fully.",
+      "source": "p. 130"
+    },
+    {
+      "id": "ch11-q009",
+      "prompt": {
+        "en": "Which letter is assimilated into which?",
+        "ar": "أَلَمْ نَخْلُقكُّم"
+      },
+      "quran": "77:20",
+      "options": [
+        {
+          "en": "ق into ك (كّ)"
+        },
+        {
+          "en": "ك into ق (قّ)"
+        },
+        {
+          "en": "ق and ك both partly heard"
+        },
+        {
+          "en": "None -- ق takes Qalqalah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Case 4, ق + ك: ق is fully assimilated into ك with shaddah (the book's only case).",
+      "source": "p. 128"
+    },
+    {
+      "id": "ch11-q010",
+      "prompt": {
+        "en": "Which similar-letter case is this?",
+        "ar": "أَثْقَلَت دَّعَوَا"
+      },
+      "quran": "7:189",
+      "options": [
+        {
+          "en": "د + ت"
+        },
+        {
+          "en": "ت + د"
+        },
+        {
+          "en": "ت + ط"
+        },
+        {
+          "en": "ث + ذ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Sākin ت (no sign) before دَّ: case 6, ت fully assimilated into د.",
+      "source": "p. 129"
+    },
+    {
+      "id": "ch11-q011",
+      "prompt": {
+        "en": "Which rule applies to the lām of بَل?",
+        "ar": "بَل رَّفَعَهُ"
+      },
+      "quran": "4:158",
+      "options": [
+        {
+          "en": "Sun Lām (Idghām Shamsī)"
+        },
+        {
+          "en": "Similar letters -- ل into ر"
+        },
+        {
+          "en": "Identical letters"
+        },
+        {
+          "en": "Iẓhār of the lām"
+        }
+      ],
+      "correct": 1,
+      "explanation": "بَل is not the definite article; ل + ر is similar-letter case 7, full assimilation.",
+      "source": "p. 129"
+    },
+    {
+      "id": "ch11-q012",
+      "prompt": {
+        "en": "When you keep reading, which case applies?",
+        "ar": "يَلْهَث ۚ ذَّٰلِكَ"
+      },
+      "quran": "7:176",
+      "options": [
+        {
+          "en": "ث + ذ -- full assimilation"
+        },
+        {
+          "en": "ذ + ظ -- full assimilation"
+        },
+        {
+          "en": "ت + د -- full assimilation"
+        },
+        {
+          "en": "No assimilation -- different letters"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Case 8: ث fully assimilated into ذّ; the only case of its kind.",
+      "source": "p. 129"
+    },
+    {
+      "id": "ch11-q013",
+      "prompt": {
+        "en": "What happens to the ذ of إِذ?",
+        "ar": "إِذ ظَّلَمُوٓا۟"
+      },
+      "quran": "4:64",
+      "options": [
+        {
+          "en": "Identical letters -- full assimilation"
+        },
+        {
+          "en": "Similar letters -- full assimilation into ظ"
+        },
+        {
+          "en": "Similar letters -- partial assimilation"
+        },
+        {
+          "en": "No assimilation -- ذ is pronounced fully"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ذ and ظ are similar, not identical: case 2, ذ into ظّ.",
+      "source": "p. 127"
+    },
+    {
+      "id": "ch11-q014",
+      "prompt": {
+        "en": "How many cases of ذ + ظ assimilation are in the Qurʾān (per the book)?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "1"
+        },
+        {
+          "en": "2"
+        },
+        {
+          "en": "8"
+        },
+        {
+          "en": "Many"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Only two: ʾiẓ ẓalamtum (43:39) and ʾiẓ ẓalamū (4:64).",
+      "source": "p. 127"
+    },
+    {
+      "id": "ch11-q015",
+      "prompt": {
+        "en": "How many cases of similar-letter assimilation does the book list?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "8 full and 1 partial"
+        },
+        {
+          "en": "9 full"
+        },
+        {
+          "en": "7 full and 2 partial"
+        },
+        {
+          "en": "8 full and 2 partial"
+        }
+      ],
+      "correct": 0,
+      "explanation": "8 full cases plus ط + ت as the single partial case.",
+      "source": "p. 127"
+    },
+    {
+      "id": "ch11-q016",
+      "prompt": {
+        "en": "A letter shows the sukūn symbol. What does it indicate?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The sukūn symbol is a major sign of Iẓhār: the letter is fully pronounced.",
+      "source": "p. 124"
+    },
+    {
+      "id": "ch11-q017",
+      "prompt": {
+        "en": "A sākin letter, other than a Natural Madd letter, has no sukūn symbol. What does that indicate?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Iẓhār -- pronounce fully"
+        },
+        {
+          "en": "A special rule: Idghām, Ikhfāʾ or Iqlāb"
+        },
+        {
+          "en": "Qalqalah"
+        },
+        {
+          "en": "The letter is silent in every case"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Apart from Natural Madd letters, an unmarked sākin letter signals Idghām, Ikhfāʾ or Iqlāb.",
+      "source": "p. 124"
+    },
+    {
+      "id": "ch11-q018",
+      "prompt": {
+        "en": "Exception: which letters have sukūn without the symbol yet are pronounced fully?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Natural Madd letters"
+        },
+        {
+          "en": "Sun Lām letters"
+        },
+        {
+          "en": "Qalqalah letters"
+        },
+        {
+          "en": "Nūn and mīm sākinah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Natural Madd letters carry no sukūn sign, but Iẓhār is applied on them.",
+      "source": "p. 124"
+    },
+    {
+      "id": "ch11-q019",
+      "prompt": {
+        "en": "Which pair are identical letters?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ك and كَ"
+        },
+        {
+          "en": "ت and ط"
+        },
+        {
+          "en": "د and ت"
+        },
+        {
+          "en": "ذ and ظ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Identical = the exact same letter, even with a different diacritic. The others are similar letters.",
+      "source": "p. 125"
+    },
+    {
+      "id": "ch11-q020",
+      "prompt": {
+        "en": "Why are ت and ط called similar letters?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "They share the point of articulation but differ in characteristics"
+        },
+        {
+          "en": "They are the same letter with a different diacritic"
+        },
+        {
+          "en": "They share every characteristic"
+        },
+        {
+          "en": "Both are Qalqalah letters"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Similar letters share either the makhraj or a characteristic; ت and ط share the makhraj.",
+      "source": "p. 125"
+    },
+    {
+      "id": "ch11-q021",
+      "prompt": {
+        "en": "How is partial assimilation of ط + ت performed?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Start ط with no Qalqalah, then release the sound as ت"
+        },
+        {
+          "en": "Pronounce ط with Qalqalah, then ت"
+        },
+        {
+          "en": "Drop ط completely and read تّ"
+        },
+        {
+          "en": "Pronounce ت first, then ط"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Both letters are heard partially: ط is begun (no Qalqalah) and released as ت.",
+      "source": "p. 130"
+    },
+    {
+      "id": "ch11-q022",
+      "prompt": {
+        "en": "Why is ط + ت only a partial assimilation?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "The characteristics of ط are too strong to vanish into ت"
+        },
+        {
+          "en": "ت is stronger than ط"
+        },
+        {
+          "en": "The two letters are identical"
+        },
+        {
+          "en": "Partial assimilation occurs only between two words"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The strength of ط's characteristics makes full assimilation into ت impossible.",
+      "source": "p. 130"
+    },
+    {
+      "id": "ch11-q023",
+      "prompt": {
+        "en": "Where is the assimilation, and what kind?",
+        "ar": "مَّا عَبَدتُّمْ"
+      },
+      "quran": "109:4",
+      "options": [
+        {
+          "en": "د into ت, similar letters, within one word"
+        },
+        {
+          "en": "ت into د, similar letters, between two words"
+        },
+        {
+          "en": "Identical letters ت + ت"
+        },
+        {
+          "en": "None -- the د has a sukūn sign"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Case 5 (د + ت) also happens inside one word: ʿabattum.",
+      "source": "p. 128"
+    },
+    {
+      "id": "ch11-q024",
+      "prompt": {
+        "en": "Which conditions apply (Task 1)?",
+        "ar": "قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ"
+      },
+      "quran": "2:256",
+      "options": [
+        {
+          "en": "Similar letters + Sun Lām"
+        },
+        {
+          "en": "Identical letters + Sun Lām"
+        },
+        {
+          "en": "Similar letters only"
+        },
+        {
+          "en": "Nūn/Mīm Sākinah + similar letters"
+        }
+      ],
+      "correct": 0,
+      "explanation": "د into تّ (similar letters) and the Sun Lām of ar-rushdu: key answer d + a.",
+      "source": "p. 133"
+    },
+    {
+      "id": "ch11-q025",
+      "prompt": {
+        "en": "Which conditions apply (Task 1)?",
+        "ar": "لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَٰحِدٍ"
+      },
+      "quran": "2:61",
+      "options": [
+        {
+          "en": "Identical letters + Nūn Sākinah assimilation"
+        },
+        {
+          "en": "Similar letters only"
+        },
+        {
+          "en": "Sun Lām + identical letters"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nūn sākinah (no sign) merges into نَّ: identical letters and Nūn Sākinah Idghām (key: c + b).",
+      "source": "p. 133"
+    },
+    {
+      "id": "ch11-q026",
+      "prompt": {
+        "en": "Which conditions apply (Task 1)?",
+        "ar": "قَدْ جَآءَتْكُم مَّوْعِظَةٌ"
+      },
+      "quran": "10:57",
+      "options": [
+        {
+          "en": "Identical letters + Mīm Sākinah assimilation"
+        },
+        {
+          "en": "Similar letters (د + ج)"
+        },
+        {
+          "en": "Sun Lām"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Mīm sākinah into مّ = identical letters and Mīm Sākinah Idghām; the د of qad shows a sukūn sign (key: c + b).",
+      "source": "p. 133"
+    },
+    {
+      "id": "ch11-q027",
+      "prompt": {
+        "en": "Is there assimilation between the two و?",
+        "ar": "وَظِلَٰلُهُم بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ"
+      },
+      "quran": "13:15",
+      "options": [
+        {
+          "en": "Yes -- identical letters"
+        },
+        {
+          "en": "No -- the first و carries a vowel (kasrah)"
+        },
+        {
+          "en": "Yes -- similar letters"
+        },
+        {
+          "en": "No -- the first و is a Madd letter"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The first و has shaddah with kasrah, not sukūn, so it cannot be assimilated (key, Task 2 #3).",
+      "source": "p. 134"
+    },
+    {
+      "id": "ch11-q028",
+      "prompt": {
+        "en": "Which kind of assimilation?",
+        "ar": "ٱذْهَب بِّكِتَٰبِى"
+      },
+      "quran": "27:28",
+      "options": [
+        {
+          "en": "Identical letters"
+        },
+        {
+          "en": "Similar letters"
+        },
+        {
+          "en": "Partial assimilation"
+        },
+        {
+          "en": "None -- ب takes Qalqalah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ب with no sign, then بِّ with shaddah: identical letters, full assimilation.",
+      "source": "p. 134"
+    },
+    {
+      "id": "ch11-q029",
+      "prompt": {
+        "en": "Which kind of assimilation?",
+        "ar": "فَمَا رَبِحَت تِّجَٰرَتُهُمْ"
+      },
+      "quran": "2:16",
+      "options": [
+        {
+          "en": "Identical letters"
+        },
+        {
+          "en": "Similar letters (ت + ط)"
+        },
+        {
+          "en": "Partial assimilation"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ت (no sign) followed by تِّ: identical letters between two words.",
+      "source": "p. 134"
+    },
+    {
+      "id": "ch11-q030",
+      "prompt": {
+        "en": "Which kind of assimilation?",
+        "ar": "وَقُل رَّبِّ"
+      },
+      "quran": "20:114",
+      "options": [
+        {
+          "en": "Sun Lām"
+        },
+        {
+          "en": "Identical letters"
+        },
+        {
+          "en": "Similar letters (ل + ر)"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The lām of قُل is not the article; ل into رّ is similar-letter case 7.",
+      "source": "p. 134"
+    },
+    {
+      "id": "ch11-q031",
+      "prompt": {
+        "en": "Which kind of assimilation?",
+        "ar": "بِمَا عَقَّدتُّمُ"
+      },
+      "quran": "5:89",
+      "options": [
+        {
+          "en": "Identical letters (ت + ت)"
+        },
+        {
+          "en": "Similar letters (د + ت)"
+        },
+        {
+          "en": "Partial assimilation (ط + ت)"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 1,
+      "explanation": "د with no sign, then تُّ: similar letters, full assimilation inside one word.",
+      "source": "p. 134"
+    },
+    {
+      "id": "ch11-q032",
+      "prompt": {
+        "en": "Which rules apply here (Task 2)?",
+        "ar": "لَئِنۢ بَسَطتَ"
+      },
+      "quran": "5:28",
+      "options": [
+        {
+          "en": "Nūn Sākinah rule + similar letters (partial)"
+        },
+        {
+          "en": "Identical letters only"
+        },
+        {
+          "en": "Similar letters (full) only"
+        },
+        {
+          "en": "Nūn Sākinah rule only"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nūn sākinah before ب (Iqlāb, small mīm) and ط + ت partial assimilation.",
+      "source": "p. 134"
+    },
+    {
+      "id": "ch11-q033",
+      "prompt": {
+        "en": "Which two signs identify full assimilation easily?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "No diacritic on the letter + shaddah on the next letter"
+        },
+        {
+          "en": "Sukūn symbol on the letter + shaddah on the next letter"
+        },
+        {
+          "en": "No diacritic on the letter + sukūn on the next letter"
+        },
+        {
+          "en": "A small mīm + shaddah on the next letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Answer key Task 3: the letter has no diacritics, and the letter after it has shaddah.",
+      "source": "p. 134"
+    },
+    {
+      "id": "ch11-q034",
+      "prompt": {
+        "en": "Where can identical-letter assimilation occur?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Between two words and within one word"
+        },
+        {
+          "en": "Only between two words"
+        },
+        {
+          "en": "Only within one word"
+        },
+        {
+          "en": "Only when stopping"
+        }
+      ],
+      "correct": 0,
+      "explanation": "E.g. yusrif fī (two words, 17:33) and yudrikkumu (one word, 4:78).",
+      "source": "p. 125"
+    },
+    {
+      "id": "ch11-q035",
+      "prompt": {
+        "en": "What do you hear in the case ت + ط?",
+        "ar": "وَقَالَت طَّآئِفَةٌ"
+      },
+      "quran": "3:72",
+      "options": [
+        {
+          "en": "One ط with shaddah"
+        },
+        {
+          "en": "One ت with shaddah"
+        },
+        {
+          "en": "ت, then ط (no assimilation)"
+        },
+        {
+          "en": "ط begun, released as ت"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Case 1: ت is fully assimilated into ط, which takes shaddah.",
+      "source": "p. 127"
+    },
+    {
+      "id": "ch11-q036",
+      "prompt": {
+        "en": "Which kind of assimilation affects the ذ of إِذ?",
+        "ar": "إِذ ذَّهَبَ"
+      },
+      "quran": "21:87",
+      "options": [
+        {
+          "en": "Identical letters"
+        },
+        {
+          "en": "Similar letters (ذ + ظ)"
+        },
+        {
+          "en": "Sun Lām"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ذ with no sign followed by ذَّ: the same letter, fully assimilated.",
+      "source": "p. 133"
+    },
+    {
+      "id": "ch11-q037",
+      "prompt": {
+        "en": "Two similar letters, the first sākin: what decides full vs partial assimilation?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "The strength of the first letter"
+        },
+        {
+          "en": "Whether they are in one word or two"
+        },
+        {
+          "en": "The vowel on the second letter"
+        },
+        {
+          "en": "Whether a pause mark is present"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The book: fully or partially assimilated depending on the strength of the first of the two letters.",
+      "source": "p. 127"
+    }
+  ]
+}
