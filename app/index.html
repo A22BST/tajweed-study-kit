@@ -20,8 +20,10 @@
   </section>
   <p id="loading" role="status">Loading your course…</p><div id="errors" role="status"></div>
   <nav aria-label="Study modes"><button data-mode="cards" aria-pressed="true">Flashcards</button><button data-mode="quiz" aria-pressed="false">Quiz</button><button data-mode="mistakes" aria-pressed="false">Mistakes <span id="mistake-count">0</span></button><button data-mode="sheet" aria-pressed="false">Sheet</button></nav>
+  <p id="audio-status" class="subtle" role="status"></p>
   <section id="study" aria-label="Study area"></section>
+  <section id="audio-panel" class="audio-panel" aria-label="Offline recitation" hidden><h2>Offline recitation</h2><p class="subtle">Save a chapter's verse recitations on this device to hear them without a connection.</p><div id="audio-list"></div></section>
   <section class="backup"><h2>Your progress</h2><p id="history"></p><p>iOS can clear local storage. Export your progress occasionally to keep a backup.</p><div class="actions"><button id="export">Export progress</button><label class="button" for="import">Import progress</label><input id="import" type="file" accept="application/json,.json" hidden></div><label>Import method<select id="import-method"><option value="merge">Merge with saved progress</option><option value="replace">Replace saved progress</option></select></label><p id="backup-status" role="status"></p></section>
 </main>
-<footer class="wrap"><p id="course-title"></p><p>Content: Learners' Handbook of Tajweed (Intermediate), Drs. Islam Fekry</p><p>Qurʾān text: <a href="https://tanzil.net">Tanzil Project</a></p><p id="offline-status" role="status"></p></footer>
+<footer class="wrap"><p id="course-title"></p><p>Content: Learners' Handbook of Tajweed (Intermediate), Drs. Islam Fekry</p><p>Qurʾān text: <a href="https://tanzil.net">Tanzil Project</a></p><p>Recitation: Maḥmūd Khalīl al-Ḥuṣarī (Muʿallim, teaching recitation), audio from <a href="https://everyayah.com">EveryAyah.com</a></p><p id="offline-status" role="status"></p></footer>
 </body></html>

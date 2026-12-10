@@ -1,5 +1,8 @@
-const CACHE = 'tsk-v2-20261201-2';
-const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','manifest.webmanifest','fonts/AmiriQuran.ttf','fonts/AmiriQuran-OFL.txt','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
+const CACHE = 'tsk-v3-20261210-1';
+// Recitation lives in 'tsk-audio-*' caches written by the page (js/audio.js). Never delete those here,
+// and never touch caches without our 'tsk-' prefix: the Arabic kit shares this origin with 'ask-' caches.
+const KEEP = k => k.startsWith('tsk-audio-');
+const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/audio.js','manifest.webmanifest','fonts/AmiriQuran.ttf','fonts/AmiriQuran-OFL.txt','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 const base = new URL('./',self.location);
 async function cacheContent(root) {
   const cache = await caches.open(CACHE), errors = [];
@@ -29,7 +32,7 @@ self.addEventListener('install',event => event.waitUntil((async () => {
   await cacheContent(new URL('../courses/',base)); await self.skipWaiting();
 })()));
 self.addEventListener('activate',event => event.waitUntil((async () => {
-  await Promise.all((await caches.keys()).filter(k => k.startsWith('tsk-') && k !== CACHE).map(k => caches.delete(k)));
+  await Promise.all((await caches.keys()).filter(k => k.startsWith('tsk-') && k !== CACHE && !KEEP(k)).map(k => caches.delete(k)));
   await self.clients.claim();
 })()));
 self.addEventListener('message',event => {

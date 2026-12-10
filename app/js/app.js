@@ -1,4 +1,5 @@
 import { emptyProgress, inScope, shuffle, record, orderCards, validateProgress, mergeProgress } from './logic.js';
+import { parseRef, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
 const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
 const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { $('backup-status').textContent = 'Storage unavailable. Export progress before leaving.'; } };
@@ -8,6 +9,7 @@ if (root.origin !== location.origin) throw new Error('Content root must be on th
 const outRoot = new URL('../out/', root);
 let sheetChapter;
 let course, chapters = [], progress = emptyProgress(), mode = 'cards', queue = [], pos = 0, flipped = false, answered = false, score = 0, missed = [], voice;
+let noTts = false; // items with a verse use the recitation button, never the device voice
 let prefs = read('tsk:selection') || {}, loadGeneration = 0;
 const key = () => `tsk:v1:${course.id}`;
 const selection = () => ({ mode: $('scope').value, from: Number($('from').value), to: Number($('chapter').value) });
@@ -34,7 +36,34 @@ function speaker(text) {
     speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(runs.join(' ')); u.voice = voice; u.lang = voice.lang; speechSynthesis.speak(u);
   },'speak');
 }
-function textBlock(parent, text, cls) { if (!text) return; const p = el('p', undefined, cls); rich(p, text); const audio = speaker(text); if (audio) p.append(audio); parent.append(p); }
+// Verse recitation (EveryAyah, Al-Ḥuṣarī Muʿallim). The button is only shown when it can play.
+const audioOk = canPlayMp3();
+const player = createPlayer((state, ref) => {
+  document.querySelectorAll('.recite').forEach(b => { if (b.dataset.ref === ref) paintRecite(b, state === 'playing'); });
+  if (state === 'error') {
+    document.querySelectorAll('.recite').forEach(b => { if (b.dataset.ref === ref) b.hidden = true; });
+    $('audio-status').textContent = navigator.onLine ? 'Recitation could not be loaded.' : 'Recitation is not saved for offline use. Download the chapter audio when online.';
+  } else if (state === 'playing') $('audio-status').textContent = '';
+});
+function paintRecite(b, playing) {
+  const many = parseRef(b.dataset.ref)?.length > 1;
+  b.textContent = playing ? 'Stop' : many ? 'Recite verses' : 'Recite verse';
+  b.setAttribute('aria-pressed', String(playing));
+}
+async function reciteVisible(b) {
+  b.hidden = navigator.onLine === false && !(await allCached(refUrls(b.dataset.ref)));
+}
+function recite(item) {
+  if (!audioOk || !item?.quran || !parseRef(item.quran)) return null;
+  const b = button('', () => { $('audio-status').textContent = ''; player.toggle(item.quran); }, 'recite');
+  b.dataset.ref = item.quran; paintRecite(b, player.current === item.quran);
+  b.setAttribute('aria-label', `Recite Qurʾān ${item.quran}`);
+  if (navigator.onLine === false) { b.hidden = true; reciteVisible(b); }
+  return b;
+}
+function refreshRecite() { document.querySelectorAll('.recite').forEach(reciteVisible); }
+for (const event of ['online', 'offline']) window.addEventListener(event, () => { refreshRecite(); if (course) renderAudioPanel(); });
+function textBlock(parent, text, cls) { if (!text) return; const p = el('p', undefined, cls); rich(p, text); const audio = noTts ? null : speaker(text); if (audio) p.append(audio); parent.append(p); }
 function bilingual(parent, value) {
   if (value.en) textBlock(parent, value.en);
   if (value.ar) {
@@ -63,11 +92,11 @@ function start() {
   sheetChapter = Number($('scope').value === 'range' ? $('from').value : $('chapter').value);
   queue = mode === 'quiz' ? [] : orderCards(pool('cards'), progress);
   if (mode === 'mistakes') queue = orderCards([...pool('cards'), ...pool('quiz')].filter(x => x.id in progress.mistakes), progress);
-  pos = 0; flipped = false; answered = false; score = 0; missed = []; render();
+  pos = 0; flipped = false; answered = false; score = 0; missed = []; render(); renderAudioPanel();
 }
 function advance() { pos++; flipped = false; answered = false; render(); }
 function render() {
-  const area = $('study'); area.replaceChildren(); stats();
+  const area = $('study'); area.replaceChildren(); stats(); noTts = false;
   document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
   if (mode === 'sheet') { renderSheet(area); return; }
   if (mode === 'quiz' && !queue.length) {
@@ -82,10 +111,10 @@ function render() {
   if (!queue.length) { area.append(el('h2', mode === 'mistakes' ? 'No mistakes to review' : 'No cards available')); textBlock(area, mode === 'mistakes' ? 'Items you miss will appear here. Two consecutive correct answers clear an item.' : 'Choose another chapter or check the file messages above.'); return; }
   if (pos >= queue.length) {
     area.append(el('h2', mode === 'quiz' ? `Score: ${score} / ${queue.length}` : 'Session complete'));
-    if (missed.length) { textBlock(area, 'Missed items'); const list = el('ul'); for (const item of missed) { const li = el('li'); bilingual(li,item.prompt); textBlock(li, 'Correct answer:'); bilingual(li,item.options[item.correct]); textBlock(li,item.explanation); textBlock(li,item.source,'meta'); list.append(li); } area.append(list); }
+    if (missed.length) { textBlock(area, 'Missed items'); const list = el('ul'); for (const item of missed) { const li = el('li'); noTts = Boolean(item.quran); bilingual(li,item.prompt); textBlock(li, 'Correct answer:'); bilingual(li,item.options[item.correct]); textBlock(li,item.explanation); textBlock(li,item.source,'meta'); const r = recite(item); if (r) li.append(r); list.append(li); } noTts = false; area.append(list); }
     area.append(button(mode === 'mistakes' ? 'Review remaining mistakes' : 'Start another session', start, 'primary')); return;
   }
-  const item = queue[pos];
+  const item = queue[pos]; noTts = Boolean(item.quran);
   textBlock(area, `${pos+1} / ${queue.length}${mode === 'mistakes' ? ' · Mistakes review' : ''}`, 'meta');
   const meter = el('progress'); meter.max = queue.length; meter.value = pos; meter.setAttribute('aria-label','Session progress'); area.append(meter);
   if (item.prompt) { renderQuiz(area, item.optionsShuffled ? item : prepareQuizInPlace(item)); return; }
@@ -96,8 +125,47 @@ function render() {
   face.onkeydown = e => { if ((e.key === ' ' || e.key === 'Enter') && e.target === face) { e.preventDefault(); flipped = !flipped; render(); $('card')?.focus(); } };
   bilingual(face, flipped ? item.back : item.front);
   if (flipped) textBlock(face, item.translit, 'translit');
-  area.append(face); textBlock(area, flipped ? item.source : 'Tap the card or press Space to reveal.', 'meta');
+  area.append(face); const r = recite(item); if (r) area.append(r);
+  textBlock(area, flipped ? item.source : 'Tap the card or press Space to reveal.', 'meta');
   if (flipped) { const actions = el('div', undefined, 'actions'); for (const [name,correct] of [['Again',false],['Good',true]]) actions.append(button(name, () => { record(progress,item.id,correct,true); save(); advance(); }, correct ? 'good' : 'again')); area.append(actions); }
+}
+// Per-chapter offline audio: download or remove the verse files of each chapter in scope.
+const mb = bytes => `${(bytes / 1048576).toFixed(1)} MB`;
+let panelBusy = false;
+async function renderAudioPanel() {
+  const box = $('audio-list'), section = $('audio-panel');
+  if (!audioOk || typeof caches === 'undefined' || !course || panelBusy) { if (!panelBusy) section.hidden = true; return; }
+  const generation = loadGeneration, rows = scope().map(c => ({ c, urls: chapterUrls(c) })).filter(r => r.urls.length);
+  section.hidden = !rows.length; if (!rows.length) return;
+  const have = await cachedSet(); if (generation !== loadGeneration || panelBusy) return;
+  box.replaceChildren();
+  for (const { c, urls } of rows) {
+    const meta = course.chapters.find(x => x.n === c.chapter);
+    const saved = urls.filter(u => have.has(u)).length;
+    const row = el('div', undefined, 'audio-row'), text = el('div'), status = el('p', undefined, 'subtle'); status.setAttribute('role', 'status');
+    text.append(el('strong', `Chapter ${c.chapter}${meta ? ` · ${meta.title}` : ''}`)); status.textContent = `${saved} of ${urls.length} verses saved`;
+    usage(urls).then(u => { if (u.saved && status.isConnected && !panelBusy) status.textContent = `${u.saved} of ${urls.length} verses saved${u.bytes ? ` (${mb(u.bytes)})` : ''}`; });
+    text.append(status);
+    const actions = el('div', undefined, 'actions');
+    const dl = button(saved === urls.length ? 'Saved offline' : saved ? 'Finish download' : 'Download audio', async () => {
+      panelBusy = true; dl.disabled = rm.disabled = true;
+      const r = await downloadUrls(urls, (d, f, n) => { status.textContent = `Downloading ${d + f} of ${n}…`; });
+      panelBusy = false; await renderAudioPanel();
+      $('audio-status').textContent = r.failed ? `Chapter ${c.chapter}: ${r.done} of ${urls.length} saved, ${r.failed} failed. Check your connection and try again.` : `Chapter ${c.chapter} audio saved for offline use.`;
+    }, 'good');
+    dl.disabled = saved === urls.length; dl.setAttribute('aria-label', `${dl.textContent} for chapter ${c.chapter}`);
+    const rm = button('Remove', async () => {
+      panelBusy = true; dl.disabled = rm.disabled = true;
+      // Keep verses that another chapter still has fully saved.
+      const now = await cachedSet(), keep = new Set();
+      for (const other of chapters) if (other !== c) { const u = chapterUrls(other); if (u.length && u.every(x => now.has(x))) u.forEach(x => keep.add(x)); }
+      const r = await removeUrls(urls, keep); panelBusy = false; await renderAudioPanel();
+      $('audio-status').textContent = `Removed ${r.removed} verses${r.kept ? `; kept ${r.kept} that other saved chapters use` : ''}.`;
+    }, 'again');
+    rm.disabled = !saved; rm.setAttribute('aria-label', `Remove saved audio for chapter ${c.chapter}`);
+    actions.append(dl, rm); row.append(text, actions); box.append(row);
+  }
+  refreshRecite();
 }
 function openSheet(image) {
   const dialog = el('dialog', undefined, 'sheet-overlay');
@@ -141,7 +209,7 @@ for (const event of ['online', 'offline']) window.addEventListener(event, () => 
 function prepareQuiz(item) { return { ...item, optionsShuffled: shuffle(item.options.map((value,index) => ({ value, correct: index === item.correct }))) }; }
 function prepareQuizInPlace(item) { item.optionsShuffled = prepareQuiz(item).optionsShuffled; return item; }
 function renderQuiz(area,item) {
-  const prompt = el('div', undefined, 'quiz-prompt'); bilingual(prompt,item.prompt); area.append(prompt);
+  const prompt = el('div', undefined, 'quiz-prompt'); bilingual(prompt,item.prompt); const r = recite(item); if (r) prompt.append(r); area.append(prompt);
   const options = el('div', undefined, 'options');
   item.optionsShuffled.forEach((option,index) => {
     const b = button('', () => {
@@ -154,7 +222,7 @@ function renderQuiz(area,item) {
     // Options contain text spans only, avoiding nested interactive controls.
     if (option.value.en) rich(b,option.value.en);
     if (option.value.ar) { b.append(el('br')); rich(b,option.value.ar); }
-    const row=el('div'); row.append(b); const audio=speaker([option.value.en,option.value.ar].filter(Boolean).join(' ')); if(audio) row.append(audio); options.append(row);
+    const row=el('div'); row.append(b); const audio=noTts ? null : speaker([option.value.en,option.value.ar].filter(Boolean).join(' ')); if(audio) row.append(audio); options.append(row);
   }); area.append(options);
 }
 async function json(url) { const r = await fetch(url); if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }
