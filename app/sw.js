@@ -1,4 +1,4 @@
-const CACHE = 'tsk-v3-20261210-1';
+const CACHE = 'tsk-v4-20261213-1';
 // Recitation lives in 'tsk-audio-*' caches written by the page (js/audio.js). Never delete those here,
 // and never touch caches without our 'tsk-' prefix: the Arabic kit shares this origin with 'ask-' caches.
 const KEEP = k => k.startsWith('tsk-audio-');
@@ -6,18 +6,19 @@ const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/audio
 const base = new URL('./',self.location);
 async function cacheContent(root) {
   const cache = await caches.open(CACHE), errors = [];
-  async function get(path, json = true) {
+  async function get(path, json = true, optional = false) {
     const url = new URL(path,root);
     try {
       const response = await fetch(url,{cache:'no-cache'});
       if (!response.ok) throw new Error(response.status);
       const data = json ? await response.clone().json() : true; await cache.put(url,response); return data;
-    } catch(e) { const saved = await cache.match(url); if (saved) { try { return json ? await saved.json() : true; } catch {} } errors.push(url.pathname); return null; }
+    } catch(e) { const saved = await cache.match(url); if (saved) { try { return json ? await saved.json() : true; } catch {} } if (!optional) errors.push(url.pathname); return null; }
   }
   const index = await get('index.json');
   await Promise.all((index?.courses || []).map(async id => {
     if (!/^[a-z0-9-]+$/.test(id)) return;
     const course = await get(`${id}/course.json`);
+    await get(`${id}/audio.json`, true, true); // optional fragment timings
     await Promise.all((course?.chapters || []).flatMap(ch => {
       const name = `ch${String(ch.n).padStart(2,'0')}`;
       return [get(`${id}/${name}.json`), ...[1,2].map(n => get(`../out/${id}/web/${name}-p${n}.webp`, false))];

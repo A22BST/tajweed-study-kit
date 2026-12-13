@@ -73,61 +73,97 @@ export async function removeUrls(urls, keep = new Set()) {
   return { removed, kept };
 }
 
-/** One shared <audio> element; `onChange(state, ref)` fires on 'playing', 'stopped' and 'error'. */
+/** Valid clip pieces [[verseIndex, startMs, endMs|null], ...] for a reference, else null (play whole verses). */
+export function validClip(ref, clip) {
+  const verses = parseRef(ref);
+  if (!verses || !Array.isArray(clip) || !clip.length) return null;
+  let last = -1;
+  for (const p of clip) {
+    if (!Array.isArray(p) || p.length !== 3 || !Number.isInteger(p[0]) || p[0] <= last || p[0] >= verses.length) return null;
+    if (!Number.isFinite(p[1]) || p[1] < 0 || (p[2] !== null && (!Number.isFinite(p[2]) || p[2] <= p[1]))) return null;
+    last = p[0];
+  }
+  return clip;
+}
+/** Playlist [{url, from, to}] (seconds; `to` null = to the end of the file) for a reference and optional clip. */
+export function playlist(ref, clip) {
+  const verses = parseRef(ref) || [];
+  const pieces = validClip(ref, clip);
+  if (!pieces) return verses.map(v => ({ url: verseUrl(v), from: 0, to: null }));
+  return pieces.map(([i, from, to]) => ({ url: verseUrl(verses[i]), from: from / 1000, to: to === null ? null : to / 1000 }));
+}
+
+/**
+ * One shared <audio> element; `onChange(state, key)` fires on 'playing', 'stopped' and 'error'.
+ * A key is the reference, plus "#clip" when only the item's fragment is played.
+ */
 export function createPlayer(onChange) {
   const audio = new Audio();
   audio.preload = 'auto';
-  let generation = 0, blobUrl = null, current = null;
+  let generation = 0, blobUrl = null, current = null, timer = null;
   const setBlob = url => { if (blobUrl) URL.revokeObjectURL(blobUrl); blobUrl = url; };
   async function cachedBlob(url) {
     try { const r = await (await caches.open(CACHE_NAME)).match(url); return r ? await r.blob() : null; } catch { return null; }
   }
-  function playOne(url, token) {
+  const detach = () => { clearInterval(timer); timer = null; audio.onended = audio.onerror = audio.onloadedmetadata = audio.onseeked = null; };
+  function playOne({ url, from, to }, token) {
     return new Promise((resolve, reject) => {
-      let fellBack = false;
+      let fellBack = false, finished = false;
       const stale = () => token !== generation;
+      const done = () => { if (finished || stale()) return; finished = true; detach(); resolve(); };
+      // Start inside the file: stay muted until the seek has landed, so the start of the verse is never heard.
+      const arm = () => {
+        audio.muted = from > 0;
+        if (from > 0) {
+          audio.onloadedmetadata = () => { audio.currentTime = from; };
+          audio.onseeked = () => { audio.muted = false; audio.onseeked = null; };
+        } else audio.onloadedmetadata = null;
+        clearInterval(timer);
+        if (to !== null) timer = setInterval(() => { if (!stale() && audio.currentTime >= to) done(); }, 20);
+      };
       const fromCache = async () => {
         if (fellBack || stale()) return; fellBack = true;
         const blob = await cachedBlob(url);
         if (stale()) return;
         if (!blob) { reject(new Error('unavailable')); return; }
-        setBlob(URL.createObjectURL(blob)); audio.src = blobUrl;
+        arm(); setBlob(URL.createObjectURL(blob)); audio.src = blobUrl;
         audio.play().catch(e => { if (!stale()) reject(e); });
       };
-      audio.onended = () => { if (!stale()) resolve(); };
+      audio.onended = done;
       audio.onerror = () => { if (!stale()) fromCache(); };
       if (navigator.onLine !== false) {
         // Called synchronously from the tap, so iOS accepts it as a user gesture.
-        setBlob(null); audio.src = url;
+        arm(); setBlob(null); audio.src = url;
         audio.play().catch(e => { if (stale()) return; if (e?.name === 'NotAllowedError') reject(e); else fromCache(); });
       } else {
         // Offline: unlock the element inside the gesture, then wait for the cache.
-        if (!blobUrl) { audio.src = SILENCE; audio.play().catch(() => {}); }
+        if (!blobUrl) { audio.muted = true; audio.src = SILENCE; audio.play().catch(() => {}); }
         fromCache();
       }
     });
   }
   function stop() {
-    generation++; audio.onended = audio.onerror = null;
+    generation++; detach();
     try { audio.pause(); } catch {}
-    audio.removeAttribute('src'); setBlob(null);
+    audio.muted = false; audio.removeAttribute('src'); setBlob(null);
     const previous = current; current = null; if (previous) onChange?.('stopped', previous);
   }
-  async function play(ref) {
-    const urls = refUrls(ref);
-    if (!urls.length) return;
+  async function play(ref, clip) {
+    const list = playlist(ref, clip);
+    if (!list.length) return;
     stop();
-    const token = generation; current = ref; onChange?.('playing', ref);
+    const key = ref + (validClip(ref, clip) ? '#clip' : '');
+    const token = generation; current = key; onChange?.('playing', key);
     try {
-      for (const url of urls) { if (token !== generation) return; await playOne(url, token); }
+      for (const item of list) { if (token !== generation) return; await playOne(item, token); }
       if (token === generation) stop();
     } catch (e) {
       if (token !== generation) return;
-      stop(); onChange?.('error', ref);
+      stop(); onChange?.('error', key);
     }
   }
   return {
-    play, stop, toggle: ref => (current === ref ? stop() : play(ref)),
+    play, stop, toggle: (ref, clip) => (current === ref + (validClip(ref, clip) ? '#clip' : '') ? stop() : play(ref, clip)),
     get current() { return current; },
   };
 }
