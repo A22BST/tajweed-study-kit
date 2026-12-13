@@ -332,6 +332,7 @@
       "tags": [
         "hamzah-alif"
       ],
+      "step": 1,
       "source": "p. 164"
     },
     {
@@ -347,6 +348,7 @@
       "tags": [
         "hamzah-alif"
       ],
+      "step": 1,
       "source": "p. 164"
     },
     {
@@ -362,6 +364,7 @@
       "tags": [
         "hamzah-alif"
       ],
+      "step": 1,
       "source": "p. 164",
       "quran": "89:7"
     },
@@ -378,6 +381,7 @@
       "tags": [
         "hamzah-alif"
       ],
+      "step": 1,
       "source": "p. 164",
       "quran": "93:2"
     },
@@ -394,6 +398,7 @@
       "tags": [
         "hamzah-alif"
       ],
+      "step": 1,
       "source": "p. 164"
     },
     {
@@ -409,7 +414,110 @@
       "tags": [
         "hamzah-alif"
       ],
+      "step": 1,
       "source": "p. 164"
+    },
+    {
+      "id": "ch15-c035",
+      "front": {
+        "ar": "ـه",
+        "en": "Final letter with no dots on top"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Hāʾ**: always **/h/**, whether you stop at the word or keep on reading."
+      },
+      "tags": [
+        "symbol",
+        "ha-ta"
+      ],
+      "step": 1,
+      "source": "p. 165"
+    },
+    {
+      "id": "ch15-c010",
+      "front": {
+        "ar": "",
+        "en": "What is tāʾ marbūṭah (ة / ـة) and where does it occur?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A \"letter\" (not a separate letter of the alphabet) found **only at the end** of words; always with **two dots** on top."
+      },
+      "tags": [
+        "ha-ta"
+      ],
+      "step": 1,
+      "source": "p. 165"
+    },
+    {
+      "id": "ch15-c036",
+      "front": {
+        "ar": "ـة",
+        "en": "Final letter with two dots on top"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tāʾ marbūṭah**: **/h/** when you stop at the word, **/t/** when you keep on reading."
+      },
+      "tags": [
+        "symbol",
+        "ha-ta"
+      ],
+      "step": 1,
+      "source": "p. 165"
+    },
+    {
+      "id": "ch15-c023",
+      "front": {
+        "ar": "",
+        "en": "What is alif maqṣūrah (ىٰ)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A variation of the **Madd alif**, used only at the end of words. The **dagger alif** on top shows it is pronounced like a regular alif."
+      },
+      "tags": [
+        "alif-maqsurah",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "p. 167"
+    },
+    {
+      "id": "ch15-c037",
+      "front": {
+        "ar": "ىَ",
+        "en": "Final ى carrying a tashkīl symbol (e.g. a fatḥah)"
+      },
+      "back": {
+        "ar": "",
+        "en": "A **normal yāʾ**: always pronounced, whether you stop at the word or keep on reading."
+      },
+      "tags": [
+        "symbol",
+        "ya"
+      ],
+      "step": 1,
+      "source": "p. 167"
+    },
+    {
+      "id": "ch15-c038",
+      "front": {
+        "ar": "ـى",
+        "en": "Final ى with no symbol on or under it"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iltiqāʾ as-Sākinain**: not pronounced when you keep on reading into a sākin. If you stop, the letter before decides: fatḥah -> **alif maqṣūrah** (ā), kasrah -> **yāʾ** (ī)."
+      },
+      "tags": [
+        "symbol",
+        "ya",
+        "alif-maqsurah"
+      ],
+      "step": 1,
+      "source": "p. 167"
     },
     {
       "id": "ch15-c007",
@@ -425,22 +533,61 @@
         "hamzah-alif",
         "madd"
       ],
+      "step": 2,
       "source": "p. 164"
     },
     {
-      "id": "ch15-c008",
+      "id": "ch15-c034",
       "front": {
-        "ar": "",
-        "en": "Why do we say \"alif\" for the first letter أ of the alphabet?"
+        "ar": "رَحْمَتِهِۦٓ",
+        "en": "What happens to tāʾ marbūṭah when a suffix is added?"
       },
       "back": {
         "ar": "",
-        "en": "It is really **hamzah**; \"alif\" is a loose name used for ease, especially for beginners."
+        "en": "It becomes open ت, pronounced /t/ when continuing or stopping. Here the suffix means “His”."
+      },
+      "quran": "9:99",
+      "translit": "raḥmatihī",
+      "tags": [
+        "ha-ta",
+        "suffix"
+      ],
+      "step": 2,
+      "source": "p. 166"
+    },
+    {
+      "id": "ch15-c027",
+      "front": {
+        "ar": "",
+        "en": "A final bare ى is followed by a sākin when linking. What happens when continuing and stopping?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iltiqāʾ as-Sākinain**: drop the final Madd letter when linking to the following sākin. On a stop, fatḥah before it gives ā; kasrah before it gives ī. Before a moving letter, a bare Madd yāʾ remains pronounced."
       },
       "tags": [
-        "hamzah-alif"
+        "alif-maqsurah",
+        "ya",
+        "iltiqa"
       ],
-      "source": "p. 164"
+      "step": 2,
+      "source": "p. 167"
+    },
+    {
+      "id": "ch15-c033",
+      "front": {
+        "ar": "",
+        "en": "How long is a pronounced alif maqṣūrah or Madd yāʾ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "At least **2 counts** (Natural Madd), longer if a **Secondary Madd** applies."
+      },
+      "tags": [
+        "madd"
+      ],
+      "step": 2,
+      "source": "p. 168"
     },
     {
       "id": "ch15-c009",
@@ -457,21 +604,7 @@
       "tags": [
         "ha-ta"
       ],
-      "source": "p. 165"
-    },
-    {
-      "id": "ch15-c010",
-      "front": {
-        "ar": "",
-        "en": "What is tāʾ marbūṭah (ة / ـة) and where does it occur?"
-      },
-      "back": {
-        "ar": "",
-        "en": "A \"letter\" (not a separate letter of the alphabet) found **only at the end** of words; always with **two dots** on top."
-      },
-      "tags": [
-        "ha-ta"
-      ],
+      "step": 3,
       "source": "p. 165"
     },
     {
@@ -489,23 +622,7 @@
       "tags": [
         "ha-ta"
       ],
-      "source": "p. 165"
-    },
-    {
-      "id": "ch15-c012",
-      "front": {
-        "ar": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ",
-        "en": "How is ت read here?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Always **/t/** -- in every position, whether you stop or continue."
-      },
-      "quran": "2:113",
-      "translit": "wa-qālati l-yahūdu laysati",
-      "tags": [
-        "ha-ta"
-      ],
+      "step": 3,
       "source": "p. 165"
     },
     {
@@ -523,23 +640,25 @@
       "tags": [
         "ha-ta"
       ],
+      "step": 3,
       "source": "p. 165"
     },
     {
-      "id": "ch15-c014",
+      "id": "ch15-c012",
       "front": {
-        "ar": "بَعُوضَةً فَمَا فَوْقَهَا",
-        "en": "Compare the ending of بَعُوضَةً with the ـه in فَوْقَهَا."
+        "ar": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ",
+        "en": "How is ت read here?"
       },
       "back": {
         "ar": "",
-        "en": "بَعُوضَةً ends in **ة** (two dots): /t/ when continuing, /h/ on a stop. The ـه in فَوْقَهَا has **no dots**: /h/ always."
+        "en": "Always **/t/** -- in every position, whether you stop or continue."
       },
-      "quran": "2:26",
-      "translit": "baʿūḍatan famā fawqahā",
+      "quran": "2:113",
+      "translit": "wa-qālati l-yahūdu laysati",
       "tags": [
         "ha-ta"
       ],
+      "step": 3,
       "source": "p. 165"
     },
     {
@@ -558,7 +677,191 @@
         "ha-ta",
         "stop"
       ],
+      "step": 3,
       "source": "p. 166"
+    },
+    {
+      "id": "ch15-c021",
+      "front": {
+        "ar": "وَيُتِمُّ نِعْمَتَهُۥ عَلَيْكَ",
+        "en": "Why is نِعْمَتَهُۥ written and read with ت?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A **suffix** (ـهُۥ) was added: tāʾ marbūṭah turns into ت and the rules of ت apply -- /t/ always."
+      },
+      "quran": "12:6",
+      "translit": "wa-yutimmu niʿmatahū ʿalayka",
+      "tags": [
+        "ha-ta",
+        "suffix"
+      ],
+      "step": 3,
+      "source": "p. 166"
+    },
+    {
+      "id": "ch15-c022",
+      "front": {
+        "ar": "وَكَانَتِ ٱمْرَأَتِى عَاقِرًا",
+        "en": "What happened to the tāʾ marbūṭah of ٱمْرَأَة here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "With the suffix ـى (my) it became **ت**: ٱمْرَأَتِى, read /t/."
+      },
+      "quran": "19:5",
+      "translit": "wa-kānati mraʾatī ʿāqirā",
+      "tags": [
+        "ha-ta",
+        "suffix"
+      ],
+      "step": 3,
+      "source": "p. 166"
+    },
+    {
+      "id": "ch15-c026",
+      "front": {
+        "ar": "قَالَ هِىَ عَصَاىَ",
+        "en": "How is the ى read in هِىَ and عَصَاىَ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "As a **normal yāʾ**: it carries a ḥarakah (tashkīl), so it is always pronounced."
+      },
+      "quran": "20:18",
+      "translit": "qāla hiya ʿaṣāya",
+      "tags": [
+        "ya"
+      ],
+      "step": 3,
+      "source": "p. 167"
+    },
+    {
+      "id": "ch15-c028",
+      "front": {
+        "ar": "فَتَعَٰلَى ٱللَّهُ",
+        "en": "Bare ى after fatḥah: read it continuing, then stopping."
+      },
+      "back": {
+        "ar": "",
+        "en": "Continuing: dropped (fa-taʿāla llāh). Stopping on فَتَعَٰلَى: **alif maqṣūrah**, ā."
+      },
+      "quran": "20:114",
+      "translit": "fa-taʿāla llāhu",
+      "tags": [
+        "alif-maqsurah",
+        "iltiqa"
+      ],
+      "step": 3,
+      "source": "p. 167"
+    },
+    {
+      "id": "ch15-c029",
+      "front": {
+        "ar": "وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+        "en": "Bare ى after kasrah: read it continuing, then stopping."
+      },
+      "back": {
+        "ar": "",
+        "en": "Continuing: dropped (najzi l-muḥsinīn). Stopping on نَجْزِى: **yāʾ**, ī."
+      },
+      "quran": "6:84",
+      "translit": "wa-kadhālika najzi l-muḥsinīn",
+      "tags": [
+        "ya",
+        "iltiqa"
+      ],
+      "step": 3,
+      "source": "p. 167"
+    },
+    {
+      "id": "ch15-c025",
+      "front": {
+        "ar": "وَٱدْعُ إِلَىٰ رَبِّكَ",
+        "en": "Is the alif maqṣūrah of إِلَىٰ pronounced when you continue?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Yes** -- it carries a dagger alif, so it is always read as alif (ā), stop or continue."
+      },
+      "quran": "22:67",
+      "translit": "wadʿu ʾilā rabbika",
+      "tags": [
+        "alif-maqsurah"
+      ],
+      "step": 3,
+      "source": "p. 168"
+    },
+    {
+      "id": "ch15-c030",
+      "front": {
+        "ar": "إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+        "en": "Is the yāʾ of لَقَوِىٌّ ever dropped?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Never** -- it carries shaddah and tanwīn, so it is pronounced whether you stop or continue."
+      },
+      "quran": "22:40",
+      "translit": "ʾinna llāha laqawiyyun ʿazīz",
+      "tags": [
+        "ya"
+      ],
+      "step": 3,
+      "source": "p. 168"
+    },
+    {
+      "id": "ch15-c031",
+      "front": {
+        "ar": "إِنَّ ٱللَّهَ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّٰلِمِينَ",
+        "en": "What happens to the ى of يَهْدِى when you continue?"
+      },
+      "back": {
+        "ar": "",
+        "en": "It is **not pronounced** (yahdi l-qawma): bare yāʾ before a sākin. Only if you stop on يَهْدِى is it read ī."
+      },
+      "quran": "6:144",
+      "translit": "ʾinna llāha lā yahdi l-qawma ẓ-ẓālimīn",
+      "tags": [
+        "ya",
+        "iltiqa"
+      ],
+      "step": 3,
+      "source": "p. 168"
+    },
+    {
+      "id": "ch15-c008",
+      "front": {
+        "ar": "",
+        "en": "Why do we say \"alif\" for the first letter أ of the alphabet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "It is really **hamzah**; \"alif\" is a loose name used for ease, especially for beginners."
+      },
+      "tags": [
+        "hamzah-alif"
+      ],
+      "step": 4,
+      "source": "p. 164"
+    },
+    {
+      "id": "ch15-c014",
+      "front": {
+        "ar": "بَعُوضَةً فَمَا فَوْقَهَا",
+        "en": "Compare the ending of بَعُوضَةً with the ـه in فَوْقَهَا."
+      },
+      "back": {
+        "ar": "",
+        "en": "بَعُوضَةً ends in **ة** (two dots): /t/ when continuing, /h/ on a stop. The ـه in فَوْقَهَا has **no dots**: /h/ always."
+      },
+      "quran": "2:26",
+      "translit": "baʿūḍatan famā fawqahā",
+      "tags": [
+        "ha-ta"
+      ],
+      "step": 4,
+      "source": "p. 165"
     },
     {
       "id": "ch15-c016",
@@ -576,6 +879,7 @@
         "ha-ta",
         "stop"
       ],
+      "step": 4,
       "source": "p. 166"
     },
     {
@@ -592,6 +896,7 @@
         "ha-ta",
         "stop"
       ],
+      "step": 4,
       "source": "p. 166",
       "quran": "4:128"
     },
@@ -611,6 +916,7 @@
         "ha-ta",
         "stop"
       ],
+      "step": 4,
       "source": "p. 166"
     },
     {
@@ -629,6 +935,7 @@
         "ha-ta",
         "stop"
       ],
+      "step": 4,
       "source": "p. 166"
     },
     {
@@ -645,58 +952,8 @@
         "stop",
         "caution"
       ],
+      "step": 4,
       "source": "p. 166"
-    },
-    {
-      "id": "ch15-c021",
-      "front": {
-        "ar": "وَيُتِمُّ نِعْمَتَهُۥ عَلَيْكَ",
-        "en": "Why is نِعْمَتَهُۥ written and read with ت?"
-      },
-      "back": {
-        "ar": "",
-        "en": "A **suffix** (ـهُۥ) was added: tāʾ marbūṭah turns into ت and the rules of ت apply -- /t/ always."
-      },
-      "quran": "12:6",
-      "translit": "wa-yutimmu niʿmatahū ʿalayka",
-      "tags": [
-        "ha-ta",
-        "suffix"
-      ],
-      "source": "p. 166"
-    },
-    {
-      "id": "ch15-c022",
-      "front": {
-        "ar": "وَكَانَتِ ٱمْرَأَتِى عَاقِرًا",
-        "en": "What happened to the tāʾ marbūṭah of ٱمْرَأَة here?"
-      },
-      "back": {
-        "ar": "",
-        "en": "With the suffix ـى (my) it became **ت**: ٱمْرَأَتِى, read /t/."
-      },
-      "quran": "19:5",
-      "translit": "wa-kānati mraʾatī ʿāqirā",
-      "tags": [
-        "ha-ta",
-        "suffix"
-      ],
-      "source": "p. 166"
-    },
-    {
-      "id": "ch15-c023",
-      "front": {
-        "ar": "",
-        "en": "What is alif maqṣūrah (ىٰ)?"
-      },
-      "back": {
-        "ar": "",
-        "en": "A variation of the **Madd alif**, used only at the end of words. The **dagger alif** on top shows it is pronounced like a regular alif."
-      },
-      "tags": [
-        "alif-maqsurah"
-      ],
-      "source": "p. 167"
     },
     {
       "id": "ch15-c024",
@@ -713,128 +970,7 @@
       "tags": [
         "alif-maqsurah"
       ],
-      "source": "p. 168"
-    },
-    {
-      "id": "ch15-c025",
-      "front": {
-        "ar": "وَٱدْعُ إِلَىٰ رَبِّكَ",
-        "en": "Is the alif maqṣūrah of إِلَىٰ pronounced when you continue?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Yes** -- it carries a dagger alif, so it is always read as alif (ā), stop or continue."
-      },
-      "quran": "22:67",
-      "translit": "wadʿu ʾilā rabbika",
-      "tags": [
-        "alif-maqsurah"
-      ],
-      "source": "p. 168"
-    },
-    {
-      "id": "ch15-c026",
-      "front": {
-        "ar": "قَالَ هِىَ عَصَاىَ",
-        "en": "How is the ى read in هِىَ and عَصَاىَ?"
-      },
-      "back": {
-        "ar": "",
-        "en": "As a **normal yāʾ**: it carries a ḥarakah (tashkīl), so it is always pronounced."
-      },
-      "quran": "20:18",
-      "translit": "qāla hiya ʿaṣāya",
-      "tags": [
-        "ya"
-      ],
-      "source": "p. 167"
-    },
-    {
-      "id": "ch15-c027",
-      "front": {
-        "ar": "",
-        "en": "A final bare ى is followed by a sākin when linking. What happens when continuing and stopping?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Iltiqāʾ as-Sākinain**: drop the final Madd letter when linking to the following sākin. On a stop, fatḥah before it gives ā; kasrah before it gives ī. Before a moving letter, a bare Madd yāʾ remains pronounced."
-      },
-      "tags": [
-        "alif-maqsurah",
-        "ya",
-        "iltiqa"
-      ],
-      "source": "p. 167"
-    },
-    {
-      "id": "ch15-c028",
-      "front": {
-        "ar": "فَتَعَٰلَى ٱللَّهُ",
-        "en": "Bare ى after fatḥah: read it continuing, then stopping."
-      },
-      "back": {
-        "ar": "",
-        "en": "Continuing: dropped (fa-taʿāla llāh). Stopping on فَتَعَٰلَى: **alif maqṣūrah**, ā."
-      },
-      "quran": "20:114",
-      "translit": "fa-taʿāla llāhu",
-      "tags": [
-        "alif-maqsurah",
-        "iltiqa"
-      ],
-      "source": "p. 167"
-    },
-    {
-      "id": "ch15-c029",
-      "front": {
-        "ar": "وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
-        "en": "Bare ى after kasrah: read it continuing, then stopping."
-      },
-      "back": {
-        "ar": "",
-        "en": "Continuing: dropped (najzi l-muḥsinīn). Stopping on نَجْزِى: **yāʾ**, ī."
-      },
-      "quran": "6:84",
-      "translit": "wa-kadhālika najzi l-muḥsinīn",
-      "tags": [
-        "ya",
-        "iltiqa"
-      ],
-      "source": "p. 167"
-    },
-    {
-      "id": "ch15-c030",
-      "front": {
-        "ar": "إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
-        "en": "Is the yāʾ of لَقَوِىٌّ ever dropped?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Never** -- it carries shaddah and tanwīn, so it is pronounced whether you stop or continue."
-      },
-      "quran": "22:40",
-      "translit": "ʾinna llāha laqawiyyun ʿazīz",
-      "tags": [
-        "ya"
-      ],
-      "source": "p. 168"
-    },
-    {
-      "id": "ch15-c031",
-      "front": {
-        "ar": "إِنَّ ٱللَّهَ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّٰلِمِينَ",
-        "en": "What happens to the ى of يَهْدِى when you continue?"
-      },
-      "back": {
-        "ar": "",
-        "en": "It is **not pronounced** (yahdi l-qawma): bare yāʾ before a sākin. Only if you stop on يَهْدِى is it read ī."
-      },
-      "quran": "6:144",
-      "translit": "ʾinna llāha lā yahdi l-qawma ẓ-ẓālimīn",
-      "tags": [
-        "ya",
-        "iltiqa"
-      ],
+      "step": 4,
       "source": "p. 168"
     },
     {
@@ -853,40 +989,8 @@
         "ya",
         "madd"
       ],
+      "step": 4,
       "source": "p. 168"
-    },
-    {
-      "id": "ch15-c033",
-      "front": {
-        "ar": "",
-        "en": "How long is a pronounced alif maqṣūrah or Madd yāʾ?"
-      },
-      "back": {
-        "ar": "",
-        "en": "At least **2 counts** (Natural Madd), longer if a **Secondary Madd** applies."
-      },
-      "tags": [
-        "madd"
-      ],
-      "source": "p. 168"
-    },
-    {
-      "id": "ch15-c034",
-      "front": {
-        "ar": "رَحْمَتِهِۦٓ",
-        "en": "What happens to tāʾ marbūṭah when a suffix is added?"
-      },
-      "back": {
-        "ar": "",
-        "en": "It becomes open ت, pronounced /t/ when continuing or stopping. Here the suffix means “His”."
-      },
-      "quran": "9:99",
-      "translit": "raḥmatihī",
-      "tags": [
-        "ha-ta",
-        "suffix"
-      ],
-      "source": "p. 166"
     }
   ],
   "quiz": [
@@ -911,6 +1015,7 @@
       ],
       "correct": 0,
       "explanation": "Alif occurs only in the middle or at the end. Tanwīn, the glottal stop and \"never elongated\" all describe hamzah.",
+      "step": 1,
       "source": "p. 164"
     },
     {
@@ -934,6 +1039,7 @@
       ],
       "correct": 0,
       "explanation": "Hamzah is a consonant with no elongation. Madd, \"middle or end only\" and \"no diacritics\" are all alif.",
+      "step": 1,
       "source": "p. 164"
     },
     {
@@ -957,29 +1063,7 @@
       ],
       "correct": 0,
       "explanation": "Alif accepts no diacritics; it has a sukūn, but it is never shown. Hamzah takes all ḥarakāt and tanwīn.",
-      "source": "p. 164"
-    },
-    {
-      "id": "ch15-q004",
-      "prompt": {
-        "en": "The first letter of the alphabet, أ, is strictly speaking..."
-      },
-      "options": [
-        {
-          "en": "hamzah"
-        },
-        {
-          "en": "alif"
-        },
-        {
-          "en": "alif maqṣūrah"
-        },
-        {
-          "en": "Hamzat al-Waṣl"
-        }
-      ],
-      "correct": 0,
-      "explanation": "It is hamzah; it is only called \"alif\" loosely, for ease and for beginners (Did you know, p. 164).",
+      "step": 1,
       "source": "p. 164"
     },
     {
@@ -1007,7 +1091,59 @@
       ],
       "correct": 0,
       "explanation": "The dagger alif (as in sajā, 93:2) is one of alif's shapes. ؤ, ئ and إ are hamzah on a seat.",
+      "step": 1,
       "source": "p. 164"
+    },
+    {
+      "id": "ch15-q010",
+      "prompt": {
+        "en": "How do you tell tāʾ marbūṭah from a final hāʾ in writing?"
+      },
+      "options": [
+        {
+          "en": "Tāʾ marbūṭah has two dots on top; final ـه has none"
+        },
+        {
+          "en": "Final ـه has two dots on top; tāʾ marbūṭah has none"
+        },
+        {
+          "en": "Tāʾ marbūṭah can start a word; ـه cannot"
+        },
+        {
+          "en": "They look the same; only the meaning tells"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ة / ـة always carries two dots; ـه has none. Tāʾ marbūṭah occurs only at the end of words.",
+      "step": 1,
+      "source": "p. 165"
+    },
+    {
+      "id": "ch15-q016",
+      "prompt": {
+        "en": "What does the dagger alif on top of a final ى tell you?"
+      },
+      "options": [
+        {
+          "en": "Read it as alif (ā), whether you stop or continue"
+        },
+        {
+          "en": "Read it as yāʾ (ī)"
+        },
+        {
+          "en": "Pronounce it only when you stop"
+        },
+        {
+          "en": "Do not pronounce it at all"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif maqṣūrah with a dagger alif is always pronounced as alif. \"Only on a stop\" is the bare ى.",
+      "step": 1,
+      "source": "p. 167",
+      "tags": [
+        "symbol"
+      ]
     },
     {
       "id": "ch15-q006",
@@ -1032,6 +1168,7 @@
       ],
       "correct": 0,
       "explanation": "It is hāʾ ـه -- no dots -- so it is /h/ whether you stop or continue. The /t/-/h/ switch belongs to tāʾ marbūṭah.",
+      "step": 3,
       "source": "p. 165"
     },
     {
@@ -1057,6 +1194,7 @@
       ],
       "correct": 0,
       "explanation": "Tāʾ marbūṭah (two dots) is pronounced /h/ when you stop on it.",
+      "step": 3,
       "source": "p. 165"
     },
     {
@@ -1079,6 +1217,7 @@
       ],
       "correct": 0,
       "explanation": "Tāʾ marbūṭah is read /t/ when you keep on reading (ḍ-ḍalālata bil-hudā).",
+      "step": 3,
       "source": "p. 165"
     },
     {
@@ -1101,29 +1240,7 @@
       ],
       "correct": 0,
       "explanation": "Open ت is /t/ in every position and state; stopping only removes the kasrah.",
-      "source": "p. 165"
-    },
-    {
-      "id": "ch15-q010",
-      "prompt": {
-        "en": "How do you tell tāʾ marbūṭah from a final hāʾ in writing?"
-      },
-      "options": [
-        {
-          "en": "Tāʾ marbūṭah has two dots on top; final ـه has none"
-        },
-        {
-          "en": "Final ـه has two dots on top; tāʾ marbūṭah has none"
-        },
-        {
-          "en": "Tāʾ marbūṭah can start a word; ـه cannot"
-        },
-        {
-          "en": "They look the same; only the meaning tells"
-        }
-      ],
-      "correct": 0,
-      "explanation": "ة / ـة always carries two dots; ـه has none. Tāʾ marbūṭah occurs only at the end of words.",
+      "step": 3,
       "source": "p. 165"
     },
     {
@@ -1146,54 +1263,8 @@
       ],
       "correct": 0,
       "explanation": "Here the word is written with ة, so a stop gives /h/. In 3:35 the same word is written ٱمْرَأَتُ and stops with /t/.",
+      "step": 3,
       "source": "p. 166"
-    },
-    {
-      "id": "ch15-q012",
-      "prompt": {
-        "en": "You stop on ٱمْرَأَتُ. How does it end?",
-        "ar": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ"
-      },
-      "quran": "3:35",
-      "options": [
-        {
-          "en": "/t/ -- imraʾat"
-        },
-        {
-          "en": "/h/ -- imraʾah"
-        },
-        {
-          "en": "/tu/ -- imraʾatu"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Written with an open ت, so it keeps /t/ on a stop, unlike imraʾatun in 4:128.",
-      "source": "p. 166"
-    },
-    {
-      "id": "ch15-q013",
-      "prompt": {
-        "en": "Compare imraʾatun (4:128) with imraʾatu (3:35): when do they end with the same sound?",
-        "ar": "ٱمْرَأَةٌ"
-      },
-      "options": [
-        {
-          "en": "When you keep on reading (both /t/)"
-        },
-        {
-          "en": "When you stop (both /h/)"
-        },
-        {
-          "en": "Always -- spelling never matters"
-        },
-        {
-          "en": "Never"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Continuing, both are /t/. Stopping, the spelling decides: ة -> /h/, ت -> /t/.",
-      "source": "p. 166",
-      "quran": "4:128"
     },
     {
       "id": "ch15-q014",
@@ -1218,6 +1289,7 @@
       ],
       "correct": 0,
       "explanation": "When a word ending in tāʾ marbūṭah takes a suffix, it is written ت and the rules of ت apply (/t/ always).",
+      "step": 3,
       "source": "p. 166"
     },
     {
@@ -1240,29 +1312,79 @@
       ],
       "correct": 0,
       "explanation": "With the suffix ـهِۦ the tāʾ marbūṭah has become ت, so it is /t/ in every state.",
+      "step": 3,
       "source": "p. 166"
     },
     {
-      "id": "ch15-q016",
+      "id": "ch15-q019",
       "prompt": {
-        "en": "What does the dagger alif on top of a final ى tell you?"
+        "en": "Is the ى of عَصَاىَ ever dropped?",
+        "ar": "قَالَ هِىَ عَصَاىَ"
       },
+      "quran": "20:18",
       "options": [
         {
-          "en": "Read it as alif (ā), whether you stop or continue"
+          "en": "No -- it has a ḥarakah, so it is a normal yāʾ, always pronounced"
         },
         {
-          "en": "Read it as yāʾ (ī)"
+          "en": "Yes, when you continue"
         },
         {
-          "en": "Pronounce it only when you stop"
+          "en": "Yes, when you stop"
         },
         {
-          "en": "Do not pronounce it at all"
+          "en": "It is read as alif maqṣūrah (ā)"
         }
       ],
       "correct": 0,
-      "explanation": "Alif maqṣūrah with a dagger alif is always pronounced as alif. \"Only on a stop\" is the bare ى.",
+      "explanation": "Any tashkīl on the final ى makes it a normal yāʾ, pronounced in every state.",
+      "step": 3,
+      "source": "p. 167"
+    },
+    {
+      "id": "ch15-q022",
+      "prompt": {
+        "en": "You stop on فَتَعَٰلَى. How does it end?",
+        "ar": "فَتَعَٰلَى ٱللَّهُ"
+      },
+      "quran": "20:114",
+      "options": [
+        {
+          "en": "ā -- alif maqṣūrah, because the letter before has fatḥah"
+        },
+        {
+          "en": "ī -- yāʾ"
+        },
+        {
+          "en": "Dropped -- fa-taʿāla"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Bare ى after fatḥah is alif maqṣūrah: read ā on a stop, dropped only when you continue.",
+      "step": 3,
+      "source": "p. 167"
+    },
+    {
+      "id": "ch15-q021",
+      "prompt": {
+        "en": "You stop on نَجْزِى. How does it end?",
+        "ar": "وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ"
+      },
+      "quran": "6:84",
+      "options": [
+        {
+          "en": "ī -- yāʾ, because the letter before has kasrah"
+        },
+        {
+          "en": "ā -- alif maqṣūrah"
+        },
+        {
+          "en": "Dropped -- najzi"
+        }
+      ],
+      "correct": 0,
+      "explanation": "On a stop, a bare final ى follows the letter before it: kasrah -> yāʾ (ī), fatḥah -> alif maqṣūrah (ā).",
+      "step": 3,
       "source": "p. 167"
     },
     {
@@ -1288,6 +1410,7 @@
       ],
       "correct": 0,
       "explanation": "No symbol on it -> Iltiqāʾ as-Sākinain: not pronounced when continuing. Only a stop on تَرَى gives ā.",
+      "step": 3,
       "source": "p. 168"
     },
     {
@@ -1310,32 +1433,8 @@
       ],
       "correct": 0,
       "explanation": "It carries a dagger alif, so it is always pronounced as alif, unlike the bare ى of تَرَى in the same āyah.",
+      "step": 3,
       "source": "p. 168"
-    },
-    {
-      "id": "ch15-q019",
-      "prompt": {
-        "en": "Is the ى of عَصَاىَ ever dropped?",
-        "ar": "قَالَ هِىَ عَصَاىَ"
-      },
-      "quran": "20:18",
-      "options": [
-        {
-          "en": "No -- it has a ḥarakah, so it is a normal yāʾ, always pronounced"
-        },
-        {
-          "en": "Yes, when you continue"
-        },
-        {
-          "en": "Yes, when you stop"
-        },
-        {
-          "en": "It is read as alif maqṣūrah (ā)"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Any tashkīl on the final ى makes it a normal yāʾ, pronounced in every state.",
-      "source": "p. 167"
     },
     {
       "id": "ch15-q020",
@@ -1360,51 +1459,81 @@
       ],
       "correct": 0,
       "explanation": "Bare yāʾ before a sākin is not pronounced when you keep reading (Iltiqāʾ as-Sākinain).",
+      "step": 3,
       "source": "p. 168"
     },
     {
-      "id": "ch15-q021",
+      "id": "ch15-q004",
       "prompt": {
-        "en": "You stop on نَجْزِى. How does it end?",
-        "ar": "وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ"
+        "en": "The first letter of the alphabet, أ, is strictly speaking..."
       },
-      "quran": "6:84",
       "options": [
         {
-          "en": "ī -- yāʾ, because the letter before has kasrah"
+          "en": "hamzah"
         },
         {
-          "en": "ā -- alif maqṣūrah"
+          "en": "alif"
         },
         {
-          "en": "Dropped -- najzi"
+          "en": "alif maqṣūrah"
+        },
+        {
+          "en": "Hamzat al-Waṣl"
         }
       ],
       "correct": 0,
-      "explanation": "On a stop, a bare final ى follows the letter before it: kasrah -> yāʾ (ī), fatḥah -> alif maqṣūrah (ā).",
-      "source": "p. 167"
+      "explanation": "It is hamzah; it is only called \"alif\" loosely, for ease and for beginners (Did you know, p. 164).",
+      "step": 4,
+      "source": "p. 164"
     },
     {
-      "id": "ch15-q022",
+      "id": "ch15-q012",
       "prompt": {
-        "en": "You stop on فَتَعَٰلَى. How does it end?",
-        "ar": "فَتَعَٰلَى ٱللَّهُ"
+        "en": "You stop on ٱمْرَأَتُ. How does it end?",
+        "ar": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ"
       },
-      "quran": "20:114",
+      "quran": "3:35",
       "options": [
         {
-          "en": "ā -- alif maqṣūrah, because the letter before has fatḥah"
+          "en": "/t/ -- imraʾat"
         },
         {
-          "en": "ī -- yāʾ"
+          "en": "/h/ -- imraʾah"
         },
         {
-          "en": "Dropped -- fa-taʿāla"
+          "en": "/tu/ -- imraʾatu"
         }
       ],
       "correct": 0,
-      "explanation": "Bare ى after fatḥah is alif maqṣūrah: read ā on a stop, dropped only when you continue.",
-      "source": "p. 167"
+      "explanation": "Written with an open ت, so it keeps /t/ on a stop, unlike imraʾatun in 4:128.",
+      "step": 4,
+      "source": "p. 166"
+    },
+    {
+      "id": "ch15-q013",
+      "prompt": {
+        "en": "Compare imraʾatun (4:128) with imraʾatu (3:35): when do they end with the same sound?",
+        "ar": "ٱمْرَأَةٌ"
+      },
+      "options": [
+        {
+          "en": "When you keep on reading (both /t/)"
+        },
+        {
+          "en": "When you stop (both /h/)"
+        },
+        {
+          "en": "Always -- spelling never matters"
+        },
+        {
+          "en": "Never"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Continuing, both are /t/. Stopping, the spelling decides: ة -> /h/, ت -> /t/.",
+      "step": 4,
+      "source": "p. 166",
+      "quran": "4:128"
     },
     {
       "id": "ch15-q023",
@@ -1429,6 +1558,7 @@
       ],
       "correct": 0,
       "explanation": "No sākin follows, and yāʾ after kasrah is a Madd letter: elongate it 2 counts.",
+      "step": 4,
       "source": "p. 168"
     }
   ]

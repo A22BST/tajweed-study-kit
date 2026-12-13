@@ -4,6 +4,7 @@
   "author": "Drs. Islam Fekry",
   "translitStyle": "macron",
   "chapters": [
+    { "n": 0, "title": "Symbols (start here)", "bookPages": "11-171 (symbols)" },
     { "n": 1, "title": "Basic Concepts", "bookPages": "1-8" },
     { "n": 2, "title": "Qurʾānic Symbols", "bookPages": "9-30" },
     { "n": 3, "title": "Stopping & Resuming", "bookPages": "31-42" },

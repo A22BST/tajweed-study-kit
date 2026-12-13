@@ -1,4 +1,4 @@
-import { emptyProgress, inScope, shuffle, record, orderCards, validateProgress, mergeProgress } from './logic.js';
+import { emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, validateProgress, mergeProgress } from './logic.js';
 import { parseRef, validClip, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
 const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
@@ -11,6 +11,8 @@ let sheetChapter;
 let course, chapters = [], progress = emptyProgress(), mode = 'cards', queue = [], pos = 0, flipped = false, answered = false, score = 0, missed = [], voice;
 let noTts = false; // items with a verse use the recitation button, never the device voice
 let prefs = read('tsk:selection') || {}, loadGeneration = 0;
+// Selections saved before chapter 0 existed (no v:2) start the range at 1; move them to the new first chapter once.
+if (prefs.v !== 2 && prefs.from === 1) prefs.from = 0;
 const key = () => `tsk:v1:${course.id}`;
 const selection = () => ({ mode: $('scope').value, from: Number($('from').value), to: Number($('chapter').value) });
 const scope = () => inScope(chapters, selection());
@@ -24,7 +26,7 @@ export function rich(target, value = '') {
     const text = parent === target ? part : part.slice(2,-2);
     text.split(/([\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]+(?:[ \t]+[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]+)*)/g).forEach(run => {
       if (/[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]/.test(run)) {
-        const span = el('span', run); span.lang = 'ar'; span.dir = 'rtl'; parent.append(span);
+        const span = el('span', displayArabic(run)); span.lang = 'ar'; span.dir = 'rtl'; parent.append(span);
       } else parent.append(document.createTextNode(run));
     });
   });
@@ -89,7 +91,7 @@ function stats() {
   $('mistake-count').textContent = Object.keys(progress.mistakes).length;
   $('history').textContent = progress.history.length ? 'Recent quiz scores: ' + progress.history.slice(-5).map(h => `${h.score}/${h.total}`).join(' · ') : 'Your study progress is saved on this device.';
 }
-function remember() { prefs = { course: course.id, ...selection() }; write('tsk:selection', prefs); }
+function remember() { prefs = { v: 2, course: course.id, ...selection() }; write('tsk:selection', prefs); }
 function updateScope(changed) {
   if (Number($('from').value) > Number($('chapter').value)) {
     if (changed === 'from') $('chapter').value = $('from').value;
@@ -102,7 +104,7 @@ function updateScope(changed) {
 function start() {
   if (!course) return;
   sheetChapter = Number($('scope').value === 'range' ? $('from').value : $('chapter').value);
-  queue = mode === 'quiz' ? [] : orderCards(pool('cards'), progress);
+  queue = mode === 'quiz' ? [] : orderFlashcards(pool('cards'), progress);
   if (mode === 'mistakes') queue = orderCards([...pool('cards'), ...pool('quiz')].filter(x => x.id in progress.mistakes), progress);
   pos = 0; flipped = false; answered = false; score = 0; missed = []; render(); renderAudioPanel();
 }
@@ -116,7 +118,7 @@ function render() {
     const label = el('label', 'Questions'); const select = el('select'); select.id = 'quiz-size';
     for (const [v,t] of [['10','10'],['20','20'],['all','All']]) { const o = el('option', t); o.value = v; select.append(o); }
     label.append(select); area.append(label, button('Start quiz', () => {
-      queue = shuffle(pool('quiz')).slice(0, select.value === 'all' ? undefined : Number(select.value)).map(prepareQuiz);
+      queue = orderQuiz(shuffle(pool('quiz')).slice(0, select.value === 'all' ? undefined : Number(select.value))).map(prepareQuiz);
       if (queue.length) render(); else textBlock(area, 'No quiz questions available in this scope.');
     }, 'primary')); return;
   }
@@ -130,7 +132,7 @@ function render() {
   textBlock(area, `${pos+1} / ${queue.length}${mode === 'mistakes' ? ' · Mistakes review' : ''}`, 'meta');
   const meter = el('progress'); meter.max = queue.length; meter.value = pos; meter.setAttribute('aria-label','Session progress'); area.append(meter);
   if (item.prompt) { renderQuiz(area, item.optionsShuffled ? item : prepareQuizInPlace(item)); return; }
-  const counts = [1,2,3,4,5].map(n => `Box ${n}: ${pool('cards').filter(c => (progress.boxes[c.id]?.box || 1) === n).length}`).join(' · ');
+  const counts = [`New: ${pool('cards').filter(c => isNew(c, progress)).length}`, ...[1,2,3,4,5].map(n => `Box ${n}: ${pool('cards').filter(c => (progress.boxes[c.id]?.box || 1) === n).length}`)].join(' · ');
   textBlock(area, counts, 'boxes');
   const face = el('div', undefined, 'card-face'); face.id = 'card'; face.tabIndex = 0; face.setAttribute('role', 'button'); face.setAttribute('aria-label', flipped ? 'Card back. Tap to show front' : 'Card front. Tap to reveal answer');
   face.onclick = e => { if (!e.target.closest('button')) { flipped = !flipped; render(); } };
@@ -260,7 +262,7 @@ async function loadCourse(id) {
     for (const id of ['from', 'chapter']) {
       $(id).replaceChildren();
       for (const c of course.chapters) { const o = el('option',`${c.n}. ${c.title}`); o.value = c.n; $(id).append(o); }
-      const saved = id === 'from' ? (prefs.from ?? 1) : (prefs.to ?? prefs.chapter);
+      const saved = id === 'from' ? (prefs.from ?? course.chapters[0]?.n ?? 0) : (prefs.to ?? prefs.chapter);
       if ([...$(id).options].some(o => o.value === String(saved))) $(id).value = saved;
     }
     $('scope').value = prefs.mode === 'range' || prefs.scope === 'cumulative' ? 'range' : 'single';

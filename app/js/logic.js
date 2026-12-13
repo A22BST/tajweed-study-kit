@@ -1,5 +1,5 @@
 export const emptyProgress = () => ({ boxes: {}, mistakes: {}, history: [] });
-export function inScope(chapters, { mode, from = 1, to }) {
+export function inScope(chapters, { mode, from = 0, to }) {
   const start = Math.min(from, to), end = Math.max(from, to);
   return chapters.filter(c => mode === 'range' ? start <= c.chapter && c.chapter <= end : c.chapter === to);
 }
@@ -30,6 +30,24 @@ export function orderCards(cards, progress, now = Date.now(), random = Math.rand
     return Number(x.due > now) - Number(y.due > now) || x.box - y.box;
   });
 }
+export const NEW_PER_SESSION = 15;
+const stepOf = x => Number.isInteger(x?.step) && x.step >= 1 && x.step <= 4 ? x.step : 5;
+const chapterOf = x => Number(/^ch(\d{2})-/.exec(x?.id)?.[1] ?? 99);
+export const isNew = (card, progress) => !(card.id in progress.boxes);
+/** Flashcard session: due reviews, then up to 15 new cards in learning order (chapter, step, file position), then reviews not yet due. */
+export function orderFlashcards(cards, progress, now = Date.now(), random = Math.random) {
+  const seen = cards.filter(c => !isNew(c, progress)), fresh = cards.filter(c => isNew(c, progress));
+  const reviews = orderCards(seen, progress, now, random);
+  const due = reviews.filter(c => progress.boxes[c.id].due <= now), later = reviews.filter(c => progress.boxes[c.id].due > now);
+  const learning = fresh.map((card, i) => ({ card, i })).sort((a, b) => chapterOf(a.card) - chapterOf(b.card) || stepOf(a.card) - stepOf(b.card) || a.i - b.i).map(x => x.card);
+  return [...due, ...learning.slice(0, NEW_PER_SESSION), ...later];
+}
+/** Quiz order: by step ascending, shuffled only within a step. */
+export function orderQuiz(items, random = Math.random) {
+  return [1, 2, 3, 4, 5].flatMap(step => shuffle(items.filter(x => stepOf(x) === step), random));
+}
+/** Display only: Amiri Quran draws sukun U+0652 like the round zero U+06DF; the Madani mushaf prints U+06E1. Never apply to stored data, audio or speech. */
+export const displayArabic = text => String(text ?? '').replaceAll('\u0652', '\u06e1');
 export function validateProgress(p) {
   const object = x => x && typeof x === 'object' && !Array.isArray(x);
   if (!object(p) || !object(p.boxes) || !object(p.mistakes) || !Array.isArray(p.history)) return false;

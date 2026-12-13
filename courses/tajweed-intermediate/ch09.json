@@ -239,6 +239,7 @@
   "cards": [
     {
       "id": "ch09-c001",
+      "step": 1,
       "front": {
         "ar": "",
         "en": "What is mīm sākinah?"
@@ -254,6 +255,7 @@
     },
     {
       "id": "ch09-c002",
+      "step": 1,
       "front": {
         "ar": "",
         "en": "In which two forms does mīm sākinah appear in the Muṣḥaf?"
@@ -270,6 +272,7 @@
     },
     {
       "id": "ch09-c003",
+      "step": 1,
       "front": {
         "ar": "",
         "en": "The rules of mīm sākinah, in the book's order"
@@ -285,6 +288,7 @@
     },
     {
       "id": "ch09-c004",
+      "step": 1,
       "front": {
         "ar": "",
         "en": "What do mīm sākinah and nūn sākinah have in common?"
@@ -300,6 +304,7 @@
     },
     {
       "id": "ch09-c005",
+      "step": 1,
       "front": {
         "ar": "",
         "en": "Ikhfāʾ Shafawī -- what does the name mean?"
@@ -316,6 +321,7 @@
     },
     {
       "id": "ch09-c006",
+      "step": 1,
       "front": {
         "ar": "",
         "en": "Trigger letter of Ikhfāʾ Shafawī"
@@ -331,7 +337,147 @@
       "source": "p. 105"
     },
     {
+      "id": "ch09-c017",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Trigger letter of Idghām of mīm sākinah"
+      },
+      "back": {
+        "ar": "م",
+        "en": "One single letter: **mīm**."
+      },
+      "tags": [
+        "idgham",
+        "letters"
+      ],
+      "source": "p. 106"
+    },
+    {
+      "id": "ch09-c021",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "What is a mīm with shaddah (مّ) made of?"
+      },
+      "back": {
+        "ar": "مْ + مَ = مَّ",
+        "en": "A **mīm sākinah followed by a mīm**, so it is read with Idghām and ghunnah."
+      },
+      "tags": [
+        "idgham",
+        "shaddah",
+        "symbol"
+      ],
+      "source": "p. 107"
+    },
+    {
+      "id": "ch09-c051",
+      "step": 1,
+      "front": {
+        "ar": "مَّ",
+        "en": "Mīm with shaddah"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghām**: mīm sākinah + mīm, one doubled mīm with **ghunnah** of 2 counts, kept even when you stop on it."
+      },
+      "tags": [
+        "symbol",
+        "idgham",
+        "shaddah"
+      ],
+      "source": "p. 107"
+    },
+    {
+      "id": "ch09-c028",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Iẓhār of mīm sākinah -- meaning"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Manifestation**: showing the mīm sākinah clearly."
+      },
+      "tags": [
+        "izhar",
+        "definition"
+      ],
+      "source": "p. 108"
+    },
+    {
+      "id": "ch09-c029",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Letters of Iẓhār of mīm sākinah"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Every other letter** of the alphabet -- all letters except ب (Ikhfāʾ) and م (Idghām)."
+      },
+      "tags": [
+        "izhar",
+        "letters"
+      ],
+      "source": "p. 108"
+    },
+    {
+      "id": "ch09-c049",
+      "step": 1,
+      "front": {
+        "ar": "مْ",
+        "en": "Mīm with a sukūn sign on top"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhār**: say the mīm clearly, with no extended ghunnah."
+      },
+      "tags": [
+        "symbol",
+        "izhar"
+      ],
+      "source": "p. 108"
+    },
+    {
+      "id": "ch09-c050",
+      "step": 1,
+      "front": {
+        "ar": "م",
+        "en": "Mīm sākinah written bare, without any sign"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfāʾ Shafawī** (before ب) or **Idghām** (before م): ghunnah of 2 counts."
+      },
+      "tags": [
+        "symbol",
+        "ikhfa",
+        "idgham"
+      ],
+      "source": "p. 108"
+    },
+    {
+      "id": "ch09-c043",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Can mīm sākinah come at the beginning of a word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No** -- a word never starts with a sukūn; mīm sākinah sits inside or at the end of a word."
+      },
+      "tags": [
+        "definition",
+        "discussion"
+      ],
+      "source": "p. 177"
+    },
+    {
       "id": "ch09-c007",
+      "step": 2,
       "front": {
         "ar": "",
         "en": "How is Ikhfāʾ Shafawī pronounced?"
@@ -348,6 +494,7 @@
     },
     {
       "id": "ch09-c008",
+      "step": 2,
       "front": {
         "ar": "",
         "en": "Ghunnah in Ikhfāʾ Shafawī"
@@ -364,6 +511,7 @@
     },
     {
       "id": "ch09-c009",
+      "step": 2,
       "front": {
         "ar": "",
         "en": "Where can Ikhfāʾ Shafawī occur?"
@@ -379,23 +527,8 @@
       "source": "p. 105"
     },
     {
-      "id": "ch09-c010",
-      "front": {
-        "ar": "",
-        "en": "Ikhfāʾ Shafawī is nearly identical to which nūn sākinah rule?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Iqlāb**: nūn turned into mīm before bāʾ, with concealment and ghunnah. Same lips, same ghunnah."
-      },
-      "tags": [
-        "ikhfa",
-        "comparison"
-      ],
-      "source": "p. 105"
-    },
-    {
       "id": "ch09-c011",
+      "step": 2,
       "front": {
         "ar": "",
         "en": "Why is the mīm concealed before bāʾ?"
@@ -412,6 +545,7 @@
     },
     {
       "id": "ch09-c012",
+      "step": 2,
       "front": {
         "ar": "",
         "en": "Lip shape for the mīm of Ikhfāʾ: too tight, adequate or gap?"
@@ -427,7 +561,128 @@
       "source": "p. 106"
     },
     {
+      "id": "ch09-c018",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "What happens in Idghām of mīm sākinah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The first mīm is **assimilated** into the second: one **doubled mīm** with ghunnah of **2 counts**."
+      },
+      "tags": [
+        "idgham",
+        "method"
+      ],
+      "source": "p. 106"
+    },
+    {
+      "id": "ch09-c024",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Stopping on a word that ends in mīm or nūn with shaddah: what happens to the ghunnah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "You **still extend the ghunnah**, to show the letter has shaddah. Same when you keep reading."
+      },
+      "tags": [
+        "shaddah",
+        "ghunnah",
+        "caution"
+      ],
+      "source": "p. 107"
+    },
+    {
+      "id": "ch09-c025",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Which type of ghunnah is the heaviest and clearest?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The ghunnah of **mīm or nūn with shaddah**."
+      },
+      "tags": [
+        "shaddah",
+        "ghunnah"
+      ],
+      "source": "p. 107"
+    },
+    {
+      "id": "ch09-c030",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "How is Iẓhār of mīm sākinah performed?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Say the mīm **normally**, like English /m/: **no extended ghunnah**, no elongation."
+      },
+      "tags": [
+        "izhar",
+        "method"
+      ],
+      "source": "p. 108"
+    },
+    {
+      "id": "ch09-c036",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Poster: ghunnah and shaddah switches for each rule"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ikhfāʾ: ghunnah **on**, shaddah off. Idghām: ghunnah **on**, shaddah **on**. Iẓhār: both off."
+      },
+      "tags": [
+        "overview",
+        "poster"
+      ],
+      "source": "pp. 109-110"
+    },
+    {
+      "id": "ch09-c041",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Does the ghunnah of mīm sākinah get longer or shorter by position in the sentence?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No.** Where there is ghunnah it is **2 counts** regardless of position."
+      },
+      "tags": [
+        "ghunnah",
+        "discussion"
+      ],
+      "source": "p. 177"
+    },
+    {
+      "id": "ch09-c042",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Does every mīm sākinah need its ghunnah extended?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No.** Only Ikhfāʾ and Idghām carry the 2-count ghunnah; Iẓhār is a plain mīm."
+      },
+      "tags": [
+        "ghunnah",
+        "discussion"
+      ],
+      "source": "p. 177"
+    },
+    {
       "id": "ch09-c013",
+      "step": 3,
       "front": {
         "ar": "ءَاتَيْنَٰكُم بِقُوَّةٍ",
         "en": "Which rule applies to the mīm?"
@@ -446,6 +701,7 @@
     },
     {
       "id": "ch09-c014",
+      "step": 3,
       "front": {
         "ar": "تَرْمِيهِم بِحِجَارَةٍ",
         "en": "Which rule applies to the mīm?"
@@ -464,6 +720,7 @@
     },
     {
       "id": "ch09-c015",
+      "step": 3,
       "front": {
         "ar": "إِنَّ رَبَّهُم بِهِمْ",
         "en": "Rule on the mīm of the second word?"
@@ -482,6 +739,7 @@
     },
     {
       "id": "ch09-c016",
+      "step": 3,
       "front": {
         "ar": "بِهِمْ يَوْمَئِذٍ",
         "en": "And the mīm of بِهِمْ here?"
@@ -499,39 +757,8 @@
       "source": "p. 106"
     },
     {
-      "id": "ch09-c017",
-      "front": {
-        "ar": "",
-        "en": "Trigger letter of Idghām of mīm sākinah"
-      },
-      "back": {
-        "ar": "م",
-        "en": "One single letter: **mīm**."
-      },
-      "tags": [
-        "idgham",
-        "letters"
-      ],
-      "source": "p. 106"
-    },
-    {
-      "id": "ch09-c018",
-      "front": {
-        "ar": "",
-        "en": "What happens in Idghām of mīm sākinah?"
-      },
-      "back": {
-        "ar": "",
-        "en": "The first mīm is **assimilated** into the second: one **doubled mīm** with ghunnah of **2 counts**."
-      },
-      "tags": [
-        "idgham",
-        "method"
-      ],
-      "source": "p. 106"
-    },
-    {
       "id": "ch09-c019",
+      "step": 3,
       "front": {
         "ar": "فِى قُلُوبِهِم مَّرَضٌ",
         "en": "Which rule applies to the mīm?"
@@ -550,6 +777,7 @@
     },
     {
       "id": "ch09-c020",
+      "step": 3,
       "front": {
         "ar": "كُلَّمَآ أَضَآءَ لَهُم مَّشَوْا۟",
         "en": "Which rule applies to the mīm of لَهُم?"
@@ -567,23 +795,8 @@
       "source": "p. 107"
     },
     {
-      "id": "ch09-c021",
-      "front": {
-        "ar": "",
-        "en": "What is a mīm with shaddah (مّ) made of?"
-      },
-      "back": {
-        "ar": "مْ + مَ = مَّ",
-        "en": "A **mīm sākinah followed by a mīm**, so it is read with Idghām and ghunnah."
-      },
-      "tags": [
-        "idgham",
-        "shaddah"
-      ],
-      "source": "p. 107"
-    },
-    {
       "id": "ch09-c022",
+      "step": 3,
       "front": {
         "ar": "عَمَّا تَعْمَلُونَ",
         "en": "How is the mīm with shaddah read?"
@@ -603,6 +816,7 @@
     },
     {
       "id": "ch09-c023",
+      "step": 3,
       "front": {
         "ar": "فَثَمَّ وَجْهُ ٱللَّهِ",
         "en": "How is the mīm of فَثَمَّ read?"
@@ -621,40 +835,8 @@
       "source": "p. 107"
     },
     {
-      "id": "ch09-c024",
-      "front": {
-        "ar": "",
-        "en": "Stopping on a word that ends in mīm or nūn with shaddah: what happens to the ghunnah?"
-      },
-      "back": {
-        "ar": "",
-        "en": "You **still extend the ghunnah**, to show the letter has shaddah. Same when you keep reading."
-      },
-      "tags": [
-        "shaddah",
-        "ghunnah",
-        "caution"
-      ],
-      "source": "p. 107"
-    },
-    {
-      "id": "ch09-c025",
-      "front": {
-        "ar": "",
-        "en": "Which type of ghunnah is the heaviest and clearest?"
-      },
-      "back": {
-        "ar": "",
-        "en": "The ghunnah of **mīm or nūn with shaddah**."
-      },
-      "tags": [
-        "shaddah",
-        "ghunnah"
-      ],
-      "source": "p. 107"
-    },
-    {
       "id": "ch09-c026",
+      "step": 3,
       "front": {
         "ar": "إِنسٌ وَلَا جَآنٌّ",
         "en": "You stop on the last word. What do you keep?"
@@ -674,6 +856,7 @@
     },
     {
       "id": "ch09-c027",
+      "step": 3,
       "front": {
         "ar": "فِى ٱلْيَمِّ فَلْيُلْقِهِ ٱلْيَمُّ",
         "en": "The mīm with shaddah: stop or continue, what do you do?"
@@ -692,55 +875,8 @@
       "source": "p. 107"
     },
     {
-      "id": "ch09-c028",
-      "front": {
-        "ar": "",
-        "en": "Iẓhār of mīm sākinah -- meaning"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Manifestation**: showing the mīm sākinah clearly."
-      },
-      "tags": [
-        "izhar",
-        "definition"
-      ],
-      "source": "p. 108"
-    },
-    {
-      "id": "ch09-c029",
-      "front": {
-        "ar": "",
-        "en": "Letters of Iẓhār of mīm sākinah"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Every other letter** of the alphabet -- all letters except ب (Ikhfāʾ) and م (Idghām)."
-      },
-      "tags": [
-        "izhar",
-        "letters"
-      ],
-      "source": "p. 108"
-    },
-    {
-      "id": "ch09-c030",
-      "front": {
-        "ar": "",
-        "en": "How is Iẓhār of mīm sākinah performed?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Say the mīm **normally**, like English /m/: **no extended ghunnah**, no elongation."
-      },
-      "tags": [
-        "izhar",
-        "method"
-      ],
-      "source": "p. 108"
-    },
-    {
       "id": "ch09-c031",
+      "step": 3,
       "front": {
         "ar": "ٱلْحَمْدُ لِلَّهِ",
         "en": "Which rule applies to the mīm?"
@@ -759,6 +895,7 @@
     },
     {
       "id": "ch09-c032",
+      "step": 3,
       "front": {
         "ar": "إِن كُنتُمْ صَٰدِقِينَ",
         "en": "Which rule applies to the mīm?"
@@ -776,22 +913,8 @@
       "source": "p. 108"
     },
     {
-      "id": "ch09-c033",
-      "front": {
-        "ar": "",
-        "en": "Mīm sign in the Muṣḥaf: Iẓhār vs Ikhfāʾ/Idghām"
-      },
-      "back": {
-        "ar": "",
-        "en": "Iẓhār: mīm **with the sukūn sign** (مْ). Ikhfāʾ and Idghām: **bare mīm**, no sign (م)."
-      },
-      "tags": [
-        "symbol"
-      ],
-      "source": "p. 108"
-    },
-    {
       "id": "ch09-c034",
+      "step": 3,
       "front": {
         "ar": "نُورًا يَمْشِى بِهِۦ",
         "en": "Which rule applies to the mīm of يَمْشِى?"
@@ -811,6 +934,7 @@
     },
     {
       "id": "ch09-c035",
+      "step": 3,
       "front": {
         "ar": "وَهُوَ وَلِيُّهُم بِمَا",
         "en": "Which rule applies to the mīm?"
@@ -829,23 +953,8 @@
       "source": "p. 108"
     },
     {
-      "id": "ch09-c036",
-      "front": {
-        "ar": "",
-        "en": "Poster: ghunnah and shaddah switches for each rule"
-      },
-      "back": {
-        "ar": "",
-        "en": "Ikhfāʾ: ghunnah **on**, shaddah off. Idghām: ghunnah **on**, shaddah **on**. Iẓhār: both off."
-      },
-      "tags": [
-        "overview",
-        "poster"
-      ],
-      "source": "pp. 109-110"
-    },
-    {
       "id": "ch09-c037",
+      "step": 3,
       "front": {
         "ar": "أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ",
         "en": "How many Ikhfāʾ Shafawī cases, and why?"
@@ -865,6 +974,7 @@
     },
     {
       "id": "ch09-c038",
+      "step": 3,
       "front": {
         "ar": "وَلَمَّا يَدْخُلِ",
         "en": "Why is the mīm of وَلَمَّا doubled with ghunnah?"
@@ -884,6 +994,7 @@
     },
     {
       "id": "ch09-c039",
+      "step": 3,
       "front": {
         "ar": "وَلَهُم مَّا يَشْتَهُونَ",
         "en": "Which rule applies to the mīm of وَلَهُم?"
@@ -902,71 +1013,8 @@
       "source": "p. 110"
     },
     {
-      "id": "ch09-c040",
-      "front": {
-        "ar": "",
-        "en": "Can Iqlāb be applied to mīm sākinah?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**No.** Iqlāb belongs to nūn sākinah and tanwīn; mīm sākinah has only Ikhfāʾ, Idghām and Iẓhār."
-      },
-      "tags": [
-        "caution",
-        "discussion"
-      ],
-      "source": "p. 177"
-    },
-    {
-      "id": "ch09-c041",
-      "front": {
-        "ar": "",
-        "en": "Does the ghunnah of mīm sākinah get longer or shorter by position in the sentence?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**No.** Where there is ghunnah it is **2 counts** regardless of position."
-      },
-      "tags": [
-        "ghunnah",
-        "discussion"
-      ],
-      "source": "p. 177"
-    },
-    {
-      "id": "ch09-c042",
-      "front": {
-        "ar": "",
-        "en": "Does every mīm sākinah need its ghunnah extended?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**No.** Only Ikhfāʾ and Idghām carry the 2-count ghunnah; Iẓhār is a plain mīm."
-      },
-      "tags": [
-        "ghunnah",
-        "discussion"
-      ],
-      "source": "p. 177"
-    },
-    {
-      "id": "ch09-c043",
-      "front": {
-        "ar": "",
-        "en": "Can mīm sākinah come at the beginning of a word?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**No** -- a word never starts with a sukūn; mīm sākinah sits inside or at the end of a word."
-      },
-      "tags": [
-        "definition",
-        "discussion"
-      ],
-      "source": "p. 177"
-    },
-    {
       "id": "ch09-c044",
+      "step": 3,
       "front": {
         "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ",
         "en": "Which case of mīm sākinah?"
@@ -985,6 +1033,7 @@
     },
     {
       "id": "ch09-c045",
+      "step": 3,
       "front": {
         "ar": "وَمَآ أَنتُم بِمُعْجِزِينَ",
         "en": "Which case of mīm sākinah?"
@@ -1003,6 +1052,7 @@
     },
     {
       "id": "ch09-c046",
+      "step": 3,
       "front": {
         "ar": "وَكُفْرِهِم بِـَٔايَٰتِ ٱللَّهِ وَقَتْلِهِمُ ٱلْأَنۢبِيَآءَ",
         "en": "Which case of mīm sākinah?"
@@ -1022,6 +1072,7 @@
     },
     {
       "id": "ch09-c047",
+      "step": 3,
       "front": {
         "ar": "هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ",
         "en": "Which case of mīm sākinah?"
@@ -1040,6 +1091,7 @@
     },
     {
       "id": "ch09-c048",
+      "step": 3,
       "front": {
         "ar": "وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ",
         "en": "Challenge: how many mīms do you pronounce (a doubled mīm counts once)?"
@@ -1055,11 +1107,488 @@
         "challenge"
       ],
       "source": "p. 178"
+    },
+    {
+      "id": "ch09-c010",
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Ikhfāʾ Shafawī is nearly identical to which nūn sākinah rule?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iqlāb**: nūn turned into mīm before bāʾ, with concealment and ghunnah. Same lips, same ghunnah."
+      },
+      "tags": [
+        "ikhfa",
+        "comparison"
+      ],
+      "source": "p. 105"
+    },
+    {
+      "id": "ch09-c033",
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Mīm sign in the Muṣḥaf: Iẓhār vs Ikhfāʾ/Idghām"
+      },
+      "back": {
+        "ar": "",
+        "en": "Iẓhār: mīm **with the sukūn sign** (مْ). Ikhfāʾ and Idghām: **bare mīm**, no sign (م)."
+      },
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 108"
+    },
+    {
+      "id": "ch09-c040",
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Can Iqlāb be applied to mīm sākinah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No.** Iqlāb belongs to nūn sākinah and tanwīn; mīm sākinah has only Ikhfāʾ, Idghām and Iẓhār."
+      },
+      "tags": [
+        "caution",
+        "discussion"
+      ],
+      "source": "p. 177"
     }
   ],
   "quiz": [
     {
+      "id": "ch09-q008",
+      "step": 1,
+      "prompt": {
+        "en": "What does 'Ikhfāʾ Shafawī' mean?"
+      },
+      "options": [
+        {
+          "en": "Labial concealment"
+        },
+        {
+          "en": "Nasal assimilation"
+        },
+        {
+          "en": "Clear manifestation"
+        },
+        {
+          "en": "Conversion"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Shafawī = of the lips: the concealment is done only with the lips.",
+      "source": "p. 105"
+    },
+    {
+      "id": "ch09-q005",
+      "step": 1,
+      "prompt": {
+        "en": "What is the trigger letter of Ikhfāʾ Shafawī?"
+      },
+      "options": [
+        {
+          "ar": "ب"
+        },
+        {
+          "ar": "م"
+        },
+        {
+          "ar": "ن"
+        },
+        {
+          "ar": "و"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ikhfāʾ of mīm sākinah has one single trigger letter: bāʾ.",
+      "source": "p. 105"
+    },
+    {
+      "id": "ch09-q006",
+      "step": 1,
+      "prompt": {
+        "en": "What is the trigger letter of Idghām of mīm sākinah?"
+      },
+      "options": [
+        {
+          "ar": "ب"
+        },
+        {
+          "ar": "م"
+        },
+        {
+          "ar": "ن"
+        },
+        {
+          "ar": "و"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Idghām of mīm sākinah has one trigger letter: mīm. (Nūn and wāw are Idghām letters of nūn sākinah, Ch 8.)",
+      "source": "p. 106"
+    },
+    {
+      "id": "ch09-q012",
+      "step": 1,
+      "prompt": {
+        "en": "A mīm with shaddah (مَّ) is essentially:"
+      },
+      "options": [
+        {
+          "en": "Mīm sākinah + mīm"
+        },
+        {
+          "en": "Nūn sākinah + bāʾ"
+        },
+        {
+          "en": "Two voweled mīms"
+        },
+        {
+          "en": "Mīm sākinah + bāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Mīm sākinah + voweled mīm = mīm with shaddah, so it is read with Idghām and ghunnah.",
+      "source": "p. 107",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch09-q023",
+      "step": 1,
+      "prompt": {
+        "en": "Which letters trigger Iẓhār of mīm sākinah?"
+      },
+      "options": [
+        {
+          "en": "Only the throat letters"
+        },
+        {
+          "en": "All letters except ب and م"
+        },
+        {
+          "en": "Only و and ف"
+        },
+        {
+          "en": "All letters except ب, م and ن"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ikhfāʾ takes ب and Idghām takes م; every other letter of the alphabet gives Iẓhār. (Throat letters are the Iẓhār letters of nūn sākinah.)",
+      "source": "p. 108"
+    },
+    {
+      "id": "ch09-q010",
+      "step": 1,
+      "prompt": {
+        "en": "In the Muṣḥaf, a mīm written with the sukūn sign (مْ) means:"
+      },
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Iẓhār mīm carries the sukūn sign; Ikhfāʾ and Idghām mīm is written bare.",
+      "source": "p. 108",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch09-q011",
+      "step": 1,
+      "prompt": {
+        "en": "A mīm sākinah written bare, with no sign at all, tells you the rule is:"
+      },
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ or Idghām"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Madd"
+        }
+      ],
+      "correct": 1,
+      "explanation": "No sukūn sign on the mīm = Ikhfāʾ (before ب) or Idghām (before م).",
+      "source": "p. 108",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch09-q027",
+      "step": 1,
+      "prompt": {
+        "en": "Can mīm sākinah come at the beginning of a word?"
+      },
+      "options": [
+        {
+          "en": "No, never"
+        },
+        {
+          "en": "Yes, after hamzat al-waṣl"
+        },
+        {
+          "en": "Yes, whenever the next letter is bāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Answer key Task 1.6: true that it cannot -- a word never begins with a sukūn.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch09-q037",
+      "step": 2,
+      "prompt": {
+        "en": "What is the very first thing to check to decide the rule of a mīm sākinah?"
+      },
+      "options": [
+        {
+          "en": "The letter after it"
+        },
+        {
+          "en": "The vowel before it"
+        },
+        {
+          "en": "Whether you are stopping"
+        },
+        {
+          "en": "Whether it is in the middle of the word"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The next letter decides: ب Ikhfāʾ, م Idghām, everything else Iẓhār.",
+      "source": "pp. 105-108"
+    },
+    {
+      "id": "ch09-q007",
+      "step": 2,
+      "prompt": {
+        "en": "How long is the ghunnah in Ikhfāʾ Shafawī?"
+      },
+      "options": [
+        {
+          "en": "No ghunnah"
+        },
+        {
+          "en": "2 ḥarakāt"
+        },
+        {
+          "en": "4 ḥarakāt"
+        },
+        {
+          "en": "6 ḥarakāt"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ikhfāʾ of mīm sākinah is applied with a ghunnah of two ḥarakāt.",
+      "source": "p. 105"
+    },
+    {
+      "id": "ch09-q015",
+      "step": 2,
+      "prompt": {
+        "en": "Where does Ikhfāʾ Shafawī occur?"
+      },
+      "options": [
+        {
+          "en": "Only within one word"
+        },
+        {
+          "en": "Only between two words"
+        },
+        {
+          "en": "Both within and between words"
+        },
+        {
+          "en": "Only at a stop"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ikhfāʾ of mīm sākinah only occurs between two words, never within the same word.",
+      "source": "p. 105"
+    },
+    {
+      "id": "ch09-q021",
+      "step": 2,
+      "prompt": {
+        "en": "Why is mīm sākinah concealed before bāʾ?"
+      },
+      "options": [
+        {
+          "en": "Bāʾ is an Idghām trigger for mīm"
+        },
+        {
+          "en": "Bāʾ and mīm share the same makhraj and most attributes"
+        },
+        {
+          "en": "Bāʾ is a throat letter"
+        },
+        {
+          "en": "Bāʾ always carries shaddah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Same place of articulation and shared attributes make concealment the easiest way to join them.",
+      "source": "p. 105"
+    },
+    {
+      "id": "ch09-q009",
+      "step": 2,
+      "prompt": {
+        "en": "What should the lips do on the mīm of Ikhfāʾ Shafawī?"
+      },
+      "options": [
+        {
+          "en": "Press together tightly"
+        },
+        {
+          "en": "Touch without pressing, no gap"
+        },
+        {
+          "en": "Stay slightly open with a gap"
+        },
+        {
+          "en": "Round forward as for wāw"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The book's chart: 'too tight' and 'gap' are wrong; the adequate shape is lips touching without pressing too tightly.",
+      "source": "p. 106"
+    },
+    {
+      "id": "ch09-q014",
+      "step": 2,
+      "prompt": {
+        "en": "Which ghunnah is the heaviest and clearest?"
+      },
+      "options": [
+        {
+          "en": "Mīm or nūn with shaddah"
+        },
+        {
+          "en": "Mīm sākinah in Iẓhār"
+        },
+        {
+          "en": "Nūn sākinah in Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ Shafawī"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The book calls the ghunnah of mīm/nūn with shaddah the heaviest type, which should be the clearest.",
+      "source": "p. 107"
+    },
+    {
+      "id": "ch09-q017",
+      "step": 2,
+      "prompt": {
+        "en": "How is a mīm sākinah in Iẓhār pronounced?"
+      },
+      "options": [
+        {
+          "en": "Normally, like English /m/, no extended ghunnah"
+        },
+        {
+          "en": "With ghunnah of 2 counts"
+        },
+        {
+          "en": "Merged into the next letter"
+        },
+        {
+          "en": "Hidden with the lips half open"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Iẓhār: no extended ghunnah, no elongation, just a normal mīm.",
+      "source": "p. 108"
+    },
+    {
+      "id": "ch09-q022",
+      "step": 2,
+      "prompt": {
+        "en": "On the poster, which rule has both 'Ghunnah' and 'Shaddah' switched on?"
+      },
+      "options": [
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Idghām: ghunnah on and shaddah on. Ikhfāʾ: ghunnah only. Iẓhār: neither.",
+      "source": "pp. 109-110"
+    },
+    {
+      "id": "ch09-q024",
+      "step": 2,
+      "prompt": {
+        "en": "True or false: mīm sākinah always requires you to extend its ghunnah."
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False -- only Ikhfāʾ and Idghām have the 2-count ghunnah"
+        },
+        {
+          "en": "True, but only when stopping"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Answer key Task 1.1: false. Iẓhār has no extended ghunnah.",
+      "source": "p. 177"
+    },
+    {
+      "id": "ch09-q026",
+      "step": 2,
+      "prompt": {
+        "en": "Does the length of the ghunnah of mīm sākinah depend on its position in the sentence?"
+      },
+      "options": [
+        {
+          "en": "Yes, longer at the end of an āyah"
+        },
+        {
+          "en": "No, it is 2 counts regardless of position"
+        },
+        {
+          "en": "Yes, longer in the middle of a word"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Answer key Task 1.5: the ghunnah of mīm sākinah is two counts wherever it is.",
+      "source": "p. 177"
+    },
+    {
       "id": "ch09-q001",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the mīm sākinah here?",
         "ar": "تَرْمِيهِم بِحِجَارَةٍ"
@@ -1085,6 +1614,7 @@
     },
     {
       "id": "ch09-q002",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the mīm sākinah here?",
         "ar": "فِى قُلُوبِهِم مَّرَضٌ"
@@ -1106,396 +1636,8 @@
       "source": "p. 107"
     },
     {
-      "id": "ch09-q003",
-      "prompt": {
-        "en": "Which rule applies to the mīm here?",
-        "ar": "ٱلْحَمْدُ لِلَّهِ"
-      },
-      "quran": "1:2",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ Shafawī"
-        },
-        {
-          "en": "Idghām"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Mīm sākinah before د (not ب or م) -> Iẓhār; the sukūn sign is shown.",
-      "source": "p. 108"
-    },
-    {
-      "id": "ch09-q004",
-      "prompt": {
-        "en": "Which rule applies to the mīm of كُنتُمْ?",
-        "ar": "إِن كُنتُمْ صَٰدِقِينَ"
-      },
-      "quran": "7:194",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ Shafawī"
-        },
-        {
-          "en": "Idghām"
-        },
-        {
-          "en": "Iqlāb"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Next letter ص -> Iẓhār: a clear mīm, no extended ghunnah.",
-      "source": "p. 108"
-    },
-    {
-      "id": "ch09-q005",
-      "prompt": {
-        "en": "What is the trigger letter of Ikhfāʾ Shafawī?"
-      },
-      "options": [
-        {
-          "ar": "ب"
-        },
-        {
-          "ar": "م"
-        },
-        {
-          "ar": "ن"
-        },
-        {
-          "ar": "و"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Ikhfāʾ of mīm sākinah has one single trigger letter: bāʾ.",
-      "source": "p. 105"
-    },
-    {
-      "id": "ch09-q006",
-      "prompt": {
-        "en": "What is the trigger letter of Idghām of mīm sākinah?"
-      },
-      "options": [
-        {
-          "ar": "ب"
-        },
-        {
-          "ar": "م"
-        },
-        {
-          "ar": "ن"
-        },
-        {
-          "ar": "و"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Idghām of mīm sākinah has one trigger letter: mīm. (Nūn and wāw are Idghām letters of nūn sākinah, Ch 8.)",
-      "source": "p. 106"
-    },
-    {
-      "id": "ch09-q007",
-      "prompt": {
-        "en": "How long is the ghunnah in Ikhfāʾ Shafawī?"
-      },
-      "options": [
-        {
-          "en": "No ghunnah"
-        },
-        {
-          "en": "2 ḥarakāt"
-        },
-        {
-          "en": "4 ḥarakāt"
-        },
-        {
-          "en": "6 ḥarakāt"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Ikhfāʾ of mīm sākinah is applied with a ghunnah of two ḥarakāt.",
-      "source": "p. 105"
-    },
-    {
-      "id": "ch09-q008",
-      "prompt": {
-        "en": "What does 'Ikhfāʾ Shafawī' mean?"
-      },
-      "options": [
-        {
-          "en": "Labial concealment"
-        },
-        {
-          "en": "Nasal assimilation"
-        },
-        {
-          "en": "Clear manifestation"
-        },
-        {
-          "en": "Conversion"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Shafawī = of the lips: the concealment is done only with the lips.",
-      "source": "p. 105"
-    },
-    {
-      "id": "ch09-q009",
-      "prompt": {
-        "en": "What should the lips do on the mīm of Ikhfāʾ Shafawī?"
-      },
-      "options": [
-        {
-          "en": "Press together tightly"
-        },
-        {
-          "en": "Touch without pressing, no gap"
-        },
-        {
-          "en": "Stay slightly open with a gap"
-        },
-        {
-          "en": "Round forward as for wāw"
-        }
-      ],
-      "correct": 1,
-      "explanation": "The book's chart: 'too tight' and 'gap' are wrong; the adequate shape is lips touching without pressing too tightly.",
-      "source": "p. 106"
-    },
-    {
-      "id": "ch09-q010",
-      "prompt": {
-        "en": "In the Muṣḥaf, a mīm written with the sukūn sign (مْ) means:"
-      },
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ Shafawī"
-        },
-        {
-          "en": "Idghām"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Iẓhār mīm carries the sukūn sign; Ikhfāʾ and Idghām mīm is written bare.",
-      "source": "p. 108"
-    },
-    {
-      "id": "ch09-q011",
-      "prompt": {
-        "en": "A mīm sākinah written bare, with no sign at all, tells you the rule is:"
-      },
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ or Idghām"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Madd"
-        }
-      ],
-      "correct": 1,
-      "explanation": "No sukūn sign on the mīm = Ikhfāʾ (before ب) or Idghām (before م).",
-      "source": "p. 108"
-    },
-    {
-      "id": "ch09-q012",
-      "prompt": {
-        "en": "A mīm with shaddah (مَّ) is essentially:"
-      },
-      "options": [
-        {
-          "en": "Mīm sākinah + mīm"
-        },
-        {
-          "en": "Nūn sākinah + bāʾ"
-        },
-        {
-          "en": "Two voweled mīms"
-        },
-        {
-          "en": "Mīm sākinah + bāʾ"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Mīm sākinah + voweled mīm = mīm with shaddah, so it is read with Idghām and ghunnah.",
-      "source": "p. 107"
-    },
-    {
-      "id": "ch09-q013",
-      "prompt": {
-        "en": "You stop on the last word. What happens to the ghunnah of the nūn with shaddah?",
-        "ar": "إِنسٌ وَلَا جَآنٌّ"
-      },
-      "quran": "55:39",
-      "options": [
-        {
-          "en": "It is dropped when stopping"
-        },
-        {
-          "en": "It is still extended"
-        },
-        {
-          "en": "It is shortened to one count"
-        },
-        {
-          "en": "It becomes a madd of 6 counts"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Mīm or nūn with shaddah keep their ghunnah even at a stop, to show the shaddah.",
-      "source": "p. 107"
-    },
-    {
-      "id": "ch09-q014",
-      "prompt": {
-        "en": "Which ghunnah is the heaviest and clearest?"
-      },
-      "options": [
-        {
-          "en": "Mīm or nūn with shaddah"
-        },
-        {
-          "en": "Mīm sākinah in Iẓhār"
-        },
-        {
-          "en": "Nūn sākinah in Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ Shafawī"
-        }
-      ],
-      "correct": 0,
-      "explanation": "The book calls the ghunnah of mīm/nūn with shaddah the heaviest type, which should be the clearest.",
-      "source": "p. 107"
-    },
-    {
-      "id": "ch09-q015",
-      "prompt": {
-        "en": "Where does Ikhfāʾ Shafawī occur?"
-      },
-      "options": [
-        {
-          "en": "Only within one word"
-        },
-        {
-          "en": "Only between two words"
-        },
-        {
-          "en": "Both within and between words"
-        },
-        {
-          "en": "Only at a stop"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Ikhfāʾ of mīm sākinah only occurs between two words, never within the same word.",
-      "source": "p. 105"
-    },
-    {
-      "id": "ch09-q016",
-      "prompt": {
-        "en": "Ikhfāʾ Shafawī is nearly identical to which nūn sākinah rule?"
-      },
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
-        }
-      ],
-      "correct": 2,
-      "explanation": "Iqlāb turns nūn into a mīm before bāʾ with concealment and ghunnah: the same sound as Ikhfāʾ Shafawī.",
-      "source": "p. 105"
-    },
-    {
-      "id": "ch09-q017",
-      "prompt": {
-        "en": "How is a mīm sākinah in Iẓhār pronounced?"
-      },
-      "options": [
-        {
-          "en": "Normally, like English /m/, no extended ghunnah"
-        },
-        {
-          "en": "With ghunnah of 2 counts"
-        },
-        {
-          "en": "Merged into the next letter"
-        },
-        {
-          "en": "Hidden with the lips half open"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Iẓhār: no extended ghunnah, no elongation, just a normal mīm.",
-      "source": "p. 108"
-    },
-    {
-      "id": "ch09-q018",
-      "prompt": {
-        "en": "Which rule applies to the mīm of وَلِيُّهُم?",
-        "ar": "وَهُوَ وَلِيُّهُم بِمَا"
-      },
-      "quran": "6:127",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ Shafawī"
-        },
-        {
-          "en": "Idghām"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Bare mīm followed by ب -> Ikhfāʾ Shafawī.",
-      "source": "p. 108"
-    },
-    {
-      "id": "ch09-q019",
-      "prompt": {
-        "en": "Which rule applies to the mīm of يَمْشِى?",
-        "ar": "نُورًا يَمْشِى بِهِۦ"
-      },
-      "quran": "6:122",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ Shafawī"
-        },
-        {
-          "en": "Idghām"
-        }
-      ],
-      "correct": 0,
-      "explanation": "The letter directly after the mīm is ش, so Iẓhār (sukūn shown). The later ب does not count.",
-      "source": "p. 108"
-    },
-    {
       "id": "ch09-q020",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the mīm of لَهُم?",
         "ar": "كُلَّمَآ أَضَآءَ لَهُم مَّشَوْا۟"
@@ -1520,335 +1662,8 @@
       "source": "p. 107"
     },
     {
-      "id": "ch09-q021",
-      "prompt": {
-        "en": "Why is mīm sākinah concealed before bāʾ?"
-      },
-      "options": [
-        {
-          "en": "Bāʾ is an Idghām trigger for mīm"
-        },
-        {
-          "en": "Bāʾ and mīm share the same makhraj and most attributes"
-        },
-        {
-          "en": "Bāʾ is a throat letter"
-        },
-        {
-          "en": "Bāʾ always carries shaddah"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Same place of articulation and shared attributes make concealment the easiest way to join them.",
-      "source": "p. 105"
-    },
-    {
-      "id": "ch09-q022",
-      "prompt": {
-        "en": "On the poster, which rule has both 'Ghunnah' and 'Shaddah' switched on?"
-      },
-      "options": [
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
-        },
-        {
-          "en": "Iẓhār"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Idghām: ghunnah on and shaddah on. Ikhfāʾ: ghunnah only. Iẓhār: neither.",
-      "source": "pp. 109-110"
-    },
-    {
-      "id": "ch09-q023",
-      "prompt": {
-        "en": "Which letters trigger Iẓhār of mīm sākinah?"
-      },
-      "options": [
-        {
-          "en": "Only the throat letters"
-        },
-        {
-          "en": "All letters except ب and م"
-        },
-        {
-          "en": "Only و and ف"
-        },
-        {
-          "en": "All letters except ب, م and ن"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Ikhfāʾ takes ب and Idghām takes م; every other letter of the alphabet gives Iẓhār. (Throat letters are the Iẓhār letters of nūn sākinah.)",
-      "source": "p. 108"
-    },
-    {
-      "id": "ch09-q024",
-      "prompt": {
-        "en": "True or false: mīm sākinah always requires you to extend its ghunnah."
-      },
-      "options": [
-        {
-          "en": "True"
-        },
-        {
-          "en": "False -- only Ikhfāʾ and Idghām have the 2-count ghunnah"
-        },
-        {
-          "en": "True, but only when stopping"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Answer key Task 1.1: false. Iẓhār has no extended ghunnah.",
-      "source": "p. 177"
-    },
-    {
-      "id": "ch09-q025",
-      "prompt": {
-        "en": "Can Iqlāb be applied to mīm sākinah?"
-      },
-      "options": [
-        {
-          "en": "Yes, before ب"
-        },
-        {
-          "en": "Yes, before م"
-        },
-        {
-          "en": "No -- Iqlāb belongs to nūn sākinah and tanwīn"
-        }
-      ],
-      "correct": 2,
-      "explanation": "Answer key Task 1.2: Iqlāb cannot be applied to mīm sākinah; nor is it divided like nūn into four rules.",
-      "source": "p. 177"
-    },
-    {
-      "id": "ch09-q026",
-      "prompt": {
-        "en": "Does the length of the ghunnah of mīm sākinah depend on its position in the sentence?"
-      },
-      "options": [
-        {
-          "en": "Yes, longer at the end of an āyah"
-        },
-        {
-          "en": "No, it is 2 counts regardless of position"
-        },
-        {
-          "en": "Yes, longer in the middle of a word"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Answer key Task 1.5: the ghunnah of mīm sākinah is two counts wherever it is.",
-      "source": "p. 177"
-    },
-    {
-      "id": "ch09-q027",
-      "prompt": {
-        "en": "Can mīm sākinah come at the beginning of a word?"
-      },
-      "options": [
-        {
-          "en": "No, never"
-        },
-        {
-          "en": "Yes, after hamzat al-waṣl"
-        },
-        {
-          "en": "Yes, whenever the next letter is bāʾ"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Answer key Task 1.6: true that it cannot -- a word never begins with a sukūn.",
-      "source": "p. 177"
-    },
-    {
-      "id": "ch09-q028",
-      "prompt": {
-        "en": "Choose the correct case of mīm sākinah.",
-        "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ"
-      },
-      "quran": "6:40",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Both mīms sākinah are followed by hamzah and ع -> Iẓhār (key: a).",
-      "source": "p. 178"
-    },
-    {
-      "id": "ch09-q029",
-      "prompt": {
-        "en": "Choose the correct case of mīm sākinah.",
-        "ar": "وَمَآ أَنتُم بِمُعْجِزِينَ"
-      },
-      "quran": "6:134",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Bare mīm before ب -> Ikhfāʾ (key: b).",
-      "source": "p. 178"
-    },
-    {
-      "id": "ch09-q030",
-      "prompt": {
-        "en": "Choose the correct case of mīm sākinah.",
-        "ar": "وَكُفْرِهِم بِـَٔايَٰتِ ٱللَّهِ وَقَتْلِهِمُ ٱلْأَنۢبِيَآءَ"
-      },
-      "quran": "4:155",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
-        }
-      ],
-      "correct": 1,
-      "explanation": "وَكُفْرِهِم before ب -> Ikhfāʾ (key: b). The mīm of وَقَتْلِهِمُ has ḍammah, so it is not sākinah.",
-      "source": "p. 178"
-    },
-    {
-      "id": "ch09-q031",
-      "prompt": {
-        "en": "Choose the correct case of mīm sākinah.",
-        "ar": "هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ"
-      },
-      "quran": "11:61",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
-        }
-      ],
-      "correct": 2,
-      "explanation": "Mīm sākinah before مِّ -> Idghām (key: c).",
-      "source": "p. 178"
-    },
-    {
-      "id": "ch09-q032",
-      "prompt": {
-        "en": "Which rule applies to the mīm of رَبَّهُم?",
-        "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ"
-      },
-      "quran": "100:11",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
-        }
-      ],
-      "correct": 1,
-      "explanation": "رَبَّهُم before ب -> Ikhfāʾ (key: b). The mīm of بِهِمْ before ي is Iẓhār.",
-      "source": "p. 178"
-    },
-    {
-      "id": "ch09-q033",
-      "prompt": {
-        "en": "Challenge: how many mīms should you pronounce (count each doubled mīm once)?",
-        "ar": "وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ"
-      },
-      "quran": "11:48",
-      "options": [
-        {
-          "en": "3"
-        },
-        {
-          "en": "4"
-        },
-        {
-          "en": "5"
-        },
-        {
-          "en": "6"
-        }
-      ],
-      "correct": 2,
-      "explanation": "Book answer key: five -- two single mīms in umami, then three doubled mīms (tanwīn and two nūns merged into mīm).",
-      "source": "p. 178"
-    },
-    {
-      "id": "ch09-q034",
-      "prompt": {
-        "en": "Which rule applies to the mīm of بَيْنَكُم?",
-        "ar": "أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ"
-      },
-      "quran": "2:188",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
-        }
-      ],
-      "correct": 1,
-      "explanation": "بَيْنَكُم is followed by ب -> Ikhfāʾ (the poster's example: start with mīm, end with bāʾ).",
-      "source": "p. 109"
-    },
-    {
-      "id": "ch09-q035",
-      "prompt": {
-        "en": "Why is the mīm of وَلَمَّا doubled with ghunnah?",
-        "ar": "وَلَمَّا يَدْخُلِ"
-      },
-      "quran": "49:14",
-      "options": [
-        {
-          "en": "Idghām: mīm sākinah + mīm in one word"
-        },
-        {
-          "en": "Ikhfāʾ Shafawī"
-        },
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Iqlāb"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Mīm with shaddah = mīm sākinah + mīm: Idghām within one word (poster: 'one word'), ghunnah and shaddah both on.",
-      "source": "p. 109"
-    },
-    {
       "id": "ch09-q036",
+      "step": 3,
       "prompt": {
         "en": "How is the mīm of فَثَمَّ read?",
         "ar": "فَثَمَّ وَجْهُ ٱللَّهِ"
@@ -1873,27 +1688,360 @@
       "source": "p. 107"
     },
     {
-      "id": "ch09-q037",
+      "id": "ch09-q013",
+      "step": 3,
       "prompt": {
-        "en": "What is the very first thing to check to decide the rule of a mīm sākinah?"
+        "en": "You stop on the last word. What happens to the ghunnah of the nūn with shaddah?",
+        "ar": "إِنسٌ وَلَا جَآنٌّ"
       },
+      "quran": "55:39",
       "options": [
         {
-          "en": "The letter after it"
+          "en": "It is dropped when stopping"
         },
         {
-          "en": "The vowel before it"
+          "en": "It is still extended"
         },
         {
-          "en": "Whether you are stopping"
+          "en": "It is shortened to one count"
         },
         {
-          "en": "Whether it is in the middle of the word"
+          "en": "It becomes a madd of 6 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Mīm or nūn with shaddah keep their ghunnah even at a stop, to show the shaddah.",
+      "source": "p. 107"
+    },
+    {
+      "id": "ch09-q003",
+      "step": 3,
+      "prompt": {
+        "en": "Which rule applies to the mīm here?",
+        "ar": "ٱلْحَمْدُ لِلَّهِ"
+      },
+      "quran": "1:2",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
         }
       ],
       "correct": 0,
-      "explanation": "The next letter decides: ب Ikhfāʾ, م Idghām, everything else Iẓhār.",
-      "source": "pp. 105-108"
+      "explanation": "Mīm sākinah before د (not ب or م) -> Iẓhār; the sukūn sign is shown.",
+      "source": "p. 108"
+    },
+    {
+      "id": "ch09-q004",
+      "step": 3,
+      "prompt": {
+        "en": "Which rule applies to the mīm of كُنتُمْ?",
+        "ar": "إِن كُنتُمْ صَٰدِقِينَ"
+      },
+      "quran": "7:194",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Next letter ص -> Iẓhār: a clear mīm, no extended ghunnah.",
+      "source": "p. 108"
+    },
+    {
+      "id": "ch09-q019",
+      "step": 3,
+      "prompt": {
+        "en": "Which rule applies to the mīm of يَمْشِى?",
+        "ar": "نُورًا يَمْشِى بِهِۦ"
+      },
+      "quran": "6:122",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The letter directly after the mīm is ش, so Iẓhār (sukūn shown). The later ب does not count.",
+      "source": "p. 108"
+    },
+    {
+      "id": "ch09-q018",
+      "step": 3,
+      "prompt": {
+        "en": "Which rule applies to the mīm of وَلِيُّهُم?",
+        "ar": "وَهُوَ وَلِيُّهُم بِمَا"
+      },
+      "quran": "6:127",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Bare mīm followed by ب -> Ikhfāʾ Shafawī.",
+      "source": "p. 108"
+    },
+    {
+      "id": "ch09-q034",
+      "step": 3,
+      "prompt": {
+        "en": "Which rule applies to the mīm of بَيْنَكُم?",
+        "ar": "أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ"
+      },
+      "quran": "2:188",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 1,
+      "explanation": "بَيْنَكُم is followed by ب -> Ikhfāʾ (the poster's example: start with mīm, end with bāʾ).",
+      "source": "p. 109"
+    },
+    {
+      "id": "ch09-q035",
+      "step": 3,
+      "prompt": {
+        "en": "Why is the mīm of وَلَمَّا doubled with ghunnah?",
+        "ar": "وَلَمَّا يَدْخُلِ"
+      },
+      "quran": "49:14",
+      "options": [
+        {
+          "en": "Idghām: mīm sākinah + mīm in one word"
+        },
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Mīm with shaddah = mīm sākinah + mīm: Idghām within one word (poster: 'one word'), ghunnah and shaddah both on.",
+      "source": "p. 109"
+    },
+    {
+      "id": "ch09-q028",
+      "step": 3,
+      "prompt": {
+        "en": "Choose the correct case of mīm sākinah.",
+        "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ"
+      },
+      "quran": "6:40",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Both mīms sākinah are followed by hamzah and ع -> Iẓhār (key: a).",
+      "source": "p. 178"
+    },
+    {
+      "id": "ch09-q029",
+      "step": 3,
+      "prompt": {
+        "en": "Choose the correct case of mīm sākinah.",
+        "ar": "وَمَآ أَنتُم بِمُعْجِزِينَ"
+      },
+      "quran": "6:134",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Bare mīm before ب -> Ikhfāʾ (key: b).",
+      "source": "p. 178"
+    },
+    {
+      "id": "ch09-q030",
+      "step": 3,
+      "prompt": {
+        "en": "Choose the correct case of mīm sākinah.",
+        "ar": "وَكُفْرِهِم بِـَٔايَٰتِ ٱللَّهِ وَقَتْلِهِمُ ٱلْأَنۢبِيَآءَ"
+      },
+      "quran": "4:155",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 1,
+      "explanation": "وَكُفْرِهِم before ب -> Ikhfāʾ (key: b). The mīm of وَقَتْلِهِمُ has ḍammah, so it is not sākinah.",
+      "source": "p. 178"
+    },
+    {
+      "id": "ch09-q031",
+      "step": 3,
+      "prompt": {
+        "en": "Choose the correct case of mīm sākinah.",
+        "ar": "هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ"
+      },
+      "quran": "11:61",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Mīm sākinah before مِّ -> Idghām (key: c).",
+      "source": "p. 178"
+    },
+    {
+      "id": "ch09-q032",
+      "step": 3,
+      "prompt": {
+        "en": "Which rule applies to the mīm of رَبَّهُم?",
+        "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ"
+      },
+      "quran": "100:11",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 1,
+      "explanation": "رَبَّهُم before ب -> Ikhfāʾ (key: b). The mīm of بِهِمْ before ي is Iẓhār.",
+      "source": "p. 178"
+    },
+    {
+      "id": "ch09-q033",
+      "step": 3,
+      "prompt": {
+        "en": "Challenge: how many mīms should you pronounce (count each doubled mīm once)?",
+        "ar": "وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ"
+      },
+      "quran": "11:48",
+      "options": [
+        {
+          "en": "3"
+        },
+        {
+          "en": "4"
+        },
+        {
+          "en": "5"
+        },
+        {
+          "en": "6"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Book answer key: five -- two single mīms in umami, then three doubled mīms (tanwīn and two nūns merged into mīm).",
+      "source": "p. 178"
+    },
+    {
+      "id": "ch09-q016",
+      "step": 4,
+      "prompt": {
+        "en": "Ikhfāʾ Shafawī is nearly identical to which nūn sākinah rule?"
+      },
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Iqlāb turns nūn into a mīm before bāʾ with concealment and ghunnah: the same sound as Ikhfāʾ Shafawī.",
+      "source": "p. 105"
+    },
+    {
+      "id": "ch09-q025",
+      "step": 4,
+      "prompt": {
+        "en": "Can Iqlāb be applied to mīm sākinah?"
+      },
+      "options": [
+        {
+          "en": "Yes, before ب"
+        },
+        {
+          "en": "Yes, before م"
+        },
+        {
+          "en": "No -- Iqlāb belongs to nūn sākinah and tanwīn"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Answer key Task 1.2: Iqlāb cannot be applied to mīm sākinah; nor is it divided like nūn into four rules.",
+      "source": "p. 177"
     }
   ]
 }

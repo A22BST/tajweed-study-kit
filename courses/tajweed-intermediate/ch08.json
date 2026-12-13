@@ -269,6 +269,7 @@
   "cards": [
     {
       "id": "ch08-c001",
+      "step": 1,
       "front": {
         "ar": "غُنَّة",
         "en": "What is **ghunnah** in tajweed terminology?"
@@ -286,6 +287,7 @@
     },
     {
       "id": "ch08-c002",
+      "step": 1,
       "front": {
         "ar": "",
         "en": "Which two letters always carry a nasal sound, whatever their position?"
@@ -301,6 +303,7 @@
     },
     {
       "id": "ch08-c003",
+      "step": 1,
       "front": {
         "ar": "",
         "en": "What are the three shapes of Nūn Sākinah in the Qurʾān?"
@@ -317,6 +320,7 @@
     },
     {
       "id": "ch08-c004",
+      "step": 1,
       "front": {
         "ar": "تَنْوِين",
         "en": "Why do the Nūn Sākinah rules apply to tanwīn too?"
@@ -333,23 +337,8 @@
       "source": "p. 88"
     },
     {
-      "id": "ch08-c005",
-      "front": {
-        "ar": "",
-        "en": "What decides which of the four rules applies?"
-      },
-      "back": {
-        "ar": "",
-        "en": "The **letter that comes after** the Nūn Sākinah. Each rule has its own set of trigger letters."
-      },
-      "tags": [
-        "nun-sakinah",
-        "method"
-      ],
-      "source": "p. 89"
-    },
-    {
       "id": "ch08-c006",
+      "step": 1,
       "front": {
         "ar": "إِظْهَار",
         "en": "What does Iẓhār mean, and how is the nūn recited?"
@@ -367,6 +356,7 @@
     },
     {
       "id": "ch08-c007",
+      "step": 1,
       "front": {
         "ar": "",
         "en": "Which six letters trigger Iẓhār?"
@@ -382,7 +372,241 @@
       "source": "p. 89"
     },
     {
+      "id": "ch08-c054",
+      "step": 1,
+      "front": {
+        "ar": "نْ",
+        "en": "A nūn with a sukūn on it"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhār**: pronounce the nūn clearly, no ghunnah. A nūn with no sign (bare ن) is never Iẓhār."
+      },
+      "tags": [
+        "symbol",
+        "izhar"
+      ],
+      "source": "p. 90"
+    },
+    {
+      "id": "ch08-c055",
+      "step": 1,
+      "front": {
+        "ar": "ـً ـٌ ـٍ",
+        "en": "Tanwīn written with its two marks stacked, one directly over the other"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhār** of the tanwīn: clear /n/, no ghunnah. Staggered (offset) tanwīn marks are not Iẓhār. Arabic Muṣḥaf only."
+      },
+      "tags": [
+        "symbol",
+        "izhar",
+        "tanwin"
+      ],
+      "source": "p. 90"
+    },
+    {
+      "id": "ch08-c014",
+      "step": 1,
+      "front": {
+        "ar": "إِدْغَام",
+        "en": "What does Idghām mean?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Merging / assimilating.** The nūn sākinah merges into the next letter so the two are pronounced as **one doubled letter** (with shaddah)."
+      },
+      "translit": "idghām",
+      "tags": [
+        "idgham",
+        "definition"
+      ],
+      "source": "p. 91"
+    },
+    {
+      "id": "ch08-c015",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Which six letters trigger Idghām?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ي ر م ل و ن -- mnemonic **يَرْمَلُونَ** (yarmalūn)."
+      },
+      "tags": [
+        "idgham",
+        "letters"
+      ],
+      "source": "p. 91"
+    },
+    {
+      "id": "ch08-c016",
+      "step": 1,
+      "front": {
+        "ar": "إِدْغَامٌ بِغُنَّةٍ",
+        "en": "Idghām **with ghunnah**: letters and length?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ي ن م و -- mnemonic **يَنْمُو** (yanmū). The nūn disappears except for its nasal sound, held for **2 counts**."
+      },
+      "translit": "idghāmun bighunnah",
+      "tags": [
+        "idgham",
+        "ghunnah",
+        "letters"
+      ],
+      "source": "p. 91"
+    },
+    {
+      "id": "ch08-c017",
+      "step": 1,
+      "front": {
+        "ar": "إِدْغَامٌ بِغَيْرِ غُنَّةٍ",
+        "en": "Idghām **without ghunnah**: letters?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ل and ر only. The nūn merges fully into the لّ / رّ with **no** nasal sound."
+      },
+      "translit": "idghāmun bighayri ghunnah",
+      "tags": [
+        "idgham",
+        "letters"
+      ],
+      "source": "p. 93"
+    },
+    {
+      "id": "ch08-c033",
+      "step": 1,
+      "front": {
+        "ar": "إِقْلَاب",
+        "en": "What does Iqlāb mean, and when does it apply?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Transformation / conversion.** Nūn sākinah before **ب** is turned into a **mīm** with ghunnah (2 counts)."
+      },
+      "translit": "iqlāb",
+      "tags": [
+        "iqlab",
+        "definition"
+      ],
+      "source": "p. 94"
+    },
+    {
+      "id": "ch08-c056",
+      "step": 1,
+      "front": {
+        "ar": "نۢ",
+        "en": "A small mīm on top of the nūn (below the word for tanwīn kasrah)"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iqlāb**: turn the nūn into a real mīm with ghunnah, 2 counts."
+      },
+      "tags": [
+        "symbol",
+        "iqlab"
+      ],
+      "source": "p. 95"
+    },
+    {
+      "id": "ch08-c036",
+      "step": 1,
+      "front": {
+        "ar": "بِعَذَابٍۭ بَـِٔيسٍۭ بِمَا",
+        "en": "Where is the Iqlāb sign for tanwīn kasrah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Below** the word: the small mīm replaces the lower tanwīn mark. Both tanwīns here are before ب -> Iqlāb."
+      },
+      "quran": "7:165",
+      "translit": "bi-ʿadhābim baʾīsim bimā",
+      "tags": [
+        "symbol",
+        "iqlab",
+        "symbols",
+        "example"
+      ],
+      "source": "pp. 94-95"
+    },
+    {
+      "id": "ch08-c040",
+      "step": 1,
+      "front": {
+        "ar": "إِخْفَاء",
+        "en": "What does Ikhfāʾ mean?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Concealing / hiding.** Partial articulation of the nūn sākinah."
+      },
+      "translit": "ikhfāʾ",
+      "tags": [
+        "ikhfa",
+        "definition"
+      ],
+      "source": "p. 96"
+    },
+    {
+      "id": "ch08-c041",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Which letters trigger Ikhfāʾ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The **15** letters ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك -- every letter left after the 6 of Iẓhār, the 6 of Idghām and the 1 of Iqlāb."
+      },
+      "tags": [
+        "ikhfa",
+        "letters"
+      ],
+      "source": "p. 96"
+    },
+    {
+      "id": "ch08-c049",
+      "step": 1,
+      "front": {
+        "ar": "مَخْرَج",
+        "en": "What is a **makhraj**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The **articulation point** where a sound is produced. The ghunnah of Ikhfāʾ is tied to the makhraj of the letter after the nūn."
+      },
+      "translit": "makhraj",
+      "tags": [
+        "ikhfa",
+        "definition"
+      ],
+      "source": "p. 97"
+    },
+    {
+      "id": "ch08-c005",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "What decides which of the four rules applies?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The **letter that comes after** the Nūn Sākinah. Each rule has its own set of trigger letters."
+      },
+      "tags": [
+        "nun-sakinah",
+        "method"
+      ],
+      "source": "p. 89"
+    },
+    {
       "id": "ch08-c008",
+      "step": 2,
       "front": {
         "ar": "",
         "en": "Why can the nūn not merge with the Iẓhār letters?"
@@ -397,7 +621,146 @@
       "source": "p. 89"
     },
     {
+      "id": "ch08-c013",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "How does Iẓhār look in an Arabic Muṣḥaf?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The nūn shows a **sukūn** (نْ) and the two tanwīn marks are written **stacked**. A bare ن or **staggered** tanwīn marks is not Iẓhār. (Urdu/Turkish Muṣḥafs use one tanwīn shape for all cases.)"
+      },
+      "tags": [
+        "izhar",
+        "symbols"
+      ],
+      "source": "p. 90"
+    },
+    {
+      "id": "ch08-c028",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "When does Idghām between two words actually happen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Only when you **keep reading** and link the two words. If you stop on the first word, there is nothing to merge."
+      },
+      "tags": [
+        "idgham",
+        "caution"
+      ],
+      "source": "p. 92"
+    },
+    {
+      "id": "ch08-c023",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "What do you apply on a **nūn with shaddah** (نّ)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Always **Idghām with ghunnah**, 2 counts: نّ = نْ + نَ, i.e. nūn sākinah followed by a nūn (a يَنْمُو letter)."
+      },
+      "tags": [
+        "idgham",
+        "shaddah",
+        "caution"
+      ],
+      "source": "p. 93"
+    },
+    {
+      "id": "ch08-c034",
+      "step": 2,
+      "front": {
+        "ar": "ٱلْأَنۢبِيَآءَ",
+        "en": "Can Iqlāb happen inside a single word?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Yes -- **Iqlāb within one word**: nūn sākinah before ب, recited as a mīm with ghunnah. Iqlāb also occurs between two words."
+      },
+      "quran": "3:112",
+      "translit": "al-ʾambiyāʾa",
+      "tags": [
+        "iqlab",
+        "example"
+      ],
+      "source": "pp. 94-95"
+    },
+    {
+      "id": "ch08-c039",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "How should the lips be for the mīm of Iqlāb?"
+      },
+      "back": {
+        "ar": "",
+        "en": "It is a **real mīm**: lips **touch** without pressing too tightly. Leaving a **gap** is the common mistake."
+      },
+      "tags": [
+        "iqlab",
+        "caution"
+      ],
+      "source": "p. 95"
+    },
+    {
+      "id": "ch08-c042",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "A normal nūn = 2 actions. Which one does Ikhfāʾ drop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Normal nūn = (1) tongue tip on the **alveolar ridge** + (2) ghunnah. Ikhfāʾ **conceals action 1** and keeps the ghunnah, with the mouth shaped for the next letter."
+      },
+      "tags": [
+        "ikhfa",
+        "method"
+      ],
+      "source": "p. 96"
+    },
+    {
+      "id": "ch08-c044",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "What should the lips do during Ikhfāʾ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Keep a **small gap** between the lips during the 2-count ghunnah. Lips pressed together = not a proper Ikhfāʾ."
+      },
+      "tags": [
+        "ikhfa",
+        "caution"
+      ],
+      "source": "p. 97"
+    },
+    {
+      "id": "ch08-c048",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Is there a shaddah / stress in Ikhfāʾ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No.** The nūn and the next letter stay **two letters**, not one doubled letter."
+      },
+      "tags": [
+        "ikhfa"
+      ],
+      "source": "p. 97"
+    },
+    {
       "id": "ch08-c009",
+      "step": 3,
       "front": {
         "ar": "وَمِنْ أَهْلِ",
         "en": "Which rule applies to the nūn sākinah here?"
@@ -416,6 +779,7 @@
     },
     {
       "id": "ch08-c010",
+      "step": 3,
       "front": {
         "ar": "مُّؤْمِنٌ خَيْرٌ",
         "en": "Which rule applies to the tanwīn here?"
@@ -435,6 +799,7 @@
     },
     {
       "id": "ch08-c011",
+      "step": 3,
       "front": {
         "ar": "عَنْ عِبَادِهِۦ",
         "en": "Which rule applies to the nūn sākinah here?"
@@ -453,6 +818,7 @@
     },
     {
       "id": "ch08-c012",
+      "step": 3,
       "front": {
         "ar": "مِّنْ غِلٍّ",
         "en": "Which rule applies to the nūn sākinah here?"
@@ -470,91 +836,8 @@
       "source": "p. 90"
     },
     {
-      "id": "ch08-c013",
-      "front": {
-        "ar": "",
-        "en": "How does Iẓhār look in an Arabic Muṣḥaf?"
-      },
-      "back": {
-        "ar": "",
-        "en": "The nūn shows a **sukūn** (نْ) and the two tanwīn marks are written **stacked**. A bare ن or **staggered** tanwīn marks is not Iẓhār. (Urdu/Turkish Muṣḥafs use one tanwīn shape for all cases.)"
-      },
-      "tags": [
-        "izhar",
-        "symbols"
-      ],
-      "source": "p. 90"
-    },
-    {
-      "id": "ch08-c014",
-      "front": {
-        "ar": "إِدْغَام",
-        "en": "What does Idghām mean?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Merging / assimilating.** The nūn sākinah merges into the next letter so the two are pronounced as **one doubled letter** (with shaddah)."
-      },
-      "translit": "idghām",
-      "tags": [
-        "idgham",
-        "definition"
-      ],
-      "source": "p. 91"
-    },
-    {
-      "id": "ch08-c015",
-      "front": {
-        "ar": "",
-        "en": "Which six letters trigger Idghām?"
-      },
-      "back": {
-        "ar": "",
-        "en": "ي ر م ل و ن -- mnemonic **يَرْمَلُونَ** (yarmalūn)."
-      },
-      "tags": [
-        "idgham",
-        "letters"
-      ],
-      "source": "p. 91"
-    },
-    {
-      "id": "ch08-c016",
-      "front": {
-        "ar": "إِدْغَامٌ بِغُنَّةٍ",
-        "en": "Idghām **with ghunnah**: letters and length?"
-      },
-      "back": {
-        "ar": "",
-        "en": "ي ن م و -- mnemonic **يَنْمُو** (yanmū). The nūn disappears except for its nasal sound, held for **2 counts**."
-      },
-      "translit": "idghāmun bighunnah",
-      "tags": [
-        "idgham",
-        "ghunnah",
-        "letters"
-      ],
-      "source": "p. 91"
-    },
-    {
-      "id": "ch08-c017",
-      "front": {
-        "ar": "إِدْغَامٌ بِغَيْرِ غُنَّةٍ",
-        "en": "Idghām **without ghunnah**: letters?"
-      },
-      "back": {
-        "ar": "",
-        "en": "ل and ر only. The nūn merges fully into the لّ / رّ with **no** nasal sound."
-      },
-      "translit": "idghāmun bighayri ghunnah",
-      "tags": [
-        "idgham",
-        "letters"
-      ],
-      "source": "p. 93"
-    },
-    {
       "id": "ch08-c018",
+      "step": 3,
       "front": {
         "ar": "مَن يَعْمَلْ",
         "en": "How is this recited?"
@@ -574,6 +857,7 @@
     },
     {
       "id": "ch08-c019",
+      "step": 3,
       "front": {
         "ar": "وَيْلٌ يَوْمَئِذٍ",
         "en": "Which rule applies to the tanwīn here?"
@@ -593,6 +877,7 @@
     },
     {
       "id": "ch08-c020",
+      "step": 3,
       "front": {
         "ar": "خَلْقٍ نُّعِيدُهُۥ",
         "en": "Which rule applies to the tanwīn here?"
@@ -612,6 +897,7 @@
     },
     {
       "id": "ch08-c021",
+      "step": 3,
       "front": {
         "ar": "مِّن مَّغْرَمٍ مُّثْقَلُونَ",
         "en": "Which rule applies to the nūn and the tanwīn here?"
@@ -630,6 +916,7 @@
     },
     {
       "id": "ch08-c022",
+      "step": 3,
       "front": {
         "ar": "شَىْءٍ وَكِيلٌ",
         "en": "Which rule applies to the tanwīn here?"
@@ -648,24 +935,8 @@
       "source": "p. 92"
     },
     {
-      "id": "ch08-c023",
-      "front": {
-        "ar": "",
-        "en": "What do you apply on a **nūn with shaddah** (نّ)?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Always **Idghām with ghunnah**, 2 counts: نّ = نْ + نَ, i.e. nūn sākinah followed by a nūn (a يَنْمُو letter)."
-      },
-      "tags": [
-        "idgham",
-        "shaddah",
-        "caution"
-      ],
-      "source": "p. 93"
-    },
-    {
       "id": "ch08-c024",
+      "step": 3,
       "front": {
         "ar": "ءَامَنَّا",
         "en": "How is the nūn recited here?"
@@ -685,6 +956,7 @@
     },
     {
       "id": "ch08-c025",
+      "step": 3,
       "front": {
         "ar": "مِن رَّبِّكَ",
         "en": "Which rule applies to the nūn sākinah here?"
@@ -703,6 +975,7 @@
     },
     {
       "id": "ch08-c026",
+      "step": 3,
       "front": {
         "ar": "مِن لَّدُنكَ",
         "en": "Which rule applies to the nūn sākinah here?"
@@ -721,6 +994,7 @@
     },
     {
       "id": "ch08-c027",
+      "step": 3,
       "front": {
         "ar": "لَـَٔايَةً لَّكُمْ",
         "en": "Which rule applies to the tanwīn here?"
@@ -739,23 +1013,162 @@
       "source": "p. 93"
     },
     {
-      "id": "ch08-c028",
+      "id": "ch08-c035",
+      "step": 3,
       "front": {
-        "ar": "",
-        "en": "When does Idghām between two words actually happen?"
+        "ar": "مِنۢ بَعْدِ",
+        "en": "Which rule applies to the nūn sākinah here?"
       },
       "back": {
         "ar": "",
-        "en": "Only when you **keep reading** and link the two words. If you stop on the first word, there is nothing to merge."
+        "en": "**Iqlāb** -- nūn before ب, small mīm above the nūn: \"mim-baʿdi\", ghunnah 2 counts."
       },
+      "quran": "10:3",
+      "translit": "mim baʿdi",
       "tags": [
-        "idgham",
-        "caution"
+        "iqlab",
+        "example"
       ],
-      "source": "p. 92"
+      "source": "p. 94"
+    },
+    {
+      "id": "ch08-c037",
+      "step": 3,
+      "front": {
+        "ar": "رَءُوفٌۢ بِٱلْعِبَادِ",
+        "en": "Which rule applies to the tanwīn here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iqlāb** -- tanwīn before ب: \"raʾūfum-bil-ʿibād\", ghunnah 2 counts."
+      },
+      "quran": "2:207",
+      "translit": "raʾūfum bil-ʿibād",
+      "tags": [
+        "iqlab",
+        "tanwin",
+        "example"
+      ],
+      "source": "p. 94"
+    },
+    {
+      "id": "ch08-c043",
+      "step": 3,
+      "front": {
+        "ar": "مَن تَابَ",
+        "en": "How do you perform Ikhfāʾ here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. Ghunnah for 2 counts **while** shaping the mouth for ت. 2. Then pronounce ت normally, as a separate letter."
+      },
+      "quran": "25:70",
+      "translit": "man tāba",
+      "tags": [
+        "ikhfa",
+        "example"
+      ],
+      "source": "p. 96"
+    },
+    {
+      "id": "ch08-c045",
+      "step": 3,
+      "front": {
+        "ar": "أَن تَذْبَحُوا۟",
+        "en": "Which rule applies to the nūn sākinah here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfāʾ** -- nūn before ت, ghunnah 2 counts."
+      },
+      "quran": "2:67",
+      "translit": "an tadhbaḥū",
+      "tags": [
+        "ikhfa",
+        "example"
+      ],
+      "source": "p. 97"
+    },
+    {
+      "id": "ch08-c046",
+      "step": 3,
+      "front": {
+        "ar": "مِن قَبْلِهِم",
+        "en": "Which rule applies to the nūn sākinah here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfāʾ** -- nūn before ق, ghunnah 2 counts."
+      },
+      "quran": "2:118",
+      "translit": "min qablihim",
+      "tags": [
+        "ikhfa",
+        "example"
+      ],
+      "source": "p. 97"
+    },
+    {
+      "id": "ch08-c047",
+      "step": 3,
+      "front": {
+        "ar": "مِنْ أَمْوَٰلِهِمْ صَدَقَةً تُطَهِّرُهُمْ",
+        "en": "Which rules apply to the nūn and the tanwīn here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhār** on مِنْ (before أ), **Ikhfāʾ** on the tanwīn of صَدَقَةً (before ت)."
+      },
+      "quran": "9:103",
+      "translit": "min ʾamwālihim ṣadaqatan tuṭahhiruhum",
+      "tags": [
+        "ikhfa",
+        "izhar",
+        "example"
+      ],
+      "source": "p. 97"
+    },
+    {
+      "id": "ch08-c050",
+      "step": 3,
+      "front": {
+        "ar": "مَن سَبَقَ",
+        "en": "Light or heavy ghunnah here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light** -- س is a light letter, so the Ikhfāʾ ghunnah is light."
+      },
+      "quran": "11:40",
+      "translit": "man sabaqa",
+      "tags": [
+        "ikhfa",
+        "example"
+      ],
+      "source": "p. 98"
+    },
+    {
+      "id": "ch08-c051",
+      "step": 3,
+      "front": {
+        "ar": "وَلَمَن صَبَرَ",
+        "en": "Light or heavy ghunnah here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** -- ص is a heavy letter, so the Ikhfāʾ ghunnah is heavy."
+      },
+      "quran": "42:43",
+      "translit": "wa laman ṣabara",
+      "tags": [
+        "ikhfa",
+        "example"
+      ],
+      "source": "p. 98"
     },
     {
       "id": "ch08-c029",
+      "step": 4,
       "front": {
         "ar": "",
         "en": "Exception: which four words keep **Iẓhār** although a يَرْمَلُونَ letter follows the nūn?"
@@ -773,6 +1186,7 @@
     },
     {
       "id": "ch08-c030",
+      "step": 4,
       "front": {
         "ar": "صِنْوَانٌ",
         "en": "Why is there no Idghām of the nūn here?"
@@ -792,6 +1206,7 @@
     },
     {
       "id": "ch08-c031",
+      "step": 4,
       "front": {
         "ar": "قِنْوَانٌ",
         "en": "Why is there no Idghām of the nūn here?"
@@ -811,6 +1226,7 @@
     },
     {
       "id": "ch08-c032",
+      "step": 4,
       "front": {
         "ar": "ٱلدُّنْيَا",
         "en": "Why is there no Idghām of the nūn here?"
@@ -829,98 +1245,8 @@
       "source": "p. 94"
     },
     {
-      "id": "ch08-c033",
-      "front": {
-        "ar": "إِقْلَاب",
-        "en": "What does Iqlāb mean, and when does it apply?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Transformation / conversion.** Nūn sākinah before **ب** is turned into a **mīm** with ghunnah (2 counts)."
-      },
-      "translit": "iqlāb",
-      "tags": [
-        "iqlab",
-        "definition"
-      ],
-      "source": "p. 94"
-    },
-    {
-      "id": "ch08-c034",
-      "front": {
-        "ar": "ٱلْأَنۢبِيَآءَ",
-        "en": "Can Iqlāb happen inside a single word?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Yes -- **Iqlāb within one word**: nūn sākinah before ب, recited as a mīm with ghunnah. Iqlāb also occurs between two words."
-      },
-      "quran": "3:112",
-      "translit": "al-ʾambiyāʾa",
-      "tags": [
-        "iqlab",
-        "example"
-      ],
-      "source": "pp. 94-95"
-    },
-    {
-      "id": "ch08-c035",
-      "front": {
-        "ar": "مِنۢ بَعْدِ",
-        "en": "Which rule applies to the nūn sākinah here?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Iqlāb** -- nūn before ب, small mīm above the nūn: \"mim-baʿdi\", ghunnah 2 counts."
-      },
-      "quran": "10:3",
-      "translit": "mim baʿdi",
-      "tags": [
-        "iqlab",
-        "example"
-      ],
-      "source": "p. 94"
-    },
-    {
-      "id": "ch08-c036",
-      "front": {
-        "ar": "بِعَذَابٍۭ بَـِٔيسٍۭ بِمَا",
-        "en": "Where is the Iqlāb sign for tanwīn kasrah?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Below** the word: the small mīm replaces the lower tanwīn mark. Both tanwīns here are before ب -> Iqlāb."
-      },
-      "quran": "7:165",
-      "translit": "bi-ʿadhābim baʾīsim bimā",
-      "tags": [
-        "iqlab",
-        "symbols",
-        "example"
-      ],
-      "source": "pp. 94-95"
-    },
-    {
-      "id": "ch08-c037",
-      "front": {
-        "ar": "رَءُوفٌۢ بِٱلْعِبَادِ",
-        "en": "Which rule applies to the tanwīn here?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Iqlāb** -- tanwīn before ب: \"raʾūfum-bil-ʿibād\", ghunnah 2 counts."
-      },
-      "quran": "2:207",
-      "translit": "raʾūfum bil-ʿibād",
-      "tags": [
-        "iqlab",
-        "tanwin",
-        "example"
-      ],
-      "source": "p. 94"
-    },
-    {
       "id": "ch08-c038",
+      "step": 4,
       "front": {
         "ar": "",
         "en": "Small mīm: how do you tell Iqlāb from the mandatory stop?"
@@ -937,229 +1263,8 @@
       "source": "p. 95"
     },
     {
-      "id": "ch08-c039",
-      "front": {
-        "ar": "",
-        "en": "How should the lips be for the mīm of Iqlāb?"
-      },
-      "back": {
-        "ar": "",
-        "en": "It is a **real mīm**: lips **touch** without pressing too tightly. Leaving a **gap** is the common mistake."
-      },
-      "tags": [
-        "iqlab",
-        "caution"
-      ],
-      "source": "p. 95"
-    },
-    {
-      "id": "ch08-c040",
-      "front": {
-        "ar": "إِخْفَاء",
-        "en": "What does Ikhfāʾ mean?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Concealing / hiding.** Partial articulation of the nūn sākinah."
-      },
-      "translit": "ikhfāʾ",
-      "tags": [
-        "ikhfa",
-        "definition"
-      ],
-      "source": "p. 96"
-    },
-    {
-      "id": "ch08-c041",
-      "front": {
-        "ar": "",
-        "en": "Which letters trigger Ikhfāʾ?"
-      },
-      "back": {
-        "ar": "",
-        "en": "The **15** letters ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك -- every letter left after the 6 of Iẓhār, the 6 of Idghām and the 1 of Iqlāb."
-      },
-      "tags": [
-        "ikhfa",
-        "letters"
-      ],
-      "source": "p. 96"
-    },
-    {
-      "id": "ch08-c042",
-      "front": {
-        "ar": "",
-        "en": "A normal nūn = 2 actions. Which one does Ikhfāʾ drop?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Normal nūn = (1) tongue tip on the **alveolar ridge** + (2) ghunnah. Ikhfāʾ **conceals action 1** and keeps the ghunnah, with the mouth shaped for the next letter."
-      },
-      "tags": [
-        "ikhfa",
-        "method"
-      ],
-      "source": "p. 96"
-    },
-    {
-      "id": "ch08-c043",
-      "front": {
-        "ar": "مَن تَابَ",
-        "en": "How do you perform Ikhfāʾ here?"
-      },
-      "back": {
-        "ar": "",
-        "en": "1. Ghunnah for 2 counts **while** shaping the mouth for ت. 2. Then pronounce ت normally, as a separate letter."
-      },
-      "quran": "25:70",
-      "translit": "man tāba",
-      "tags": [
-        "ikhfa",
-        "example"
-      ],
-      "source": "p. 96"
-    },
-    {
-      "id": "ch08-c044",
-      "front": {
-        "ar": "",
-        "en": "What should the lips do during Ikhfāʾ?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Keep a **small gap** between the lips during the 2-count ghunnah. Lips pressed together = not a proper Ikhfāʾ."
-      },
-      "tags": [
-        "ikhfa",
-        "caution"
-      ],
-      "source": "p. 97"
-    },
-    {
-      "id": "ch08-c045",
-      "front": {
-        "ar": "أَن تَذْبَحُوا۟",
-        "en": "Which rule applies to the nūn sākinah here?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Ikhfāʾ** -- nūn before ت, ghunnah 2 counts."
-      },
-      "quran": "2:67",
-      "translit": "an tadhbaḥū",
-      "tags": [
-        "ikhfa",
-        "example"
-      ],
-      "source": "p. 97"
-    },
-    {
-      "id": "ch08-c046",
-      "front": {
-        "ar": "مِن قَبْلِهِم",
-        "en": "Which rule applies to the nūn sākinah here?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Ikhfāʾ** -- nūn before ق, ghunnah 2 counts."
-      },
-      "quran": "2:118",
-      "translit": "min qablihim",
-      "tags": [
-        "ikhfa",
-        "example"
-      ],
-      "source": "p. 97"
-    },
-    {
-      "id": "ch08-c047",
-      "front": {
-        "ar": "مِنْ أَمْوَٰلِهِمْ صَدَقَةً تُطَهِّرُهُمْ",
-        "en": "Which rules apply to the nūn and the tanwīn here?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Iẓhār** on مِنْ (before أ), **Ikhfāʾ** on the tanwīn of صَدَقَةً (before ت)."
-      },
-      "quran": "9:103",
-      "translit": "min ʾamwālihim ṣadaqatan tuṭahhiruhum",
-      "tags": [
-        "ikhfa",
-        "izhar",
-        "example"
-      ],
-      "source": "p. 97"
-    },
-    {
-      "id": "ch08-c048",
-      "front": {
-        "ar": "",
-        "en": "Is there a shaddah / stress in Ikhfāʾ?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**No.** The nūn and the next letter stay **two letters**, not one doubled letter."
-      },
-      "tags": [
-        "ikhfa"
-      ],
-      "source": "p. 97"
-    },
-    {
-      "id": "ch08-c049",
-      "front": {
-        "ar": "مَخْرَج",
-        "en": "What is a **makhraj**?"
-      },
-      "back": {
-        "ar": "",
-        "en": "The **articulation point** where a sound is produced. The ghunnah of Ikhfāʾ is tied to the makhraj of the letter after the nūn."
-      },
-      "translit": "makhraj",
-      "tags": [
-        "ikhfa",
-        "definition"
-      ],
-      "source": "p. 97"
-    },
-    {
-      "id": "ch08-c050",
-      "front": {
-        "ar": "مَن سَبَقَ",
-        "en": "Light or heavy ghunnah here?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Light** -- س is a light letter, so the Ikhfāʾ ghunnah is light."
-      },
-      "quran": "11:40",
-      "translit": "man sabaqa",
-      "tags": [
-        "ikhfa",
-        "example"
-      ],
-      "source": "p. 98"
-    },
-    {
-      "id": "ch08-c051",
-      "front": {
-        "ar": "وَلَمَن صَبَرَ",
-        "en": "Light or heavy ghunnah here?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Heavy** -- ص is a heavy letter, so the Ikhfāʾ ghunnah is heavy."
-      },
-      "quran": "42:43",
-      "translit": "wa laman ṣabara",
-      "tags": [
-        "ikhfa",
-        "example"
-      ],
-      "source": "p. 98"
-    },
-    {
       "id": "ch08-c052",
+      "step": 4,
       "front": {
         "ar": "مِنكُمْ",
         "en": "Caution: Ikhfāʾ before **ك** and **ق**?"
@@ -1178,6 +1283,7 @@
     },
     {
       "id": "ch08-c053",
+      "step": 4,
       "front": {
         "ar": "",
         "en": "Which rules carry a 2-count ghunnah?"
@@ -1196,6 +1302,7 @@
   "quiz": [
     {
       "id": "ch08-q001",
+      "step": 1,
       "prompt": {
         "en": "In tajweed terminology, how long is a ghunnah held?",
         "ar": ""
@@ -1220,6 +1327,7 @@
     },
     {
       "id": "ch08-q002",
+      "step": 1,
       "prompt": {
         "en": "Which of these is NOT one of the three shapes of Nūn Sākinah?",
         "ar": ""
@@ -1243,31 +1351,8 @@
       "source": "p. 88"
     },
     {
-      "id": "ch08-q003",
-      "prompt": {
-        "en": "What decides which Nūn Sākinah rule applies?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "The letter after the nūn"
-        },
-        {
-          "en": "The letter before the nūn"
-        },
-        {
-          "en": "The vowel on the nūn"
-        },
-        {
-          "en": "Whether the word is a noun or a verb"
-        }
-      ],
-      "correct": 0,
-      "explanation": "All four rules are triggered by the letter that comes after the Nūn Sākinah.",
-      "source": "p. 89"
-    },
-    {
       "id": "ch08-q004",
+      "step": 1,
       "prompt": {
         "en": "Which set is the Iẓhār letters?",
         "ar": ""
@@ -1291,7 +1376,287 @@
       "source": "p. 89"
     },
     {
+      "id": "ch08-q017",
+      "step": 1,
+      "prompt": {
+        "en": "Which set is the Idghām WITHOUT ghunnah letters?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ل ر"
+        },
+        {
+          "en": "ل ن ع م ر"
+        },
+        {
+          "en": "ي ن م و"
+        },
+        {
+          "en": "ب"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Without ghunnah: ل and ر only. ل ن ع م ر is the trap set in Task 2 (ع is an Iẓhār letter).",
+      "source": "p. 93"
+    },
+    {
+      "id": "ch08-q024",
+      "step": 1,
+      "prompt": {
+        "en": "The small mīm on the nūn here means...",
+        "ar": "مِّنۢ بَيْنِ"
+      },
+      "quran": "13:11",
+      "options": [
+        {
+          "en": "Iqlāb: turn the nūn into a mīm with ghunnah"
+        },
+        {
+          "en": "Mandatory stop"
+        },
+        {
+          "en": "Iẓhār: pronounce the nūn clearly"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A small mīm on the nūn / under kasratān = Iqlāb. The mandatory stop is a different mīm-shaped sign after the word.",
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 95"
+    },
+    {
+      "id": "ch08-q027",
+      "step": 1,
+      "prompt": {
+        "en": "How many letters trigger Ikhfāʾ?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "15"
+        },
+        {
+          "en": "6"
+        },
+        {
+          "en": "13"
+        },
+        {
+          "en": "2"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ikhfāʾ has 15 letters: the rest of the alphabet after 6 Iẓhār + 6 Idghām + 1 Iqlāb.",
+      "source": "p. 96"
+    },
+    {
+      "id": "ch08-q035",
+      "step": 1,
+      "prompt": {
+        "en": "Task 2 matching: which set goes with Idghām with ghunnah?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ي ن م و"
+        },
+        {
+          "en": "ي ر م ل و ن"
+        },
+        {
+          "en": "ل ر"
+        },
+        {
+          "en": "ل ن ع م ر"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Key: 4-b (ينمو). يرملون = Idghām in general (1-a); ل ر = without ghunnah (5-g); ل ن ع م ر is the extra set.",
+      "source": "p. 101"
+    },
+    {
+      "id": "ch08-q003",
+      "step": 2,
+      "prompt": {
+        "en": "What decides which Nūn Sākinah rule applies?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "The letter after the nūn"
+        },
+        {
+          "en": "The letter before the nūn"
+        },
+        {
+          "en": "The vowel on the nūn"
+        },
+        {
+          "en": "Whether the word is a noun or a verb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "All four rules are triggered by the letter that comes after the Nūn Sākinah.",
+      "source": "p. 89"
+    },
+    {
+      "id": "ch08-q008",
+      "step": 2,
+      "prompt": {
+        "en": "Why is Iẓhār the only option before the throat letters?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "They are too far from the nūn (tip of the tongue) to merge"
+        },
+        {
+          "en": "They are heavy letters"
+        },
+        {
+          "en": "They always carry a shaddah"
+        },
+        {
+          "en": "They are the letters of the mnemonic يَنْمُو"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Throat letters vs nūn from the tongue tip: too far apart to merge, so the nūn is shown clearly.",
+      "source": "p. 89"
+    },
+    {
+      "id": "ch08-q009",
+      "step": 2,
+      "prompt": {
+        "en": "In an Arabic Muṣḥaf, which sign tells you a nūn takes Iẓhār?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "A sukūn on the nūn (نْ)"
+        },
+        {
+          "en": "A bare nūn with no mark (ن)"
+        },
+        {
+          "en": "A small mīm on the nūn"
+        },
+        {
+          "en": "A shaddah on the nūn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Iẓhār shows نْ and stacked tanwīn marks; a bare nūn / staggered tanwīn means another rule. A small mīm = Iqlāb.",
+      "source": "p. 90"
+    },
+    {
+      "id": "ch08-q018",
+      "step": 2,
+      "prompt": {
+        "en": "Idghām between two words is applied...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "only when you keep reading and link the words"
+        },
+        {
+          "en": "also when you stop on the first word"
+        },
+        {
+          "en": "only inside one word"
+        },
+        {
+          "en": "only on tanwīn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Assimilation happens only if you continue reading and link the words.",
+      "source": "p. 92"
+    },
+    {
+      "id": "ch08-q025",
+      "step": 2,
+      "prompt": {
+        "en": "How should the lips be for the mīm of Iqlāb?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Touching, without pressing too tightly"
+        },
+        {
+          "en": "A small gap between them"
+        },
+        {
+          "en": "Pressed tightly together"
+        },
+        {
+          "en": "Rounded and open"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The Iqlāb mīm is a real mīm: lips touch lightly. A gap (or pressing too hard) is the common mistake.",
+      "source": "p. 95"
+    },
+    {
+      "id": "ch08-q028",
+      "step": 2,
+      "prompt": {
+        "en": "How is Ikhfāʾ performed?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Ghunnah for 2 counts while the mouth takes the shape of the next letter"
+        },
+        {
+          "en": "Clear nūn with the tongue tip on the alveolar ridge, no ghunnah"
+        },
+        {
+          "en": "Merge the nūn into the next letter with a shaddah"
+        },
+        {
+          "en": "Turn the nūn into a mīm with closed lips"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ikhfāʾ conceals the tongue placement of nūn, keeps the ghunnah (2 counts) and shapes the mouth for the next letter.",
+      "source": "p. 96"
+    },
+    {
+      "id": "ch08-q029",
+      "step": 2,
+      "prompt": {
+        "en": "During the ghunnah of Ikhfāʾ, the lips should...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "leave a small gap"
+        },
+        {
+          "en": "touch lightly, as for a mīm"
+        },
+        {
+          "en": "press firmly together"
+        },
+        {
+          "en": "stay wide open"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ikhfāʾ needs a small gap between the lips; lips pressing together = not a proper Ikhfāʾ (that is Iqlāb lip shape).",
+      "source": "p. 97"
+    },
+    {
       "id": "ch08-q005",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
         "ar": "وَمِنْ أَهْلِ"
@@ -1317,6 +1682,7 @@
     },
     {
       "id": "ch08-q006",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
         "ar": "بَغْتَةً أَوْ"
@@ -1342,6 +1708,7 @@
     },
     {
       "id": "ch08-q007",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
         "ar": "وَمِنْ حَيْثُ"
@@ -1366,55 +1733,8 @@
       "source": "p. 90"
     },
     {
-      "id": "ch08-q008",
-      "prompt": {
-        "en": "Why is Iẓhār the only option before the throat letters?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "They are too far from the nūn (tip of the tongue) to merge"
-        },
-        {
-          "en": "They are heavy letters"
-        },
-        {
-          "en": "They always carry a shaddah"
-        },
-        {
-          "en": "They are the letters of the mnemonic يَنْمُو"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Throat letters vs nūn from the tongue tip: too far apart to merge, so the nūn is shown clearly.",
-      "source": "p. 89"
-    },
-    {
-      "id": "ch08-q009",
-      "prompt": {
-        "en": "In an Arabic Muṣḥaf, which sign tells you a nūn takes Iẓhār?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "A sukūn on the nūn (نْ)"
-        },
-        {
-          "en": "A bare nūn with no mark (ن)"
-        },
-        {
-          "en": "A small mīm on the nūn"
-        },
-        {
-          "en": "A shaddah on the nūn"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Iẓhār shows نْ and stacked tanwīn marks; a bare nūn / staggered tanwīn means another rule. A small mīm = Iqlāb.",
-      "source": "p. 90"
-    },
-    {
       "id": "ch08-q010",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
         "ar": "مَن يَعْمَلْ"
@@ -1440,6 +1760,7 @@
     },
     {
       "id": "ch08-q011",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
         "ar": "وَيْلٌ يَوْمَئِذٍ"
@@ -1465,6 +1786,7 @@
     },
     {
       "id": "ch08-q012",
+      "step": 3,
       "prompt": {
         "en": "How long is the ghunnah on the nūn of مِّن here?",
         "ar": "مِّن مَّغْرَمٍ مُّثْقَلُونَ"
@@ -1490,6 +1812,7 @@
     },
     {
       "id": "ch08-q013",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
         "ar": "شَىْءٍ وَكِيلٌ"
@@ -1515,6 +1838,7 @@
     },
     {
       "id": "ch08-q014",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
         "ar": "مِن رَّبِّكَ"
@@ -1540,6 +1864,7 @@
     },
     {
       "id": "ch08-q015",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
         "ar": "مِن لَّدُنكَ"
@@ -1565,6 +1890,7 @@
     },
     {
       "id": "ch08-q016",
+      "step": 3,
       "prompt": {
         "en": "What is applied on the nūn with shaddah here?",
         "ar": "ءَامَنَّا"
@@ -1589,104 +1915,8 @@
       "source": "p. 93"
     },
     {
-      "id": "ch08-q017",
-      "prompt": {
-        "en": "Which set is the Idghām WITHOUT ghunnah letters?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "ل ر"
-        },
-        {
-          "en": "ل ن ع م ر"
-        },
-        {
-          "en": "ي ن م و"
-        },
-        {
-          "en": "ب"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Without ghunnah: ل and ر only. ل ن ع م ر is the trap set in Task 2 (ع is an Iẓhār letter).",
-      "source": "p. 93"
-    },
-    {
-      "id": "ch08-q018",
-      "prompt": {
-        "en": "Idghām between two words is applied...",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "only when you keep reading and link the words"
-        },
-        {
-          "en": "also when you stop on the first word"
-        },
-        {
-          "en": "only inside one word"
-        },
-        {
-          "en": "only on tanwīn"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Assimilation happens only if you continue reading and link the words.",
-      "source": "p. 92"
-    },
-    {
-      "id": "ch08-q019",
-      "prompt": {
-        "en": "Which word keeps Iẓhār although a يَرْمَلُونَ letter follows the nūn?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "ṣinwān"
-        },
-        {
-          "en": "wayluy yawmaʾidhin"
-        },
-        {
-          "en": "mir rabbika"
-        },
-        {
-          "en": "khalqin nuʿīduhū"
-        }
-      ],
-      "correct": 0,
-      "explanation": "ṣinwān is one of the four exception words (dunyā, ṣinwān, qinwān, bunyān): Iẓhār, no Idghām.",
-      "source": "p. 94"
-    },
-    {
-      "id": "ch08-q020",
-      "prompt": {
-        "en": "Which rule applies to the nūn INSIDE بُنْيَٰن?",
-        "ar": "بُنْيَٰنٌ"
-      },
-      "quran": "61:4",
-      "options": [
-        {
-          "en": "Iẓhār (exception word)"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Ikhfāʾ"
-        }
-      ],
-      "correct": 0,
-      "explanation": "بُنْيَان is one of the four exceptions: Iẓhār even though ي follows. (The tanwīn before مَّ is a separate case: Idghām with ghunnah.)",
-      "source": "p. 94"
-    },
-    {
       "id": "ch08-q021",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
         "ar": "مِنۢ بَعْدِ"
@@ -1712,6 +1942,7 @@
     },
     {
       "id": "ch08-q022",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
         "ar": "رَءُوفٌۢ بِٱلْعِبَادِ"
@@ -1737,6 +1968,7 @@
     },
     {
       "id": "ch08-q023",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn inside this word?",
         "ar": "ٱلْأَنۢبِيَآءَ"
@@ -1761,56 +1993,8 @@
       "source": "pp. 94-95"
     },
     {
-      "id": "ch08-q024",
-      "prompt": {
-        "en": "The small mīm on the nūn here means...",
-        "ar": "مِّنۢ بَيْنِ"
-      },
-      "quran": "13:11",
-      "options": [
-        {
-          "en": "Iqlāb: turn the nūn into a mīm with ghunnah"
-        },
-        {
-          "en": "Mandatory stop"
-        },
-        {
-          "en": "Iẓhār: pronounce the nūn clearly"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        }
-      ],
-      "correct": 0,
-      "explanation": "A small mīm on the nūn / under kasratān = Iqlāb. The mandatory stop is a different mīm-shaped sign after the word.",
-      "source": "p. 95"
-    },
-    {
-      "id": "ch08-q025",
-      "prompt": {
-        "en": "How should the lips be for the mīm of Iqlāb?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "Touching, without pressing too tightly"
-        },
-        {
-          "en": "A small gap between them"
-        },
-        {
-          "en": "Pressed tightly together"
-        },
-        {
-          "en": "Rounded and open"
-        }
-      ],
-      "correct": 0,
-      "explanation": "The Iqlāb mīm is a real mīm: lips touch lightly. A gap (or pressing too hard) is the common mistake.",
-      "source": "p. 95"
-    },
-    {
       "id": "ch08-q026",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
         "ar": "مَن تَابَ"
@@ -1835,79 +2019,8 @@
       "source": "p. 96"
     },
     {
-      "id": "ch08-q027",
-      "prompt": {
-        "en": "How many letters trigger Ikhfāʾ?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "15"
-        },
-        {
-          "en": "6"
-        },
-        {
-          "en": "13"
-        },
-        {
-          "en": "2"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Ikhfāʾ has 15 letters: the rest of the alphabet after 6 Iẓhār + 6 Idghām + 1 Iqlāb.",
-      "source": "p. 96"
-    },
-    {
-      "id": "ch08-q028",
-      "prompt": {
-        "en": "How is Ikhfāʾ performed?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "Ghunnah for 2 counts while the mouth takes the shape of the next letter"
-        },
-        {
-          "en": "Clear nūn with the tongue tip on the alveolar ridge, no ghunnah"
-        },
-        {
-          "en": "Merge the nūn into the next letter with a shaddah"
-        },
-        {
-          "en": "Turn the nūn into a mīm with closed lips"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Ikhfāʾ conceals the tongue placement of nūn, keeps the ghunnah (2 counts) and shapes the mouth for the next letter.",
-      "source": "p. 96"
-    },
-    {
-      "id": "ch08-q029",
-      "prompt": {
-        "en": "During the ghunnah of Ikhfāʾ, the lips should...",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "leave a small gap"
-        },
-        {
-          "en": "touch lightly, as for a mīm"
-        },
-        {
-          "en": "press firmly together"
-        },
-        {
-          "en": "stay wide open"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Ikhfāʾ needs a small gap between the lips; lips pressing together = not a proper Ikhfāʾ (that is Iqlāb lip shape).",
-      "source": "p. 97"
-    },
-    {
       "id": "ch08-q030",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
         "ar": "مِن ثَمَرِهِۦٓ"
@@ -1933,6 +2046,7 @@
     },
     {
       "id": "ch08-q031",
+      "step": 3,
       "prompt": {
         "en": "Light or heavy ghunnah on this tanwīn?",
         "ar": "نَفَقَةً صَغِيرَةً"
@@ -1958,6 +2072,7 @@
     },
     {
       "id": "ch08-q032",
+      "step": 3,
       "prompt": {
         "en": "Light or heavy ghunnah here?",
         "ar": "مَن سَبَقَ"
@@ -1982,80 +2097,8 @@
       "source": "p. 98"
     },
     {
-      "id": "ch08-q033",
-      "prompt": {
-        "en": "What does the book warn about Ikhfāʾ before ك and ق, as here?",
-        "ar": "مِن قَبْلُ"
-      },
-      "quran": "2:25",
-      "options": [
-        {
-          "en": "Perform it closer to Iẓhār, with no gap between the articulators"
-        },
-        {
-          "en": "Turn the nūn into a mīm"
-        },
-        {
-          "en": "Merge the nūn with a shaddah"
-        },
-        {
-          "en": "Drop the ghunnah completely"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Before ك and ق, Ikhfāʾ is closer to Iẓhār in performance: no gap between back of the tongue and soft palate.",
-      "source": "p. 98"
-    },
-    {
-      "id": "ch08-q034",
-      "prompt": {
-        "en": "Which rule has a 2-count ghunnah but NO shaddah (two separate letters)?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iẓhār"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Ikhfāʾ: ghunnah yes, shaddah no. Idghām merges into a doubled letter; Iẓhār has neither.",
-      "source": "p. 97"
-    },
-    {
-      "id": "ch08-q035",
-      "prompt": {
-        "en": "Task 2 matching: which set goes with Idghām with ghunnah?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "ي ن م و"
-        },
-        {
-          "en": "ي ر م ل و ن"
-        },
-        {
-          "en": "ل ر"
-        },
-        {
-          "en": "ل ن ع م ر"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Key: 4-b (ينمو). يرملون = Idghām in general (1-a); ل ر = without ghunnah (5-g); ل ن ع م ر is the extra set.",
-      "source": "p. 101"
-    },
-    {
       "id": "ch08-q036",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
         "ar": "ءَايَةٌ مِّن رَّبِّهِۦ"
@@ -2081,6 +2124,7 @@
     },
     {
       "id": "ch08-q037",
+      "step": 3,
       "prompt": {
         "en": "Task 3.2: which rule applies to the nūn of مِّن here?",
         "ar": "مِّن رَّبِّهِۦ"
@@ -2106,6 +2150,7 @@
     },
     {
       "id": "ch08-q038",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
         "ar": "لِسَانًا فَأَرْسِلْهُ"
@@ -2131,6 +2176,7 @@
     },
     {
       "id": "ch08-q039",
+      "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
         "ar": "رِدْءًا يُصَدِّقُنِىٓ"
@@ -2156,6 +2202,7 @@
     },
     {
       "id": "ch08-q040",
+      "step": 3,
       "prompt": {
         "en": "Task 3.7: which rules apply to أَن and to the tanwīn of أَيْمَٰنٌۢ?",
         "ar": "أَن تُرَدَّ أَيْمَٰنٌۢ بَعْدَ"
@@ -2178,6 +2225,108 @@
       "correct": 0,
       "explanation": "أَن before ت -> Ikhfāʾ; tanwīn before ب -> Iqlāb (answer key).",
       "source": "p. 102"
+    },
+    {
+      "id": "ch08-q019",
+      "step": 4,
+      "prompt": {
+        "en": "Which word keeps Iẓhār although a يَرْمَلُونَ letter follows the nūn?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ṣinwān"
+        },
+        {
+          "en": "wayluy yawmaʾidhin"
+        },
+        {
+          "en": "mir rabbika"
+        },
+        {
+          "en": "khalqin nuʿīduhū"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ṣinwān is one of the four exception words (dunyā, ṣinwān, qinwān, bunyān): Iẓhār, no Idghām.",
+      "source": "p. 94"
+    },
+    {
+      "id": "ch08-q020",
+      "step": 4,
+      "prompt": {
+        "en": "Which rule applies to the nūn INSIDE بُنْيَٰن?",
+        "ar": "بُنْيَٰنٌ"
+      },
+      "quran": "61:4",
+      "options": [
+        {
+          "en": "Iẓhār (exception word)"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "بُنْيَان is one of the four exceptions: Iẓhār even though ي follows. (The tanwīn before مَّ is a separate case: Idghām with ghunnah.)",
+      "source": "p. 94"
+    },
+    {
+      "id": "ch08-q034",
+      "step": 4,
+      "prompt": {
+        "en": "Which rule has a 2-count ghunnah but NO shaddah (two separate letters)?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iẓhār"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ikhfāʾ: ghunnah yes, shaddah no. Idghām merges into a doubled letter; Iẓhār has neither.",
+      "source": "p. 97"
+    },
+    {
+      "id": "ch08-q033",
+      "step": 4,
+      "prompt": {
+        "en": "What does the book warn about Ikhfāʾ before ك and ق, as here?",
+        "ar": "مِن قَبْلُ"
+      },
+      "quran": "2:25",
+      "options": [
+        {
+          "en": "Perform it closer to Iẓhār, with no gap between the articulators"
+        },
+        {
+          "en": "Turn the nūn into a mīm"
+        },
+        {
+          "en": "Merge the nūn with a shaddah"
+        },
+        {
+          "en": "Drop the ghunnah completely"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Before ك and ق, Ikhfāʾ is closer to Iẓhār in performance: no gap between back of the tongue and soft palate.",
+      "source": "p. 98"
     }
   ]
 }

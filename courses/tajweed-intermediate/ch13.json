@@ -308,7 +308,8 @@
       "tags": [
         "definition"
       ],
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 1
     },
     {
       "id": "ch13-c002",
@@ -323,22 +324,8 @@
       "tags": [
         "definition"
       ],
-      "source": "p. 148"
-    },
-    {
-      "id": "ch13-c003",
-      "front": {
-        "ar": "",
-        "en": "Why do Arabs avoid two consonants in a row?"
-      },
-      "back": {
-        "ar": "",
-        "en": "It makes the word **too heavy** to pronounce (like two south poles of a magnet repelling), so the sukūn on the first is replaced with a short vowel."
-      },
-      "tags": [
-        "definition"
-      ],
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 1
     },
     {
       "id": "ch13-c004",
@@ -353,7 +340,57 @@
       "tags": [
         "cases"
       ],
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 1
+    },
+    {
+      "id": "ch13-c025",
+      "front": {
+        "ar": "",
+        "en": "What is the Nūn Quṭnī?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The name used in **Urdu and Turkish Muṣḥafs** for case 1 (tanwīn + Hamzat al-Waṣl), shown as a **small nūn on top of the tanwīn**."
+      },
+      "tags": [
+        "nun-qutni"
+      ],
+      "source": "p. 150",
+      "step": 1
+    },
+    {
+      "id": "ch13-c043",
+      "front": {
+        "ar": "ـًۨ",
+        "en": "Small nūn on top of a tanwīn (Urdu/Turkish Muṣḥaf)"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nūn Quṭnī**: tanwīn followed by Hamzat al-Waṣl. Add a **kasrah** to the tanwīn's nūn and drop the hamzah (not printed in the Arabic Muṣḥaf)."
+      },
+      "tags": [
+        "symbol",
+        "nun-qutni"
+      ],
+      "source": "p. 150",
+      "step": 1
+    },
+    {
+      "id": "ch13-c003",
+      "front": {
+        "ar": "",
+        "en": "Why do Arabs avoid two consonants in a row?"
+      },
+      "back": {
+        "ar": "",
+        "en": "It makes the word **too heavy** to pronounce (like two south poles of a magnet repelling), so the sukūn on the first is replaced with a short vowel."
+      },
+      "tags": [
+        "definition"
+      ],
+      "source": "p. 148",
+      "step": 2
     },
     {
       "id": "ch13-c005",
@@ -368,7 +405,8 @@
       "tags": [
         "same-word"
       ],
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 2
     },
     {
       "id": "ch13-c006",
@@ -383,7 +421,120 @@
       "tags": [
         "same-word"
       ],
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 2
+    },
+    {
+      "id": "ch13-c012",
+      "front": {
+        "ar": "",
+        "en": "Why does a shaddah after a Madd letter make two consonants?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd letters (ا و ى) are **always in a state of sukūn**, and a shaddah contains a letter with sukūn."
+      },
+      "tags": [
+        "same-word"
+      ],
+      "source": "p. 148",
+      "step": 2
+    },
+    {
+      "id": "ch13-c014",
+      "front": {
+        "ar": "",
+        "en": "Two words where a consonant ends the first and starts the second: what usually happens?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Most cases are **already prevented in the Muṣḥaf**: the tashkīl gives the first word a vowel. Just read them as they are."
+      },
+      "tags": [
+        "two-words"
+      ],
+      "source": "p. 149",
+      "step": 2
+    },
+    {
+      "id": "ch13-c018",
+      "front": {
+        "ar": "",
+        "en": "Which two cases across words cannot be prevented by tashkīl?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. **Tanwīn + Hamzat al-Waṣl**. 2. **Madd letter + Hamzat al-Waṣl**."
+      },
+      "tags": [
+        "two-words"
+      ],
+      "source": "pp. 149-150",
+      "step": 2
+    },
+    {
+      "id": "ch13-c019",
+      "front": {
+        "ar": "",
+        "en": "Why does tanwīn before Hamzat al-Waṣl give two consonants?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Tanwīn is essentially a **nūn sākinah**; Hamzat al-Waṣl is always followed by a sākin letter and is **dropped** when you keep reading."
+      },
+      "tags": [
+        "tanwin-wasl"
+      ],
+      "source": "p. 149",
+      "step": 2
+    },
+    {
+      "id": "ch13-c020",
+      "front": {
+        "ar": "",
+        "en": "Case 1 (tanwīn + Hamzat al-Waṣl): how is it prevented?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Add a **kasrah to the nūn sākinah** of the tanwīn at the end of the first word."
+      },
+      "tags": [
+        "tanwin-wasl"
+      ],
+      "source": "p. 149",
+      "step": 2
+    },
+    {
+      "id": "ch13-c027",
+      "front": {
+        "ar": "",
+        "en": "Case 2 (Madd letter + Hamzat al-Waṣl): how is it prevented?"
+      },
+      "back": {
+        "ar": "",
+        "en": "By **completely dropping the Madd letter** at the end of the first word, so there is no Madd."
+      },
+      "tags": [
+        "madd-wasl"
+      ],
+      "source": "p. 150",
+      "step": 2
+    },
+    {
+      "id": "ch13-c034",
+      "front": {
+        "ar": "",
+        "en": "In both two-word cases, what happens to Hamzat al-Waṣl itself?"
+      },
+      "back": {
+        "ar": "",
+        "en": "It is **dropped** when you keep on reading (Ch 6); you join straight onto the sākin letter after it."
+      },
+      "tags": [
+        "two-words"
+      ],
+      "source": "p. 150",
+      "step": 2
     },
     {
       "id": "ch13-c007",
@@ -401,7 +552,8 @@
         "same-word",
         "stopping"
       ],
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 3
     },
     {
       "id": "ch13-c008",
@@ -419,7 +571,8 @@
         "same-word",
         "stopping"
       ],
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 3
     },
     {
       "id": "ch13-c009",
@@ -437,7 +590,8 @@
         "same-word",
         "stopping"
       ],
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 3
     },
     {
       "id": "ch13-c010",
@@ -455,7 +609,8 @@
         "same-word",
         "madd-lazim"
       ],
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 3
     },
     {
       "id": "ch13-c011",
@@ -473,55 +628,8 @@
         "same-word",
         "madd-lazim"
       ],
-      "source": "p. 148"
-    },
-    {
-      "id": "ch13-c012",
-      "front": {
-        "ar": "",
-        "en": "Why does a shaddah after a Madd letter make two consonants?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Madd letters (ا و ى) are **always in a state of sukūn**, and a shaddah contains a letter with sukūn."
-      },
-      "tags": [
-        "same-word"
-      ],
-      "source": "p. 148"
-    },
-    {
-      "id": "ch13-c013",
-      "front": {
-        "ar": "ٱلْجَآنَّ",
-        "en": "Stopping here: how many consonants follow one another?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Three**: the Madd alif, the first nūn (original sukūn) and the second nūn (temporary sukūn). Still acceptable, read normally."
-      },
-      "quran": "55:15",
-      "translit": "al-jānn",
-      "tags": [
-        "same-word",
-        "stopping"
-      ],
-      "source": "p. 149"
-    },
-    {
-      "id": "ch13-c014",
-      "front": {
-        "ar": "",
-        "en": "Two words where a consonant ends the first and starts the second: what usually happens?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Most cases are **already prevented in the Muṣḥaf**: the tashkīl gives the first word a vowel. Just read them as they are."
-      },
-      "tags": [
-        "two-words"
-      ],
-      "source": "p. 149"
+      "source": "p. 148",
+      "step": 3
     },
     {
       "id": "ch13-c015",
@@ -539,7 +647,8 @@
         "two-words",
         "pre-fixed"
       ],
-      "source": "p. 149"
+      "source": "p. 149",
+      "step": 3
     },
     {
       "id": "ch13-c016",
@@ -557,7 +666,8 @@
         "two-words",
         "pre-fixed"
       ],
-      "source": "p. 149"
+      "source": "p. 149",
+      "step": 3
     },
     {
       "id": "ch13-c017",
@@ -575,52 +685,8 @@
         "two-words",
         "pre-fixed"
       ],
-      "source": "p. 149"
-    },
-    {
-      "id": "ch13-c018",
-      "front": {
-        "ar": "",
-        "en": "Which two cases across words cannot be prevented by tashkīl?"
-      },
-      "back": {
-        "ar": "",
-        "en": "1. **Tanwīn + Hamzat al-Waṣl**. 2. **Madd letter + Hamzat al-Waṣl**."
-      },
-      "tags": [
-        "two-words"
-      ],
-      "source": "pp. 149-150"
-    },
-    {
-      "id": "ch13-c019",
-      "front": {
-        "ar": "",
-        "en": "Why does tanwīn before Hamzat al-Waṣl give two consonants?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Tanwīn is essentially a **nūn sākinah**; Hamzat al-Waṣl is always followed by a sākin letter and is **dropped** when you keep reading."
-      },
-      "tags": [
-        "tanwin-wasl"
-      ],
-      "source": "p. 149"
-    },
-    {
-      "id": "ch13-c020",
-      "front": {
-        "ar": "",
-        "en": "Case 1 (tanwīn + Hamzat al-Waṣl): how is it prevented?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Add a **kasrah to the nūn sākinah** of the tanwīn at the end of the first word."
-      },
-      "tags": [
-        "tanwin-wasl"
-      ],
-      "source": "p. 149"
+      "source": "p. 149",
+      "step": 3
     },
     {
       "id": "ch13-c021",
@@ -637,7 +703,8 @@
       "tags": [
         "tanwin-wasl"
       ],
-      "source": "p. 149"
+      "source": "p. 149",
+      "step": 3
     },
     {
       "id": "ch13-c022",
@@ -654,7 +721,8 @@
       "tags": [
         "tanwin-wasl"
       ],
-      "source": "p. 149"
+      "source": "p. 149",
+      "step": 3
     },
     {
       "id": "ch13-c023",
@@ -671,7 +739,8 @@
       "tags": [
         "tanwin-wasl"
       ],
-      "source": "p. 149"
+      "source": "p. 149",
+      "step": 3
     },
     {
       "id": "ch13-c024",
@@ -688,52 +757,8 @@
       "tags": [
         "tanwin-wasl"
       ],
-      "source": "p. 149"
-    },
-    {
-      "id": "ch13-c025",
-      "front": {
-        "ar": "",
-        "en": "What is the Nūn Quṭnī?"
-      },
-      "back": {
-        "ar": "",
-        "en": "The name used in **Urdu and Turkish Muṣḥafs** for case 1 (tanwīn + Hamzat al-Waṣl), shown as a **small nūn on top of the tanwīn**."
-      },
-      "tags": [
-        "nun-qutni"
-      ],
-      "source": "p. 150"
-    },
-    {
-      "id": "ch13-c026",
-      "front": {
-        "ar": "",
-        "en": "Does the Arabic Muṣḥaf print the Nūn Quṭnī?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**No.** You must recognise tanwīn + Hamzat al-Waṣl yourself and add the kasrah."
-      },
-      "tags": [
-        "nun-qutni"
-      ],
-      "source": "p. 150"
-    },
-    {
-      "id": "ch13-c027",
-      "front": {
-        "ar": "",
-        "en": "Case 2 (Madd letter + Hamzat al-Waṣl): how is it prevented?"
-      },
-      "back": {
-        "ar": "",
-        "en": "By **completely dropping the Madd letter** at the end of the first word, so there is no Madd."
-      },
-      "tags": [
-        "madd-wasl"
-      ],
-      "source": "p. 150"
+      "source": "p. 149",
+      "step": 3
     },
     {
       "id": "ch13-c028",
@@ -750,25 +775,8 @@
       "tags": [
         "madd-wasl"
       ],
-      "source": "p. 150"
-    },
-    {
-      "id": "ch13-c029",
-      "front": {
-        "ar": "وَقَالَا",
-        "en": "You stop on this word. What happens to the final alif?"
-      },
-      "back": {
-        "ar": "",
-        "en": "It is pronounced normally with its **Natural Madd (2 counts)**. The alif is dropped only when you link the two words."
-      },
-      "quran": "27:15",
-      "translit": "wa qālā",
-      "tags": [
-        "madd-wasl",
-        "stopping"
-      ],
-      "source": "p. 150"
+      "source": "p. 150",
+      "step": 3
     },
     {
       "id": "ch13-c030",
@@ -785,7 +793,8 @@
       "tags": [
         "madd-wasl"
       ],
-      "source": "p. 150"
+      "source": "p. 150",
+      "step": 3
     },
     {
       "id": "ch13-c031",
@@ -802,7 +811,8 @@
       "tags": [
         "madd-wasl"
       ],
-      "source": "p. 150"
+      "source": "p. 150",
+      "step": 3
     },
     {
       "id": "ch13-c032",
@@ -819,7 +829,8 @@
       "tags": [
         "madd-wasl"
       ],
-      "source": "p. 150"
+      "source": "p. 150",
+      "step": 3
     },
     {
       "id": "ch13-c033",
@@ -836,37 +847,8 @@
       "tags": [
         "madd-wasl"
       ],
-      "source": "p. 152"
-    },
-    {
-      "id": "ch13-c034",
-      "front": {
-        "ar": "",
-        "en": "In both two-word cases, what happens to Hamzat al-Waṣl itself?"
-      },
-      "back": {
-        "ar": "",
-        "en": "It is **dropped** when you keep on reading (Ch 6); you join straight onto the sākin letter after it."
-      },
-      "tags": [
-        "two-words"
-      ],
-      "source": "p. 150"
-    },
-    {
-      "id": "ch13-c035",
-      "front": {
-        "ar": "",
-        "en": "Poster summary: same word vs two words?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Same word** (Madd letter + shaddah, temporary sukūn): no changes. **Two words**: tanwīn -> add kasrah; Madd letter -> remove it."
-      },
-      "tags": [
-        "summary"
-      ],
-      "source": "pp. 151-152"
+      "source": "p. 152",
+      "step": 3
     },
     {
       "id": "ch13-c036",
@@ -884,7 +866,8 @@
         "madd-wasl",
         "discussion"
       ],
-      "source": "p. 153"
+      "source": "p. 153",
+      "step": 3
     },
     {
       "id": "ch13-c037",
@@ -902,25 +885,8 @@
         "madd-wasl",
         "discussion"
       ],
-      "source": "p. 153"
-    },
-    {
-      "id": "ch13-c038",
-      "front": {
-        "ar": "يَٰصَٰحِبَىِ ٱلسِّجْنِ",
-        "en": "Is there an Iltiqāʾ As-Sākinain to fix?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**No.** The yāʾ already carries a kasrah in the Muṣḥaf, so it is not a sākin Madd letter: read as written."
-      },
-      "quran": "12:39",
-      "translit": "yā ṣāḥibayis-sijni",
-      "tags": [
-        "pre-fixed",
-        "discussion"
-      ],
-      "source": "p. 153"
+      "source": "p. 153",
+      "step": 3
     },
     {
       "id": "ch13-c039",
@@ -938,7 +904,8 @@
         "madd-wasl",
         "discussion"
       ],
-      "source": "p. 153"
+      "source": "p. 153",
+      "step": 3
     },
     {
       "id": "ch13-c040",
@@ -956,7 +923,8 @@
         "madd-wasl",
         "discussion"
       ],
-      "source": "p. 153"
+      "source": "p. 153",
+      "step": 3
     },
     {
       "id": "ch13-c041",
@@ -974,7 +942,8 @@
         "tanwin-wasl",
         "discussion"
       ],
-      "source": "p. 154"
+      "source": "p. 154",
+      "step": 3
     },
     {
       "id": "ch13-c042",
@@ -992,7 +961,97 @@
         "tanwin-wasl",
         "discussion"
       ],
-      "source": "p. 154"
+      "source": "p. 154",
+      "step": 3
+    },
+    {
+      "id": "ch13-c013",
+      "front": {
+        "ar": "ٱلْجَآنَّ",
+        "en": "Stopping here: how many consonants follow one another?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Three**: the Madd alif, the first nūn (original sukūn) and the second nūn (temporary sukūn). Still acceptable, read normally."
+      },
+      "quran": "55:15",
+      "translit": "al-jānn",
+      "tags": [
+        "same-word",
+        "stopping"
+      ],
+      "source": "p. 149",
+      "step": 4
+    },
+    {
+      "id": "ch13-c026",
+      "front": {
+        "ar": "",
+        "en": "Does the Arabic Muṣḥaf print the Nūn Quṭnī?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No.** You must recognise tanwīn + Hamzat al-Waṣl yourself and add the kasrah."
+      },
+      "tags": [
+        "nun-qutni"
+      ],
+      "source": "p. 150",
+      "step": 4
+    },
+    {
+      "id": "ch13-c029",
+      "front": {
+        "ar": "وَقَالَا",
+        "en": "You stop on this word. What happens to the final alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "It is pronounced normally with its **Natural Madd (2 counts)**. The alif is dropped only when you link the two words."
+      },
+      "quran": "27:15",
+      "translit": "wa qālā",
+      "tags": [
+        "madd-wasl",
+        "stopping"
+      ],
+      "source": "p. 150",
+      "step": 4
+    },
+    {
+      "id": "ch13-c035",
+      "front": {
+        "ar": "",
+        "en": "Poster summary: same word vs two words?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Same word** (Madd letter + shaddah, temporary sukūn): no changes. **Two words**: tanwīn -> add kasrah; Madd letter -> remove it."
+      },
+      "tags": [
+        "summary"
+      ],
+      "source": "pp. 151-152",
+      "step": 4
+    },
+    {
+      "id": "ch13-c038",
+      "front": {
+        "ar": "يَٰصَٰحِبَىِ ٱلسِّجْنِ",
+        "en": "Is there an Iltiqāʾ As-Sākinain to fix?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No.** The yāʾ already carries a kasrah in the Muṣḥaf, so it is not a sākin Madd letter: read as written."
+      },
+      "quran": "12:39",
+      "translit": "yā ṣāḥibayis-sijni",
+      "tags": [
+        "pre-fixed",
+        "discussion"
+      ],
+      "source": "p. 153",
+      "step": 4
     }
   ],
   "quiz": [
@@ -1018,7 +1077,8 @@
       ],
       "correct": 0,
       "explanation": "Iltiqāʾ As-Sākinain = two consecutive consonants (sākin letters); the rule prevents them from following one another.",
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 1
     },
     {
       "id": "ch13-q002",
@@ -1042,7 +1102,33 @@
       ],
       "correct": 0,
       "explanation": "A consonant is any letter free from the three short vowels, whether it shows a sukūn or no symbol at all (like Madd letters).",
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 1
+    },
+    {
+      "id": "ch13-q016",
+      "prompt": {
+        "en": "What is the Nūn Quṭnī?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "A small nūn on the tanwīn in Urdu/Turkish Muṣḥafs, marking tanwīn + Hamzat al-Waṣl"
+        },
+        {
+          "en": "The small mīm sign for Iqlāb"
+        },
+        {
+          "en": "A nūn with shaddah read with ghunnah"
+        },
+        {
+          "en": "A printed kasrah on the final nūn of man before Hamzat al-Waṣl"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nūn Quṭnī is the name given in Urdu and Turkish Muṣḥafs to the tanwīn + Hamzat al-Waṣl case; the Arabic Muṣḥaf does not print it.",
+      "source": "p. 150",
+      "step": 1
     },
     {
       "id": "ch13-q003",
@@ -1066,7 +1152,130 @@
       ],
       "correct": 0,
       "explanation": "Within one word Iltiqāʾ As-Sākinain causes no problem; it is pronounced normally.",
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 2
+    },
+    {
+      "id": "ch13-q010",
+      "prompt": {
+        "en": "How many two-word cases cannot be prevented by adding tashkīl?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Two"
+        },
+        {
+          "en": "One"
+        },
+        {
+          "en": "Three"
+        },
+        {
+          "en": "Four"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanwīn + Hamzat al-Waṣl, and Madd letter + Hamzat al-Waṣl.",
+      "source": "p. 149",
+      "step": 2
+    },
+    {
+      "id": "ch13-q012",
+      "prompt": {
+        "en": "Why does tanwīn before Hamzat al-Waṣl produce two consonants?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Tanwīn is a nūn sākinah, and Hamzat al-Waṣl drops leaving a sākin letter"
+        },
+        {
+          "en": "Tanwīn always has a shaddah"
+        },
+        {
+          "en": "Hamzat al-Waṣl always carries a sukūn"
+        },
+        {
+          "en": "The tanwīn is a Madd letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanwīn is essentially a nūn sākinah; Hamzat al-Waṣl is always followed by a sākin letter and is dropped when you keep reading.",
+      "source": "p. 149",
+      "step": 2
+    },
+    {
+      "id": "ch13-q022",
+      "prompt": {
+        "en": "When you keep reading into a word that starts with Hamzat al-Waṣl, the hamzah is...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Dropped"
+        },
+        {
+          "en": "Pronounced with kasrah"
+        },
+        {
+          "en": "Pronounced with fatḥah"
+        },
+        {
+          "en": "Doubled"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzat al-Waṣl is pronounced only when starting; when continuing it is dropped (Ch 6), which is what exposes the sākin letter.",
+      "source": "p. 150",
+      "step": 2
+    },
+    {
+      "id": "ch13-q031",
+      "prompt": {
+        "en": "Which fix matches each two-word case?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Tanwīn -> add kasrah; Madd letter -> drop it"
+        },
+        {
+          "en": "Tanwīn -> drop it; Madd letter -> add kasrah"
+        },
+        {
+          "en": "Both -> add kasrah"
+        },
+        {
+          "en": "Both -> drop the last letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Poster: Add kasrah to tanwīn; Remove Madd letter.",
+      "source": "pp. 151-152",
+      "step": 2
+    },
+    {
+      "id": "ch13-q024",
+      "prompt": {
+        "en": "True or false: a long vowel followed by Hamzat al-Waṣl always triggers Iltiqāʾ As-Sākinain.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False: only alif triggers it"
+        },
+        {
+          "en": "False: only when stopping"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Answer key: True. Madd letters are always sākin and the letter after Hamzat al-Waṣl is sākin, so connecting always meets two consonants.",
+      "source": "p. 153",
+      "step": 2
     },
     {
       "id": "ch13-q004",
@@ -1091,7 +1300,8 @@
       ],
       "correct": 0,
       "explanation": "The ṣād has an original sukūn and the rāʾ gets a temporary sukūn on stopping: same word, read normally.",
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 3
     },
     {
       "id": "ch13-q005",
@@ -1116,7 +1326,8 @@
       ],
       "correct": 0,
       "explanation": "The sākin alif is followed by a shaddah (whose first half is sākin): the Madd Lāzim case of Chapter 5.",
-      "source": "p. 148"
+      "source": "p. 148",
+      "step": 3
     },
     {
       "id": "ch13-q006",
@@ -1141,32 +1352,8 @@
       ],
       "correct": 0,
       "explanation": "Madd letter + shaddah in one word is Madd Lāzim: read normally, 6 counts. Nothing is dropped inside one word.",
-      "source": "p. 148"
-    },
-    {
-      "id": "ch13-q007",
-      "prompt": {
-        "en": "Stopping on this word, how many consonants follow one another at the end?",
-        "ar": "ٱلْجَآنَّ"
-      },
-      "quran": "55:15",
-      "options": [
-        {
-          "en": "Three"
-        },
-        {
-          "en": "Two"
-        },
-        {
-          "en": "One"
-        },
-        {
-          "en": "Four"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Madd alif + first nūn (original sukūn) + second nūn (temporary sukūn): three, still read normally.",
-      "source": "p. 149"
+      "source": "p. 148",
+      "step": 3
     },
     {
       "id": "ch13-q008",
@@ -1191,154 +1378,8 @@
       ],
       "correct": 0,
       "explanation": "Most two-word cases are prevented in the Muṣḥaf in advance; you simply read them as written.",
-      "source": "p. 149"
-    },
-    {
-      "id": "ch13-q009",
-      "prompt": {
-        "en": "Which of these needs YOU to apply a fix (it is not already printed)?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "nūḥun + ibnahū (11:42)"
-        },
-        {
-          "en": "lakumu + al-yawma (8:48)"
-        },
-        {
-          "en": "ami + irtābū (24:50)"
-        },
-        {
-          "en": "mani + ihtadā (17:15)"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Tanwīn + Hamzat al-Waṣl cannot be fixed by tashkīl; you add the kasrah (nūḥunib-nahū). The others already show the vowel.",
-      "source": "p. 149"
-    },
-    {
-      "id": "ch13-q010",
-      "prompt": {
-        "en": "How many two-word cases cannot be prevented by adding tashkīl?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "Two"
-        },
-        {
-          "en": "One"
-        },
-        {
-          "en": "Three"
-        },
-        {
-          "en": "Four"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Tanwīn + Hamzat al-Waṣl, and Madd letter + Hamzat al-Waṣl.",
-      "source": "p. 149"
-    },
-    {
-      "id": "ch13-q011",
-      "prompt": {
-        "en": "How is this read when the words are connected?",
-        "ar": "نُوحٌ ٱبْنَهُۥ"
-      },
-      "quran": "11:42",
-      "options": [
-        {
-          "en": "nūḥunib-nahū"
-        },
-        {
-          "en": "nūḥun ibnahū (hamzah pronounced)"
-        },
-        {
-          "en": "nūḥub-nahū (nūn dropped)"
-        },
-        {
-          "en": "nūḥunab-nahū (fatḥah added)"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Tanwīn + Hamzat al-Waṣl: the tanwīn's nūn takes a kasrah and the hamzah is dropped.",
-      "source": "p. 149"
-    },
-    {
-      "id": "ch13-q012",
-      "prompt": {
-        "en": "Why does tanwīn before Hamzat al-Waṣl produce two consonants?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "Tanwīn is a nūn sākinah, and Hamzat al-Waṣl drops leaving a sākin letter"
-        },
-        {
-          "en": "Tanwīn always has a shaddah"
-        },
-        {
-          "en": "Hamzat al-Waṣl always carries a sukūn"
-        },
-        {
-          "en": "The tanwīn is a Madd letter"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Tanwīn is essentially a nūn sākinah; Hamzat al-Waṣl is always followed by a sākin letter and is dropped when you keep reading.",
-      "source": "p. 149"
-    },
-    {
-      "id": "ch13-q013",
-      "prompt": {
-        "en": "Connected reading: which vowel does the tanwīn's nūn take?",
-        "ar": "قَوْمًا ۙ ٱللَّهُ"
-      },
-      "quran": "7:164",
-      "options": [
-        {
-          "en": "Kasrah"
-        },
-        {
-          "en": "Fatḥah"
-        },
-        {
-          "en": "Ḍammah"
-        },
-        {
-          "en": "None: the tanwīn is dropped"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Whatever the tanwīn type, its nūn takes a kasrah: qawmanil-lāhu.",
-      "source": "p. 149"
-    },
-    {
-      "id": "ch13-q014",
-      "prompt": {
-        "en": "How is this read when connected?",
-        "ar": "يَوْمَئِذٍ ٱلْحَقُّ"
-      },
-      "quran": "25:26",
-      "options": [
-        {
-          "en": "yawmaʾidhinil-ḥaqqu"
-        },
-        {
-          "en": "yawmaʾidhil-ḥaqqu"
-        },
-        {
-          "en": "yawmaʾidhin al-ḥaqqu"
-        },
-        {
-          "en": "yawmaʾidhanil-ḥaqqu"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Tanwīn + Hamzat al-Waṣl -> nūn with kasrah; the hamzah is not pronounced and the tanwīn is not dropped.",
-      "source": "p. 149"
+      "source": "p. 149",
+      "step": 3
     },
     {
       "id": "ch13-q015",
@@ -1363,31 +1404,86 @@
       ],
       "correct": 0,
       "explanation": "The first word ends with tanwīn ḍamm and the second starts with Hamzat al-Waṣl: wa amwāluniq-taraftumūhā.",
-      "source": "p. 149"
+      "source": "p. 149",
+      "step": 3
     },
     {
-      "id": "ch13-q016",
+      "id": "ch13-q011",
       "prompt": {
-        "en": "What is the Nūn Quṭnī?",
-        "ar": ""
+        "en": "How is this read when the words are connected?",
+        "ar": "نُوحٌ ٱبْنَهُۥ"
       },
+      "quran": "11:42",
       "options": [
         {
-          "en": "A small nūn on the tanwīn in Urdu/Turkish Muṣḥafs, marking tanwīn + Hamzat al-Waṣl"
+          "en": "nūḥunib-nahū"
         },
         {
-          "en": "The small mīm sign for Iqlāb"
+          "en": "nūḥun ibnahū (hamzah pronounced)"
         },
         {
-          "en": "A nūn with shaddah read with ghunnah"
+          "en": "nūḥub-nahū (nūn dropped)"
         },
         {
-          "en": "A printed kasrah on the final nūn of man before Hamzat al-Waṣl"
+          "en": "nūḥunab-nahū (fatḥah added)"
         }
       ],
       "correct": 0,
-      "explanation": "Nūn Quṭnī is the name given in Urdu and Turkish Muṣḥafs to the tanwīn + Hamzat al-Waṣl case; the Arabic Muṣḥaf does not print it.",
-      "source": "p. 150"
+      "explanation": "Tanwīn + Hamzat al-Waṣl: the tanwīn's nūn takes a kasrah and the hamzah is dropped.",
+      "source": "p. 149",
+      "step": 3
+    },
+    {
+      "id": "ch13-q013",
+      "prompt": {
+        "en": "Connected reading: which vowel does the tanwīn's nūn take?",
+        "ar": "قَوْمًا ۙ ٱللَّهُ"
+      },
+      "quran": "7:164",
+      "options": [
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "None: the tanwīn is dropped"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Whatever the tanwīn type, its nūn takes a kasrah: qawmanil-lāhu.",
+      "source": "p. 149",
+      "step": 3
+    },
+    {
+      "id": "ch13-q014",
+      "prompt": {
+        "en": "How is this read when connected?",
+        "ar": "يَوْمَئِذٍ ٱلْحَقُّ"
+      },
+      "quran": "25:26",
+      "options": [
+        {
+          "en": "yawmaʾidhinil-ḥaqqu"
+        },
+        {
+          "en": "yawmaʾidhil-ḥaqqu"
+        },
+        {
+          "en": "yawmaʾidhin al-ḥaqqu"
+        },
+        {
+          "en": "yawmaʾidhanil-ḥaqqu"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanwīn + Hamzat al-Waṣl -> nūn with kasrah; the hamzah is not pronounced and the tanwīn is not dropped.",
+      "source": "p. 149",
+      "step": 3
     },
     {
       "id": "ch13-q017",
@@ -1412,32 +1508,8 @@
       ],
       "correct": 0,
       "explanation": "Madd letter + Hamzat al-Waṣl: drop the alif completely, so there is no Madd.",
-      "source": "p. 150"
-    },
-    {
-      "id": "ch13-q018",
-      "prompt": {
-        "en": "You stop on this word. How is its final alif read?",
-        "ar": "وَقَالَا"
-      },
-      "quran": "27:15",
-      "options": [
-        {
-          "en": "Natural Madd, 2 counts"
-        },
-        {
-          "en": "Dropped completely"
-        },
-        {
-          "en": "6 counts"
-        },
-        {
-          "en": "Replaced by a kasrah"
-        }
-      ],
-      "correct": 0,
-      "explanation": "The alif is dropped only when you link the two words; on stopping it keeps its Natural Madd.",
-      "source": "p. 150"
+      "source": "p. 150",
+      "step": 3
     },
     {
       "id": "ch13-q019",
@@ -1462,7 +1534,8 @@
       ],
       "correct": 0,
       "explanation": "A word ending in a Madd letter before Hamzat al-Waṣl: the Madd letter is dropped -> dhul-faḍli.",
-      "source": "p. 150"
+      "source": "p. 150",
+      "step": 3
     },
     {
       "id": "ch13-q020",
@@ -1484,98 +1557,8 @@
       ],
       "correct": 0,
       "explanation": "The Madd yāʾ is dropped before Hamzat al-Waṣl; no kasrah nūn is added because there is no tanwīn.",
-      "source": "p. 150"
-    },
-    {
-      "id": "ch13-q021",
-      "prompt": {
-        "en": "Connected reading: which alif is dropped?",
-        "ar": "وَلَا ٱلضَّآلِّينَ"
-      },
-      "quran": "1:7",
-      "options": [
-        {
-          "en": "Only the alif of lā"
-        },
-        {
-          "en": "Only the alif after ḍ"
-        },
-        {
-          "en": "Both alifs"
-        },
-        {
-          "en": "Neither"
-        }
-      ],
-      "correct": 0,
-      "explanation": "lā + Hamzat al-Waṣl is a two-word case: drop its alif. The alif in aḍ-ḍāllīn is same-word (Madd + shaddah) and stays: wa laḍ-ḍāllīn.",
-      "source": "p. 150"
-    },
-    {
-      "id": "ch13-q022",
-      "prompt": {
-        "en": "When you keep reading into a word that starts with Hamzat al-Waṣl, the hamzah is...",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "Dropped"
-        },
-        {
-          "en": "Pronounced with kasrah"
-        },
-        {
-          "en": "Pronounced with fatḥah"
-        },
-        {
-          "en": "Doubled"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Hamzat al-Waṣl is pronounced only when starting; when continuing it is dropped (Ch 6), which is what exposes the sākin letter.",
-      "source": "p. 150"
-    },
-    {
-      "id": "ch13-q023",
-      "prompt": {
-        "en": "True or false: Iltiqāʾ As-Sākinain must always be avoided.",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "False: inside one word it is read normally"
-        },
-        {
-          "en": "True: it is never allowed"
-        },
-        {
-          "en": "True, except when stopping"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Answer key: False. If it comes within the same word it does not have to be avoided.",
-      "source": "p. 153"
-    },
-    {
-      "id": "ch13-q024",
-      "prompt": {
-        "en": "True or false: a long vowel followed by Hamzat al-Waṣl always triggers Iltiqāʾ As-Sākinain.",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "True"
-        },
-        {
-          "en": "False: only alif triggers it"
-        },
-        {
-          "en": "False: only when stopping"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Answer key: True. Madd letters are always sākin and the letter after Hamzat al-Waṣl is sākin, so connecting always meets two consonants.",
-      "source": "p. 153"
+      "source": "p. 150",
+      "step": 3
     },
     {
       "id": "ch13-q025",
@@ -1600,29 +1583,8 @@
       ],
       "correct": 0,
       "explanation": "The wāw (Madd letter) before Hamzat al-Waṣl is dropped; the hamzah is dropped too (answer key p. 178).",
-      "source": "p. 153"
-    },
-    {
-      "id": "ch13-q026",
-      "prompt": {
-        "en": "Is there a case of Iltiqāʾ As-Sākinain to fix here?",
-        "ar": "يَٰصَٰحِبَىِ ٱلسِّجْنِ"
-      },
-      "quran": "12:39",
-      "options": [
-        {
-          "en": "No: the yāʾ already has a kasrah"
-        },
-        {
-          "en": "Yes: drop the yāʾ"
-        },
-        {
-          "en": "Yes: add a nūn with kasrah"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Answer key: no case of Iltiqāʾ. The Muṣḥaf already gives the yāʾ a kasrah, so it is not a sākin Madd letter.",
-      "source": "p. 153"
+      "source": "p. 153",
+      "step": 3
     },
     {
       "id": "ch13-q027",
@@ -1647,7 +1609,8 @@
       ],
       "correct": 0,
       "explanation": "The Madd yāʾ of fī is dropped before Hamzat al-Waṣl (answer key p. 178).",
-      "source": "p. 153"
+      "source": "p. 153",
+      "step": 3
     },
     {
       "id": "ch13-q028",
@@ -1672,7 +1635,8 @@
       ],
       "correct": 0,
       "explanation": "Only ʿamilū ends in a Madd letter before Hamzat al-Waṣl: wa ʿamiluṣ-ṣāliḥāti. bashshiri already has a printed kasrah; āmanū and al-ladhīna are followed by other letters.",
-      "source": "p. 153"
+      "source": "p. 153",
+      "step": 3
     },
     {
       "id": "ch13-q029",
@@ -1697,7 +1661,8 @@
       ],
       "correct": 0,
       "explanation": "Tanwīn + Hamzat al-Waṣl -> nūn with kasrah. Do not drop the tanwīn as if it were a Madd letter, and do not pronounce the hamzah.",
-      "source": "p. 154"
+      "source": "p. 154",
+      "step": 3
     },
     {
       "id": "ch13-q030",
@@ -1722,31 +1687,156 @@
       ],
       "correct": 0,
       "explanation": "Tanwīn kasr + Hamzat al-Waṣl: the nūn takes a kasrah and joins the sākin lām.",
-      "source": "p. 154"
+      "source": "p. 154",
+      "step": 3
     },
     {
-      "id": "ch13-q031",
+      "id": "ch13-q007",
       "prompt": {
-        "en": "Which fix matches each two-word case?",
+        "en": "Stopping on this word, how many consonants follow one another at the end?",
+        "ar": "ٱلْجَآنَّ"
+      },
+      "quran": "55:15",
+      "options": [
+        {
+          "en": "Three"
+        },
+        {
+          "en": "Two"
+        },
+        {
+          "en": "One"
+        },
+        {
+          "en": "Four"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Madd alif + first nūn (original sukūn) + second nūn (temporary sukūn): three, still read normally.",
+      "source": "p. 149",
+      "step": 4
+    },
+    {
+      "id": "ch13-q009",
+      "prompt": {
+        "en": "Which of these needs YOU to apply a fix (it is not already printed)?",
         "ar": ""
       },
       "options": [
         {
-          "en": "Tanwīn -> add kasrah; Madd letter -> drop it"
+          "en": "nūḥun + ibnahū (11:42)"
         },
         {
-          "en": "Tanwīn -> drop it; Madd letter -> add kasrah"
+          "en": "lakumu + al-yawma (8:48)"
         },
         {
-          "en": "Both -> add kasrah"
+          "en": "ami + irtābū (24:50)"
         },
         {
-          "en": "Both -> drop the last letter"
+          "en": "mani + ihtadā (17:15)"
         }
       ],
       "correct": 0,
-      "explanation": "Poster: Add kasrah to tanwīn; Remove Madd letter.",
-      "source": "pp. 151-152"
+      "explanation": "Tanwīn + Hamzat al-Waṣl cannot be fixed by tashkīl; you add the kasrah (nūḥunib-nahū). The others already show the vowel.",
+      "source": "p. 149",
+      "step": 4
+    },
+    {
+      "id": "ch13-q018",
+      "prompt": {
+        "en": "You stop on this word. How is its final alif read?",
+        "ar": "وَقَالَا"
+      },
+      "quran": "27:15",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Dropped completely"
+        },
+        {
+          "en": "6 counts"
+        },
+        {
+          "en": "Replaced by a kasrah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The alif is dropped only when you link the two words; on stopping it keeps its Natural Madd.",
+      "source": "p. 150",
+      "step": 4
+    },
+    {
+      "id": "ch13-q021",
+      "prompt": {
+        "en": "Connected reading: which alif is dropped?",
+        "ar": "وَلَا ٱلضَّآلِّينَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "Only the alif of lā"
+        },
+        {
+          "en": "Only the alif after ḍ"
+        },
+        {
+          "en": "Both alifs"
+        },
+        {
+          "en": "Neither"
+        }
+      ],
+      "correct": 0,
+      "explanation": "lā + Hamzat al-Waṣl is a two-word case: drop its alif. The alif in aḍ-ḍāllīn is same-word (Madd + shaddah) and stays: wa laḍ-ḍāllīn.",
+      "source": "p. 150",
+      "step": 4
+    },
+    {
+      "id": "ch13-q023",
+      "prompt": {
+        "en": "True or false: Iltiqāʾ As-Sākinain must always be avoided.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "False: inside one word it is read normally"
+        },
+        {
+          "en": "True: it is never allowed"
+        },
+        {
+          "en": "True, except when stopping"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Answer key: False. If it comes within the same word it does not have to be avoided.",
+      "source": "p. 153",
+      "step": 4
+    },
+    {
+      "id": "ch13-q026",
+      "prompt": {
+        "en": "Is there a case of Iltiqāʾ As-Sākinain to fix here?",
+        "ar": "يَٰصَٰحِبَىِ ٱلسِّجْنِ"
+      },
+      "quran": "12:39",
+      "options": [
+        {
+          "en": "No: the yāʾ already has a kasrah"
+        },
+        {
+          "en": "Yes: drop the yāʾ"
+        },
+        {
+          "en": "Yes: add a nūn with kasrah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Answer key: no case of Iltiqāʾ. The Muṣḥaf already gives the yāʾ a kasrah, so it is not a sākin Madd letter.",
+      "source": "p. 153",
+      "step": 4
     }
   ]
 }

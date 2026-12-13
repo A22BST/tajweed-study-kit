@@ -332,6 +332,7 @@
   "cards": [
     {
       "id": "ch05-c001",
+      "step": 1,
       "front": {
         "ar": "الْمَدُّ الْفَرْعِيُّ",
         "en": "What is Secondary Madd?"
@@ -347,22 +348,8 @@
       "source": "p. 52"
     },
     {
-      "id": "ch05-c002",
-      "front": {
-        "ar": "",
-        "en": "What two things make a Madd letter take Secondary Madd?"
-      },
-      "back": {
-        "ar": "",
-        "en": "A **hamzah** or a **sukūn** right after the Madd letter."
-      },
-      "tags": [
-        "secondary-madd"
-      ],
-      "source": "p. 52"
-    },
-    {
       "id": "ch05-c003",
+      "step": 1,
       "front": {
         "ar": "ـٓ",
         "en": "What does this symbol on a Madd letter tell you?"
@@ -378,6 +365,7 @@
     },
     {
       "id": "ch05-c004",
+      "step": 1,
       "front": {
         "ar": "",
         "en": "Which Secondary Madds carry the Madd symbol ـٓ, and which does not?"
@@ -392,7 +380,127 @@
       "source": "p. 52"
     },
     {
+      "id": "ch05-c013",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "How can the hamzah that triggers Madd look?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Not only ء: it can also sit on a seat, like أ or إ. Tip: the Madd symbol ـٓ always marks a Madd letter before hamzah."
+      },
+      "tags": [
+        "hamzah"
+      ],
+      "source": "p. 54"
+    },
+    {
+      "id": "ch05-c022",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Which two signs show a sukūn that can trigger Madd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. The **sukūn symbol** ـْ. 2. The **shaddah** ـّ, which contains a sukūn inside it."
+      },
+      "tags": [
+        "sukun",
+        "lazim"
+      ],
+      "source": "p. 56"
+    },
+    {
+      "id": "ch05-c055",
+      "step": 1,
+      "front": {
+        "ar": "ـّ",
+        "en": "Shaddah on the letter right after a Madd letter"
+      },
+      "back": {
+        "ar": "",
+        "en": "The shaddah **contains a sukūn** (the doubled letter's first half is sākin), so the Madd letter is before sukūn: **Madd Lāzim**, 6 counts."
+      },
+      "tags": [
+        "symbol",
+        "lazim",
+        "sukun"
+      ],
+      "source": "p. 56"
+    },
+    {
+      "id": "ch05-c053",
+      "step": 1,
+      "front": {
+        "ar": "ـۥ ـۦ",
+        "en": "Small wāw or small yāʾ at the end of a word, with no Madd symbol"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd letter symbol not followed by hamzah**: read it only when you connect to the next word, **2 counts**. Stop on the word: no Madd."
+      },
+      "tags": [
+        "symbol",
+        "symbols"
+      ],
+      "source": "p. 58"
+    },
+    {
+      "id": "ch05-c054",
+      "step": 1,
+      "front": {
+        "ar": "ـۥٓ ـۦٓ",
+        "en": "Small wāw or small yāʾ at the end of a word, carrying the Madd symbol"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd letter symbol followed by hamzah**: when you connect, extend **2 or 4 counts**. Stop on the word: no Madd."
+      },
+      "tags": [
+        "symbol",
+        "symbols",
+        "disconnected"
+      ],
+      "source": "p. 58"
+    },
+    {
+      "id": "ch05-c041",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "What are līn letters?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Wāw sākinah and yāʾ sākinah preceded by fatḥah** (ـَوْ ـَيْ). Līn = 'easy': they are pronounced easily."
+      },
+      "tags": [
+        "lin",
+        "term"
+      ],
+      "source": "p. 60"
+    },
+    {
+      "id": "ch05-c002",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "What two things make a Madd letter take Secondary Madd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A **hamzah** or a **sukūn** right after the Madd letter."
+      },
+      "tags": [
+        "secondary-madd"
+      ],
+      "source": "p. 52"
+    },
+    {
       "id": "ch05-c005",
+      "step": 2,
       "front": {
         "ar": "الْمَدُّ الْمُتَّصِلُ",
         "en": "Connected Madd: when, how long?"
@@ -409,6 +517,7 @@
     },
     {
       "id": "ch05-c006",
+      "step": 2,
       "front": {
         "ar": "الْمَدُّ الْمُنْفَصِلُ",
         "en": "Disconnected Madd: when, how long?"
@@ -424,24 +533,112 @@
       "source": "p. 53"
     },
     {
-      "id": "ch05-c007",
+      "id": "ch05-c016",
+      "step": 2,
       "front": {
-        "ar": "عِشَآءً",
-        "en": "Which Madd, how many counts?"
+        "ar": "",
+        "en": "The book's tip for beginners on Madd before hamzah?"
       },
       "back": {
         "ar": "",
-        "en": "**Connected Madd, 5 counts**: alif and hamzah in the same word."
+        "en": "Always extend both Connected and Disconnected Madd: it trains the length of Madd and gives a good pace."
       },
-      "quran": "12:16",
-      "translit": "ʿishāʾan",
       "tags": [
-        "connected"
+        "disconnected",
+        "tip"
       ],
-      "source": "p. 54"
+      "source": "p. 53"
+    },
+    {
+      "id": "ch05-c024",
+      "step": 2,
+      "front": {
+        "ar": "مَدٌّ لَازِمٌ",
+        "en": "Madd Lāzim: when, how long?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd letter + sukūn (or shaddah) in the same word. **6 counts**, mandatory: never skipped, shortened or read as Natural."
+      },
+      "tags": [
+        "lazim",
+        "count"
+      ],
+      "source": "p. 56"
+    },
+    {
+      "id": "ch05-c023",
+      "step": 2,
+      "front": {
+        "ar": "ٱلْحَآقَّةُ",
+        "en": "Why does the shaddah here count as a sukūn after the Madd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Shaddah = the same letter twice, the first with sukūn: قّ = قْ + قَ. So the alif is followed by a sukūn: **Madd Lāzim, 6**."
+      },
+      "quran": "69:1",
+      "translit": "al-ḥāqqah",
+      "tags": [
+        "lazim",
+        "sukun"
+      ],
+      "source": "p. 56"
+    },
+    {
+      "id": "ch05-c029",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "What is the longest you ever extend a letter in the Qurʾān?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**6 counts.** Anything longer is a mistake."
+      },
+      "tags": [
+        "lazim",
+        "count"
+      ],
+      "source": "p. 56"
+    },
+    {
+      "id": "ch05-c031",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Temporary Madd: what causes it, how long?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The **temporary sukūn** of stopping, when the Madd letter is the **letter before last**. **2, 4 or 6 counts.**"
+      },
+      "tags": [
+        "temporary",
+        "count"
+      ],
+      "source": "p. 57"
+    },
+    {
+      "id": "ch05-c042",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "When does a līn letter get Madd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Only when it is the **letter before last** and you **stop** on the word: **2, 4 or 6 counts**. Otherwise no Madd."
+      },
+      "tags": [
+        "lin",
+        "count"
+      ],
+      "source": "p. 60"
     },
     {
       "id": "ch05-c008",
+      "step": 3,
       "front": {
         "ar": "بِمَآ أُنزِلَ",
         "en": "Which Madd, how many counts?"
@@ -459,6 +656,7 @@
     },
     {
       "id": "ch05-c009",
+      "step": 3,
       "front": {
         "ar": "أُو۟لَٰٓئِكَ",
         "en": "Which Madd, how many counts?"
@@ -476,6 +674,7 @@
     },
     {
       "id": "ch05-c010",
+      "step": 3,
       "front": {
         "ar": "حَتَّىٰٓ إِذَا",
         "en": "Which Madd is on the ى?"
@@ -492,7 +691,26 @@
       "source": "p. 53"
     },
     {
+      "id": "ch05-c007",
+      "step": 3,
+      "front": {
+        "ar": "عِشَآءً",
+        "en": "Which Madd, how many counts?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Connected Madd, 5 counts**: alif and hamzah in the same word."
+      },
+      "quran": "12:16",
+      "translit": "ʿishāʾan",
+      "tags": [
+        "connected"
+      ],
+      "source": "p. 54"
+    },
+    {
       "id": "ch05-c011",
+      "step": 3,
       "front": {
         "ar": "وَجَآءُوٓ أَبَاهُمْ",
         "en": "Two Madds in jāʾū: name each."
@@ -511,6 +729,7 @@
     },
     {
       "id": "ch05-c012",
+      "step": 3,
       "front": {
         "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ",
         "en": "Name the Madd on the yāʾ of banī and on the alif of ʾisrāʾīla."
@@ -528,22 +747,244 @@
       "source": "p. 54"
     },
     {
-      "id": "ch05-c013",
+      "id": "ch05-c025",
+      "step": 3,
       "front": {
-        "ar": "",
-        "en": "How can the hamzah that triggers Madd look?"
+        "ar": "ٱلضَّآلِّينَ",
+        "en": "Which Madd, how many counts?"
       },
       "back": {
         "ar": "",
-        "en": "Not only ء: it can also sit on a seat, like أ or إ. Tip: the Madd symbol ـٓ always marks a Madd letter before hamzah."
+        "en": "**Madd Lāzim, 6 counts**: alif followed by a shaddah (لّ)."
       },
+      "quran": "1:7",
+      "translit": "aḍ-ḍāllīn",
       "tags": [
-        "hamzah"
+        "lazim"
       ],
-      "source": "p. 54"
+      "source": "p. 56"
+    },
+    {
+      "id": "ch05-c026",
+      "step": 3,
+      "front": {
+        "ar": "أَتُحَآجُّونَنَا",
+        "en": "Which Madd is on the alif, how many counts?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd Lāzim, 6 counts**: the alif is followed by a doubled jīm (جُّ = جْ + جُ), so a sukūn comes right after it."
+      },
+      "quran": "2:139",
+      "translit": "ʾatuḥājjūnanā",
+      "tags": [
+        "lazim"
+      ],
+      "source": "p. 56"
+    },
+    {
+      "id": "ch05-c027",
+      "step": 3,
+      "front": {
+        "ar": "ءَآلْـَٰٔنَ",
+        "en": "Which Madd is on the first alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd Lāzim, 6 counts**: alif followed by lām with a sukūn symbol."
+      },
+      "quran": "10:91",
+      "translit": "ʾālʾāna",
+      "tags": [
+        "lazim"
+      ],
+      "source": "p. 57"
+    },
+    {
+      "id": "ch05-c028",
+      "step": 3,
+      "front": {
+        "ar": "ءَآللَّهُ",
+        "en": "Which Madd, how many counts?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd Lāzim, 6 counts**: the alif is followed by the doubled lām, whose shaddah contains a sukūn."
+      },
+      "quran": "10:59",
+      "translit": "ʾāllāhu",
+      "tags": [
+        "lazim"
+      ],
+      "source": "p. 57"
+    },
+    {
+      "id": "ch05-c032",
+      "step": 3,
+      "front": {
+        "ar": "ٱلْعَٰلَمِينَ",
+        "en": "You stop on this word. Which Madd, how many counts?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Temporary Madd, 2, 4 or 6**: the yāʾ is the letter before last and stopping puts sukūn on the nūn."
+      },
+      "quran": "1:2",
+      "translit": "al-ʿālamīn",
+      "tags": [
+        "temporary"
+      ],
+      "source": "p. 57"
+    },
+    {
+      "id": "ch05-c033",
+      "step": 3,
+      "front": {
+        "ar": "وَٱلْفُرْقَانَ",
+        "en": "You do NOT stop on this word. How long is the alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**2 counts, Natural Madd.** Temporary Madd (2, 4 or 6) applies only if you stop here."
+      },
+      "quran": "2:53",
+      "translit": "wal-furqāna",
+      "tags": [
+        "temporary",
+        "natural"
+      ],
+      "source": "p. 58"
+    },
+    {
+      "id": "ch05-c035",
+      "step": 3,
+      "front": {
+        "ar": "بِهِۦ وَذِكْرَىٰ",
+        "en": "How do you read the small yāʾ after بِهِ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Continue reading: **2 counts** (no hamzah follows). Stop on bihī: no Madd at all."
+      },
+      "quran": "7:2",
+      "translit": "bihī wa dhikrā",
+      "tags": [
+        "symbols"
+      ],
+      "source": "p. 58"
+    },
+    {
+      "id": "ch05-c037",
+      "step": 3,
+      "front": {
+        "ar": "أَضْطَرُّهُۥٓ إِلَىٰ",
+        "en": "Why does the small wāw carry a Madd symbol here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "It is followed by a hamzah in the next word (ʾilā): **2 or 4 counts** when you continue; no Madd if you stop."
+      },
+      "quran": "2:126",
+      "translit": "ʾaḍṭarruhū ʾilā",
+      "tags": [
+        "symbols"
+      ],
+      "source": "p. 58"
+    },
+    {
+      "id": "ch05-c036",
+      "step": 3,
+      "front": {
+        "ar": "رَبِّهِۦٓ أَنْ",
+        "en": "How do you read the small yāʾ (with the Madd symbol)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Continue reading: **2 or 4 counts** (hamzah follows in the next word). Stop on rabbihī: no Madd."
+      },
+      "quran": "2:258",
+      "translit": "rabbihī ʾan",
+      "tags": [
+        "symbols",
+        "disconnected"
+      ],
+      "source": "p. 59"
+    },
+    {
+      "id": "ch05-c038",
+      "step": 3,
+      "front": {
+        "ar": "لَهُۥ رَبُّهُۥٓ",
+        "en": "You keep reading. Counts for each small wāw?"
+      },
+      "back": {
+        "ar": "",
+        "en": "lahū: **2** (no hamzah follows). rabbuhū: **2 or 4** (ʾaslim follows). Stopping on either: no Madd."
+      },
+      "quran": "2:131",
+      "translit": "lahū rabbuhū",
+      "tags": [
+        "symbols"
+      ],
+      "source": "p. 59"
+    },
+    {
+      "id": "ch05-c043",
+      "step": 3,
+      "front": {
+        "ar": "قُرَيْشٍ",
+        "en": "You stop here. What happens to the yāʾ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Līn letter before the last letter: extend **2, 4 or 6**. Keep reading instead: no Madd."
+      },
+      "quran": "106:1",
+      "translit": "quraysh",
+      "tags": [
+        "lin"
+      ],
+      "source": "p. 60"
+    },
+    {
+      "id": "ch05-c045",
+      "step": 3,
+      "front": {
+        "ar": "مِنْ خَيْرٍ",
+        "en": "You keep reading. Madd on the yāʾ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**No Madd.** A līn letter is extended (2, 4 or 6) only when you stop on the word."
+      },
+      "quran": "2:272",
+      "translit": "min khayrin",
+      "tags": [
+        "lin"
+      ],
+      "source": "p. 60"
+    },
+    {
+      "id": "ch05-c050",
+      "step": 3,
+      "front": {
+        "ar": "نَسْتَعِينُ",
+        "en": "You stop here. Which Madd, how many counts?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Temporary Madd, 2, 4 or 6**: the yāʾ is the letter before last and stopping gives the nūn a sukūn."
+      },
+      "quran": "1:5",
+      "translit": "nastaʿīn",
+      "tags": [
+        "temporary"
+      ],
+      "source": "p. 62"
     },
     {
       "id": "ch05-c014",
+      "step": 4,
       "front": {
         "ar": "",
         "en": "Disconnected Madd is optional. If you do not extend it, how long is it?"
@@ -560,6 +1001,7 @@
     },
     {
       "id": "ch05-c015",
+      "step": 4,
       "front": {
         "ar": "",
         "en": "May you extend Disconnected Madd in one āyah and drop it in the next?"
@@ -576,23 +1018,8 @@
       "source": "p. 54"
     },
     {
-      "id": "ch05-c016",
-      "front": {
-        "ar": "",
-        "en": "The book's tip for beginners on Madd before hamzah?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Always extend both Connected and Disconnected Madd: it trains the length of Madd and gives a good pace."
-      },
-      "tags": [
-        "disconnected",
-        "tip"
-      ],
-      "source": "p. 53"
-    },
-    {
       "id": "ch05-c017",
+      "step": 4,
       "front": {
         "ar": "يَٰٓأَيُّهَا",
         "en": "Connected or Disconnected Madd?"
@@ -610,7 +1037,26 @@
       "source": "p. 55"
     },
     {
+      "id": "ch05-c020",
+      "step": 4,
+      "front": {
+        "ar": "يَٰٓأَهْلَ",
+        "en": "Which Madd, and why?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Disconnected, 4 counts**: the vocative yā is joined to a word starting with hamzah. All such yā-phrases are Disconnected."
+      },
+      "quran": "3:64",
+      "translit": "yā ʾahla",
+      "tags": [
+        "disconnected"
+      ],
+      "source": "p. 55"
+    },
+    {
       "id": "ch05-c018",
+      "step": 4,
       "front": {
         "ar": "هَٰٓؤُلَآءِ",
         "en": "Two Madds here: name each."
@@ -630,6 +1076,7 @@
     },
     {
       "id": "ch05-c019",
+      "step": 4,
       "front": {
         "ar": "هَٰٓأَنتُمْ",
         "en": "Which Madd, how many counts?"
@@ -647,24 +1094,8 @@
       "source": "p. 55"
     },
     {
-      "id": "ch05-c020",
-      "front": {
-        "ar": "يَٰٓأَهْلَ",
-        "en": "Which Madd, and why?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Disconnected, 4 counts**: the vocative yā is joined to a word starting with hamzah. All such yā-phrases are Disconnected."
-      },
-      "quran": "3:64",
-      "translit": "yā ʾahla",
-      "tags": [
-        "disconnected"
-      ],
-      "source": "p. 55"
-    },
-    {
       "id": "ch05-c021",
+      "step": 4,
       "front": {
         "ar": "",
         "en": "Al-Qaṣaṣ 28:38 has three Disconnected Madds. If you extend the first (yā ʾayyuhā) to 4, what about the rest?"
@@ -680,141 +1111,8 @@
       "source": "p. 55"
     },
     {
-      "id": "ch05-c022",
-      "front": {
-        "ar": "",
-        "en": "Which two signs show a sukūn that can trigger Madd?"
-      },
-      "back": {
-        "ar": "",
-        "en": "1. The **sukūn symbol** ـْ. 2. The **shaddah** ـّ, which contains a sukūn inside it."
-      },
-      "tags": [
-        "sukun",
-        "lazim"
-      ],
-      "source": "p. 56"
-    },
-    {
-      "id": "ch05-c023",
-      "front": {
-        "ar": "ٱلْحَآقَّةُ",
-        "en": "Why does the shaddah here count as a sukūn after the Madd?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Shaddah = the same letter twice, the first with sukūn: قّ = قْ + قَ. So the alif is followed by a sukūn: **Madd Lāzim, 6**."
-      },
-      "quran": "69:1",
-      "translit": "al-ḥāqqah",
-      "tags": [
-        "lazim",
-        "sukun"
-      ],
-      "source": "p. 56"
-    },
-    {
-      "id": "ch05-c024",
-      "front": {
-        "ar": "مَدٌّ لَازِمٌ",
-        "en": "Madd Lāzim: when, how long?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Madd letter + sukūn (or shaddah) in the same word. **6 counts**, mandatory: never skipped, shortened or read as Natural."
-      },
-      "tags": [
-        "lazim",
-        "count"
-      ],
-      "source": "p. 56"
-    },
-    {
-      "id": "ch05-c025",
-      "front": {
-        "ar": "ٱلضَّآلِّينَ",
-        "en": "Which Madd, how many counts?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Madd Lāzim, 6 counts**: alif followed by a shaddah (لّ)."
-      },
-      "quran": "1:7",
-      "translit": "aḍ-ḍāllīn",
-      "tags": [
-        "lazim"
-      ],
-      "source": "p. 56"
-    },
-    {
-      "id": "ch05-c026",
-      "front": {
-        "ar": "أَتُحَآجُّونَنَا",
-        "en": "Which Madd is on the alif, how many counts?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Madd Lāzim, 6 counts**: the alif is followed by a doubled jīm (جُّ = جْ + جُ), so a sukūn comes right after it."
-      },
-      "quran": "2:139",
-      "translit": "ʾatuḥājjūnanā",
-      "tags": [
-        "lazim"
-      ],
-      "source": "p. 56"
-    },
-    {
-      "id": "ch05-c027",
-      "front": {
-        "ar": "ءَآلْـَٰٔنَ",
-        "en": "Which Madd is on the first alif?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Madd Lāzim, 6 counts**: alif followed by lām with a sukūn symbol."
-      },
-      "quran": "10:91",
-      "translit": "ʾālʾāna",
-      "tags": [
-        "lazim"
-      ],
-      "source": "p. 57"
-    },
-    {
-      "id": "ch05-c028",
-      "front": {
-        "ar": "ءَآللَّهُ",
-        "en": "Which Madd, how many counts?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Madd Lāzim, 6 counts**: the alif is followed by the doubled lām, whose shaddah contains a sukūn."
-      },
-      "quran": "10:59",
-      "translit": "ʾāllāhu",
-      "tags": [
-        "lazim"
-      ],
-      "source": "p. 57"
-    },
-    {
-      "id": "ch05-c029",
-      "front": {
-        "ar": "",
-        "en": "What is the longest you ever extend a letter in the Qurʾān?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**6 counts.** Anything longer is a mistake."
-      },
-      "tags": [
-        "lazim",
-        "count"
-      ],
-      "source": "p. 56"
-    },
-    {
       "id": "ch05-c030",
+      "step": 4,
       "front": {
         "ar": "",
         "en": "Can Madd Lāzim happen across two words?"
@@ -829,58 +1127,8 @@
       "source": "p. 57"
     },
     {
-      "id": "ch05-c031",
-      "front": {
-        "ar": "",
-        "en": "Temporary Madd: what causes it, how long?"
-      },
-      "back": {
-        "ar": "",
-        "en": "The **temporary sukūn** of stopping, when the Madd letter is the **letter before last**. **2, 4 or 6 counts.**"
-      },
-      "tags": [
-        "temporary",
-        "count"
-      ],
-      "source": "p. 57"
-    },
-    {
-      "id": "ch05-c032",
-      "front": {
-        "ar": "ٱلْعَٰلَمِينَ",
-        "en": "You stop on this word. Which Madd, how many counts?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Temporary Madd, 2, 4 or 6**: the yāʾ is the letter before last and stopping puts sukūn on the nūn."
-      },
-      "quran": "1:2",
-      "translit": "al-ʿālamīn",
-      "tags": [
-        "temporary"
-      ],
-      "source": "p. 57"
-    },
-    {
-      "id": "ch05-c033",
-      "front": {
-        "ar": "وَٱلْفُرْقَانَ",
-        "en": "You do NOT stop on this word. How long is the alif?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**2 counts, Natural Madd.** Temporary Madd (2, 4 or 6) applies only if you stop here."
-      },
-      "quran": "2:53",
-      "translit": "wal-furqāna",
-      "tags": [
-        "temporary",
-        "natural"
-      ],
-      "source": "p. 58"
-    },
-    {
       "id": "ch05-c034",
+      "step": 4,
       "front": {
         "ar": "",
         "en": "Temporary Madd allows 2, 4 or 6. Can you change between them during one recitation?"
@@ -897,76 +1145,8 @@
       "source": "p. 58"
     },
     {
-      "id": "ch05-c035",
-      "front": {
-        "ar": "بِهِۦ وَذِكْرَىٰ",
-        "en": "How do you read the small yāʾ after بِهِ?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Continue reading: **2 counts** (no hamzah follows). Stop on bihī: no Madd at all."
-      },
-      "quran": "7:2",
-      "translit": "bihī wa dhikrā",
-      "tags": [
-        "symbols"
-      ],
-      "source": "p. 58"
-    },
-    {
-      "id": "ch05-c036",
-      "front": {
-        "ar": "رَبِّهِۦٓ أَنْ",
-        "en": "How do you read the small yāʾ (with the Madd symbol)?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Continue reading: **2 or 4 counts** (hamzah follows in the next word). Stop on rabbihī: no Madd."
-      },
-      "quran": "2:258",
-      "translit": "rabbihī ʾan",
-      "tags": [
-        "symbols",
-        "disconnected"
-      ],
-      "source": "p. 59"
-    },
-    {
-      "id": "ch05-c037",
-      "front": {
-        "ar": "أَضْطَرُّهُۥٓ إِلَىٰ",
-        "en": "Why does the small wāw carry a Madd symbol here?"
-      },
-      "back": {
-        "ar": "",
-        "en": "It is followed by a hamzah in the next word (ʾilā): **2 or 4 counts** when you continue; no Madd if you stop."
-      },
-      "quran": "2:126",
-      "translit": "ʾaḍṭarruhū ʾilā",
-      "tags": [
-        "symbols"
-      ],
-      "source": "p. 58"
-    },
-    {
-      "id": "ch05-c038",
-      "front": {
-        "ar": "لَهُۥ رَبُّهُۥٓ",
-        "en": "You keep reading. Counts for each small wāw?"
-      },
-      "back": {
-        "ar": "",
-        "en": "lahū: **2** (no hamzah follows). rabbuhū: **2 or 4** (ʾaslim follows). Stopping on either: no Madd."
-      },
-      "quran": "2:131",
-      "translit": "lahū rabbuhū",
-      "tags": [
-        "symbols"
-      ],
-      "source": "p. 59"
-    },
-    {
       "id": "ch05-c039",
+      "step": 4,
       "front": {
         "ar": "إِبْرَٰهِـۧمَ",
         "en": "The small yāʾ is inside the word. How long?"
@@ -985,6 +1165,7 @@
     },
     {
       "id": "ch05-c040",
+      "step": 4,
       "front": {
         "ar": "يَسْتَوُۥنَ",
         "en": "How long is the small wāw?"
@@ -1002,56 +1183,8 @@
       "source": "p. 59"
     },
     {
-      "id": "ch05-c041",
-      "front": {
-        "ar": "",
-        "en": "What are līn letters?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Wāw sākinah and yāʾ sākinah preceded by fatḥah** (ـَوْ ـَيْ). Līn = 'easy': they are pronounced easily."
-      },
-      "tags": [
-        "lin",
-        "term"
-      ],
-      "source": "p. 60"
-    },
-    {
-      "id": "ch05-c042",
-      "front": {
-        "ar": "",
-        "en": "When does a līn letter get Madd?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Only when it is the **letter before last** and you **stop** on the word: **2, 4 or 6 counts**. Otherwise no Madd."
-      },
-      "tags": [
-        "lin",
-        "count"
-      ],
-      "source": "p. 60"
-    },
-    {
-      "id": "ch05-c043",
-      "front": {
-        "ar": "قُرَيْشٍ",
-        "en": "You stop here. What happens to the yāʾ?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Līn letter before the last letter: extend **2, 4 or 6**. Keep reading instead: no Madd."
-      },
-      "quran": "106:1",
-      "translit": "quraysh",
-      "tags": [
-        "lin"
-      ],
-      "source": "p. 60"
-    },
-    {
       "id": "ch05-c044",
+      "step": 4,
       "front": {
         "ar": "يَوْمًا",
         "en": "You stop here. Does the wāw get Madd?"
@@ -1069,24 +1202,8 @@
       "source": "p. 60"
     },
     {
-      "id": "ch05-c045",
-      "front": {
-        "ar": "مِنْ خَيْرٍ",
-        "en": "You keep reading. Madd on the yāʾ?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**No Madd.** A līn letter is extended (2, 4 or 6) only when you stop on the word."
-      },
-      "quran": "2:272",
-      "translit": "min khayrin",
-      "tags": [
-        "lin"
-      ],
-      "source": "p. 60"
-    },
-    {
       "id": "ch05-c046",
+      "step": 4,
       "front": {
         "ar": "",
         "en": "Why can alif never be a līn letter, and why can no word start with one?"
@@ -1102,6 +1219,7 @@
     },
     {
       "id": "ch05-c047",
+      "step": 4,
       "front": {
         "ar": "هَلْ ءَامَنُكُمْ",
         "en": "The alif after the hamzah in ʾāmanukum: which Madd?"
@@ -1120,6 +1238,7 @@
     },
     {
       "id": "ch05-c048",
+      "step": 4,
       "front": {
         "ar": "مَآ أَنَا۠",
         "en": "How do you read the alif of mā and the final alif of ʾanā?"
@@ -1138,6 +1257,7 @@
     },
     {
       "id": "ch05-c049",
+      "step": 4,
       "front": {
         "ar": "إِلَّا هُوَ",
         "en": "Two ways to read huwa: which, and why?"
@@ -1153,28 +1273,87 @@
         "stopping"
       ],
       "source": "p. 64"
-    },
-    {
-      "id": "ch05-c050",
-      "front": {
-        "ar": "نَسْتَعِينُ",
-        "en": "You stop here. Which Madd, how many counts?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Temporary Madd, 2, 4 or 6**: the yāʾ is the letter before last and stopping gives the nūn a sukūn."
-      },
-      "quran": "1:5",
-      "translit": "nastaʿīn",
-      "tags": [
-        "temporary"
-      ],
-      "source": "p. 62"
     }
   ],
   "quiz": [
     {
+      "id": "ch05-q026",
+      "step": 1,
+      "prompt": {
+        "en": "Which letters are līn letters?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Wāw and yāʾ sākinah after fatḥah"
+        },
+        {
+          "en": "Alif, wāw and yāʾ after fatḥah"
+        },
+        {
+          "en": "Wāw and yāʾ with fatḥah on them"
+        },
+        {
+          "en": "Wāw sākinah after ḍammah, yāʾ sākinah after kasrah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Līn letters are wāw sākinah and yāʾ sākinah preceded by fatḥah; after a matching vowel they would be Madd letters.",
+      "source": "p. 60"
+    },
+    {
+      "id": "ch05-q005",
+      "step": 2,
+      "prompt": {
+        "en": "Which two things cause a Madd letter to take Secondary Madd?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Hamzah or sukūn after it"
+        },
+        {
+          "en": "Fatḥah or kasrah before it"
+        },
+        {
+          "en": "Hamzah or shaddah before it"
+        },
+        {
+          "en": "Tanwīn or sukūn before it"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Secondary Madd is triggered by a hamzah or a sukūn coming after the Madd letter.",
+      "source": "p. 52"
+    },
+    {
+      "id": "ch05-q021",
+      "step": 2,
+      "prompt": {
+        "en": "Which Secondary Madd is NOT marked with the Madd symbol ـٓ?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Connected Madd"
+        },
+        {
+          "en": "Disconnected Madd"
+        },
+        {
+          "en": "Madd Lāzim"
+        },
+        {
+          "en": "Temporary Madd"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Temporary Madd only arises when you stop, so the Muṣḥaf does not mark it with the symbol.",
+      "source": "p. 52"
+    },
+    {
       "id": "ch05-q001",
+      "step": 2,
       "prompt": {
         "en": "How many counts for Connected Madd (الْمَدُّ الْمُتَّصِلُ)?",
         "ar": ""
@@ -1199,6 +1378,7 @@
     },
     {
       "id": "ch05-q002",
+      "step": 2,
       "prompt": {
         "en": "How many counts for Disconnected Madd (الْمَدُّ الْمُنْفَصِلُ) when you apply it?",
         "ar": ""
@@ -1223,6 +1403,7 @@
     },
     {
       "id": "ch05-q003",
+      "step": 2,
       "prompt": {
         "en": "How many counts for Madd Lāzim?",
         "ar": ""
@@ -1246,7 +1427,33 @@
       "source": "p. 56"
     },
     {
+      "id": "ch05-q034",
+      "step": 2,
+      "prompt": {
+        "en": "What is the longest any letter is extended in the Qurʾān?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "4 counts"
+        },
+        {
+          "en": "5 counts"
+        },
+        {
+          "en": "6 counts"
+        },
+        {
+          "en": "8 counts"
+        }
+      ],
+      "correct": 2,
+      "explanation": "6 counts (Madd Lāzim) is the maximum; anything longer is a mistake.",
+      "source": "p. 56"
+    },
+    {
       "id": "ch05-q004",
+      "step": 2,
       "prompt": {
         "en": "How many counts for Temporary Madd?",
         "ar": ""
@@ -1270,278 +1477,8 @@
       "source": "pp. 57-58"
     },
     {
-      "id": "ch05-q005",
-      "prompt": {
-        "en": "Which two things cause a Madd letter to take Secondary Madd?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "Hamzah or sukūn after it"
-        },
-        {
-          "en": "Fatḥah or kasrah before it"
-        },
-        {
-          "en": "Hamzah or shaddah before it"
-        },
-        {
-          "en": "Tanwīn or sukūn before it"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Secondary Madd is triggered by a hamzah or a sukūn coming after the Madd letter.",
-      "source": "p. 52"
-    },
-    {
-      "id": "ch05-q006",
-      "prompt": {
-        "en": "Which Madd applies to the alif in sawāʾun?",
-        "ar": "قَالُوا۟ سَوَآءٌ"
-      },
-      "quran": "26:136",
-      "options": [
-        {
-          "en": "Natural Madd, 2 counts"
-        },
-        {
-          "en": "Connected Madd, 5 counts"
-        },
-        {
-          "en": "Disconnected Madd, 4 counts"
-        },
-        {
-          "en": "Madd Lāzim, 6 counts"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Alif and hamzah are in the same word: Connected Madd, 5 counts (answer key, Task 2).",
-      "source": "p. 63"
-    },
-    {
-      "id": "ch05-q007",
-      "prompt": {
-        "en": "Which Madd applies to the alif at the end of ʿalaynā?",
-        "ar": "عَلَيْنَآ أَوَعَظْتَ"
-      },
-      "quran": "26:136",
-      "options": [
-        {
-          "en": "Connected Madd, 5 counts"
-        },
-        {
-          "en": "Disconnected Madd, 4 counts (optional)"
-        },
-        {
-          "en": "Madd Lāzim, 6 counts"
-        },
-        {
-          "en": "Temporary Madd, 2, 4 or 6"
-        }
-      ],
-      "correct": 1,
-      "explanation": "The alif ends one word and the hamzah starts the next: Disconnected Madd, 4 counts, optional.",
-      "source": "p. 63"
-    },
-    {
-      "id": "ch05-q008",
-      "prompt": {
-        "en": "How many counts for the alif immediately before the doubled lām in aḍ-ḍāllīn?",
-        "ar": "وَلَا ٱلضَّآلِّينَ"
-      },
-      "quran": "1:7",
-      "options": [
-        {
-          "en": "2"
-        },
-        {
-          "en": "4"
-        },
-        {
-          "en": "5"
-        },
-        {
-          "en": "6"
-        }
-      ],
-      "correct": 3,
-      "explanation": "The alif is followed by a shaddah (sukūn inside) in the same word: Madd Lāzim, 6 counts.",
-      "source": "p. 56"
-    },
-    {
-      "id": "ch05-q009",
-      "prompt": {
-        "en": "What triggers the Madd on the alif in this word?",
-        "ar": "أَتُحَآجُّونَنَا"
-      },
-      "quran": "2:139",
-      "options": [
-        {
-          "en": "A hamzah in the same word"
-        },
-        {
-          "en": "A sukūn hidden in the shaddah"
-        },
-        {
-          "en": "Stopping on the word"
-        },
-        {
-          "en": "A hamzah in the next word"
-        }
-      ],
-      "correct": 1,
-      "explanation": "جُّ is جْ + جُ: the alif is followed by a sukūn, so it is Madd Lāzim (6).",
-      "source": "p. 56"
-    },
-    {
-      "id": "ch05-q010",
-      "prompt": {
-        "en": "Which Madd is on the first alif?",
-        "ar": "ءَآلْـَٰٔنَ"
-      },
-      "quran": "10:91",
-      "options": [
-        {
-          "en": "Connected Madd, 5 counts"
-        },
-        {
-          "en": "Madd Lāzim, 6 counts"
-        },
-        {
-          "en": "Temporary Madd, 2, 4 or 6"
-        },
-        {
-          "en": "Natural Madd, 2 counts"
-        }
-      ],
-      "correct": 1,
-      "explanation": "The alif is followed by lām sākinah inside the word: Madd Lāzim, 6 counts.",
-      "source": "p. 57"
-    },
-    {
-      "id": "ch05-q011",
-      "prompt": {
-        "en": "You stop on this word. How long can the yāʾ be?",
-        "ar": "رَبِّ ٱلْعَٰلَمِينَ"
-      },
-      "quran": "1:2",
-      "options": [
-        {
-          "en": "2 counts only"
-        },
-        {
-          "en": "4 or 5 counts"
-        },
-        {
-          "en": "6 counts only"
-        },
-        {
-          "en": "2, 4 or 6 counts"
-        }
-      ],
-      "correct": 3,
-      "explanation": "Stopping puts a temporary sukūn on the last letter and the yāʾ is before last: Temporary Madd, 2, 4 or 6.",
-      "source": "p. 57"
-    },
-    {
-      "id": "ch05-q012",
-      "prompt": {
-        "en": "You do NOT stop on wal-furqāna. How long is its alif?",
-        "ar": "وَٱلْفُرْقَانَ لَعَلَّكُمْ"
-      },
-      "quran": "2:53",
-      "options": [
-        {
-          "en": "2 counts"
-        },
-        {
-          "en": "4 counts"
-        },
-        {
-          "en": "6 counts"
-        },
-        {
-          "en": "2, 4 or 6 counts"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Without a stop there is no temporary sukūn, so it is Natural Madd, 2 counts.",
-      "source": "p. 58"
-    },
-    {
-      "id": "ch05-q013",
-      "prompt": {
-        "en": "Which Madd applies here?",
-        "ar": "يَٰٓأَيُّهَا"
-      },
-      "quran": "28:38",
-      "options": [
-        {
-          "en": "Connected Madd, 5 counts"
-        },
-        {
-          "en": "Disconnected Madd, 4 counts"
-        },
-        {
-          "en": "Madd Lāzim, 6 counts"
-        },
-        {
-          "en": "Natural Madd only, 2 counts"
-        }
-      ],
-      "correct": 1,
-      "explanation": "It looks like one word but is yā + ʾayyuhā: Disconnected Madd, 4 counts.",
-      "source": "p. 55"
-    },
-    {
-      "id": "ch05-q014",
-      "prompt": {
-        "en": "This word has two Madds. Which pair is right (first, second)?",
-        "ar": "هَٰٓؤُلَآءِ"
-      },
-      "quran": "2:31",
-      "options": [
-        {
-          "en": "Connected, Connected"
-        },
-        {
-          "en": "Disconnected, Connected"
-        },
-        {
-          "en": "Connected, Disconnected"
-        },
-        {
-          "en": "Disconnected, Disconnected"
-        }
-      ],
-      "correct": 1,
-      "explanation": "hā + ʾulāʾi: the first Madd crosses two words (Disconnected, 4); the second is inside ʾulāʾi (Connected, 5).",
-      "source": "p. 55"
-    },
-    {
-      "id": "ch05-q015",
-      "prompt": {
-        "en": "Which Madd applies here?",
-        "ar": "هَٰٓأَنتُمْ"
-      },
-      "quran": "3:66",
-      "options": [
-        {
-          "en": "Connected Madd, 5 counts"
-        },
-        {
-          "en": "Disconnected Madd, 4 counts"
-        },
-        {
-          "en": "Madd Lāzim, 6 counts"
-        }
-      ],
-      "correct": 1,
-      "explanation": "It is hā + ʾantum written as one word: Disconnected Madd, 4 counts.",
-      "source": "p. 55"
-    },
-    {
       "id": "ch05-q016",
+      "step": 3,
       "prompt": {
         "en": "How long is the alif in ʾisrāʾīla?",
         "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ"
@@ -1567,6 +1504,7 @@
     },
     {
       "id": "ch05-q017",
+      "step": 3,
       "prompt": {
         "en": "How long is the final wāw of jāʾū?",
         "ar": "وَجَآءُوٓ أَبَاهُمْ"
@@ -1591,125 +1529,138 @@
       "source": "p. 54"
     },
     {
-      "id": "ch05-q018",
+      "id": "ch05-q008",
+      "step": 3,
       "prompt": {
-        "en": "You choose not to apply Disconnected Madd. How long is the Madd letter then?",
-        "ar": ""
+        "en": "How many counts for the alif immediately before the doubled lām in aḍ-ḍāllīn?",
+        "ar": "وَلَا ٱلضَّآلِّينَ"
       },
+      "quran": "1:7",
       "options": [
         {
-          "en": "No length at all"
+          "en": "2"
         },
         {
-          "en": "1 count"
+          "en": "4"
         },
+        {
+          "en": "5"
+        },
+        {
+          "en": "6"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The alif is followed by a shaddah (sukūn inside) in the same word: Madd Lāzim, 6 counts.",
+      "source": "p. 56"
+    },
+    {
+      "id": "ch05-q009",
+      "step": 3,
+      "prompt": {
+        "en": "What triggers the Madd on the alif in this word?",
+        "ar": "أَتُحَآجُّونَنَا"
+      },
+      "quran": "2:139",
+      "options": [
+        {
+          "en": "A hamzah in the same word"
+        },
+        {
+          "en": "A sukūn hidden in the shaddah"
+        },
+        {
+          "en": "Stopping on the word"
+        },
+        {
+          "en": "A hamzah in the next word"
+        }
+      ],
+      "correct": 1,
+      "explanation": "جُّ is جْ + جُ: the alif is followed by a sukūn, so it is Madd Lāzim (6).",
+      "source": "p. 56"
+    },
+    {
+      "id": "ch05-q010",
+      "step": 3,
+      "prompt": {
+        "en": "Which Madd is on the first alif?",
+        "ar": "ءَآلْـَٰٔنَ"
+      },
+      "quran": "10:91",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6"
+        },
+        {
+          "en": "Natural Madd, 2 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The alif is followed by lām sākinah inside the word: Madd Lāzim, 6 counts.",
+      "source": "p. 57"
+    },
+    {
+      "id": "ch05-q011",
+      "step": 3,
+      "prompt": {
+        "en": "You stop on this word. How long can the yāʾ be?",
+        "ar": "رَبِّ ٱلْعَٰلَمِينَ"
+      },
+      "quran": "1:2",
+      "options": [
+        {
+          "en": "2 counts only"
+        },
+        {
+          "en": "4 or 5 counts"
+        },
+        {
+          "en": "6 counts only"
+        },
+        {
+          "en": "2, 4 or 6 counts"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Stopping puts a temporary sukūn on the last letter and the yāʾ is before last: Temporary Madd, 2, 4 or 6.",
+      "source": "p. 57"
+    },
+    {
+      "id": "ch05-q012",
+      "step": 3,
+      "prompt": {
+        "en": "You do NOT stop on wal-furqāna. How long is its alif?",
+        "ar": "وَٱلْفُرْقَانَ لَعَلَّكُمْ"
+      },
+      "quran": "2:53",
+      "options": [
         {
           "en": "2 counts"
         },
         {
-          "en": "4 counts anyway"
-        }
-      ],
-      "correct": 2,
-      "explanation": "Not applying it means treating it as Natural Madd: still 2 counts.",
-      "source": "p. 54"
-    },
-    {
-      "id": "ch05-q019",
-      "prompt": {
-        "en": "You extended the first Disconnected Madd to 4. What about the next one in the same recitation?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "Free choice each time"
-        },
-        {
-          "en": "Must also be 4"
-        },
-        {
-          "en": "May switch to 2 if the next case is in a new āyah"
-        },
-        {
-          "en": "Must be 5"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Optional does not mean mixing: keep your choice until the end of the recitation.",
-      "source": "p. 54"
-    },
-    {
-      "id": "ch05-q020",
-      "prompt": {
-        "en": "Which Madd can never happen across two words?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "Disconnected Madd"
-        },
-        {
-          "en": "Madd Lāzim"
-        },
-        {
-          "en": "Madd letter symbol before hamzah"
-        }
-      ],
-      "correct": 1,
-      "explanation": "No Arabic word starts with sukūn or shaddah, so the Lāzim trigger is always inside the word.",
-      "source": "p. 57"
-    },
-    {
-      "id": "ch05-q021",
-      "prompt": {
-        "en": "Which Secondary Madd is NOT marked with the Madd symbol ـٓ?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "Connected Madd"
-        },
-        {
-          "en": "Disconnected Madd"
-        },
-        {
-          "en": "Madd Lāzim"
-        },
-        {
-          "en": "Temporary Madd"
-        }
-      ],
-      "correct": 3,
-      "explanation": "Temporary Madd only arises when you stop, so the Muṣḥaf does not mark it with the symbol.",
-      "source": "p. 52"
-    },
-    {
-      "id": "ch05-q022",
-      "prompt": {
-        "en": "You keep reading. How long is the small wāw of rabbuhū?",
-        "ar": "رَبُّهُۥٓ أَسْلِمْ"
-      },
-      "quran": "2:131",
-      "options": [
-        {
-          "en": "No Madd"
-        },
-        {
-          "en": "2 or 4 counts"
-        },
-        {
-          "en": "5 counts"
+          "en": "4 counts"
         },
         {
           "en": "6 counts"
+        },
+        {
+          "en": "2, 4 or 6 counts"
         }
       ],
-      "correct": 1,
-      "explanation": "A Madd letter symbol between words followed by hamzah carries the Madd symbol: 2 or 4 counts when you continue.",
-      "source": "p. 59"
+      "correct": 0,
+      "explanation": "Without a stop there is no temporary sukūn, so it is Natural Madd, 2 counts.",
+      "source": "p. 58"
     },
     {
       "id": "ch05-q023",
+      "step": 3,
       "prompt": {
         "en": "You keep reading. How long is the small wāw of lahū?",
         "ar": "قَالَ لَهُۥ رَبُّهُۥٓ"
@@ -1734,7 +1685,34 @@
       "source": "p. 59"
     },
     {
+      "id": "ch05-q022",
+      "step": 3,
+      "prompt": {
+        "en": "You keep reading. How long is the small wāw of rabbuhū?",
+        "ar": "رَبُّهُۥٓ أَسْلِمْ"
+      },
+      "quran": "2:131",
+      "options": [
+        {
+          "en": "No Madd"
+        },
+        {
+          "en": "2 or 4 counts"
+        },
+        {
+          "en": "5 counts"
+        },
+        {
+          "en": "6 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "A Madd letter symbol between words followed by hamzah carries the Madd symbol: 2 or 4 counts when you continue.",
+      "source": "p. 59"
+    },
+    {
       "id": "ch05-q024",
+      "step": 3,
       "prompt": {
         "en": "You stop on rabbuhū. What happens to the small wāw?",
         "ar": "رَبُّهُۥٓ"
@@ -1759,56 +1737,8 @@
       "source": "p. 59"
     },
     {
-      "id": "ch05-q025",
-      "prompt": {
-        "en": "How long is the small yāʾ inside this word?",
-        "ar": "إِبْرَٰهِـۧمَ"
-      },
-      "quran": "2:258",
-      "options": [
-        {
-          "en": "Only if you continue, 2 counts"
-        },
-        {
-          "en": "Always 2 counts"
-        },
-        {
-          "en": "2 or 4 counts"
-        },
-        {
-          "en": "No Madd"
-        }
-      ],
-      "correct": 1,
-      "explanation": "A symbol inside a word is part of the word: always 2 counts, never skipped.",
-      "source": "p. 59"
-    },
-    {
-      "id": "ch05-q026",
-      "prompt": {
-        "en": "Which letters are līn letters?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "Wāw and yāʾ sākinah after fatḥah"
-        },
-        {
-          "en": "Alif, wāw and yāʾ after fatḥah"
-        },
-        {
-          "en": "Wāw and yāʾ with fatḥah on them"
-        },
-        {
-          "en": "Wāw sākinah after ḍammah, yāʾ sākinah after kasrah"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Līn letters are wāw sākinah and yāʾ sākinah preceded by fatḥah; after a matching vowel they would be Madd letters.",
-      "source": "p. 60"
-    },
-    {
       "id": "ch05-q027",
+      "step": 3,
       "prompt": {
         "en": "You stop here. How long is the yāʾ?",
         "ar": "قُرَيْشٍ"
@@ -1833,32 +1763,8 @@
       "source": "p. 60"
     },
     {
-      "id": "ch05-q028",
-      "prompt": {
-        "en": "You stop on yawman (read yawmā). Madd on the wāw?",
-        "ar": "لَبِثْتُ يَوْمًا"
-      },
-      "quran": "2:259",
-      "options": [
-        {
-          "en": "No Madd"
-        },
-        {
-          "en": "2 counts"
-        },
-        {
-          "en": "2, 4 or 6 counts"
-        },
-        {
-          "en": "6 counts"
-        }
-      ],
-      "correct": 0,
-      "explanation": "The wāw is a līn letter but not the letter before last, so it gets no Madd even at a stop.",
-      "source": "p. 60"
-    },
-    {
       "id": "ch05-q029",
+      "step": 3,
       "prompt": {
         "en": "You keep reading. Madd on the yāʾ of khayrin?",
         "ar": "مِنْ خَيْرٍ فَلِأَنفُسِكُمْ"
@@ -1883,7 +1789,307 @@
       "source": "p. 60"
     },
     {
+      "id": "ch05-q006",
+      "step": 3,
+      "prompt": {
+        "en": "Which Madd applies to the alif in sawāʾun?",
+        "ar": "قَالُوا۟ سَوَآءٌ"
+      },
+      "quran": "26:136",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif and hamzah are in the same word: Connected Madd, 5 counts (answer key, Task 2).",
+      "source": "p. 63"
+    },
+    {
+      "id": "ch05-q007",
+      "step": 3,
+      "prompt": {
+        "en": "Which Madd applies to the alif at the end of ʿalaynā?",
+        "ar": "عَلَيْنَآ أَوَعَظْتَ"
+      },
+      "quran": "26:136",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The alif ends one word and the hamzah starts the next: Disconnected Madd, 4 counts, optional.",
+      "source": "p. 63"
+    },
+    {
+      "id": "ch05-q032",
+      "step": 3,
+      "prompt": {
+        "en": "Which Madd applies to the wāw of liyazdādū?",
+        "ar": "لِيَزْدَادُوٓا۟ إِيمَٰنًا"
+      },
+      "quran": "48:4",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 (or Natural 2)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The wāw ends the word and ʾīmānan starts with hamzah: Disconnected Madd, 4 or 2 (answer key, Task 4).",
+      "source": "p. 64"
+    },
+    {
+      "id": "ch05-q018",
+      "step": 4,
+      "prompt": {
+        "en": "You choose not to apply Disconnected Madd. How long is the Madd letter then?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "No length at all"
+        },
+        {
+          "en": "1 count"
+        },
+        {
+          "en": "2 counts"
+        },
+        {
+          "en": "4 counts anyway"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Not applying it means treating it as Natural Madd: still 2 counts.",
+      "source": "p. 54"
+    },
+    {
+      "id": "ch05-q019",
+      "step": 4,
+      "prompt": {
+        "en": "You extended the first Disconnected Madd to 4. What about the next one in the same recitation?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Free choice each time"
+        },
+        {
+          "en": "Must also be 4"
+        },
+        {
+          "en": "May switch to 2 if the next case is in a new āyah"
+        },
+        {
+          "en": "Must be 5"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Optional does not mean mixing: keep your choice until the end of the recitation.",
+      "source": "p. 54"
+    },
+    {
+      "id": "ch05-q013",
+      "step": 4,
+      "prompt": {
+        "en": "Which Madd applies here?",
+        "ar": "يَٰٓأَيُّهَا"
+      },
+      "quran": "28:38",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Natural Madd only, 2 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "It looks like one word but is yā + ʾayyuhā: Disconnected Madd, 4 counts.",
+      "source": "p. 55"
+    },
+    {
+      "id": "ch05-q014",
+      "step": 4,
+      "prompt": {
+        "en": "This word has two Madds. Which pair is right (first, second)?",
+        "ar": "هَٰٓؤُلَآءِ"
+      },
+      "quran": "2:31",
+      "options": [
+        {
+          "en": "Connected, Connected"
+        },
+        {
+          "en": "Disconnected, Connected"
+        },
+        {
+          "en": "Connected, Disconnected"
+        },
+        {
+          "en": "Disconnected, Disconnected"
+        }
+      ],
+      "correct": 1,
+      "explanation": "hā + ʾulāʾi: the first Madd crosses two words (Disconnected, 4); the second is inside ʾulāʾi (Connected, 5).",
+      "source": "p. 55"
+    },
+    {
+      "id": "ch05-q015",
+      "step": 4,
+      "prompt": {
+        "en": "Which Madd applies here?",
+        "ar": "هَٰٓأَنتُمْ"
+      },
+      "quran": "3:66",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "It is hā + ʾantum written as one word: Disconnected Madd, 4 counts.",
+      "source": "p. 55"
+    },
+    {
+      "id": "ch05-q020",
+      "step": 4,
+      "prompt": {
+        "en": "Which Madd can never happen across two words?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Disconnected Madd"
+        },
+        {
+          "en": "Madd Lāzim"
+        },
+        {
+          "en": "Madd letter symbol before hamzah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "No Arabic word starts with sukūn or shaddah, so the Lāzim trigger is always inside the word.",
+      "source": "p. 57"
+    },
+    {
+      "id": "ch05-q025",
+      "step": 4,
+      "prompt": {
+        "en": "How long is the small yāʾ inside this word?",
+        "ar": "إِبْرَٰهِـۧمَ"
+      },
+      "quran": "2:258",
+      "options": [
+        {
+          "en": "Only if you continue, 2 counts"
+        },
+        {
+          "en": "Always 2 counts"
+        },
+        {
+          "en": "2 or 4 counts"
+        },
+        {
+          "en": "No Madd"
+        }
+      ],
+      "correct": 1,
+      "explanation": "A symbol inside a word is part of the word: always 2 counts, never skipped.",
+      "source": "p. 59"
+    },
+    {
+      "id": "ch05-q028",
+      "step": 4,
+      "prompt": {
+        "en": "You stop on yawman (read yawmā). Madd on the wāw?",
+        "ar": "لَبِثْتُ يَوْمًا"
+      },
+      "quran": "2:259",
+      "options": [
+        {
+          "en": "No Madd"
+        },
+        {
+          "en": "2 counts"
+        },
+        {
+          "en": "2, 4 or 6 counts"
+        },
+        {
+          "en": "6 counts"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The wāw is a līn letter but not the letter before last, so it gets no Madd even at a stop.",
+      "source": "p. 60"
+    },
+    {
+      "id": "ch05-q035",
+      "step": 4,
+      "prompt": {
+        "en": "Why can alif never be a līn letter?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Alif after fatḥah is already a Madd letter"
+        },
+        {
+          "en": "Alif cannot carry sukūn"
+        },
+        {
+          "en": "Alif only appears at word ends"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Fatḥah is the same nature as alif, so an alif after fatḥah is a Madd letter, not a līn letter.",
+      "source": "p. 60"
+    },
+    {
       "id": "ch05-q030",
+      "step": 4,
       "prompt": {
         "en": "The alif after the hamzah in ʾāmanukum: which Madd?",
         "ar": "هَلْ ءَامَنُكُمْ"
@@ -1909,6 +2115,7 @@
     },
     {
       "id": "ch05-q031",
+      "step": 4,
       "prompt": {
         "en": "What happens to the final alif of ʾanā when you keep reading?",
         "ar": "مَآ أَنَا۠ بِبَاسِطٍ"
@@ -1933,32 +2140,8 @@
       "source": "p. 64"
     },
     {
-      "id": "ch05-q032",
-      "prompt": {
-        "en": "Which Madd applies to the wāw of liyazdādū?",
-        "ar": "لِيَزْدَادُوٓا۟ إِيمَٰنًا"
-      },
-      "quran": "48:4",
-      "options": [
-        {
-          "en": "Connected Madd, 5 counts"
-        },
-        {
-          "en": "Disconnected Madd, 4 (or Natural 2)"
-        },
-        {
-          "en": "Madd Lāzim, 6 counts"
-        },
-        {
-          "en": "Temporary Madd, 2, 4 or 6"
-        }
-      ],
-      "correct": 1,
-      "explanation": "The wāw ends the word and ʾīmānan starts with hamzah: Disconnected Madd, 4 or 2 (answer key, Task 4).",
-      "source": "p. 64"
-    },
-    {
       "id": "ch05-q033",
+      "step": 4,
       "prompt": {
         "en": "You stop on huwa. How is it read?",
         "ar": "إِلَّا هُوَ"
@@ -1981,51 +2164,6 @@
       "correct": 1,
       "explanation": "Stopping turns the fatḥah into sukūn, so the wāw becomes a Madd letter: Natural Madd, 2 counts.",
       "source": "p. 64"
-    },
-    {
-      "id": "ch05-q034",
-      "prompt": {
-        "en": "What is the longest any letter is extended in the Qurʾān?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "4 counts"
-        },
-        {
-          "en": "5 counts"
-        },
-        {
-          "en": "6 counts"
-        },
-        {
-          "en": "8 counts"
-        }
-      ],
-      "correct": 2,
-      "explanation": "6 counts (Madd Lāzim) is the maximum; anything longer is a mistake.",
-      "source": "p. 56"
-    },
-    {
-      "id": "ch05-q035",
-      "prompt": {
-        "en": "Why can alif never be a līn letter?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "Alif after fatḥah is already a Madd letter"
-        },
-        {
-          "en": "Alif cannot carry sukūn"
-        },
-        {
-          "en": "Alif only appears at word ends"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Fatḥah is the same nature as alif, so an alif after fatḥah is a Madd letter, not a līn letter.",
-      "source": "p. 60"
     }
   ]
 }

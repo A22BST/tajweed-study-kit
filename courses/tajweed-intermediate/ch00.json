@@ -1,0 +1,2294 @@
+{
+  "chapter": 0,
+  "title": "Symbols (start here)",
+  "bookPages": "11-171 (symbols)",
+  "sheet": {
+    "kicker": "TAJWEED / CHAPTER 0 · START HERE",
+    "title": "Symbols: start here.",
+    "subtitle": "Every sign the book teaches, and what you do when you see it · Book pp. 11-26 (Ch 2) and later chapters",
+    "coreIdeaLabel": "THE ONE RULE TO REMEMBER",
+    "coreIdea": "See a sign -> do its ruling. **Stop signs** tell you where to stop; **Uthmānī marks** tell you how to pronounce; a **missing sign** (no sukūn on a non-Madd letter, staggered tanwīn, bare mīm) means a special rule applies.",
+    "sections": [
+      {
+        "heading": "Stopping signs",
+        "bookPages": "11-15",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "END OF ĀYAH",
+                "ar": "۝١",
+                "caption": "**stop** (Sunnah)"
+              },
+              {
+                "title": "LĀZIM",
+                "ar": "ـۘ",
+                "caption": "**must stop**"
+              },
+              {
+                "title": "MUTAʿĀNIQ",
+                "ar": "ـۛ ـۛ",
+                "caption": "stop at **one**, not both"
+              },
+              {
+                "title": "LĀ",
+                "ar": "ـۙ",
+                "caption": "do **not end** here"
+              },
+              {
+                "title": "ṢILA",
+                "ar": "ـۖ",
+                "caption": "better **continue**"
+              },
+              {
+                "title": "QILA",
+                "ar": "ـۗ",
+                "caption": "better **stop**"
+              },
+              {
+                "title": "JĪM",
+                "ar": "ـۚ",
+                "caption": "either, **50/50**"
+              },
+              {
+                "title": "SAKTAH",
+                "ar": "ـۜ",
+                "caption": "pause, **no breath**"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Uthmānī marks: pronounce what you see",
+        "bookPages": "16-22",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "DAGGER ALIF",
+                "ar": "ـٰ",
+                "caption": "long **ā**"
+              },
+              {
+                "title": "SMALL WĀW / YĀʾ",
+                "ar": "ـۦ  ـۥ",
+                "caption": "long **ū / ī** (word end: only when joining)"
+              },
+              {
+                "title": "MADD SIGN",
+                "ar": "ـٓ",
+                "caption": "**more than 2** counts"
+              },
+              {
+                "title": "SUKŪN",
+                "ar": "ـۡ",
+                "caption": "no vowel: **pronounce** the letter"
+              },
+              {
+                "title": "ROUND ZERO",
+                "ar": "ـ۟",
+                "caption": "**always silent**"
+              },
+              {
+                "title": "OVAL ZERO",
+                "ar": "ـ۠",
+                "caption": "silent joining, **read stopping**"
+              },
+              {
+                "title": "SMALL MĪM",
+                "ar": "نۢ  بٌۢ",
+                "caption": "Iqlāb: read as **mīm**"
+              },
+              {
+                "title": "SAJDAH · ḤIZB",
+                "ar": "۞  ۩",
+                "caption": "**sujūd** after the āyah · **nothing**"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Cues from later chapters",
+        "bookPages": "67-171",
+        "note": "Book pp. 67, 78, 90, 108, 124-125, 157, 170-171",
+        "blocks": [
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "Sign",
+              "Meaning",
+              "Sign",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "ٱ",
+                "Hamzat al-Waṣl: only when starting",
+                "ٱلشَّ  ٱلۡقَ",
+                "Moon Lām said · Sun Lām silent"
+              ],
+              [
+                "نۡ  مۡ",
+                "**Iẓhār**",
+                "بً بٌ بٍ",
+                "stacked tanwīn: **Iẓhār**"
+              ],
+              [
+                "ر۪",
+                "**Imālah** (Hūd 41)",
+                "ـ۫  ـ۬",
+                "**Tas-hīl** (Fuṣṣilat 44) · **Ishmām** (Yūsuf 11)"
+              ],
+              [
+                "ن  م",
+                "bare: **not Iẓhār**",
+                "بࣰ بࣱ بࣲ",
+                "staggered: **not Iẓhār**"
+              ],
+              [
+                "ت تِّ",
+                "no sign + shaddah: **full assimilation**",
+                "مٓ",
+                "disjointed letter: **6 counts**"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "exercisePages": "11-171",
+    "exerciseTitle": "Look-alike pairs: do not mix them up",
+    "exerciseIntro": "Each pair looks similar but asks for something different. Cover the right-hand side and say the ruling of each sign.",
+    "exerciseTips": [
+      {
+        "title": "Stop strength",
+        "text": "Lāzim 100% · Qila 70% · Jīm 50% · Ṣila 30% (Ch 3 poster, p. 39)."
+      },
+      {
+        "title": "Missing sign = special rule",
+        "text": "A sākin letter with no sign (not a Madd letter), or staggered tanwīn, is never Iẓhār (pp. 90, 124)."
+      },
+      {
+        "title": "Urdu/Turkish Muṣḥaf only (pp. 23-26, 150)",
+        "text": "ع rukūʿ, good place to end · ص may pause, do not end · ق or ز keep going · ط better stop, do not end · ۵ āyah end in another qirāʾah · small nūn on tanwīn: Nūn Quṭnī, nūn with kasrah. One tanwīn shape for all cases there (p. 90)."
+      }
+    ],
+    "exerciseGuide": [
+      {
+        "exercise": "Pair 1",
+        "pages": "13-14",
+        "task": "Ṣila vs Qila",
+        "method": "Both allow stopping. Ṣila = صلى: leans to joining. Qila = قلى: leans to stopping.",
+        "example": {
+          "ar": "ـۖ",
+          "translit": "",
+          "note": "Ṣila: better **continue**"
+        },
+        "contrast": {
+          "ar": "ـۗ",
+          "translit": "",
+          "note": "Qila: better **stop**"
+        }
+      },
+      {
+        "exercise": "Pair 2",
+        "pages": "19-20",
+        "task": "Round zero vs oval zero",
+        "method": "Round: silent always. Oval (upright, only on a final alif, 7 words): silent only when joining.",
+        "example": {
+          "ar": "ـ۟",
+          "translit": "",
+          "note": "**always** silent"
+        },
+        "contrast": {
+          "ar": "ـ۠",
+          "translit": "",
+          "note": "read when **stopping**"
+        }
+      },
+      {
+        "exercise": "Pair 3",
+        "pages": "18-19",
+        "task": "Sukūn vs round zero",
+        "method": "The Muṣḥaf sukūn is the head of khāʾ: say the letter with no vowel. The round zero means the letter is not said at all.",
+        "example": {
+          "ar": "ـۡ",
+          "translit": "",
+          "note": "no vowel: **pronounce** it"
+        },
+        "contrast": {
+          "ar": "ـ۟",
+          "translit": "",
+          "note": "**silent**"
+        }
+      },
+      {
+        "exercise": "Pair 4",
+        "pages": "95",
+        "task": "Small mīm vs Lāzim sign",
+        "method": "Small mīm sits on the nūn or tanwīn: Iqlāb. The mīm-shaped stop sign stands after a word, above the line.",
+        "example": {
+          "ar": "نۢ",
+          "translit": "",
+          "note": "**Iqlāb**: nūn -> mīm"
+        },
+        "contrast": {
+          "ar": "ـۘ",
+          "translit": "",
+          "note": "**must stop**"
+        }
+      },
+      {
+        "exercise": "Pair 5",
+        "pages": "90",
+        "task": "Stacked vs staggered tanwīn",
+        "method": "Arabic Muṣḥaf only. Stacked marks: Iẓhār. Staggered marks: Idghām or Ikhfāʾ.",
+        "example": {
+          "ar": "بٌ",
+          "translit": "",
+          "note": "stacked: **Iẓhār**"
+        },
+        "contrast": {
+          "ar": "بࣱ",
+          "translit": "",
+          "note": "staggered: **not** Iẓhār"
+        }
+      },
+      {
+        "exercise": "Pair 6",
+        "pages": "90, 108",
+        "task": "Sukūn shown vs no sign",
+        "method": "On nūn or mīm sākinah: sukūn shown = Iẓhār. No sign = the letter merges or hides.",
+        "example": {
+          "ar": "نۡ",
+          "translit": "",
+          "note": "**Iẓhār** (same for مۡ)"
+        },
+        "contrast": {
+          "ar": "ن",
+          "translit": "",
+          "note": "Idghām / Ikhfāʾ"
+        }
+      },
+      {
+        "exercise": "Pair 7",
+        "pages": "78",
+        "task": "Moon Lām vs Sun Lām",
+        "method": "Sukūn on the lām: say it. Bare lām with shaddah on the next letter: skip the lām.",
+        "example": {
+          "ar": "ٱلۡقَ",
+          "translit": "al-q...",
+          "note": "lām **said**"
+        },
+        "contrast": {
+          "ar": "ٱلشَّ",
+          "translit": "ash-sh...",
+          "note": "lām **silent**"
+        }
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch00-c001",
+      "front": {
+        "ar": "۝١",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**End of āyah** -- stop here (the Sunnah). Not stopping is not ḥarām."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "stop"
+      ],
+      "source": "p. 11"
+    },
+    {
+      "id": "ch00-c002",
+      "front": {
+        "ar": "ـۘ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lāzim** (mandatory stop) -- you **must stop**: joining changes the meaning."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "stop"
+      ],
+      "source": "p. 11"
+    },
+    {
+      "id": "ch00-c003",
+      "front": {
+        "ar": "ـۛ ـۛ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Muʿānaqah** (al-Waqf al-Mutaʿāniq) -- stop at **one** of the two, never at both."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "stop"
+      ],
+      "source": "p. 12"
+    },
+    {
+      "id": "ch00-c004",
+      "front": {
+        "ar": "ـۙ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lā** -- do **not end** your recitation here. A breath, then resuming, is fine."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "stop"
+      ],
+      "source": "p. 13"
+    },
+    {
+      "id": "ch00-c005",
+      "front": {
+        "ar": "ـۖ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ṣila** (al-waṣlu awlā) -- better to **continue** (about 70% go, 30% stop)."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "stop"
+      ],
+      "source": "p. 13"
+    },
+    {
+      "id": "ch00-c006",
+      "front": {
+        "ar": "ـۗ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Qila** (al-waqfu awlā) -- better to **stop**, then continue (about 70% stop)."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "stop"
+      ],
+      "source": "p. 14"
+    },
+    {
+      "id": "ch00-c007",
+      "front": {
+        "ar": "ـۚ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Jīm** (waqf jāʾiz) -- stop or continue, **equally good** (50/50)."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "stop"
+      ],
+      "source": "p. 14"
+    },
+    {
+      "id": "ch00-c008",
+      "front": {
+        "ar": "ـۜ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Saktah** -- a short pause **without taking a breath**, then continue."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "stop"
+      ],
+      "source": "p. 15"
+    },
+    {
+      "id": "ch00-c009",
+      "front": {
+        "ar": "ـٰ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Dagger alif** -- read a full alif: long ā. Never skip it."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani"
+      ],
+      "source": "p. 16"
+    },
+    {
+      "id": "ch00-c010",
+      "front": {
+        "ar": "ـۥ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Small wāw** -- read a long ū. At the end of a word: only when you join it to the next word."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani"
+      ],
+      "source": "pp. 16-17"
+    },
+    {
+      "id": "ch00-c011",
+      "front": {
+        "ar": "ـۦ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Small yāʾ** -- read a long ī. At the end of a word: only when you join it to the next word. (Exception, p. 172: yastaḥyī and the other words of the root ḥ-y-y keep it even when stopping.)"
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani"
+      ],
+      "source": "p. 17"
+    },
+    {
+      "id": "ch00-c012",
+      "front": {
+        "ar": "ـۡ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sukūn** (head of khāʾ) -- the letter has no vowel: pronounce it fully (Iẓhār)."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani"
+      ],
+      "source": "p. 18"
+    },
+    {
+      "id": "ch00-c013",
+      "front": {
+        "ar": "ـ۟",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Round zero** -- the letter is **always silent**, stopping or joining."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "zero"
+      ],
+      "source": "p. 19"
+    },
+    {
+      "id": "ch00-c014",
+      "front": {
+        "ar": "ـ۠",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Oval zero** -- silent when **joining**, pronounced when **stopping** (e.g. ʾana / ʾanā)."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "zero"
+      ],
+      "source": "p. 20"
+    },
+    {
+      "id": "ch00-c015",
+      "front": {
+        "ar": "بٌۢ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Small mīm with tanwīn** -- Iqlāb: when joining, read the tanwīn as **mīm**."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "iqlab"
+      ],
+      "source": "p. 21"
+    },
+    {
+      "id": "ch00-c016",
+      "front": {
+        "ar": "نۢ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Small mīm on nūn** -- Iqlāb: read the nūn as **mīm**, with ghunnah (2 counts)."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "iqlab"
+      ],
+      "source": "p. 94"
+    },
+    {
+      "id": "ch00-c017",
+      "front": {
+        "ar": "بٍۭ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Small mīm below (tanwīn kasrah)** -- Iqlāb: when joining, read the tanwīn as **mīm**."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "iqlab"
+      ],
+      "source": "pp. 94-95"
+    },
+    {
+      "id": "ch00-c018",
+      "front": {
+        "ar": "۩",
+        "en": "Arch-shaped sign at the end of an āyah"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sajdah** -- perform **sujūd** after reading this āyah (Sunnah). A line over a word in that āyah marks the word that calls for sujūd."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "other"
+      ],
+      "source": "p. 22"
+    },
+    {
+      "id": "ch00-c019",
+      "front": {
+        "ar": "۞",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ḥizb quarter** -- **do nothing**: it only marks a new quarter of a ḥizb (1/8 juzʾ)."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "other"
+      ],
+      "source": "p. 22"
+    },
+    {
+      "id": "ch00-c020",
+      "front": {
+        "ar": "ـٓ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd sign** -- extend for **more than 2 counts** (Secondary Madd; the count depends on the type, Ch 5)."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "madd"
+      ],
+      "source": "p. 52"
+    },
+    {
+      "id": "ch00-c021",
+      "front": {
+        "ar": "",
+        "en": "You **must stop** here. Which sign?"
+      },
+      "back": {
+        "ar": "ـۘ",
+        "en": "Lāzim"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "p. 11"
+    },
+    {
+      "id": "ch00-c022",
+      "front": {
+        "ar": "",
+        "en": "Stop at **one of two** places, never both. Which sign?"
+      },
+      "back": {
+        "ar": "ـۛ ـۛ",
+        "en": "Muʿānaqah: stop at one, not both"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "p. 12"
+    },
+    {
+      "id": "ch00-c023",
+      "front": {
+        "ar": "",
+        "en": "Better to **continue**. Which sign?"
+      },
+      "back": {
+        "ar": "ـۖ",
+        "en": "Ṣila (al-waṣlu awlā)"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "p. 13"
+    },
+    {
+      "id": "ch00-c024",
+      "front": {
+        "ar": "",
+        "en": "Do **not end** your recitation here. Which sign?"
+      },
+      "back": {
+        "ar": "ـۙ",
+        "en": "Lā"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "p. 13"
+    },
+    {
+      "id": "ch00-c025",
+      "front": {
+        "ar": "",
+        "en": "Better to **stop**, then continue. Which sign?"
+      },
+      "back": {
+        "ar": "ـۗ",
+        "en": "Qila (al-waqfu awlā)"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "p. 14"
+    },
+    {
+      "id": "ch00-c026",
+      "front": {
+        "ar": "",
+        "en": "Pause **without a breath**. Which sign?"
+      },
+      "back": {
+        "ar": "ـۜ",
+        "en": "Saktah"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "p. 15"
+    },
+    {
+      "id": "ch00-c027",
+      "front": {
+        "ar": "",
+        "en": "The letter is **always silent**. Which sign?"
+      },
+      "back": {
+        "ar": "ـ۟",
+        "en": "Round zero"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "zero"
+      ],
+      "source": "p. 19"
+    },
+    {
+      "id": "ch00-c028",
+      "front": {
+        "ar": "",
+        "en": "Silent when joining, read when stopping. Which sign?"
+      },
+      "back": {
+        "ar": "ـ۠",
+        "en": "Oval zero"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "zero"
+      ],
+      "source": "p. 20"
+    },
+    {
+      "id": "ch00-c029",
+      "front": {
+        "ar": "",
+        "en": "Read the nūn or tanwīn as **mīm**. Which sign?"
+      },
+      "back": {
+        "ar": "نۢ",
+        "en": "Small mīm (Iqlāb)"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "iqlab"
+      ],
+      "source": "p. 21"
+    },
+    {
+      "id": "ch00-c030",
+      "front": {
+        "ar": "ـۥٓ  ـۦٓ",
+        "en": "Small wāw or yāʾ with the madd sign, at the end of a word"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd letter symbol before a hamzah** -- when you join to the next word, extend **2 or 4 counts**. Stop on the word: no Madd. (Without the madd sign: 2 counts when joining.)"
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "madd"
+      ],
+      "source": "p. 58"
+    },
+    {
+      "id": "ch00-c031",
+      "front": {
+        "ar": "ء",
+        "en": "Hamzah head, alone or on a seat (أ إ ؤ ئ)"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Hamzat al-Qaṭʿ** -- always pronounced, whether you start at its word or read on."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "hamzah"
+      ],
+      "source": "pp. 66-67"
+    },
+    {
+      "id": "ch00-c032",
+      "front": {
+        "ar": "ٱ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Hamzat al-Waṣl** (small ṣād on alif) -- dropped when you read on; pronounced **only when you start** at its word."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "hamzah"
+      ],
+      "source": "p. 67"
+    },
+    {
+      "id": "ch00-c033",
+      "front": {
+        "ar": "ٱلۡقَ",
+        "en": "Lām with sukūn"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Moon Lām** -- sukūn on the lām, no shaddah after it: **pronounce the lām**."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "lam"
+      ],
+      "source": "p. 78"
+    },
+    {
+      "id": "ch00-c034",
+      "front": {
+        "ar": "ٱلشَّ",
+        "en": "Bare lām, shaddah after it"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sun Lām** -- bare lām, shaddah on the next letter: the lām is **silent**."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "lam"
+      ],
+      "source": "p. 78"
+    },
+    {
+      "id": "ch00-c035",
+      "front": {
+        "ar": "نۡ",
+        "en": "Nūn sākinah with the sukūn sign"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhār** -- the nūn shows its sukūn: pronounce it clearly."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "nun"
+      ],
+      "source": "p. 90"
+    },
+    {
+      "id": "ch00-c036",
+      "front": {
+        "ar": "ن",
+        "en": "Nūn sākinah with no sign"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Not Iẓhār** -- Idghām or Ikhfāʾ (a small mīm instead = Iqlāb): look at the next letter."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "nun"
+      ],
+      "source": "p. 90"
+    },
+    {
+      "id": "ch00-c037",
+      "front": {
+        "ar": "بً بٌ بٍ",
+        "en": "Tanwīn marks stacked"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhār** -- stacked tanwīn: pronounce the tanwīn clearly."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "tanwin"
+      ],
+      "source": "p. 90"
+    },
+    {
+      "id": "ch00-c038",
+      "front": {
+        "ar": "بࣰ بࣱ بࣲ",
+        "en": "Tanwīn marks staggered"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Not Iẓhār** -- staggered tanwīn: Idghām or Ikhfāʾ (Iqlāb shows a small mīm)."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "tanwin"
+      ],
+      "source": "p. 90"
+    },
+    {
+      "id": "ch00-c039",
+      "front": {
+        "ar": "مۡ",
+        "en": "Mīm sākinah with the sukūn sign"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhār Shafawī** -- mīm with the sukūn sign: pronounce the mīm clearly."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "mim"
+      ],
+      "source": "p. 108"
+    },
+    {
+      "id": "ch00-c040",
+      "front": {
+        "ar": "م",
+        "en": "Mīm sākinah with no sign"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfāʾ or Idghām Shafawī** -- a bare mīm sākinah (no sign): look at the next letter."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "mim"
+      ],
+      "source": "p. 108"
+    },
+    {
+      "id": "ch00-c041",
+      "front": {
+        "ar": "ب",
+        "en": "A letter with no sign at all (not a Madd letter)"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sākin with a special rule** -- a letter with no sign at all is sākin, and Idghām, Ikhfāʾ or Iqlāb applies."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "no-sign"
+      ],
+      "source": "p. 124"
+    },
+    {
+      "id": "ch00-c042",
+      "front": {
+        "ar": "ت تِّ",
+        "en": "No sign on a letter, shaddah on the next"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Full assimilation** -- the bare letter merges into the next one: read one doubled letter."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "assimilation"
+      ],
+      "source": "pp. 124-125"
+    },
+    {
+      "id": "ch00-c043",
+      "front": {
+        "ar": "مٓ",
+        "en": "Madd sign on a disjointed letter (sūrah opening)"
+      },
+      "back": {
+        "ar": "",
+        "en": "**6 counts** -- the madd sign on a disjointed letter marks the 6-count letters."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "madd"
+      ],
+      "source": "p. 157"
+    },
+    {
+      "id": "ch00-c044",
+      "front": {
+        "ar": "ع",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Rukūʿ** (Urdu/Turkish Muṣḥaf) -- a story or teaching ends: a good place to end or go to rukūʿ."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "urdu"
+      ],
+      "source": "p. 23"
+    },
+    {
+      "id": "ch00-c045",
+      "front": {
+        "ar": "ص",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Rukhṣah** (Urdu/Turkish Muṣḥaf) -- you may pause for breath and go on without repeating; do **not end** here."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "urdu"
+      ],
+      "source": "p. 24"
+    },
+    {
+      "id": "ch00-c046",
+      "front": {
+        "ar": "ق",
+        "en": "Also written ز"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Better keep going** (Urdu/Turkish Muṣḥaf) -- stopping weakens the meaning. ز means the same."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "urdu"
+      ],
+      "source": "p. 24"
+    },
+    {
+      "id": "ch00-c047",
+      "front": {
+        "ar": "ط",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**End of a sentence** (Urdu/Turkish Muṣḥaf) -- better to stop, but do **not end** here: important information follows."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "urdu"
+      ],
+      "source": "pp. 24-25"
+    },
+    {
+      "id": "ch00-c048",
+      "front": {
+        "ar": "۵",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Āyah end in another qirāʾah** (Urdu/Turkish Muṣḥaf) -- you may stop and continue, as at an āyah end."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "urdu"
+      ],
+      "source": "pp. 25-26"
+    },
+    {
+      "id": "ch00-c049",
+      "front": {
+        "ar": "ـۙ",
+        "en": "Written on top of an āyah circle"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lā on an āyah end** (Urdu/Turkish Muṣḥaf) -- stop there as usual, but do **not end** your recitation."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "urdu"
+      ],
+      "source": "p. 26"
+    },
+    {
+      "id": "ch00-c050",
+      "front": {
+        "ar": "ـًۨ",
+        "en": "Small nūn on top of a tanwīn"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nūn Quṭnī** (Urdu/Turkish Muṣḥaf) -- tanwīn before Hamzat al-Waṣl: read the tanwīn's nūn **with kasrah**."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "urdu"
+      ],
+      "source": "pp. 149-150"
+    },
+    {
+      "id": "ch00-c051",
+      "front": {
+        "ar": "ر۪",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Imālah** (one word, Hūd 41) -- the alif sounds between alif and yāʾ, and the rā is light. Imitate the audio."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "special"
+      ],
+      "source": "p. 170"
+    },
+    {
+      "id": "ch00-c052",
+      "front": {
+        "ar": "ـ۬",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tas-hīl** (one word, Fuṣṣilat 44) -- ease the second hamzah: between alif and hamzah."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "special"
+      ],
+      "source": "p. 171"
+    },
+    {
+      "id": "ch00-c053",
+      "front": {
+        "ar": "ـ۫",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ishmām** (one word, Yūsuf 11) -- purse the lips right before the ghunnah of the doubled nūn ends."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "special"
+      ],
+      "source": "p. 171"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch00-q001",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "۝١"
+      },
+      "options": [
+        {
+          "en": "Stop: the Sunnah"
+        },
+        {
+          "en": "Must stop: joining is ḥarām"
+        },
+        {
+          "en": "Never stop here"
+        },
+        {
+          "en": "Do not end here"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stopping at each āyah end is the Sunnah; not stopping is not ḥarām.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 11"
+    },
+    {
+      "id": "ch00-q002",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۘ"
+      },
+      "options": [
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Better to stop"
+        },
+        {
+          "en": "Stop or continue, 50/50"
+        },
+        {
+          "en": "Do not end here"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lāzim: joining would change the meaning.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 11"
+    },
+    {
+      "id": "ch00-q003",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۛ ـۛ"
+      },
+      "options": [
+        {
+          "en": "Stop at one of the two, not both"
+        },
+        {
+          "en": "Stop at both"
+        },
+        {
+          "en": "Must stop at the first one"
+        },
+        {
+          "en": "Pause without a breath at each"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Al-Waqf al-Mutaʿāniq: stop at either one, then read through the other.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 12"
+    },
+    {
+      "id": "ch00-q004",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۙ"
+      },
+      "options": [
+        {
+          "en": "Do not end here; a breath is fine"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Better to stop"
+        },
+        {
+          "en": "Stop at one of two places"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lā: do not end your recitation (or go to rukūʿ) here.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 13"
+    },
+    {
+      "id": "ch00-q005",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۖ"
+      },
+      "options": [
+        {
+          "en": "Better to continue"
+        },
+        {
+          "en": "Better to stop, then continue"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Stop or continue, 50/50"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ṣila (al-waṣlu awlā): continuing is better. Qila is the opposite.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 13"
+    },
+    {
+      "id": "ch00-q006",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۗ"
+      },
+      "options": [
+        {
+          "en": "Better to continue"
+        },
+        {
+          "en": "Better to stop, then continue"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Pause without a breath"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Qila (al-waqfu awlā): stopping is better. Ṣila is the opposite.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 14"
+    },
+    {
+      "id": "ch00-q007",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۚ"
+      },
+      "options": [
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Better to continue"
+        },
+        {
+          "en": "Stop or continue, equally good"
+        },
+        {
+          "en": "Pause without a breath"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Jīm = waqf jāʾiz, 50/50.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 14"
+    },
+    {
+      "id": "ch00-q008",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۜ"
+      },
+      "options": [
+        {
+          "en": "Short pause without a breath"
+        },
+        {
+          "en": "Stop and take a breath"
+        },
+        {
+          "en": "Do not end here"
+        },
+        {
+          "en": "Must stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Saktah: a momentary pause, no breath.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 15"
+    },
+    {
+      "id": "ch00-q009",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـٰ"
+      },
+      "options": [
+        {
+          "en": "Read a long ā"
+        },
+        {
+          "en": "Silent"
+        },
+        {
+          "en": "Read a hamzah"
+        },
+        {
+          "en": "Extend 6 counts"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The dagger alif is a full alif.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 16"
+    },
+    {
+      "id": "ch00-q010",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۥ"
+      },
+      "options": [
+        {
+          "en": "Read a long ū (at a word end: only when joining)"
+        },
+        {
+          "en": "Always silent"
+        },
+        {
+          "en": "Read a long ū, even when stopping at the word end"
+        },
+        {
+          "en": "Read a hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "At the end of a word the small wāw is read only when joining.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 17"
+    },
+    {
+      "id": "ch00-q011",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۡ"
+      },
+      "options": [
+        {
+          "en": "No vowel: pronounce the letter fully"
+        },
+        {
+          "en": "The letter is silent"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Silent only when joining"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The head-of-khāʾ sukūn means no vowel. Silence is the round zero.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 18"
+    },
+    {
+      "id": "ch00-q012",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـ۟"
+      },
+      "options": [
+        {
+          "en": "Always silent"
+        },
+        {
+          "en": "Silent only when joining"
+        },
+        {
+          "en": "No vowel: pronounce the letter"
+        },
+        {
+          "en": "Read a long ā"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Round zero = always silent. The oval zero is silent only when joining.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 19"
+    },
+    {
+      "id": "ch00-q013",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـ۠"
+      },
+      "options": [
+        {
+          "en": "Silent when joining, read when stopping"
+        },
+        {
+          "en": "Always silent"
+        },
+        {
+          "en": "Always read"
+        },
+        {
+          "en": "Read when joining, silent when stopping"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Oval zero: conditional silent alif (e.g. ʾana / ʾanā).",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 20"
+    },
+    {
+      "id": "ch00-q014",
+      "prompt": {
+        "en": "What do you do at these signs?",
+        "ar": "نۢ  بٍۭ"
+      },
+      "options": [
+        {
+          "en": "Iqlāb: read the nūn or tanwīn as mīm when joining"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A small mīm on the nūn, or below a tanwīn kasrah, is the Iqlāb sign; the mīm-shaped stop sign stands after a word.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "pp. 94-95"
+    },
+    {
+      "id": "ch00-q015",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "۩"
+      },
+      "options": [
+        {
+          "en": "Perform sujūd after the āyah"
+        },
+        {
+          "en": "Nothing: a new ḥizb quarter"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Pause without a breath"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sajdah sign: sujūd after the āyah (Sunnah).",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 22"
+    },
+    {
+      "id": "ch00-q016",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "۞"
+      },
+      "options": [
+        {
+          "en": "Nothing: a new ḥizb quarter"
+        },
+        {
+          "en": "Perform sujūd"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Better to stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The ḥizb sign has nothing to do with how you read.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 22"
+    },
+    {
+      "id": "ch00-q017",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـٓ"
+      },
+      "options": [
+        {
+          "en": "Extend for more than 2 counts"
+        },
+        {
+          "en": "Exactly 2 counts"
+        },
+        {
+          "en": "The letter is silent"
+        },
+        {
+          "en": "Pause without a breath"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The madd sign marks a Secondary Madd.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 52"
+    },
+    {
+      "id": "ch00-q018",
+      "prompt": {
+        "en": "Which sign means \"read a long ī\"?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "ar": "ـۦ"
+        },
+        {
+          "ar": "ـۥ"
+        },
+        {
+          "ar": "ـٰ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Small yāʾ = long ī; small wāw = long ū; dagger alif = long ā. At a word end the small yāʾ is read only when joining.",
+      "step": 2,
+      "tags": [
+        "symbol"
+      ],
+      "source": "pp. 16-17"
+    },
+    {
+      "id": "ch00-q019",
+      "prompt": {
+        "en": "Which sign tells you to read a tanwīn as mīm when joining (Iqlāb)?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "ar": "بٌۢ"
+        },
+        {
+          "ar": "بٌ"
+        },
+        {
+          "ar": "ـۘ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The small mīm on the tanwīn. Plain tanwīn has no mīm; the mīm-shaped stop sign is Lāzim.",
+      "step": 2,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 21"
+    },
+    {
+      "id": "ch00-q020",
+      "prompt": {
+        "en": "Small wāw or yāʾ with the madd sign, at the end of a word: how long when you join it to the next word?",
+        "ar": "ـۥٓ  ـۦٓ"
+      },
+      "options": [
+        {
+          "en": "2 or 4 counts"
+        },
+        {
+          "en": "6 counts"
+        },
+        {
+          "en": "No Madd at all"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The madd sign shows that a hamzah follows: 2 or 4 counts when joining. Stopping on the word: no Madd.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 58"
+    },
+    {
+      "id": "ch00-q021",
+      "prompt": {
+        "en": "What do you do with this hamzah?",
+        "ar": "ء"
+      },
+      "options": [
+        {
+          "en": "Always pronounce it, starting or reading on"
+        },
+        {
+          "en": "Pronounce it only when you start at its word"
+        },
+        {
+          "en": "It is always silent"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ء (on a seat or alone) is Hamzat al-Qaṭʿ: always pronounced. Only ٱ (Hamzat al-Waṣl) is dropped when you read on.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "pp. 66-67"
+    },
+    {
+      "id": "ch00-q022",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ٱ"
+      },
+      "options": [
+        {
+          "en": "Drop it when reading on; pronounce it only when starting"
+        },
+        {
+          "en": "Always pronounce it"
+        },
+        {
+          "en": "Always silent"
+        },
+        {
+          "en": "Pronounce it only when stopping"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzat al-Waṣl is pronounced only at the start of reading.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 67"
+    },
+    {
+      "id": "ch00-q023",
+      "prompt": {
+        "en": "Lām with sukūn, no shaddah after it: the lām is…",
+        "ar": "ٱلۡقَ"
+      },
+      "options": [
+        {
+          "en": "Pronounced (Moon Lām)"
+        },
+        {
+          "en": "Silent (Sun Lām)"
+        },
+        {
+          "en": "Merged into the next letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Moon Lām: the sukūn is shown and the lām is said.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 78"
+    },
+    {
+      "id": "ch00-q024",
+      "prompt": {
+        "en": "Bare lām, shaddah on the next letter: the lām is…",
+        "ar": "ٱلشَّ"
+      },
+      "options": [
+        {
+          "en": "Silent (Sun Lām)"
+        },
+        {
+          "en": "Pronounced (Moon Lām)"
+        },
+        {
+          "en": "Pronounced heavy"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sun Lām: no sign on the lām, shaddah after it.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 78"
+    },
+    {
+      "id": "ch00-q025",
+      "prompt": {
+        "en": "Nūn or mīm sākinah with the sukūn sign: which rule?",
+        "ar": "نۡ  مۡ"
+      },
+      "options": [
+        {
+          "en": "Iẓhār (for mīm: Iẓhār Shafawī)"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Only Iẓhār shows the sukūn on nūn or mīm sākinah.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "pp. 90-108"
+    },
+    {
+      "id": "ch00-q026",
+      "prompt": {
+        "en": "Stacked tanwīn: which rule?",
+        "ar": "بً بٌ بٍ"
+      },
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām or Ikhfāʾ"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stacked tanwīn is the Iẓhār shape in an Arabic Muṣḥaf.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 90"
+    },
+    {
+      "id": "ch00-q027",
+      "prompt": {
+        "en": "Staggered tanwīn: which rule?",
+        "ar": "بࣰ بࣱ بࣲ"
+      },
+      "options": [
+        {
+          "en": "Not Iẓhār: Idghām or Ikhfāʾ"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Iẓhār has stacked tanwīn; Iqlāb has a small mīm.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 90"
+    },
+    {
+      "id": "ch00-q028",
+      "prompt": {
+        "en": "A sākin nūn or mīm with no sign at all: what does it tell you?",
+        "ar": "ن  م"
+      },
+      "options": [
+        {
+          "en": "Not Iẓhār: it merges or hides (look at the next letter)"
+        },
+        {
+          "en": "Iẓhār: pronounce it clearly"
+        },
+        {
+          "en": "The letter is silent"
+        },
+        {
+          "en": "Iqlāb, always"
+        }
+      ],
+      "correct": 0,
+      "explanation": "No sign on a sākin letter (not a Madd letter) = Idghām or Ikhfāʾ (with nūn also Iqlāb, shown by a small mīm).",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 124",
+      "plain": true
+    },
+    {
+      "id": "ch00-q029",
+      "prompt": {
+        "en": "No sign on a letter, shaddah on the next: what happens?",
+        "ar": "ت تِّ"
+      },
+      "options": [
+        {
+          "en": "Full assimilation: read one doubled letter"
+        },
+        {
+          "en": "Iẓhār: pronounce both letters"
+        },
+        {
+          "en": "The first letter gets qalqalah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The bare letter merges completely into the next one, which carries the shaddah.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "pp. 124-125"
+    },
+    {
+      "id": "ch00-q030",
+      "prompt": {
+        "en": "Madd sign on a disjointed letter at a sūrah opening: how long?",
+        "ar": "مٓ"
+      },
+      "options": [
+        {
+          "en": "6 counts"
+        },
+        {
+          "en": "2 counts"
+        },
+        {
+          "en": "4 or 5 counts"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Disjointed letters with the madd sign are Madd Lāzim: 6 counts. Those without it get 2.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 157"
+    },
+    {
+      "id": "ch00-q031",
+      "prompt": {
+        "en": "Urdu/Turkish Muṣḥaf: what does this sign mean?",
+        "ar": "ع"
+      },
+      "options": [
+        {
+          "en": "Rukūʿ: a good place to end"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Do not end here"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ع = rukūʿ: a story or teaching ends.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 23"
+    },
+    {
+      "id": "ch00-q032",
+      "prompt": {
+        "en": "Urdu/Turkish Muṣḥaf: what does this sign mean?",
+        "ar": "ص"
+      },
+      "options": [
+        {
+          "en": "May pause for breath; do not end here"
+        },
+        {
+          "en": "Better keep going"
+        },
+        {
+          "en": "Rukūʿ: a good place to end"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ص = rukhṣah, a licence to pause.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 24"
+    },
+    {
+      "id": "ch00-q033",
+      "prompt": {
+        "en": "Urdu/Turkish Muṣḥaf: what do both of these signs mean?",
+        "ar": "ق ز"
+      },
+      "options": [
+        {
+          "en": "Better keep going"
+        },
+        {
+          "en": "Better to stop"
+        },
+        {
+          "en": "May pause; do not end here"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ق and ز are the same: stopping there weakens the meaning.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 24",
+      "plain": true
+    },
+    {
+      "id": "ch00-q034",
+      "prompt": {
+        "en": "Urdu/Turkish Muṣḥaf: what does this sign mean?",
+        "ar": "ط"
+      },
+      "options": [
+        {
+          "en": "Better to stop, but do not end here"
+        },
+        {
+          "en": "Better keep going"
+        },
+        {
+          "en": "Must stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ط = end of a sentence; important information follows.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "pp. 24-25"
+    },
+    {
+      "id": "ch00-q035",
+      "prompt": {
+        "en": "Urdu/Turkish Muṣḥaf: what does this sign mean?",
+        "ar": "۵"
+      },
+      "options": [
+        {
+          "en": "Āyah end in another qirāʾah: you may stop and continue"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Do nothing: a new ḥizb quarter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "۵ marks an āyah end in another riwāyah (e.g. Warsh); treat it like an āyah end.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 25"
+    },
+    {
+      "id": "ch00-q036",
+      "prompt": {
+        "en": "Urdu/Turkish Muṣḥaf: لا written on top of an āyah circle. What do you do?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Stop there as usual, but do not end your recitation"
+        },
+        {
+          "en": "Do not stop there at all"
+        },
+        {
+          "en": "You must end your recitation there"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stopping at the āyah end is still the Sunnah; you only may not end there (or go to rukūʿ).",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 26"
+    },
+    {
+      "id": "ch00-q037",
+      "prompt": {
+        "en": "Urdu/Turkish Muṣḥaf: a small nūn on top of a tanwīn. How do you read it?",
+        "ar": "ـًۨ"
+      },
+      "options": [
+        {
+          "en": "Nūn Quṭnī: the tanwīn's nūn with kasrah"
+        },
+        {
+          "en": "Iqlāb: as mīm"
+        },
+        {
+          "en": "Iẓhār: a plain tanwīn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanwīn before Hamzat al-Waṣl: the two sākin letters meet, so the nūn takes a kasrah.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "pp. 149-150"
+    },
+    {
+      "id": "ch00-q038",
+      "prompt": {
+        "en": "Which special rule does this sign mark?",
+        "ar": "ر۪"
+      },
+      "options": [
+        {
+          "en": "Imālah"
+        },
+        {
+          "en": "Tas-hīl"
+        },
+        {
+          "en": "Ishmām"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Imālah (Hūd 41): alif between alif and yāʾ, light rā.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 170"
+    },
+    {
+      "id": "ch00-q039",
+      "prompt": {
+        "en": "Which special rule does this sign mark?",
+        "ar": "ـ۬"
+      },
+      "options": [
+        {
+          "en": "Imālah"
+        },
+        {
+          "en": "Tas-hīl"
+        },
+        {
+          "en": "Ishmām"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tas-hīl (Fuṣṣilat 44): the second hamzah is eased.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 171"
+    },
+    {
+      "id": "ch00-q040",
+      "prompt": {
+        "en": "Which special rule does this sign mark?",
+        "ar": "ـ۫"
+      },
+      "options": [
+        {
+          "en": "Imālah"
+        },
+        {
+          "en": "Tas-hīl"
+        },
+        {
+          "en": "Ishmām"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Ishmām (Yūsuf 11): purse the lips before the ghunnah ends.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 171"
+    }
+  ]
+}
