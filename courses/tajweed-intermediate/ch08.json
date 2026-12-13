@@ -24,7 +24,8 @@
                 "ar": "مِّنْ غِلٍّ",
                 "quran": "7:43",
                 "translit": "min ghillin",
-                "caption": "throat letter follows: **no** ghunnah"
+                "caption": "throat letter follows: **no** ghunnah",
+                "arSpace": true
               },
               {
                 "title": "IDGHĀM",
@@ -51,7 +52,8 @@
                 "ar": "مِنۢ بَعْدِ",
                 "quran": "10:3",
                 "translit": "mim baʿdi",
-                "caption": "nūn -> **mīm**, ghunnah 2 counts"
+                "caption": "nūn -> **mīm**, ghunnah 2 counts",
+                "arSpace": true
               },
               {
                 "title": "IKHFĀʾ",

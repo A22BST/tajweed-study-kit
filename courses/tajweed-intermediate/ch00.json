@@ -119,45 +119,69 @@
         "note": "Book pp. 67, 78, 90, 108, 124-125, 157, 170-171",
         "blocks": [
           {
-            "type": "table",
-            "compact": true,
-            "columns": [
-              "Sign",
-              "Meaning",
-              "Sign",
-              "Meaning"
-            ],
-            "rows": [
-              [
-                "ٱ",
-                "Hamzat al-Waṣl: only when starting",
-                "ٱلشَّ  ٱلۡقَ",
-                "Moon Lām said · Sun Lām silent"
-              ],
-              [
-                "نۡ  مۡ",
-                "**Iẓhār**",
-                "بً بٌ بٍ",
-                "stacked tanwīn: **Iẓhār**"
-              ],
-              [
-                "ر۪",
-                "**Imālah** (Hūd 41)",
-                "ـ۫  ـ۬",
-                "**Tas-hīl** (Fuṣṣilat 44) · **Ishmām** (Yūsuf 11)"
-              ],
-              [
-                "ن  م",
-                "bare: **not Iẓhār**",
-                "بࣰ بࣱ بࣲ",
-                "staggered: **not Iẓhār**"
-              ],
-              [
-                "ت تِّ",
-                "no sign + shaddah: **full assimilation**",
-                "مٓ",
-                "disjointed letter: **6 counts**"
-              ]
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "HAMZAT AL-WAṢL",
+                "ar": "ٱ",
+                "caption": "said **only when starting**"
+              },
+              {
+                "title": "MOON LĀM",
+                "ar": "ٱلۡقَ",
+                "caption": "sukūn on lām: lām **said**"
+              },
+              {
+                "title": "SUN LĀM",
+                "ar": "ٱلشَّ",
+                "caption": "shaddah next: lām **silent**"
+              },
+              {
+                "title": "SUKŪN SHOWN",
+                "ar": "نۡ  مۡ",
+                "caption": "nūn or mīm: **Iẓhār**"
+              },
+              {
+                "title": "DISJOINTED LETTER",
+                "ar": "مٓ",
+                "caption": "madd sign: **6 counts**"
+              },
+              {
+                "title": "IMĀLAH",
+                "ar": "ـ۪",
+                "caption": "Hūd 41 only"
+              },
+              {
+                "title": "TAS-HĪL",
+                "ar": "ـ۬",
+                "caption": "Fuṣṣilat 44 only"
+              },
+              {
+                "title": "ISHMĀM",
+                "ar": "ـ۫",
+                "caption": "Yūsuf 11 only"
+              },
+              {
+                "title": "NO SIGN",
+                "ar": "ن",
+                "caption": "bare nūn or mīm: **not Iẓhār**"
+              },
+              {
+                "title": "STACKED TANWĪN",
+                "ar": "بٌ",
+                "caption": "**Iẓhār**"
+              },
+              {
+                "title": "STAGGERED TANWĪN",
+                "ar": "بࣱ",
+                "caption": "**not Iẓhār**"
+              },
+              {
+                "title": "NO SIGN + SHADDAH",
+                "ar": "ت تِّ",
+                "caption": "**full assimilation**"
+              }
             ]
           }
         ]
@@ -1161,7 +1185,7 @@
     {
       "id": "ch00-c050",
       "front": {
-        "ar": "ـًۨ",
+        "ar": "بًۨ",
         "en": "Small nūn on top of a tanwīn"
       },
       "back": {
@@ -1178,7 +1202,7 @@
     {
       "id": "ch00-c051",
       "front": {
-        "ar": "ر۪",
+        "ar": "ـ۪",
         "en": ""
       },
       "back": {
@@ -2194,7 +2218,7 @@
       "id": "ch00-q037",
       "prompt": {
         "en": "Urdu/Turkish Muṣḥaf: a small nūn on top of a tanwīn. How do you read it?",
-        "ar": "ـًۨ"
+        "ar": "بًۨ"
       },
       "options": [
         {
@@ -2219,7 +2243,7 @@
       "id": "ch00-q038",
       "prompt": {
         "en": "Which special rule does this sign mark?",
-        "ar": "ر۪"
+        "ar": "ـ۪"
       },
       "options": [
         {

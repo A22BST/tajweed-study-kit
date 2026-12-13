@@ -47,7 +47,15 @@ export function orderQuiz(items, random = Math.random) {
   return [1, 2, 3, 4, 5].flatMap(step => shuffle(items.filter(x => stepOf(x) === step), random));
 }
 /** Display only: Amiri Quran draws sukun U+0652 like the round zero U+06DF; the Madani mushaf prints U+06E1. Never apply to stored data, audio or speech. */
-export const displayArabic = text => String(text ?? '').replaceAll('\u0652', '\u06e1');
+export const displayArabic = text => String(text ?? '').replaceAll('\u0652', '\u06e1').replace(/(^|[ \t])\u0640(?=[\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED\u08F0-\u08F2]+(?=$|[ \t]))/g, '$1\u00a0');
+// Display only: an isolated sign (no-break space + marks, see displayArabic) keeps the height the font gives it
+// above a letter, so it floats away from the line. Shift it (em, measured in Amiri Quran) to the middle of the line box.
+const SIGN = /^\u00a0[\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED\u08F0-\u08F2]+(?:[ \t]+\u00a0[\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED\u08F0-\u08F2]+)*$/;
+export const signShift = text => {
+  if (!SIGN.test(text)) return 0;
+  const c = text.codePointAt(1);
+  return c >= 0x06D6 && c <= 0x06DC ? 0.9 : c === 0x0670 ? 0 : c === 0x06EB ? -0.2 : c === 0x06EA ? -1.2 : c === 0x06ED ? -1 : 0.33;
+};
 export function validateProgress(p) {
   const object = x => x && typeof x === 'object' && !Array.isArray(x);
   if (!object(p) || !object(p.boxes) || !object(p.mistakes) || !Array.isArray(p.history)) return false;

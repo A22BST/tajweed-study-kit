@@ -1,4 +1,4 @@
-import { emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, validateProgress, mergeProgress } from './logic.js';
+import { emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress } from './logic.js';
 import { parseRef, validClip, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
 const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
@@ -26,7 +26,9 @@ export function rich(target, value = '') {
     const text = parent === target ? part : part.slice(2,-2);
     text.split(/([\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]+(?:[ \t]+[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]+)*)/g).forEach(run => {
       if (/[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]/.test(run)) {
-        const span = el('span', displayArabic(run)); span.lang = 'ar'; span.dir = 'rtl'; parent.append(span);
+        const span = el('span', displayArabic(run)); span.lang = 'ar'; span.dir = 'rtl';
+        const shift = signShift(span.textContent); if (shift) { span.className = 'sign'; span.style.top = `${shift}em`; }
+        parent.append(span);
       } else parent.append(document.createTextNode(run));
     });
   });
