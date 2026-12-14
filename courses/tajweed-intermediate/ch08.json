@@ -2330,5 +2330,1373 @@
       "explanation": "Before ك and ق, Ikhfāʾ is closer to Iẓhār in performance: no gap between back of the tongue and soft palate.",
       "source": "p. 98"
     }
+  ],
+  "spot": [
+    {
+      "id": "ch08-s001",
+      "quran": "9:101",
+      "ar": "وَمِمَّنْ حَوْلَكُم مِّنَ ٱلْأَعْرَابِ مُنَٰفِقُونَ ۖ وَمِنْ أَهْلِ ٱلْمَدِينَةِ ۖ مَرَدُوا۟ عَلَى ٱلنِّفَاقِ لَا تَعْلَمُهُمْ ۖ نَحْنُ نَعْلَمُهُمْ ۚ سَنُعَذِّبُهُم مَّرَّتَيْنِ ثُمَّ يُرَدُّونَ إِلَىٰ عَذَابٍ عَظِيمٍ",
+      "word": "وَمِنْ أَهْلِ",
+      "prompt": "Which rule applies to the nūn sākinah of the first highlighted word (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nūn sākinah before hamzah (أ), a throat letter -> Iẓhār: clear nūn, no ghunnah.",
+      "source": "p. 89",
+      "step": 3
+    },
+    {
+      "id": "ch08-s002",
+      "quran": "2:221",
+      "ar": "وَلَا تُنكِحُوا۟ ٱلْمُشْرِكِينَ حَتَّىٰ يُؤْمِنُوا۟ ۚ وَلَعَبْدٌ مُّؤْمِنٌ خَيْرٌ مِّن مُّشْرِكٍ وَلَوْ أَعْجَبَكُمْ",
+      "word": "مُّؤْمِنٌ خَيْرٌ",
+      "prompt": "Which rule applies to the tanwīn of the first highlighted word (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanwīn before خ, a throat letter -> Iẓhār: clear /n/, no ghunnah.",
+      "source": "p. 89",
+      "step": 3
+    },
+    {
+      "id": "ch08-s003",
+      "quran": "7:43",
+      "ar": "وَنَزَعْنَا مَا فِى صُدُورِهِم مِّنْ غِلٍّ تَجْرِى مِن تَحْتِهِمُ ٱلْأَنْهَٰرُ",
+      "word": "مِّنْ غِلٍّ",
+      "prompt": "Which rule applies to the nūn sākinah of the first highlighted word (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nūn sākinah before غ, a throat letter -> Iẓhār: clear nūn, no ghunnah.",
+      "source": "p. 90",
+      "step": 3
+    },
+    {
+      "id": "ch08-s004",
+      "quran": "4:123",
+      "ar": "لَّيْسَ بِأَمَانِيِّكُمْ وَلَآ أَمَانِىِّ أَهْلِ ٱلْكِتَٰبِ ۗ مَن يَعْمَلْ سُوٓءًا يُجْزَ بِهِۦ وَلَا يَجِدْ لَهُۥ مِن دُونِ ٱللَّهِ وَلِيًّا وَلَا نَصِيرًا",
+      "word": "مَن يَعْمَلْ",
+      "prompt": "Which rule applies to the nūn sākinah of the first highlighted word (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Nūn sākinah before ي (a يَنْمُو letter) -> Idghām with ghunnah, 2 counts.",
+      "source": "p. 92",
+      "step": 3
+    },
+    {
+      "id": "ch08-s005",
+      "quran": "21:104",
+      "ar": "يَوْمَ نَطْوِى ٱلسَّمَآءَ كَطَىِّ ٱلسِّجِلِّ لِلْكُتُبِ ۚ كَمَا بَدَأْنَآ أَوَّلَ خَلْقٍ نُّعِيدُهُۥ ۚ وَعْدًا عَلَيْنَآ ۚ إِنَّا كُنَّا فَٰعِلِينَ",
+      "word": "خَلْقٍ نُّعِيدُهُۥ",
+      "prompt": "Which rule applies to the tanwīn of the first highlighted word (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanwīn before ن (a يَنْمُو letter) -> Idghām with ghunnah, 2 counts.",
+      "source": "p. 92",
+      "step": 3
+    },
+    {
+      "id": "ch08-s006",
+      "quran": "39:62",
+      "ar": "ٱللَّهُ خَٰلِقُ كُلِّ شَىْءٍ ۖ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ وَكِيلٌ",
+      "word": "شَىْءٍ وَكِيلٌ",
+      "prompt": "Which rule applies to the tanwīn of the first highlighted word (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanwīn before و (a يَنْمُو letter) -> Idghām with ghunnah, 2 counts.",
+      "source": "p. 92",
+      "step": 3
+    },
+    {
+      "id": "ch08-s007",
+      "quran": "22:54",
+      "ar": "وَلِيَعْلَمَ ٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّكَ فَيُؤْمِنُوا۟ بِهِۦ فَتُخْبِتَ لَهُۥ قُلُوبُهُمْ ۗ وَإِنَّ ٱللَّهَ لَهَادِ ٱلَّذِينَ ءَامَنُوٓا۟ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+      "word": "مِن رَّبِّكَ",
+      "prompt": "Which rule applies to the nūn sākinah of the first highlighted word (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Nūn sākinah before ر -> Idghām without ghunnah: merged into the رّ, no nasal sound.",
+      "source": "p. 93",
+      "step": 3
+    },
+    {
+      "id": "ch08-s008",
+      "quran": "2:248",
+      "ar": "وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ ءَايَةَ مُلْكِهِۦٓ أَن يَأْتِيَكُمُ ٱلتَّابُوتُ فِيهِ سَكِينَةٌ مِّن رَّبِّكُمْ وَبَقِيَّةٌ مِّمَّا تَرَكَ ءَالُ مُوسَىٰ وَءَالُ هَٰرُونَ تَحْمِلُهُ ٱلْمَلَٰٓئِكَةُ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ",
+      "word": "لَـَٔايَةً لَّكُمْ",
+      "prompt": "Which rule applies to the tanwīn of the first highlighted word (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanwīn before ل -> Idghām without ghunnah: merged into the لّ, no nasal sound.",
+      "source": "p. 93",
+      "step": 3
+    },
+    {
+      "id": "ch08-s009",
+      "quran": "10:3",
+      "ar": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۖ يُدَبِّرُ ٱلْأَمْرَ ۖ مَا مِن شَفِيعٍ إِلَّا مِنۢ بَعْدِ إِذْنِهِۦ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ فَٱعْبُدُوهُ ۚ أَفَلَا تَذَكَّرُونَ",
+      "word": "مِنۢ بَعْدِ",
+      "prompt": "Which rule applies to the nūn sākinah of the first highlighted word (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Nūn sākinah before ب -> Iqlāb (small mīm sign): a real mīm with ghunnah, 2 counts.",
+      "source": "p. 94",
+      "step": 3
+    },
+    {
+      "id": "ch08-s010",
+      "quran": "2:207",
+      "ar": "وَمِنَ ٱلنَّاسِ مَن يَشْرِى نَفْسَهُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ ۗ وَٱللَّهُ رَءُوفٌۢ بِٱلْعِبَادِ",
+      "word": "رَءُوفٌۢ بِٱلْعِبَادِ",
+      "prompt": "Which rule applies to the tanwīn of the first highlighted word (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanwīn before ب -> Iqlāb (small mīm sign): a real mīm with ghunnah, 2 counts.",
+      "source": "p. 94",
+      "step": 3
+    },
+    {
+      "id": "ch08-s011",
+      "quran": "2:67",
+      "ar": "وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِۦٓ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا۟ بَقَرَةً ۖ قَالُوٓا۟ أَتَتَّخِذُنَا هُزُوًا ۖ قَالَ أَعُوذُ بِٱللَّهِ أَنْ أَكُونَ مِنَ ٱلْجَٰهِلِينَ",
+      "word": "أَن تَذْبَحُوا۟",
+      "prompt": "Which rule applies to the nūn sākinah of the first highlighted word (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Nūn sākinah before ت (one of the 15 letters) -> Ikhfāʾ: ghunnah 2 counts, mouth shaped for ت.",
+      "source": "p. 97",
+      "step": 3
+    },
+    {
+      "id": "ch08-s012",
+      "quran": "9:121",
+      "ar": "وَلَا يُنفِقُونَ نَفَقَةً صَغِيرَةً وَلَا كَبِيرَةً وَلَا يَقْطَعُونَ وَادِيًا إِلَّا كُتِبَ لَهُمْ لِيَجْزِيَهُمُ ٱللَّهُ أَحْسَنَ مَا كَانُوا۟ يَعْمَلُونَ",
+      "word": "نَفَقَةً صَغِيرَةً",
+      "prompt": "How is the tanwīn of the first highlighted word recited (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Ikhfāʾ with a heavy ghunnah"
+        },
+        {
+          "en": "Ikhfāʾ with a light ghunnah"
+        },
+        {
+          "en": "Iẓhār, no ghunnah"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanwīn before ص -> Ikhfāʾ; ص is a heavy letter, so the ghunnah is heavy.",
+      "source": "pp. 97-98",
+      "step": 3
+    },
+    {
+      "id": "ch08-s013",
+      "quran": "2:8",
+      "ar": "وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْـَٔاخِرِ وَمَا هُم بِمُؤْمِنِينَ",
+      "word": "ءَامَنَّا",
+      "prompt": "What is applied on the nūn with shaddah in the highlighted word?",
+      "options": [
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Iẓhār, no ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "نّ = nūn sākinah + nūn, and ن is a يَنْمُو letter -> always Idghām with ghunnah, 2 counts.",
+      "source": "p. 93",
+      "step": 4
+    },
+    {
+      "id": "ch08-s014",
+      "quran": "13:4",
+      "ar": "وَفِى ٱلْأَرْضِ قِطَعٌ مُّتَجَٰوِرَٰتٌ وَجَنَّٰتٌ مِّنْ أَعْنَٰبٍ وَزَرْعٌ وَنَخِيلٌ صِنْوَانٌ وَغَيْرُ صِنْوَانٍ يُسْقَىٰ بِمَآءٍ وَٰحِدٍ وَنُفَضِّلُ بَعْضَهَا عَلَىٰ بَعْضٍ فِى ٱلْأُكُلِ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَٰتٍ لِّقَوْمٍ يَعْقِلُونَ",
+      "word": "صِنْوَانٌ",
+      "prompt": "Which rule applies to the nūn sākinah inside the highlighted word (the nūn before و, not the tanwīn)?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "صِنْوَان is one of the four exception words: Iẓhār although و follows; note the sukūn on the nūn.",
+      "source": "p. 94",
+      "step": 4
+    },
+    {
+      "id": "ch08-s015",
+      "quran": "61:4",
+      "ar": "إِنَّ ٱللَّهَ يُحِبُّ ٱلَّذِينَ يُقَٰتِلُونَ فِى سَبِيلِهِۦ صَفًّا كَأَنَّهُم بُنْيَٰنٌ مَّرْصُوصٌ",
+      "word": "بُنْيَٰنٌ",
+      "prompt": "Which rule applies to the nūn sākinah inside the highlighted word (the nūn before ي, not the tanwīn)?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "بُنْيَان is one of the four exception words: Iẓhār although ي follows; note the sukūn on the nūn.",
+      "source": "p. 94",
+      "step": 4
+    },
+    {
+      "id": "ch08-s016",
+      "quran": "61:4",
+      "ar": "إِنَّ ٱللَّهَ يُحِبُّ ٱلَّذِينَ يُقَٰتِلُونَ فِى سَبِيلِهِۦ صَفًّا كَأَنَّهُم بُنْيَٰنٌ مَّرْصُوصٌ",
+      "word": "بُنْيَٰنٌ مَّرْصُوصٌ",
+      "prompt": "Which rule applies to the tanwīn at the end of the first highlighted word (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The exception covers only the nūn inside بُنْيَان; its tanwīn before م is normal Idghām with ghunnah, 2 counts.",
+      "source": "pp. 92-94",
+      "step": 4
+    },
+    {
+      "id": "ch08-s017",
+      "quran": "2:85",
+      "ar": "فَمَا جَزَآءُ مَن يَفْعَلُ ذَٰلِكَ مِنكُمْ إِلَّا خِزْىٌ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا ۖ",
+      "word": "ٱلدُّنْيَا",
+      "prompt": "Which rule applies to the nūn sākinah inside the highlighted word?",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "دُنْيَا is one of the four exception words: Iẓhār although ي follows; note the sukūn on the nūn.",
+      "source": "p. 94",
+      "step": 4
+    },
+    {
+      "id": "ch08-s018",
+      "quran": "3:112",
+      "ar": "ذَٰلِكَ بِأَنَّهُمْ كَانُوا۟ يَكْفُرُونَ بِـَٔايَٰتِ ٱللَّهِ وَيَقْتُلُونَ ٱلْأَنۢبِيَآءَ بِغَيْرِ حَقٍّ",
+      "word": "ٱلْأَنۢبِيَآءَ",
+      "prompt": "Which rule applies to the nūn sākinah inside the highlighted word?",
+      "options": [
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nūn sākinah before ب inside one word -> Iqlāb (small mīm sign); Iqlāb is not limited to two words.",
+      "source": "pp. 94-95",
+      "step": 4
+    },
+    {
+      "id": "ch08-s019",
+      "quran": "2:65",
+      "ar": "وَلَقَدْ عَلِمْتُمُ ٱلَّذِينَ ٱعْتَدَوْا۟ مِنكُمْ فِى ٱلسَّبْتِ فَقُلْنَا لَهُمْ كُونُوا۟ قِرَدَةً خَٰسِـِٔينَ",
+      "word": "مِنكُمْ",
+      "prompt": "Which rule applies to the nūn sākinah (before ك) in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nūn sākinah before ك -> Ikhfāʾ, performed closer to Iẓhār (no gap between the articulators), still with ghunnah.",
+      "source": "p. 98",
+      "step": 4
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ch08-e001",
+      "task": "Task 1.1",
+      "kind": "multi",
+      "quran": "20:97",
+      "prompt": {
+        "en": "Identify every Nūn Sākinah in this āyah: select each word that has one.",
+        "ar": "وَإِنَّ لَكَ مَوْعِدًا لَّن تُخْلَفَهُۥ"
+      },
+      "options": [
+        {
+          "ar": "وَإِنَّ"
+        },
+        {
+          "ar": "لَكَ"
+        },
+        {
+          "ar": "مَوْعِدًا"
+        },
+        {
+          "ar": "لَّن"
+        },
+        {
+          "ar": "تُخْلَفَهُۥ"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "answer": {
+        "en": "Key circles 3: وَإِنَّ (nūn with shaddah = nūn sākinah + nūn, p. 93), مَوْعِدًا (tanwīn), لَّن."
+      },
+      "source": "p. 101; key p. 177",
+      "step": 1
+    },
+    {
+      "id": "ch08-e002",
+      "task": "Task 1.2",
+      "kind": "multi",
+      "quran": "8:26",
+      "prompt": {
+        "en": "Identify every Nūn Sākinah in this āyah: select each word that has one.",
+        "ar": "وَٱذْكُرُوٓا۟ إِذْ أَنتُمْ قَلِيلٌ مُّسْتَضْعَفُونَ"
+      },
+      "options": [
+        {
+          "ar": "وَٱذْكُرُوٓا۟"
+        },
+        {
+          "ar": "إِذْ"
+        },
+        {
+          "ar": "أَنتُمْ"
+        },
+        {
+          "ar": "قَلِيلٌ"
+        },
+        {
+          "ar": "مُّسْتَضْعَفُونَ"
+        }
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "answer": {
+        "en": "Key circles 2: أَنتُمْ (nūn sākinah), قَلِيلٌ (tanwīn)."
+      },
+      "source": "p. 101; key p. 177",
+      "step": 1
+    },
+    {
+      "id": "ch08-e003",
+      "task": "Task 1.3",
+      "kind": "multi",
+      "quran": "8:39",
+      "prompt": {
+        "en": "Identify every Nūn Sākinah in this āyah: select each word that has one.",
+        "ar": "وَقَٰتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌ وَيَكُونَ ٱلدِّينُ كُلُّهُۥ لِلَّهِ"
+      },
+      "options": [
+        {
+          "ar": "وَقَٰتِلُوهُمْ"
+        },
+        {
+          "ar": "حَتَّىٰ"
+        },
+        {
+          "ar": "لَا"
+        },
+        {
+          "ar": "تَكُونَ"
+        },
+        {
+          "ar": "فِتْنَةٌ"
+        },
+        {
+          "ar": "وَيَكُونَ"
+        },
+        {
+          "ar": "ٱلدِّينُ"
+        },
+        {
+          "ar": "كُلُّهُۥ"
+        },
+        {
+          "ar": "لِلَّهِ"
+        }
+      ],
+      "correct": [
+        4
+      ],
+      "answer": {
+        "en": "Key circles 1: فِتْنَةٌ (tanwīn)."
+      },
+      "source": "p. 101; key p. 177",
+      "step": 1
+    },
+    {
+      "id": "ch08-e004",
+      "task": "Task 1.4",
+      "kind": "multi",
+      "quran": "8:58",
+      "prompt": {
+        "en": "Identify every Nūn Sākinah in this āyah, stopping at its last word: select each word that has one.",
+        "ar": "وَإِمَّا تَخَافَنَّ مِن قَوْمٍ خِيَانَةً فَٱنۢبِذْ إِلَيْهِمْ عَلَىٰ سَوَآءٍ"
+      },
+      "options": [
+        {
+          "ar": "وَإِمَّا"
+        },
+        {
+          "ar": "تَخَافَنَّ"
+        },
+        {
+          "ar": "مِن"
+        },
+        {
+          "ar": "قَوْمٍ"
+        },
+        {
+          "ar": "خِيَانَةً"
+        },
+        {
+          "ar": "فَٱنۢبِذْ"
+        },
+        {
+          "ar": "إِلَيْهِمْ"
+        },
+        {
+          "ar": "عَلَىٰ"
+        },
+        {
+          "ar": "سَوَآءٍ"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "answer": {
+        "en": "تَخَافَنَّ (nūn with shaddah), مِن, قَوْمٍ, خِيَانَةً (tanwīn), فَٱنۢبِذْ. The key circles four of these but not مِن, which is also a nūn sākinah (bare ن, p. 88). سَوَآءٍ ends the excerpt: at a stop its tanwīn is dropped, and the key does not circle it."
+      },
+      "source": "p. 101; key p. 177",
+      "step": 1
+    },
+    {
+      "id": "ch08-e005",
+      "task": "Task 2.1",
+      "kind": "choice",
+      "plain": true,
+      "prompt": {
+        "en": "Match the correct set of letters to the rule: Idghām. (There is one option too many.)",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "a",
+          "ar": "ي ر م ل و ن"
+        },
+        {
+          "en": "b",
+          "ar": "ي ن م و"
+        },
+        {
+          "en": "c",
+          "ar": "ب"
+        },
+        {
+          "en": "d",
+          "ar": "ل ن ع م ر"
+        },
+        {
+          "en": "e",
+          "ar": "أ ه ع غ خ ح"
+        },
+        {
+          "en": "f",
+          "ar": "ت ط ض ظ"
+        },
+        {
+          "en": "g",
+          "ar": "ل ر"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "1-a: ي ر م ل و ن"
+      },
+      "source": "p. 101; key p. 177",
+      "step": 2
+    },
+    {
+      "id": "ch08-e006",
+      "task": "Task 2.2",
+      "kind": "choice",
+      "plain": true,
+      "prompt": {
+        "en": "Match the correct set of letters to the rule: Ikhfāʾ. (There is one option too many.)",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "a",
+          "ar": "ي ر م ل و ن"
+        },
+        {
+          "en": "b",
+          "ar": "ي ن م و"
+        },
+        {
+          "en": "c",
+          "ar": "ب"
+        },
+        {
+          "en": "d",
+          "ar": "ل ن ع م ر"
+        },
+        {
+          "en": "e",
+          "ar": "أ ه ع غ خ ح"
+        },
+        {
+          "en": "f",
+          "ar": "ت ط ض ظ"
+        },
+        {
+          "en": "g",
+          "ar": "ل ر"
+        }
+      ],
+      "correct": 5,
+      "answer": {
+        "en": "2-f: ت ط ض ظ"
+      },
+      "source": "p. 101; key p. 177",
+      "step": 2
+    },
+    {
+      "id": "ch08-e007",
+      "task": "Task 2.3",
+      "kind": "choice",
+      "plain": true,
+      "prompt": {
+        "en": "Match the correct set of letters to the rule: Iẓhār. (There is one option too many.)",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "a",
+          "ar": "ي ر م ل و ن"
+        },
+        {
+          "en": "b",
+          "ar": "ي ن م و"
+        },
+        {
+          "en": "c",
+          "ar": "ب"
+        },
+        {
+          "en": "d",
+          "ar": "ل ن ع م ر"
+        },
+        {
+          "en": "e",
+          "ar": "أ ه ع غ خ ح"
+        },
+        {
+          "en": "f",
+          "ar": "ت ط ض ظ"
+        },
+        {
+          "en": "g",
+          "ar": "ل ر"
+        }
+      ],
+      "correct": 4,
+      "answer": {
+        "en": "3-e: أ ه ع غ خ ح"
+      },
+      "source": "p. 101; key p. 177",
+      "step": 2
+    },
+    {
+      "id": "ch08-e008",
+      "task": "Task 2.4",
+      "kind": "choice",
+      "plain": true,
+      "prompt": {
+        "en": "Match the correct set of letters to the rule: Idghām with ghunnah. (There is one option too many.)",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "a",
+          "ar": "ي ر م ل و ن"
+        },
+        {
+          "en": "b",
+          "ar": "ي ن م و"
+        },
+        {
+          "en": "c",
+          "ar": "ب"
+        },
+        {
+          "en": "d",
+          "ar": "ل ن ع م ر"
+        },
+        {
+          "en": "e",
+          "ar": "أ ه ع غ خ ح"
+        },
+        {
+          "en": "f",
+          "ar": "ت ط ض ظ"
+        },
+        {
+          "en": "g",
+          "ar": "ل ر"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "4-b: ي ن م و"
+      },
+      "source": "p. 101; key p. 177",
+      "step": 2
+    },
+    {
+      "id": "ch08-e009",
+      "task": "Task 2.5",
+      "kind": "choice",
+      "plain": true,
+      "prompt": {
+        "en": "Match the correct set of letters to the rule: Idghām without ghunnah. (There is one option too many.)",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "a",
+          "ar": "ي ر م ل و ن"
+        },
+        {
+          "en": "b",
+          "ar": "ي ن م و"
+        },
+        {
+          "en": "c",
+          "ar": "ب"
+        },
+        {
+          "en": "d",
+          "ar": "ل ن ع م ر"
+        },
+        {
+          "en": "e",
+          "ar": "أ ه ع غ خ ح"
+        },
+        {
+          "en": "f",
+          "ar": "ت ط ض ظ"
+        },
+        {
+          "en": "g",
+          "ar": "ل ر"
+        }
+      ],
+      "correct": 6,
+      "answer": {
+        "en": "5-g: ل ر"
+      },
+      "source": "p. 101; key p. 177",
+      "step": 2
+    },
+    {
+      "id": "ch08-e010",
+      "task": "Task 2.6",
+      "kind": "choice",
+      "plain": true,
+      "prompt": {
+        "en": "Match the correct set of letters to the rule: Iqlāb. (There is one option too many.)",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "a",
+          "ar": "ي ر م ل و ن"
+        },
+        {
+          "en": "b",
+          "ar": "ي ن م و"
+        },
+        {
+          "en": "c",
+          "ar": "ب"
+        },
+        {
+          "en": "d",
+          "ar": "ل ن ع م ر"
+        },
+        {
+          "en": "e",
+          "ar": "أ ه ع غ خ ح"
+        },
+        {
+          "en": "f",
+          "ar": "ت ط ض ظ"
+        },
+        {
+          "en": "g",
+          "ar": "ل ر"
+        }
+      ],
+      "correct": 2,
+      "answer": {
+        "en": "6-c: ب"
+      },
+      "source": "p. 101; key p. 177",
+      "step": 2
+    },
+    {
+      "id": "ch08-e011",
+      "task": "Task 3.1",
+      "kind": "choice",
+      "quran": "26:220",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies to the nūn with shaddah in the highlighted word?",
+        "ar": "إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ"
+      },
+      "highlight": "إِنَّهُۥ",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "Idghām with ghunnah (nūn with shaddah)."
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
+      "id": "ch08-e012",
+      "task": "Task 3.2",
+      "kind": "choice",
+      "quran": "6:37",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies to the tanwīn of the highlighted word (reading on)?",
+        "ar": "وَقَالُوا۟ لَوْلَا نُزِّلَ عَلَيْهِ ءَايَةٌ مِّن رَّبِّهِۦ"
+      },
+      "highlight": "ءَايَةٌ",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "Idghām with ghunnah (tanwīn before م). The key lists only this word; the nūn of مِّن before ر is Idghām without ghunnah (p. 93)."
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
+      "id": "ch08-e013",
+      "task": "Task 3.3",
+      "kind": "choice",
+      "quran": "61:4",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies to the nūn with shaddah in the highlighted word?",
+        "ar": "كَأَنَّهُم بُنْيَٰنٌ مَّرْصُوصٌ"
+      },
+      "highlight": "كَأَنَّهُم",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "Idghām with ghunnah (nūn with shaddah)."
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
+      "id": "ch08-e014",
+      "task": "Task 3.3",
+      "kind": "choice",
+      "quran": "61:4",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies to the nūn sākinah inside the highlighted word (the nūn before ي)?",
+        "ar": "كَأَنَّهُم بُنْيَٰنٌ مَّرْصُوصٌ"
+      },
+      "highlight": "بُنْيَٰنٌ",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "Iẓhār (one of the four exception words, p. 94)."
+      },
+      "source": "p. 102; key p. 177",
+      "step": 4
+    },
+    {
+      "id": "ch08-e015",
+      "task": "Task 3.4",
+      "kind": "choice",
+      "quran": "28:34",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies to the tanwīn of the highlighted word (reading on)?",
+        "ar": "وَأَخِى هَٰرُونُ هُوَ أَفْصَحُ مِنِّى لِسَانًا فَأَرْسِلْهُ مَعِىَ رِدْءًا يُصَدِّقُنِىٓ"
+      },
+      "highlight": "لِسَانًا",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 4,
+      "answer": {
+        "en": "Ikhfāʾ (tanwīn before ف)."
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
+      "id": "ch08-e016",
+      "task": "Task 3.4",
+      "kind": "choice",
+      "quran": "28:34",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies to the tanwīn of the highlighted word (reading on)?",
+        "ar": "وَأَخِى هَٰرُونُ هُوَ أَفْصَحُ مِنِّى لِسَانًا فَأَرْسِلْهُ مَعِىَ رِدْءًا يُصَدِّقُنِىٓ"
+      },
+      "highlight": "رِدْءًا",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "Idghām with ghunnah (tanwīn before ي)."
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
+      "id": "ch08-e017",
+      "task": "Task 3.5",
+      "kind": "choice",
+      "quran": "28:38",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies to the nūn with shaddah in the highlighted word?",
+        "ar": "وَإِنِّى لَأَظُنُّهُۥ مِنَ ٱلْكَٰذِبِينَ"
+      },
+      "highlight": "وَإِنِّى",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "Idghām with ghunnah (nūn with shaddah)."
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
+      "id": "ch08-e018",
+      "task": "Task 3.5",
+      "kind": "choice",
+      "quran": "28:38",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies to the nūn with shaddah in the highlighted word?",
+        "ar": "وَإِنِّى لَأَظُنُّهُۥ مِنَ ٱلْكَٰذِبِينَ"
+      },
+      "highlight": "لَأَظُنُّهُۥ",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "Idghām with ghunnah (nūn with shaddah)."
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
+      "id": "ch08-e019",
+      "task": "Task 3.6",
+      "kind": "choice",
+      "quran": "5:76",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies to the nūn sākinah of the highlighted word?",
+        "ar": "قُلْ أَتَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَمْلِكُ لَكُمْ ضَرًّا وَلَا نَفْعًا"
+      },
+      "highlight": "مِن",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 4,
+      "answer": {
+        "en": "Ikhfāʾ (nūn sākinah before د)."
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
+      "id": "ch08-e020",
+      "task": "Task 3.6",
+      "kind": "choice",
+      "quran": "5:76",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies to the tanwīn of the highlighted word (reading on)?",
+        "ar": "قُلْ أَتَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَمْلِكُ لَكُمْ ضَرًّا وَلَا نَفْعًا"
+      },
+      "highlight": "ضَرًّا",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "Idghām with ghunnah (tanwīn before و)."
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
+      "id": "ch08-e021",
+      "task": "Task 3.7",
+      "kind": "choice",
+      "quran": "5:108",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies to the nūn sākinah of the highlighted word?",
+        "ar": "أَوْ يَخَافُوٓا۟ أَن تُرَدَّ أَيْمَٰنٌۢ بَعْدَ أَيْمَٰنِهِمْ"
+      },
+      "highlight": "أَن",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 4,
+      "answer": {
+        "en": "Ikhfāʾ (nūn sākinah before ت)."
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
+      "id": "ch08-e022",
+      "task": "Task 3.7",
+      "kind": "choice",
+      "quran": "5:108",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies to the tanwīn of the highlighted word (reading on)?",
+        "ar": "أَوْ يَخَافُوٓا۟ أَن تُرَدَّ أَيْمَٰنٌۢ بَعْدَ أَيْمَٰنِهِمْ"
+      },
+      "highlight": "أَيْمَٰنٌۢ",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 3,
+      "answer": {
+        "en": "Iqlāb (tanwīn before ب)."
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
+      "id": "ch08-e023",
+      "task": "Task 3.8",
+      "kind": "choice",
+      "quran": "6:36",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies to the nūn with shaddah in the highlighted word?",
+        "ar": "إِنَّمَا يَسْتَجِيبُ ٱلَّذِينَ يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ يَبْعَثُهُمُ ٱللَّهُ ثُمَّ إِلَيْهِ يُرْجَعُونَ"
+      },
+      "highlight": "إِنَّمَا",
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām with ghunnah"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "Idghām with ghunnah (nūn with shaddah)."
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    }
   ]
 }

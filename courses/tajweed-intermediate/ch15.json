@@ -1561,5 +1561,407 @@
       "step": 4,
       "source": "p. 168"
     }
+  ],
+  "spot": [
+    {
+      "id": "ch15-s001",
+      "quran": "89:7",
+      "ar": "إِرَمَ ذَاتِ ٱلْعِمَادِ",
+      "word": "إِرَمَ",
+      "prompt": "Which letter is the first letter of the highlighted word?",
+      "options": [
+        {
+          "en": "Hamzah with a kasrah (the form إ)"
+        },
+        {
+          "en": "Alif carrying a kasrah"
+        },
+        {
+          "en": "Alif, a Madd letter of 2 counts"
+        },
+        {
+          "en": "Hamzat al-Waṣl, dropped when reading on"
+        }
+      ],
+      "correct": 0,
+      "explanation": "إِ is hamzah, a consonant with a kasrah; alif never starts a word and never carries a ḥarakah.",
+      "source": "p. 164",
+      "step": 3
+    },
+    {
+      "id": "ch15-s002",
+      "quran": "77:42",
+      "ar": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
+      "word": "وَفَوَٰكِهَ",
+      "prompt": "Reading on without stopping, how is the last letter of the highlighted word pronounced?",
+      "options": [
+        {
+          "en": "/h/ without its fatḥah: fawākih"
+        },
+        {
+          "en": "/t/ with fatḥah: fawākita"
+        },
+        {
+          "en": "/h/ with its fatḥah: fawākiha"
+        },
+        {
+          "en": "Not pronounced: fawāki"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ـه with no dots is hāʾ: always /h/; reading on into مِمَّا it keeps its fatḥah.",
+      "source": "p. 165",
+      "step": 3
+    },
+    {
+      "id": "ch15-s003",
+      "quran": "2:3",
+      "ar": "ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
+      "word": "ٱلصَّلَوٰةَ",
+      "prompt": "If you stop at the highlighted word, how is its last letter pronounced?",
+      "options": [
+        {
+          "en": "/h/: aṣ-ṣalāh"
+        },
+        {
+          "en": "/t/: aṣ-ṣalāt"
+        },
+        {
+          "en": "/t/ with fatḥah: aṣ-ṣalāta"
+        },
+        {
+          "en": "Not pronounced: aṣ-ṣalā"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Two dots on top = tāʾ marbūṭah: on a stop it is pronounced /h/.",
+      "source": "p. 165",
+      "step": 3
+    },
+    {
+      "id": "ch15-s004",
+      "quran": "2:16",
+      "ar": "أُو۟لَٰٓئِكَ ٱلَّذِينَ ٱشْتَرَوُا۟ ٱلضَّلَٰلَةَ بِٱلْهُدَىٰ فَمَا رَبِحَت تِّجَٰرَتُهُمْ وَمَا كَانُوا۟ مُهْتَدِينَ",
+      "word": "ٱلضَّلَٰلَةَ",
+      "prompt": "Reading on without stopping, how is the last letter of the highlighted word pronounced?",
+      "options": [
+        {
+          "en": "/h/ with fatḥah: aḍ-ḍalālaha"
+        },
+        {
+          "en": "/t/ with fatḥah: aḍ-ḍalālata"
+        },
+        {
+          "en": "/h/: aḍ-ḍalālah"
+        },
+        {
+          "en": "Not pronounced: aḍ-ḍalāla"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tāʾ marbūṭah (two dots) is read /t/ when you keep on reading: aḍ-ḍalālata bil-hudā.",
+      "source": "p. 165",
+      "step": 3
+    },
+    {
+      "id": "ch15-s005",
+      "quran": "2:113",
+      "ar": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ ٱلنَّصَٰرَىٰ عَلَىٰ شَىْءٍ وَقَالَتِ ٱلنَّصَٰرَىٰ لَيْسَتِ ٱلْيَهُودُ عَلَىٰ شَىْءٍ",
+      "word": "لَيْسَتِ",
+      "prompt": "If you stop at the highlighted word, how is its last letter pronounced?",
+      "options": [
+        {
+          "en": "/h/: laysah"
+        },
+        {
+          "en": "/t/ with kasrah: laysati"
+        },
+        {
+          "en": "Not pronounced: laysa"
+        },
+        {
+          "en": "/t/: laysat"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Open ت is /t/ in every position and state; stopping only removes its kasrah.",
+      "source": "p. 165",
+      "step": 3
+    },
+    {
+      "id": "ch15-s006",
+      "quran": "4:128",
+      "ar": "وَإِنِ ٱمْرَأَةٌ خَافَتْ مِنۢ بَعْلِهَا نُشُوزًا أَوْ إِعْرَاضًا فَلَا جُنَاحَ عَلَيْهِمَآ أَن يُصْلِحَا بَيْنَهُمَا صُلْحًا ۚ وَٱلصُّلْحُ خَيْرٌ ۗ وَأُحْضِرَتِ ٱلْأَنفُسُ ٱلشُّحَّ ۚ وَإِن تُحْسِنُوا۟ وَتَتَّقُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا",
+      "word": "ٱمْرَأَةٌ",
+      "prompt": "If you stop at the highlighted word, how is its last letter pronounced?",
+      "options": [
+        {
+          "en": "/t/: imraʾat"
+        },
+        {
+          "en": "/t/ with tanwīn: imraʾatun"
+        },
+        {
+          "en": "/h/: imraʾah"
+        },
+        {
+          "en": "Not pronounced: imraʾa"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Here the word is written with ة (tāʾ marbūṭah), so a stop gives /h/.",
+      "source": "p. 166",
+      "step": 3
+    },
+    {
+      "id": "ch15-s007",
+      "quran": "20:18",
+      "ar": "قَالَ هِىَ عَصَاىَ أَتَوَكَّؤُا۟ عَلَيْهَا وَأَهُشُّ بِهَا عَلَىٰ غَنَمِى وَلِىَ فِيهَا مَـَٔارِبُ أُخْرَىٰ",
+      "word": "عَصَاىَ",
+      "prompt": "Reading on without stopping, how is the final ى of the highlighted word pronounced?",
+      "options": [
+        {
+          "en": "As a normal yāʾ with its fatḥah: ʿaṣāya"
+        },
+        {
+          "en": "Not pronounced (Iltiqāʾ as-Sākinain)"
+        },
+        {
+          "en": "As a Madd yāʾ, ī for 2 counts"
+        },
+        {
+          "en": "As alif maqṣūrah, ā"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The final ى carries a tashkīl symbol (fatḥah), so it is a normal yāʾ, pronounced whether you stop or read on.",
+      "source": "p. 167",
+      "step": 3
+    },
+    {
+      "id": "ch15-s008",
+      "quran": "20:114",
+      "ar": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+      "word": "فَتَعَٰلَى",
+      "prompt": "If you stop at the highlighted word, how is its last letter pronounced?",
+      "options": [
+        {
+          "en": "ī -- yāʾ: fa-taʿālī"
+        },
+        {
+          "en": "ā -- alif maqṣūrah: fa-taʿālā"
+        },
+        {
+          "en": "Not pronounced: fa-taʿāla"
+        },
+        {
+          "en": "ya -- normal yāʾ with fatḥah: fa-taʿālaya"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Bare ى: on a stop the letter before decides; لَ has fatḥah, so it is alif maqṣūrah, ā.",
+      "source": "p. 167",
+      "step": 3
+    },
+    {
+      "id": "ch15-s009",
+      "quran": "20:124",
+      "ar": "وَمَنْ أَعْرَضَ عَن ذِكْرِى فَإِنَّ لَهُۥ مَعِيشَةً ضَنكًا وَنَحْشُرُهُۥ يَوْمَ ٱلْقِيَٰمَةِ أَعْمَىٰ",
+      "word": "ذِكْرِى",
+      "prompt": "If you stop at the highlighted word, how is its last letter pronounced?",
+      "options": [
+        {
+          "en": "ā -- alif maqṣūrah: dhikrā"
+        },
+        {
+          "en": "Not pronounced: dhikri"
+        },
+        {
+          "en": "ya -- normal yāʾ with fatḥah: dhikriya"
+        },
+        {
+          "en": "ī -- yāʾ: dhikrī"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Bare ى: on a stop the letter before decides; رِ has kasrah, so it is yāʾ, ī.",
+      "source": "p. 167",
+      "step": 3
+    },
+    {
+      "id": "ch15-s010",
+      "quran": "22:67",
+      "ar": "لِّكُلِّ أُمَّةٍ جَعَلْنَا مَنسَكًا هُمْ نَاسِكُوهُ ۖ فَلَا يُنَٰزِعُنَّكَ فِى ٱلْأَمْرِ ۚ وَٱدْعُ إِلَىٰ رَبِّكَ ۖ إِنَّكَ لَعَلَىٰ هُدًى مُّسْتَقِيمٍ",
+      "word": "إِلَىٰ",
+      "prompt": "Reading on without stopping, how is the last letter of the highlighted word pronounced?",
+      "options": [
+        {
+          "en": "ā -- alif (dagger alif): ilā rabbika"
+        },
+        {
+          "en": "Not pronounced: ila rabbika"
+        },
+        {
+          "en": "ī -- yāʾ: ilī rabbika"
+        },
+        {
+          "en": "ya -- normal yāʾ with fatḥah: ilaya rabbika"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif maqṣūrah with a dagger alif is always pronounced as alif, ā, whether you stop or read on.",
+      "source": "p. 168",
+      "step": 3
+    },
+    {
+      "id": "ch15-s011",
+      "quran": "6:144",
+      "ar": "لِّيُضِلَّ ٱلنَّاسَ بِغَيْرِ عِلْمٍ ۗ إِنَّ ٱللَّهَ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّٰلِمِينَ",
+      "word": "يَهْدِى",
+      "prompt": "Reading on without stopping, how is the last letter of the highlighted word pronounced?",
+      "options": [
+        {
+          "en": "ī, 2 counts: yahdī l-qawma"
+        },
+        {
+          "en": "ā -- alif maqṣūrah: yahdā l-qawma"
+        },
+        {
+          "en": "Not pronounced: yahdi l-qawma"
+        },
+        {
+          "en": "ya -- normal yāʾ with fatḥah: yahdiya l-qawma"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Bare yāʾ with no symbol before the sākin lām of ٱلْقَوْمَ: dropped when reading on; ī only on a stop.",
+      "source": "p. 168",
+      "step": 3
+    },
+    {
+      "id": "ch15-s012",
+      "quran": "3:35",
+      "ar": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+      "word": "ٱمْرَأَتُ",
+      "prompt": "If you stop at the highlighted word, how is its last letter pronounced?",
+      "options": [
+        {
+          "en": "/h/: imraʾah"
+        },
+        {
+          "en": "/t/: imraʾat"
+        },
+        {
+          "en": "/t/ with ḍammah: imraʾatu"
+        },
+        {
+          "en": "Not pronounced: imraʾa"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Here the word is written with open ت, so it keeps /t/ on a stop; ٱمْرَأَةٌ (4:128), written with ة, stops with /h/.",
+      "source": "p. 166",
+      "step": 4
+    },
+    {
+      "id": "ch15-s013",
+      "quran": "12:6",
+      "ar": "وَكَذَٰلِكَ يَجْتَبِيكَ رَبُّكَ وَيُعَلِّمُكَ مِن تَأْوِيلِ ٱلْأَحَادِيثِ وَيُتِمُّ نِعْمَتَهُۥ عَلَيْكَ وَعَلَىٰٓ ءَالِ يَعْقُوبَ كَمَآ أَتَمَّهَا عَلَىٰٓ أَبَوَيْكَ مِن قَبْلُ إِبْرَٰهِيمَ وَإِسْحَٰقَ ۚ إِنَّ رَبَّكَ عَلِيمٌ حَكِيمٌ",
+      "word": "نِعْمَتَهُۥ",
+      "prompt": "How is the ت in the highlighted word pronounced, whether you stop at the word or read on?",
+      "options": [
+        {
+          "en": "/t/ always: a suffix turned tāʾ marbūṭah into ت"
+        },
+        {
+          "en": "/h/ always: it is really tāʾ marbūṭah"
+        },
+        {
+          "en": "/h/ on a stop, /t/ when reading on"
+        },
+        {
+          "en": "/t/ on a stop at the word, /h/ when reading on"
+        }
+      ],
+      "correct": 0,
+      "explanation": "With the suffix ـهُۥ the tāʾ marbūṭah became ت, and the rules of ت apply: /t/ in every state.",
+      "source": "p. 166",
+      "step": 4
+    },
+    {
+      "id": "ch15-s014",
+      "quran": "20:111",
+      "ar": "۞ وَعَنَتِ ٱلْوُجُوهُ لِلْحَىِّ ٱلْقَيُّومِ ۖ وَقَدْ خَابَ مَنْ حَمَلَ ظُلْمًا",
+      "word": "لِلْحَىِّ",
+      "prompt": "Reading on without stopping, what happens to the final ى of the highlighted word?",
+      "options": [
+        {
+          "en": "Not pronounced, because a sākin follows"
+        },
+        {
+          "en": "Elongated as a Madd yāʾ, ī for 2 counts"
+        },
+        {
+          "en": "Read as alif maqṣūrah, ā"
+        },
+        {
+          "en": "Pronounced: yāʾ with shaddah and kasrah (lil-ḥayyi l-qayyūm)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The ى carries tashkīl (shaddah, kasrah), so it is a normal yāʾ, pronounced even before the sākin lām.",
+      "source": "p. 167",
+      "step": 4
+    },
+    {
+      "id": "ch15-s015",
+      "quran": "22:2",
+      "ar": "يَوْمَ تَرَوْنَهَا تَذْهَلُ كُلُّ مُرْضِعَةٍ عَمَّآ أَرْضَعَتْ وَتَضَعُ كُلُّ ذَاتِ حَمْلٍ حَمْلَهَا وَتَرَى ٱلنَّاسَ سُكَٰرَىٰ وَمَا هُم بِسُكَٰرَىٰ وَلَٰكِنَّ عَذَابَ ٱللَّهِ شَدِيدٌ",
+      "word": "وَتَرَى",
+      "prompt": "Reading on without stopping, how is the last letter of the highlighted word pronounced?",
+      "options": [
+        {
+          "en": "ā -- alif maqṣūrah: wa-tarā n-nāsa"
+        },
+        {
+          "en": "Not pronounced: wa-tara n-nāsa"
+        },
+        {
+          "en": "ī -- yāʾ: wa-tarī n-nāsa"
+        },
+        {
+          "en": "ya -- normal yāʾ with fatḥah: wa-taraya n-nāsa"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Bare ى, no dagger alif, before the sākin of ٱلنَّاسَ: dropped when reading on, unlike سُكَٰرَىٰ (dagger alif), always ā.",
+      "source": "p. 168",
+      "step": 4
+    },
+    {
+      "id": "ch15-s016",
+      "quran": "2:41",
+      "ar": "وَءَامِنُوا۟ بِمَآ أَنزَلْتُ مُصَدِّقًا لِّمَا مَعَكُمْ وَلَا تَكُونُوٓا۟ أَوَّلَ كَافِرٍۭ بِهِۦ ۖ وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًا قَلِيلًا وَإِيَّٰىَ فَٱتَّقُونِ",
+      "word": "بِـَٔايَٰتِى",
+      "prompt": "Reading on without stopping, how is the last letter of the highlighted word pronounced?",
+      "options": [
+        {
+          "en": "Not pronounced: biʾāyāti thamanan"
+        },
+        {
+          "en": "ā -- alif maqṣūrah: biʾāyātā thamanan"
+        },
+        {
+          "en": "ī, 2 counts -- Madd yāʾ: biʾāyātī thamanan"
+        },
+        {
+          "en": "ya -- normal yāʾ with fatḥah: biʾāyātiya thamanan"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Bare yāʾ after kasrah, but ثَ is not sākin: nothing drops it; it is a Madd yāʾ, 2 counts.",
+      "source": "p. 168",
+      "step": 4
+    }
   ]
 }

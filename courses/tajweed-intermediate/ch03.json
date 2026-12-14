@@ -2168,5 +2168,580 @@
       "step": 4,
       "source": "p. 176"
     }
+  ],
+  "spot": [
+    {
+      "id": "ch03-s001",
+      "quran": "2:220",
+      "ar": "فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۗ وَيَسْـَٔلُونَكَ عَنِ ٱلْيَتَٰمَىٰ ۖ قُلْ إِصْلَاحٌ لَّهُمْ خَيْرٌ ۖ وَإِن تُخَالِطُوهُمْ فَإِخْوَٰنُكُمْ ۚ وَٱللَّهُ يَعْلَمُ ٱلْمُفْسِدَ مِنَ ٱلْمُصْلِحِ ۚ وَلَوْ شَآءَ ٱللَّهُ لَأَعْنَتَكُمْ ۚ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ",
+      "word": "فِى",
+      "prompt": "The āyah before this one (2:219) ends with the Lā symbol. Can you START your recitation at the highlighted word?",
+      "options": [
+        {
+          "en": "No -- the meaning continues from the previous āyah"
+        },
+        {
+          "en": "Yes -- every āyah start is a sound place to start"
+        },
+        {
+          "en": "No -- the word has a kasrah case ending"
+        },
+        {
+          "en": "Yes -- the Lā symbol only forbids ending there, not starting after it"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Never start after an āyah ending with Lā: āyah 220 is the middle of the sentence.",
+      "source": "p. 32",
+      "step": 3
+    },
+    {
+      "id": "ch03-s002",
+      "quran": "14:2",
+      "ar": "ٱللَّهِ ٱلَّذِى لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَوَيْلٌ لِّلْكَٰفِرِينَ مِنْ عَذَابٍ شَدِيدٍ",
+      "word": "ٱللَّهِ",
+      "prompt": "The highlighted word begins āyah 2. Is it a sound place to START your recitation?",
+      "options": [
+        {
+          "en": "No -- it has a kasrah case ending, so it is tied to āyah 1"
+        },
+        {
+          "en": "Yes -- every āyah start is a sound place to start"
+        },
+        {
+          "en": "No -- the previous āyah ends with the Lā symbol"
+        },
+        {
+          "en": "Yes -- you may always start with the name of Allāh"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A sentence cannot start with a kasrah case ending; ٱللَّهِ belongs grammatically to āyah 1.",
+      "source": "p. 33",
+      "step": 3
+    },
+    {
+      "id": "ch03-s003",
+      "quran": "2:6",
+      "ar": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+      "word": "ءَأَنذَرْتَهُمْ",
+      "prompt": "You stopped at the word before the highlighted word (no symbol there) and resume right at the highlighted word, repeating nothing. Is this sound?",
+      "options": [
+        {
+          "en": "No -- an unsound beginning: the whole āyah is one sentence"
+        },
+        {
+          "en": "Yes -- a proper stop & continue"
+        },
+        {
+          "en": "No -- because stopping at the word before it is ḥarām"
+        },
+        {
+          "en": "Yes -- you may resume after any word of the āyah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The āyah is one sentence; starting right after عَلَيْهِمْ is an unsound beginning (the stop itself is not ḥarām).",
+      "source": "p. 34",
+      "step": 3
+    },
+    {
+      "id": "ch03-s004",
+      "quran": "3:181",
+      "ar": "لَّقَدْ سَمِعَ ٱللَّهُ قَوْلَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ فَقِيرٌ وَنَحْنُ أَغْنِيَآءُ ۘ سَنَكْتُبُ مَا قَالُوا۟ وَقَتْلَهُمُ ٱلْأَنۢبِيَآءَ بِغَيْرِ حَقٍّ وَنَقُولُ ذُوقُوا۟ عَذَابَ ٱلْحَرِيقِ",
+      "word": "إِنَّ",
+      "prompt": "You stopped at فَقِيرٌ and must go back to repeat a few words. Is the highlighted word a sound place to resume from?",
+      "options": [
+        {
+          "en": "No -- it isolates the quote after \"they said\"; resume from qālū"
+        },
+        {
+          "en": "Yes -- it repeats two or three words, as stop & repeat requires"
+        },
+        {
+          "en": "Yes -- it begins a complete sentence"
+        },
+        {
+          "en": "No -- it has a kasrah case ending"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Words after قَالُوٓا۟ are a quote; starting at إِنَّ gives \"Allāh is poor\" as if said by Allāh.",
+      "source": "p. 36",
+      "step": 3
+    },
+    {
+      "id": "ch03-s005",
+      "quran": "107:4",
+      "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+      "word": "لِّلْمُصَلِّينَ",
+      "prompt": "This āyah ends with the Lā symbol. May you END (discontinue) your recitation at the highlighted word?",
+      "options": [
+        {
+          "en": "No -- you may pause here and go on, but never end here"
+        },
+        {
+          "en": "Yes -- every āyah end is a sound place to end"
+        },
+        {
+          "en": "No -- you may not even pause here"
+        },
+        {
+          "en": "Yes -- but only outside prayer"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Never end at Lā: you would close with a warning to those who pray. Pausing and going on is fine.",
+      "source": "p. 37",
+      "step": 3
+    },
+    {
+      "id": "ch03-s006",
+      "quran": "29:18",
+      "ar": "وَإِن تُكَذِّبُوا۟ فَقَدْ كَذَّبَ أُمَمٌ مِّن قَبْلِكُمْ ۖ وَمَا عَلَى ٱلرَّسُولِ إِلَّا ٱلْبَلَٰغُ ٱلْمُبِينُ",
+      "word": "ٱلرَّسُولِ",
+      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "options": [
+        {
+          "en": "ar-rasūl"
+        },
+        {
+          "en": "ar-rasūli"
+        },
+        {
+          "en": "ar-rasūlī"
+        },
+        {
+          "en": "ar-rasūlā"
+        }
+      ],
+      "correct": 0,
+      "explanation": "At a stop the kasrah case ending turns into a temporary sukūn: ٱلرَّسُولْ.",
+      "source": "p. 37",
+      "step": 3
+    },
+    {
+      "id": "ch03-s007",
+      "quran": "2:25",
+      "ar": "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ جَنَّٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ",
+      "word": "جَنَّٰتٍ",
+      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "options": [
+        {
+          "en": "jannāt"
+        },
+        {
+          "en": "jannātin"
+        },
+        {
+          "en": "jannātā"
+        },
+        {
+          "en": "jannāh"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanwīn kasr is dropped and the tāʾ takes sukūn (not ـة, so no /h/; not tanwīn fatḥ, so no alif).",
+      "source": "p. 37",
+      "step": 3
+    },
+    {
+      "id": "ch03-s008",
+      "quran": "2:15",
+      "ar": "ٱللَّهُ يَسْتَهْزِئُ بِهِمْ وَيَمُدُّهُمْ فِى طُغْيَٰنِهِمْ يَعْمَهُونَ",
+      "word": "يَسْتَهْزِئُ",
+      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "options": [
+        {
+          "en": "yastahziʾ"
+        },
+        {
+          "en": "yastahziʾu"
+        },
+        {
+          "en": "yastahziʾū"
+        },
+        {
+          "en": "yastahziʾā"
+        }
+      ],
+      "correct": 0,
+      "explanation": "At a stop the ḍammah turns into sukūn: يَسْتَهْزِئْ.",
+      "source": "p. 37",
+      "step": 3
+    },
+    {
+      "id": "ch03-s009",
+      "quran": "2:29",
+      "ar": "هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًا ثُمَّ ٱسْتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبْعَ سَمَٰوَٰتٍ ۚ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
+      "word": "عَلِيمٌ",
+      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "options": [
+        {
+          "en": "ʿalīm"
+        },
+        {
+          "en": "ʿalīmun"
+        },
+        {
+          "en": "ʿalīmu"
+        },
+        {
+          "en": "ʿalīmā"
+        }
+      ],
+      "correct": 0,
+      "explanation": "At a stop the tanwīn ḍamm is dropped and the mīm takes sukūn: عَلِيمْ.",
+      "source": "p. 37",
+      "step": 3
+    },
+    {
+      "id": "ch03-s010",
+      "quran": "40:64",
+      "ar": "ٱللَّهُ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ قَرَارًا وَٱلسَّمَآءَ بِنَآءً وَصَوَّرَكُمْ فَأَحْسَنَ صُوَرَكُمْ وَرَزَقَكُم مِّنَ ٱلطَّيِّبَٰتِ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ ۖ فَتَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ",
+      "word": "قَرَارًا",
+      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "options": [
+        {
+          "en": "qarārā"
+        },
+        {
+          "en": "qarār"
+        },
+        {
+          "en": "qarāran"
+        },
+        {
+          "en": "qarārah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanwīn fatḥ at a stop -> a long ā (the alif), never plain sukūn.",
+      "source": "p. 38",
+      "step": 3
+    },
+    {
+      "id": "ch03-s011",
+      "quran": "46:12",
+      "ar": "وَمِن قَبْلِهِۦ كِتَٰبُ مُوسَىٰٓ إِمَامًا وَرَحْمَةً ۚ وَهَٰذَا كِتَٰبٌ مُّصَدِّقٌ لِّسَانًا عَرَبِيًّا لِّيُنذِرَ ٱلَّذِينَ ظَلَمُوا۟ وَبُشْرَىٰ لِلْمُحْسِنِينَ",
+      "word": "قَبْلِهِۦ",
+      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "options": [
+        {
+          "en": "qablih"
+        },
+        {
+          "en": "qablihī"
+        },
+        {
+          "en": "qablihi"
+        },
+        {
+          "en": "qablah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "At a stop the kasrah on the last letter turns into sukūn: قَبْلِهْ. Reading on, it is pronounced normally.",
+      "source": "p. 38",
+      "step": 3
+    },
+    {
+      "id": "ch03-s012",
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "غَيْرِ",
+      "prompt": "Many learners pause at the word before the highlighted word and resume at the highlighted word. Is this a sound resume?",
+      "options": [
+        {
+          "en": "Not the best practice -- it has a kasrah case ending, so no sentence can start with it"
+        },
+        {
+          "en": "Yes -- a proper stop & continue"
+        },
+        {
+          "en": "Yes -- there is a stopping symbol before it"
+        },
+        {
+          "en": "No -- the word before it ends with the Lā symbol"
+        }
+      ],
+      "correct": 0,
+      "explanation": "غَيْرِ has a kasrah case ending: starting a sentence with it cannot happen in Arabic. Recite the āyah in one go.",
+      "source": "p. 33",
+      "step": 4
+    },
+    {
+      "id": "ch03-s013",
+      "quran": "107:5",
+      "ar": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
+      "word": "ٱلَّذِينَ",
+      "prompt": "You paused at the end of āyah 4, which ends with the Lā symbol. May you RESUME at the highlighted word?",
+      "options": [
+        {
+          "en": "Yes -- resuming at the next āyah always works, even after Lā"
+        },
+        {
+          "en": "No -- never start after an āyah with the Lā symbol"
+        },
+        {
+          "en": "No -- you must first go back and repeat two or three words"
+        },
+        {
+          "en": "Yes -- but only when you are in prayer"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Starting after Lā is avoided, but after a pause, resuming at the next āyah is always acceptable.",
+      "source": "p. 34",
+      "step": 4
+    },
+    {
+      "id": "ch03-s014",
+      "quran": "3:120",
+      "ar": "إِن تَمْسَسْكُمْ حَسَنَةٌ تَسُؤْهُمْ وَإِن تُصِبْكُمْ سَيِّئَةٌ يَفْرَحُوا۟ بِهَا ۖ وَإِن تَصْبِرُوا۟ وَتَتَّقُوا۟ لَا يَضُرُّكُمْ كَيْدُهُمْ شَيْـًٔا ۗ إِنَّ ٱللَّهَ بِمَا يَعْمَلُونَ مُحِيطٌ",
+      "word": "وَإِن",
+      "prompt": "You understand Arabic and stop at the word before the highlighted word (no symbol there). Can you continue from the highlighted word without repeating?",
+      "options": [
+        {
+          "en": "Yes -- a proper stop & continue: the first sentence is complete"
+        },
+        {
+          "en": "No -- without a symbol you must always repeat two or three words"
+        },
+        {
+          "en": "No -- an unsound beginning: it splits one sentence"
+        },
+        {
+          "en": "No -- you may only resume at the beginning of an āyah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The book's model stop & continue: stop after تَسُؤْهُمْ, continue from وَإِن; no sentence is split.",
+      "source": "p. 34",
+      "step": 4
+    },
+    {
+      "id": "ch03-s015",
+      "quran": "29:18",
+      "ar": "وَإِن تُكَذِّبُوا۟ فَقَدْ كَذَّبَ أُمَمٌ مِّن قَبْلِكُمْ ۖ وَمَا عَلَى ٱلرَّسُولِ إِلَّا ٱلْبَلَٰغُ ٱلْمُبِينُ",
+      "word": "ٱلرَّسُولِ",
+      "prompt": "Reading on without stopping at the highlighted word, you stop only at the end of the āyah. How is the highlighted word pronounced?",
+      "options": [
+        {
+          "en": "ar-rasūli"
+        },
+        {
+          "en": "ar-rasūl"
+        },
+        {
+          "en": "ar-rasūlī"
+        },
+        {
+          "en": "ar-rasūlā"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Only the word you stop at loses its case ending; reading on, ٱلرَّسُولِ keeps its kasrah (ٱلْمُبِينُ becomes ٱلْمُبِينْ).",
+      "source": "p. 37",
+      "step": 4
+    },
+    {
+      "id": "ch03-s016",
+      "quran": "26:136",
+      "ar": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ",
+      "word": "سَوَآءٌ",
+      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "options": [
+        {
+          "en": "sawāʾ"
+        },
+        {
+          "en": "sawāʾā"
+        },
+        {
+          "en": "sawāʾun"
+        },
+        {
+          "en": "sawāh"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanwīn ḍamm, not fatḥ: no alif is added; drop the tanwīn and put sukūn on the hamzah.",
+      "source": "p. 37",
+      "step": 4
+    },
+    {
+      "id": "ch03-s017",
+      "quran": "40:64",
+      "ar": "ٱللَّهُ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ قَرَارًا وَٱلسَّمَآءَ بِنَآءً وَصَوَّرَكُمْ فَأَحْسَنَ صُوَرَكُمْ وَرَزَقَكُم مِّنَ ٱلطَّيِّبَٰتِ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ ۖ فَتَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ",
+      "word": "بِنَآءً",
+      "prompt": "No alif is written at the end. If you stop at the highlighted word, how is it pronounced?",
+      "options": [
+        {
+          "en": "bināʾā"
+        },
+        {
+          "en": "bināʾ"
+        },
+        {
+          "en": "bināʾan"
+        },
+        {
+          "en": "bināh"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanwīn fatḥ on hamzah at a stop -> add an alif (long ā), even though no alif is written.",
+      "source": "p. 38",
+      "step": 4
+    },
+    {
+      "id": "ch03-s018",
+      "quran": "46:12",
+      "ar": "وَمِن قَبْلِهِۦ كِتَٰبُ مُوسَىٰٓ إِمَامًا وَرَحْمَةً ۚ وَهَٰذَا كِتَٰبٌ مُّصَدِّقٌ لِّسَانًا عَرَبِيًّا لِّيُنذِرَ ٱلَّذِينَ ظَلَمُوا۟ وَبُشْرَىٰ لِلْمُحْسِنِينَ",
+      "word": "وَرَحْمَةً ۚ",
+      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "options": [
+        {
+          "en": "wa raḥmah"
+        },
+        {
+          "en": "wa raḥmatā"
+        },
+        {
+          "en": "wa raḥmat"
+        },
+        {
+          "en": "wa raḥmatan"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ـة at a stop is pronounced ـه (/h/), even with tanwīn fatḥ: no alif is added.",
+      "source": "p. 38",
+      "step": 4
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ch03-e001",
+      "task": "Task 1",
+      "kind": "choice",
+      "prompt": {
+        "en": "Many learners pause at عَلَيْهِمْ and then resume at غَيْرِ. Is this a sound stop/resume?",
+        "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"
+      },
+      "quran": "1:7",
+      "highlight": "غَيْرِ",
+      "options": [
+        {
+          "en": "Yes, it is sound"
+        },
+        {
+          "en": "No, it is not the best practice"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "Not the best practice: starting at غَيْرِ means starting a sentence with a word that has kasrah, which cannot happen in Arabic. Better not to stop and recite the last āyah in one go.",
+        "ar": ""
+      },
+      "source": "p. 41; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch03-e002",
+      "task": "Task 2",
+      "kind": "choice",
+      "prompt": {
+        "en": "If you have to apply stop & repeat in this āyah, after which word should you avoid starting?",
+        "ar": "وَإِذَا لَقُوا۟ ٱلَّذِينَ ءَامَنُوا۟ قَالُوٓا۟ ءَامَنَّا وَإِذَا خَلَا بَعْضُهُمْ إِلَىٰ بَعْضٍ قَالُوٓا۟ أَتُحَدِّثُونَهُم بِمَا فَتَحَ ٱللَّهُ عَلَيْكُمْ لِيُحَآجُّوكُم بِهِۦ عِندَ رَبِّكُمْ ۚ أَفَلَا تَعْقِلُونَ"
+      },
+      "quran": "2:76",
+      "options": [
+        {
+          "ar": "ءَامَنُوا۟"
+        },
+        {
+          "ar": "قَالُوٓا۟"
+        },
+        {
+          "ar": "بَعْضٍ"
+        },
+        {
+          "ar": "رَبِّكُمْ"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "After قَالُوٓا۟: starting at ءَامَنَّا would take the words out of their context -- they were said by a certain group of people.",
+        "ar": ""
+      },
+      "source": "p. 41; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch03-e003",
+      "task": "Task 3",
+      "kind": "choice",
+      "prompt": {
+        "en": "If you must stop at the highlighted word, how would you pronounce it?",
+        "ar": "وَجَعَلَ فِيهَا رَوَٰسِىَ مِن فَوْقِهَا وَبَٰرَكَ فِيهَا وَقَدَّرَ فِيهَآ أَقْوَٰتَهَا فِىٓ أَرْبَعَةِ أَيَّامٍ سَوَآءً لِّلسَّآئِلِينَ"
+      },
+      "quran": "41:10",
+      "highlight": "سَوَآءً",
+      "options": [
+        {
+          "en": "sawāʾā"
+        },
+        {
+          "en": "sawāʾ"
+        },
+        {
+          "en": "sawāʾan"
+        },
+        {
+          "en": "sawāh"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "It ends with tanwīn fatḥ, so when stopping you must add an alif after the hamzah: sawāʾā (سَوَآءَا).",
+        "ar": ""
+      },
+      "source": "p. 41; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch03-e004",
+      "task": "Task 3",
+      "kind": "choice",
+      "prompt": {
+        "en": "If you must stop at the highlighted word, how would you pronounce it?",
+        "ar": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ"
+      },
+      "quran": "26:136",
+      "highlight": "سَوَآءٌ",
+      "options": [
+        {
+          "en": "sawāʾ"
+        },
+        {
+          "en": "sawāʾā"
+        },
+        {
+          "en": "sawāʾun"
+        },
+        {
+          "en": "sawāh"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "No tanwīn fatḥ, so no addition is needed: pronounce it without the tanwīn -- sawāʾ.",
+        "ar": ""
+      },
+      "source": "p. 42; key p. 176",
+      "step": 4
+    }
   ]
 }

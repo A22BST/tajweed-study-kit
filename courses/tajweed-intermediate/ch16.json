@@ -1569,5 +1569,357 @@
       "explanation": "Otherwise follow the stopping rules of Chapter 3.",
       "source": "p. 174"
     }
+  ],
+  "spot": [
+    {
+      "id": "ch16-s001",
+      "quran": "11:41",
+      "ar": "۞ وَقَالَ ٱرْكَبُوا۟ فِيهَا بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌ رَّحِيمٌ",
+      "word": "مَجْر۪ىٰهَا",
+      "prompt": "How is the highlighted word read in Ḥafṣ?",
+      "options": [
+        {
+          "en": "Imālah: the first alif sounds between alif and yāʾ, but the rā stays heavy"
+        },
+        {
+          "en": "Regular rules: a normal alif and a heavy rā"
+        },
+        {
+          "en": "Imālah: the first alif sounds between alif and yāʾ, and the rā is light"
+        },
+        {
+          "en": "Tas-hīl: the alif is eased, between alif and hamzah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Hūd 41, مَجْر۪ىٰهَا: Imālah. The first alif sounds between alif and yāʾ and the rā is light; regular rules give the wrong sound.",
+      "source": "p. 170",
+      "step": 3
+    },
+    {
+      "id": "ch16-s002",
+      "quran": "41:44",
+      "ar": "وَلَوْ جَعَلْنَٰهُ قُرْءَانًا أَعْجَمِيًّا لَّقَالُوا۟ لَوْلَا فُصِّلَتْ ءَايَٰتُهُۥٓ ۖ ءَا۬عْجَمِىٌّ وَعَرَبِىٌّ ۗ قُلْ هُوَ لِلَّذِينَ ءَامَنُوا۟ هُدًى وَشِفَآءٌ ۖ وَٱلَّذِينَ لَا يُؤْمِنُونَ فِىٓ ءَاذَانِهِمْ وَقْرٌ وَهُوَ عَلَيْهِمْ عَمًى ۚ أُو۟لَٰٓئِكَ يُنَادَوْنَ مِن مَّكَانٍۭ بَعِيدٍ",
+      "word": "ءَا۬عْجَمِىٌّ",
+      "prompt": "Which special case applies in the highlighted word, and to which letter?",
+      "options": [
+        {
+          "en": "Tas-hīl on the second hamzah: between alif and hamzah"
+        },
+        {
+          "en": "Tas-hīl on the first hamzah: between alif and hamzah"
+        },
+        {
+          "en": "Tas-hīl on both hamzahs; only the ʿayn is normal"
+        },
+        {
+          "en": "Imālah on the alif: between alif and yāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tas-hīl: the first hamzah and the ʿayn are normal; the second hamzah (full circle sign) is eased, between alif and hamzah.",
+      "source": "p. 171",
+      "step": 3
+    },
+    {
+      "id": "ch16-s003",
+      "quran": "12:11",
+      "ar": "قَالُوا۟ يَٰٓأَبَانَا مَا لَكَ لَا تَأْمَ۫نَّا عَلَىٰ يُوسُفَ وَإِنَّا لَهُۥ لَنَٰصِحُونَ",
+      "word": "تَأْمَ۫نَّا",
+      "prompt": "How is the doubled nūn of the highlighted word pronounced?",
+      "options": [
+        {
+          "en": "Ishmām: ghunnah of 2 counts, lips pursed after the alif"
+        },
+        {
+          "en": "Ishmām: lips pursed on the mīm, then ghunnah of 2 counts"
+        },
+        {
+          "en": "A regular nūn with shaddah: ghunnah of 2 counts, nothing more"
+        },
+        {
+          "en": "Ishmām: ghunnah of 2 counts, lips pursed right before the ghunnah ends"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Ishmām: mīm with Iẓhār, doubled nūn with 2-count ghunnah, lips pursed right before the ghunnah ends (before the alif).",
+      "source": "p. 171",
+      "step": 3
+    },
+    {
+      "id": "ch16-s004",
+      "quran": "28:4",
+      "ar": "إِنَّ فِرْعَوْنَ عَلَا فِى ٱلْأَرْضِ وَجَعَلَ أَهْلَهَا شِيَعًا يَسْتَضْعِفُ طَآئِفَةً مِّنْهُمْ يُذَبِّحُ أَبْنَآءَهُمْ وَيَسْتَحْىِۦ نِسَآءَهُمْ ۚ إِنَّهُۥ كَانَ مِنَ ٱلْمُفْسِدِينَ",
+      "word": "وَيَسْتَحْىِۦ",
+      "prompt": "If you stop at the highlighted word, how is its end read?",
+      "options": [
+        {
+          "en": "One yāʾ with sukūn: the small yāʾ is dropped on a stop"
+        },
+        {
+          "en": "Two yāʾs, the second a Natural Madd of 2 counts (yastaḥyī)"
+        },
+        {
+          "en": "Two yāʾs, the second stretched 4-5 counts"
+        },
+        {
+          "en": "One yāʾ with kasrah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Rule of yastaḥyī: the small yāʾ is pronounced even when stopping, as a Natural Madd of 2 counts.",
+      "source": "p. 172",
+      "step": 3
+    },
+    {
+      "id": "ch16-s005",
+      "quran": "4:135",
+      "ar": "وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا",
+      "word": "تَلْوُۥٓا۟",
+      "prompt": "What happens to the small wāw in the highlighted word?",
+      "options": [
+        {
+          "en": "It is pronounced only when you continue; dropped on a stop"
+        },
+        {
+          "en": "It is pronounced only when you stop"
+        },
+        {
+          "en": "It is pronounced, whether you stop or continue"
+        },
+        {
+          "en": "It is never pronounced: it is only a spelling sign"
+        }
+      ],
+      "correct": 2,
+      "explanation": "An-Nisāʾ 135 is one of the four extra cases of the rule of yastaḥyī: the small wāw is pronounced both ways (talwū).",
+      "source": "p. 172",
+      "step": 3
+    },
+    {
+      "id": "ch16-s006",
+      "quran": "46:4",
+      "ar": "قُلْ أَرَءَيْتُم مَّا تَدْعُونَ مِن دُونِ ٱللَّهِ أَرُونِى مَاذَا خَلَقُوا۟ مِنَ ٱلْأَرْضِ أَمْ لَهُمْ شِرْكٌ فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى بِكِتَٰبٍ مِّن قَبْلِ هَٰذَآ أَوْ أَثَٰرَةٍ مِّنْ عِلْمٍ إِن كُنتُمْ صَٰدِقِينَ",
+      "word": "ٱئْتُونِى",
+      "prompt": "If you start reading at the highlighted word, how is it pronounced?",
+      "options": [
+        {
+          "en": "iʾtūnī: both hamzahs pronounced"
+        },
+        {
+          "en": "ītūnī: Hamzat al-Waṣl with kasrah; the second hamzah becomes a long ī"
+        },
+        {
+          "en": "ʾtūnī: only the Hamzat al-Qaṭʿ, no Hamzat al-Waṣl"
+        },
+        {
+          "en": "atūnī: Hamzat al-Waṣl with fatḥah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Hamzat al-Waṣl followed by Hamzat al-Qaṭʿ: only one is pronounced. Starting, it is read as اِيتُونِي (ītūnī).",
+      "source": "p. 173",
+      "step": 3
+    },
+    {
+      "id": "ch16-s007",
+      "quran": "12:85",
+      "ar": "قَالُوا۟ تَٱللَّهِ تَفْتَؤُا۟ تَذْكُرُ يُوسُفَ حَتَّىٰ تَكُونَ حَرَضًا أَوْ تَكُونَ مِنَ ٱلْهَٰلِكِينَ",
+      "word": "تَفْتَؤُا۟",
+      "prompt": "If you stop at the highlighted word, how is its end read?",
+      "options": [
+        {
+          "en": "taftaʾu: hamzah with ḍammah"
+        },
+        {
+          "en": "taftaʾū: hamzah, then the wāw as a long ū"
+        },
+        {
+          "en": "taftaw: wāw with sukūn; the hamzah is dropped"
+        },
+        {
+          "en": "taftaʾ: hamzah with sukūn; the wāw is silent"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Hamzah on wāw at the end: the wāw is only a seat and never pronounced. Stopping, the hamzah takes sukūn.",
+      "source": "p. 173",
+      "step": 3
+    },
+    {
+      "id": "ch16-s008",
+      "quran": "59:24",
+      "ar": "هُوَ ٱللَّهُ ٱلْخَٰلِقُ ٱلْبَارِئُ ٱلْمُصَوِّرُ ۖ لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ ۚ يُسَبِّحُ لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+      "word": "ٱلْبَارِئُ",
+      "prompt": "Reading on without stopping, how is the end of the highlighted word read?",
+      "options": [
+        {
+          "en": "al-bāriʾu: hamzah with ḍammah; the yāʾ seat is silent"
+        },
+        {
+          "en": "al-bāriʾ: hamzah with sukūn"
+        },
+        {
+          "en": "al-bārīʾu: the yāʾ read as a long ī before the hamzah"
+        },
+        {
+          "en": "al-bāriyu: the yāʾ read instead of the hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzah on yāʾ follows the rule of hamzah on wāw: the seat is silent; continuing, the hamzah keeps its ḍammah.",
+      "source": "p. 173",
+      "step": 3
+    },
+    {
+      "id": "ch16-s009",
+      "quran": "49:11",
+      "ar": "وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَٰبِ ۖ بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ بَعْدَ ٱلْإِيمَٰنِ ۚ",
+      "word": "ٱلِٱسْمُ",
+      "prompt": "Reading on from the word before without stopping, how is the highlighted word pronounced?",
+      "options": [
+        {
+          "en": "biʾsa ʾalismu: the first Hamzat al-Waṣl kept"
+        },
+        {
+          "en": "biʾsal ʾismu: the second Hamzat al-Waṣl kept"
+        },
+        {
+          "en": "biʾsa lismu: both Hamzat al-Waṣl dropped, lām with kasrah"
+        },
+        {
+          "en": "biʾsa ʾal ʾismu: both Hamzat al-Waṣl kept"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Two Hamzat al-Waṣl (article + ٱسْمُ). Continuing, both drop and only lām with kasrah is said: biʾsa lismu.",
+      "source": "p. 174",
+      "step": 3
+    },
+    {
+      "id": "ch16-s010",
+      "quran": "41:44",
+      "ar": "وَلَوْ جَعَلْنَٰهُ قُرْءَانًا أَعْجَمِيًّا لَّقَالُوا۟ لَوْلَا فُصِّلَتْ ءَايَٰتُهُۥٓ ۖ ءَا۬عْجَمِىٌّ وَعَرَبِىٌّ ۗ قُلْ هُوَ لِلَّذِينَ ءَامَنُوا۟ هُدًى وَشِفَآءٌ ۖ وَٱلَّذِينَ لَا يُؤْمِنُونَ فِىٓ ءَاذَانِهِمْ وَقْرٌ وَهُوَ عَلَيْهِمْ عَمًى ۚ أُو۟لَٰٓئِكَ يُنَادَوْنَ مِن مَّكَانٍۭ بَعِيدٍ",
+      "word": "أَعْجَمِيًّا",
+      "prompt": "How is the hamzah of the highlighted word pronounced?",
+      "options": [
+        {
+          "en": "Eased (Tas-hīl): between alif and hamzah"
+        },
+        {
+          "en": "Normally: a single hamzah, no Tas-hīl"
+        },
+        {
+          "en": "Dropped, like a Hamzat al-Waṣl"
+        },
+        {
+          "en": "Between alif and yāʾ (Imālah)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Only ءَا۬عْجَمِىٌّ later in the āyah (two hamzahs + ʿayn, full circle sign) takes Tas-hīl; here one Hamzat al-Qaṭʿ is said normally.",
+      "source": "p. 171",
+      "step": 4
+    },
+    {
+      "id": "ch16-s011",
+      "quran": "2:73",
+      "ar": "فَقُلْنَا ٱضْرِبُوهُ بِبَعْضِهَا ۚ كَذَٰلِكَ يُحْىِ ٱللَّهُ ٱلْمَوْتَىٰ وَيُرِيكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَعْقِلُونَ",
+      "word": "يُحْىِ",
+      "prompt": "No small yāʾ is written on the highlighted word. If you stop at it, how is it read?",
+      "options": [
+        {
+          "en": "yuḥy: one yāʾ with sukūn, since no small yāʾ is written"
+        },
+        {
+          "en": "yuḥyi: stopping on the kasrah"
+        },
+        {
+          "en": "yuḥyī: the second yāʾ stretched 4-5 counts"
+        },
+        {
+          "en": "yuḥyī: the second yāʾ is pronounced, 2 counts"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Root ḥ-y-y: the second yāʾ is unwritten only because of Iltiqāʾ As-Sākinain; on a stop it is still pronounced (Natural Madd).",
+      "source": "p. 172",
+      "step": 4
+    },
+    {
+      "id": "ch16-s012",
+      "quran": "18:16",
+      "ar": "وَإِذِ ٱعْتَزَلْتُمُوهُمْ وَمَا يَعْبُدُونَ إِلَّا ٱللَّهَ فَأْوُۥٓا۟ إِلَى ٱلْكَهْفِ يَنشُرْ لَكُمْ رَبُّكُم مِّن رَّحْمَتِهِۦ وَيُهَيِّئْ لَكُم مِّنْ أَمْرِكُم مِّرْفَقًا",
+      "word": "فَأْوُۥٓا۟",
+      "prompt": "Which of the chapter's cases does the highlighted word follow?",
+      "options": [
+        {
+          "en": "The rule of yastaḥyī: the small wāw is pronounced, stopping or continuing"
+        },
+        {
+          "en": "Hamzah on wāw at the end, as in taftaʾu: the wāw is silent"
+        },
+        {
+          "en": "Two hamzahs at the start, as in ītūnī: only one is pronounced"
+        },
+        {
+          "en": "Tas-hīl: the hamzah is eased, between alif and hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Al-Kahf 16 is one of the four extra cases of the rule of yastaḥyī: faʾwū, small wāw pronounced. Its hamzah sits on alif, not wāw.",
+      "source": "p. 172",
+      "step": 4
+    },
+    {
+      "id": "ch16-s013",
+      "quran": "46:4",
+      "ar": "قُلْ أَرَءَيْتُم مَّا تَدْعُونَ مِن دُونِ ٱللَّهِ أَرُونِى مَاذَا خَلَقُوا۟ مِنَ ٱلْأَرْضِ أَمْ لَهُمْ شِرْكٌ فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى بِكِتَٰبٍ مِّن قَبْلِ هَٰذَآ أَوْ أَثَٰرَةٍ مِّنْ عِلْمٍ إِن كُنتُمْ صَٰدِقِينَ",
+      "word": "ٱئْتُونِى",
+      "prompt": "Reading on from the word before without stopping, how is the highlighted word pronounced?",
+      "options": [
+        {
+          "en": "ītūnī: Hamzat al-Waṣl with kasrah and a long ī"
+        },
+        {
+          "en": "iʾtūnī: both hamzahs pronounced"
+        },
+        {
+          "en": "ʾtūnī: Hamzat al-Waṣl dropped, Hamzat al-Qaṭʿ pronounced"
+        },
+        {
+          "en": "tūnī: both hamzahs dropped"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Linked to ٱلسَّمَٰوَٰتِ, the Hamzat al-Waṣl drops and the Hamzat al-Qaṭʿ is pronounced: fis-samāwāti ʾtūnī. Never both.",
+      "source": "p. 173",
+      "step": 4
+    },
+    {
+      "id": "ch16-s014",
+      "quran": "49:11",
+      "ar": "وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَٰبِ ۖ بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ بَعْدَ ٱلْإِيمَٰنِ ۚ",
+      "word": "ٱلِٱسْمُ",
+      "prompt": "If you start reading at the highlighted word, how is it pronounced?",
+      "options": [
+        {
+          "en": "lismu: both Hamzat al-Waṣl dropped"
+        },
+        {
+          "en": "ʾalismu: only the first Hamzat al-Waṣl (the article's)"
+        },
+        {
+          "en": "ʾal ʾismu: both Hamzat al-Waṣl pronounced"
+        },
+        {
+          "en": "Tas-hīl: the second hamzah eased, between alif and hamzah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Starting at ٱلِٱسْمُ: pronounce only the first Hamzat al-Waṣl and drop the second, read as اَلِسْمُ (alismu).",
+      "source": "p. 174",
+      "step": 4
+    }
   ]
 }

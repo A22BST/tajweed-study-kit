@@ -2325,5 +2325,1253 @@
       "step": 3,
       "source": "p. 21"
     }
+  ],
+  "spot": [
+    {
+      "id": "ch02-s001",
+      "quran": "6:36",
+      "ar": "۞ إِنَّمَا يَسْتَجِيبُ ٱلَّذِينَ يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ يَبْعَثُهُمُ ٱللَّهُ ثُمَّ إِلَيْهِ يُرْجَعُونَ",
+      "word": "يَسْمَعُونَ ۘ",
+      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "options": [
+        {
+          "en": "Better stop, then continue (Qila)"
+        },
+        {
+          "en": "You must stop (Lāzim)"
+        },
+        {
+          "en": "Stop or continue, equally good (Jīm)"
+        },
+        {
+          "en": "Better keep going (Ṣila)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Mīm sign (al-Waqf al-Lāzim): you must stop; joining makes the dead \"respond\" with the listeners.",
+      "source": "p. 11",
+      "step": 3
+    },
+    {
+      "id": "ch02-s002",
+      "quran": "10:65",
+      "ar": "وَلَا يَحْزُنكَ قَوْلُهُمْ ۘ إِنَّ ٱلْعِزَّةَ لِلَّهِ جَمِيعًا ۚ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+      "word": "قَوْلُهُمْ ۘ",
+      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "options": [
+        {
+          "en": "You must stop (Lāzim)"
+        },
+        {
+          "en": "Better keep going (Ṣila)"
+        },
+        {
+          "en": "Don't end your recitation here (lā)"
+        },
+        {
+          "en": "Stop or continue, equally good (Jīm)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Mīm sign (Lāzim) after قَوْلُهُمْ: you must stop, so \"all honour is Allāh's\" is not read as their saying.",
+      "source": "pp. 11-12",
+      "step": 3
+    },
+    {
+      "id": "ch02-s003",
+      "quran": "2:2",
+      "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
+      "word": "رَيْبَ ۛ",
+      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "options": [
+        {
+          "en": "You must stop (Lāzim)"
+        },
+        {
+          "en": "Do nothing (new ḥizb quarter)"
+        },
+        {
+          "en": "Stop at either sign, not both (Mutaʿāniq)"
+        },
+        {
+          "en": "Better stop, then continue (Qila)"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Three-dot pair (Mutaʿāniq) on رَيْبَ and فِيهِ: stop at either one, not both.",
+      "source": "p. 12",
+      "step": 3
+    },
+    {
+      "id": "ch02-s004",
+      "quran": "5:26",
+      "ar": "قَالَ فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ ۛ أَرْبَعِينَ سَنَةً ۛ يَتِيهُونَ فِى ٱلْأَرْضِ ۚ فَلَا تَأْسَ عَلَى ٱلْقَوْمِ ٱلْفَٰسِقِينَ",
+      "word": "عَلَيْهِمْ ۛ",
+      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "options": [
+        {
+          "en": "Stop or continue, equally good (Jīm)"
+        },
+        {
+          "en": "Stop at either sign, not both (Mutaʿāniq)"
+        },
+        {
+          "en": "You must stop (Lāzim)"
+        },
+        {
+          "en": "Better keep going (Ṣila)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Three dots on عَلَيْهِمْ and on سَنَةً (Mutaʿāniq): stop at one of them only, not both.",
+      "source": "p. 12",
+      "step": 3
+    },
+    {
+      "id": "ch02-s005",
+      "quran": "5:9",
+      "ar": "وَعَدَ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ ۙ لَهُم مَّغْفِرَةٌ وَأَجْرٌ عَظِيمٌ",
+      "word": "ٱلصَّٰلِحَٰتِ ۙ",
+      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "options": [
+        {
+          "en": "You must stop (Lāzim)"
+        },
+        {
+          "en": "Better stop, then continue (Qila)"
+        },
+        {
+          "en": "Stop at either sign, not both (Mutaʿāniq)"
+        },
+        {
+          "en": "Don't end your recitation here (lā)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "لا sign: do not end your recitation here; the promise (لَهُم مَّغْفِرَةٌ) follows.",
+      "source": "p. 13",
+      "step": 3
+    },
+    {
+      "id": "ch02-s006",
+      "quran": "104:4",
+      "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ",
+      "word": "كَلَّا ۖ",
+      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "options": [
+        {
+          "en": "Better keep going (Ṣila)"
+        },
+        {
+          "en": "Better stop, then continue (Qila)"
+        },
+        {
+          "en": "You must stop (Lāzim)"
+        },
+        {
+          "en": "Stop or continue, equally good (Jīm)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ṣila sign (al-waṣlu awlā): better to keep reading; the book's example, the meaning does not change.",
+      "source": "pp. 13-14",
+      "step": 3
+    },
+    {
+      "id": "ch02-s007",
+      "quran": "6:2",
+      "ar": "هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا ۖ وَأَجَلٌ مُّسَمًّى عِندَهُۥ ۖ ثُمَّ أَنتُمْ تَمْتَرُونَ",
+      "word": "أَجَلًا ۖ",
+      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "options": [
+        {
+          "en": "Better stop, then continue (Qila)"
+        },
+        {
+          "en": "Stop or continue, equally good (Jīm)"
+        },
+        {
+          "en": "Better keep going (Ṣila)"
+        },
+        {
+          "en": "You must stop (Lāzim)"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Ṣila sign on أَجَلًا: better to keep going (about 70% go / 30% stop); a breath here needs no repeating.",
+      "source": "p. 13",
+      "step": 3
+    },
+    {
+      "id": "ch02-s008",
+      "quran": "2:87",
+      "ar": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَٰبَ وَقَفَّيْنَا مِنۢ بَعْدِهِۦ بِٱلرُّسُلِ ۖ وَءَاتَيْنَا عِيسَى ٱبْنَ مَرْيَمَ ٱلْبَيِّنَٰتِ وَأَيَّدْنَٰهُ بِرُوحِ ٱلْقُدُسِ ۗ أَفَكُلَّمَا جَآءَكُمْ رَسُولٌۢ بِمَا لَا تَهْوَىٰٓ أَنفُسُكُمُ ٱسْتَكْبَرْتُمْ فَفَرِيقًا كَذَّبْتُمْ وَفَرِيقًا تَقْتُلُونَ",
+      "word": "ٱلْقُدُسِ ۗ",
+      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "options": [
+        {
+          "en": "Better keep going (Ṣila)"
+        },
+        {
+          "en": "Better stop, then continue (Qila)"
+        },
+        {
+          "en": "You must stop (Lāzim)"
+        },
+        {
+          "en": "Stop or continue, equally good (Jīm)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Qila sign (al-waqfu awlā): better to stop, completing the sentence before أَفَكُلَّمَا, then continue.",
+      "source": "p. 14",
+      "step": 3
+    },
+    {
+      "id": "ch02-s009",
+      "quran": "110:3",
+      "ar": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
+      "word": "وَٱسْتَغْفِرْهُ ۚ",
+      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "options": [
+        {
+          "en": "Better stop, then continue (Qila)"
+        },
+        {
+          "en": "Better keep going (Ṣila)"
+        },
+        {
+          "en": "You must stop (Lāzim)"
+        },
+        {
+          "en": "Stop or continue, equally good (Jīm)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Jīm (waqf jāʾiz): stopping and continuing are equally good; the book's example.",
+      "source": "p. 14",
+      "step": 3
+    },
+    {
+      "id": "ch02-s010",
+      "quran": "6:70",
+      "ar": "وَذَرِ ٱلَّذِينَ ٱتَّخَذُوا۟ دِينَهُمْ لَعِبًا وَلَهْوًا وَغَرَّتْهُمُ ٱلْحَيَوٰةُ ٱلدُّنْيَا ۚ وَذَكِّرْ بِهِۦٓ أَن تُبْسَلَ نَفْسٌۢ بِمَا",
+      "word": "ٱلدُّنْيَا ۚ",
+      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "options": [
+        {
+          "en": "Stop or continue, equally good (Jīm)"
+        },
+        {
+          "en": "You must stop (Lāzim)"
+        },
+        {
+          "en": "Better stop, then continue (Qila)"
+        },
+        {
+          "en": "Stop at either sign, not both (Mutaʿāniq)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Jīm sign on ٱلدُّنْيَا: permissible stop, stopping or continuing equally good (50/50).",
+      "source": "p. 14",
+      "step": 3
+    },
+    {
+      "id": "ch02-s011",
+      "quran": "18:1",
+      "ar": "ٱلْحَمْدُ لِلَّهِ ٱلَّذِىٓ أَنزَلَ عَلَىٰ عَبْدِهِ ٱلْكِتَٰبَ وَلَمْ يَجْعَل لَّهُۥ عِوَجَا ۜ",
+      "word": "عِوَجَا ۜ",
+      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "options": [
+        {
+          "en": "You must stop (Lāzim)"
+        },
+        {
+          "en": "Momentary pause without a breath (Saktah)"
+        },
+        {
+          "en": "Stop or continue, equally good (Jīm)"
+        },
+        {
+          "en": "Pronounce sīn"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Small sīn = saktah: if you continue, pause briefly without a breath so عِوَجَا is not joined to قَيِّمًا.",
+      "source": "p. 15",
+      "step": 3
+    },
+    {
+      "id": "ch02-s012",
+      "quran": "83:14",
+      "ar": "كَلَّا ۖ بَلْ ۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا۟ يَكْسِبُونَ",
+      "word": "بَلْ ۜ",
+      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "options": [
+        {
+          "en": "Better stop, then continue (Qila)"
+        },
+        {
+          "en": "You must stop (Lāzim)"
+        },
+        {
+          "en": "Momentary pause without a breath (Saktah)"
+        },
+        {
+          "en": "Do nothing (new ḥizb quarter)"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Small sīn on بَلْ = saktah: a short pause without a breath before رَانَ (one of the book's three other places).",
+      "source": "p. 15",
+      "step": 3
+    },
+    {
+      "id": "ch02-s013",
+      "quran": "3:78",
+      "ar": "وَإِنَّ مِنْهُمْ لَفَرِيقًا يَلْوُۥنَ أَلْسِنَتَهُم بِٱلْكِتَٰبِ لِتَحْسَبُوهُ مِنَ ٱلْكِتَٰبِ وَمَا هُوَ مِنَ ٱلْكِتَٰبِ وَيَقُولُونَ هُوَ مِنْ عِندِ ٱللَّهِ وَمَا هُوَ مِنْ عِندِ ٱللَّهِ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ",
+      "word": "يَلْوُۥنَ",
+      "prompt": "What does the small wāw in the highlighted word tell you?",
+      "options": [
+        {
+          "en": "Pronounce wāw: a long ū (yalwūna)"
+        },
+        {
+          "en": "Do not pronounce it (silent letter)"
+        },
+        {
+          "en": "Pronounce it only when you stop on the word"
+        },
+        {
+          "en": "Pronounce yāʾ: a long ī"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Small wāw inside a word: pronounce it as a long ū, so two wāws are heard (yalwūna).",
+      "source": "pp. 16-17",
+      "step": 3
+    },
+    {
+      "id": "ch02-s014",
+      "quran": "3:120",
+      "ar": "إِن تَمْسَسْكُمْ حَسَنَةٌ تَسُؤْهُمْ وَإِن تُصِبْكُمْ سَيِّئَةٌ يَفْرَحُوا۟ بِهَا ۖ وَإِن تَصْبِرُوا۟ وَتَتَّقُوا۟ لَا يَضُرُّكُمْ كَيْدُهُمْ شَيْـًٔا ۗ إِنَّ ٱللَّهَ بِمَا يَعْمَلُونَ مُحِيطٌ",
+      "word": "يَفْرَحُوا۟",
+      "prompt": "What does the small round zero on the final alif of the highlighted word tell you?",
+      "options": [
+        {
+          "en": "Do not pronounce the alif, whether you stop or read on"
+        },
+        {
+          "en": "Pronounce the alif only when you stop"
+        },
+        {
+          "en": "Pronounce the alif as a long ā"
+        },
+        {
+          "en": "Sukūn: the alif has no vowel but is read"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Round zero = silent letter: the alif is never pronounced; read يَفْرَحُو.",
+      "source": "p. 19",
+      "step": 3
+    },
+    {
+      "id": "ch02-s015",
+      "quran": "2:207",
+      "ar": "وَمِنَ ٱلنَّاسِ مَن يَشْرِى نَفْسَهُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ ۗ وَٱللَّهُ رَءُوفٌۢ بِٱلْعِبَادِ",
+      "word": "رَءُوفٌۢ",
+      "prompt": "Reading on without stopping, what does the small mīm on the tanwīn of the highlighted word tell you?",
+      "options": [
+        {
+          "en": "Pronounce the tanwīn as mīm (raʾūfum)"
+        },
+        {
+          "en": "Pronounce the tanwīn as a clear nūn (raʾūfun)"
+        },
+        {
+          "en": "Do not pronounce the tanwīn (raʾūfu)"
+        },
+        {
+          "en": "You must stop on this word"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Small mīm on tanwīn before بِ: pronounce mīm (sign of Iqlāb), raʾūfum bil-ʿibād.",
+      "source": "p. 21",
+      "step": 3
+    },
+    {
+      "id": "ch02-s016",
+      "quran": "7:206",
+      "ar": "إِنَّ ٱلَّذِينَ عِندَ رَبِّكَ لَا يَسْتَكْبِرُونَ عَنْ عِبَادَتِهِۦ وَيُسَبِّحُونَهُۥ وَلَهُۥ يَسْجُدُونَ ۩",
+      "word": "يَسْجُدُونَ ۩",
+      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "options": [
+        {
+          "en": "Do nothing (new ḥizb quarter)"
+        },
+        {
+          "en": "Perform sujūd (prostration)"
+        },
+        {
+          "en": "Go to rukūʿ (ع sign)"
+        },
+        {
+          "en": "Momentary pause without a breath (Saktah)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Sajdah sign at the end of the āyah: perform sujūd after reading it (sunnah); يَسْجُدُونَ triggers it.",
+      "source": "p. 22",
+      "step": 3
+    },
+    {
+      "id": "ch02-s017",
+      "quran": "2:44",
+      "ar": "۞ أَتَأْمُرُونَ ٱلنَّاسَ بِٱلْبِرِّ وَتَنسَوْنَ أَنفُسَكُمْ وَأَنتُمْ تَتْلُونَ ٱلْكِتَٰبَ ۚ أَفَلَا تَعْقِلُونَ",
+      "word": "۞ أَتَأْمُرُونَ",
+      "prompt": "What does the symbol at the start of the highlighted words tell you to do?",
+      "options": [
+        {
+          "en": "Perform sujūd (prostration)"
+        },
+        {
+          "en": "Do nothing (new ḥizb quarter)"
+        },
+        {
+          "en": "You must stop (Lāzim)"
+        },
+        {
+          "en": "Momentary pause without a breath (Saktah)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "۞ marks the start of a new ḥizb quarter (the quarter of أَتَأْمُرُونَ); it requires no action in reading.",
+      "source": "p. 22",
+      "step": 3
+    },
+    {
+      "id": "ch02-s018",
+      "quran": "2:2",
+      "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
+      "word": "فِيهِ ۛ",
+      "prompt": "You have already stopped at رَيْبَ ۛ. What do you do at the sign on the highlighted word?",
+      "options": [
+        {
+          "en": "Read on without stopping"
+        },
+        {
+          "en": "Stop here as well"
+        },
+        {
+          "en": "Stop or continue, equally good (Jīm)"
+        },
+        {
+          "en": "Momentary pause without a breath (Saktah)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Mutaʿāniq pair: if you stop at one sign you cannot stop at the other, so read through فِيهِ.",
+      "source": "p. 12",
+      "step": 4
+    },
+    {
+      "id": "ch02-s019",
+      "quran": "2:17",
+      "ar": "مَثَلُهُمْ كَمَثَلِ ٱلَّذِى ٱسْتَوْقَدَ نَارًا فَلَمَّآ أَضَآءَتْ مَا حَوْلَهُۥ ذَهَبَ ٱللَّهُ بِنُورِهِمْ وَتَرَكَهُمْ فِى ظُلُمَٰتٍ لَّا يُبْصِرُونَ",
+      "word": "حَوْلَهُۥ",
+      "prompt": "If you stop at the highlighted word, what happens to its small wāw?",
+      "options": [
+        {
+          "en": "It is not pronounced"
+        },
+        {
+          "en": "It is pronounced as a long ū"
+        },
+        {
+          "en": "It is pronounced as a long ī (yāʾ)"
+        },
+        {
+          "en": "Only the ḍammah is kept: ḥawlahu"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Small wāw between two words is pronounced only when joining (ḥawlahū dhahaba); stopping on حَوْلَهُۥ drops it.",
+      "source": "p. 17",
+      "step": 4
+    },
+    {
+      "id": "ch02-s020",
+      "quran": "38:76",
+      "ar": "قَالَ أَنَا۠ خَيْرٌ مِّنْهُ ۖ خَلَقْتَنِى مِن نَّارٍ وَخَلَقْتَهُۥ مِن طِينٍ",
+      "word": "أَنَا۠",
+      "prompt": "Reading on without stopping, what happens to the final alif (oval zero) of the highlighted word?",
+      "options": [
+        {
+          "en": "It is dropped: ʾana khayrun"
+        },
+        {
+          "en": "It is pronounced: ʾanā khayrun"
+        },
+        {
+          "en": "It is extended 4 to 6 counts"
+        },
+        {
+          "en": "It is followed by a momentary pause"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Oval zero = conditional silent alif: dropped when reading on (ʾana), pronounced only when stopping (ʾanā).",
+      "source": "p. 20",
+      "step": 4
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ch02-e001",
+      "task": "Task 1.1",
+      "kind": "choice",
+      "prompt": {
+        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "ar": "ـۖ"
+      },
+      "options": [
+        {
+          "en": "better stop"
+        },
+        {
+          "en": "better keep going"
+        },
+        {
+          "en": "you must stop"
+        },
+        {
+          "en": "stop at either"
+        },
+        {
+          "en": "momentary pause"
+        },
+        {
+          "en": "don't end here"
+        },
+        {
+          "en": "do nothing"
+        },
+        {
+          "en": "pronounce mīm"
+        },
+        {
+          "en": "pronounce sīn"
+        },
+        {
+          "en": "pronounce lām"
+        },
+        {
+          "en": "stop / keep on reading"
+        },
+        {
+          "en": "sukūn"
+        },
+        {
+          "en": "do not pronounce"
+        },
+        {
+          "en": "pronounce yāʾ"
+        },
+        {
+          "en": "end of the sūrah"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "1-b: better keep going (Ṣila)."
+      },
+      "source": "p. 29; key p. 176",
+      "step": 1
+    },
+    {
+      "id": "ch02-e002",
+      "task": "Task 1.2",
+      "kind": "choice",
+      "prompt": {
+        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "ar": "ـۙ"
+      },
+      "options": [
+        {
+          "en": "better stop"
+        },
+        {
+          "en": "better keep going"
+        },
+        {
+          "en": "you must stop"
+        },
+        {
+          "en": "stop at either"
+        },
+        {
+          "en": "momentary pause"
+        },
+        {
+          "en": "don't end here"
+        },
+        {
+          "en": "do nothing"
+        },
+        {
+          "en": "pronounce mīm"
+        },
+        {
+          "en": "pronounce sīn"
+        },
+        {
+          "en": "pronounce lām"
+        },
+        {
+          "en": "stop / keep on reading"
+        },
+        {
+          "en": "sukūn"
+        },
+        {
+          "en": "do not pronounce"
+        },
+        {
+          "en": "pronounce yāʾ"
+        },
+        {
+          "en": "end of the sūrah"
+        }
+      ],
+      "correct": 5,
+      "answer": {
+        "en": "2-f: don't end here (lā)."
+      },
+      "source": "p. 29; key p. 176",
+      "step": 1
+    },
+    {
+      "id": "ch02-e003",
+      "task": "Task 1.3",
+      "kind": "choice",
+      "prompt": {
+        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "ar": "۞"
+      },
+      "options": [
+        {
+          "en": "better stop"
+        },
+        {
+          "en": "better keep going"
+        },
+        {
+          "en": "you must stop"
+        },
+        {
+          "en": "stop at either"
+        },
+        {
+          "en": "momentary pause"
+        },
+        {
+          "en": "don't end here"
+        },
+        {
+          "en": "do nothing"
+        },
+        {
+          "en": "pronounce mīm"
+        },
+        {
+          "en": "pronounce sīn"
+        },
+        {
+          "en": "pronounce lām"
+        },
+        {
+          "en": "stop / keep on reading"
+        },
+        {
+          "en": "sukūn"
+        },
+        {
+          "en": "do not pronounce"
+        },
+        {
+          "en": "pronounce yāʾ"
+        },
+        {
+          "en": "end of the sūrah"
+        }
+      ],
+      "correct": 6,
+      "answer": {
+        "en": "3-g: do nothing (ḥizb quarter)."
+      },
+      "source": "p. 29; key p. 176",
+      "step": 1
+    },
+    {
+      "id": "ch02-e004",
+      "task": "Task 1.4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "ar": "ـۢ"
+      },
+      "options": [
+        {
+          "en": "better stop"
+        },
+        {
+          "en": "better keep going"
+        },
+        {
+          "en": "you must stop"
+        },
+        {
+          "en": "stop at either"
+        },
+        {
+          "en": "momentary pause"
+        },
+        {
+          "en": "don't end here"
+        },
+        {
+          "en": "do nothing"
+        },
+        {
+          "en": "pronounce mīm"
+        },
+        {
+          "en": "pronounce sīn"
+        },
+        {
+          "en": "pronounce lām"
+        },
+        {
+          "en": "stop / keep on reading"
+        },
+        {
+          "en": "sukūn"
+        },
+        {
+          "en": "do not pronounce"
+        },
+        {
+          "en": "pronounce yāʾ"
+        },
+        {
+          "en": "end of the sūrah"
+        }
+      ],
+      "correct": 7,
+      "answer": {
+        "en": "4-h: pronounce mīm (Iqlāb)."
+      },
+      "source": "p. 29; key p. 176",
+      "step": 1
+    },
+    {
+      "id": "ch02-e005",
+      "task": "Task 1.5",
+      "kind": "choice",
+      "prompt": {
+        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "ar": "ـۚ"
+      },
+      "options": [
+        {
+          "en": "better stop"
+        },
+        {
+          "en": "better keep going"
+        },
+        {
+          "en": "you must stop"
+        },
+        {
+          "en": "stop at either"
+        },
+        {
+          "en": "momentary pause"
+        },
+        {
+          "en": "don't end here"
+        },
+        {
+          "en": "do nothing"
+        },
+        {
+          "en": "pronounce mīm"
+        },
+        {
+          "en": "pronounce sīn"
+        },
+        {
+          "en": "pronounce lām"
+        },
+        {
+          "en": "stop / keep on reading"
+        },
+        {
+          "en": "sukūn"
+        },
+        {
+          "en": "do not pronounce"
+        },
+        {
+          "en": "pronounce yāʾ"
+        },
+        {
+          "en": "end of the sūrah"
+        }
+      ],
+      "correct": 10,
+      "answer": {
+        "en": "5-k: stop / keep on reading (Jīm)."
+      },
+      "source": "p. 29; key p. 176",
+      "step": 1
+    },
+    {
+      "id": "ch02-e006",
+      "task": "Task 1.6",
+      "kind": "choice",
+      "prompt": {
+        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "ar": "ـ۟"
+      },
+      "options": [
+        {
+          "en": "better stop"
+        },
+        {
+          "en": "better keep going"
+        },
+        {
+          "en": "you must stop"
+        },
+        {
+          "en": "stop at either"
+        },
+        {
+          "en": "momentary pause"
+        },
+        {
+          "en": "don't end here"
+        },
+        {
+          "en": "do nothing"
+        },
+        {
+          "en": "pronounce mīm"
+        },
+        {
+          "en": "pronounce sīn"
+        },
+        {
+          "en": "pronounce lām"
+        },
+        {
+          "en": "stop / keep on reading"
+        },
+        {
+          "en": "sukūn"
+        },
+        {
+          "en": "do not pronounce"
+        },
+        {
+          "en": "pronounce yāʾ"
+        },
+        {
+          "en": "end of the sūrah"
+        }
+      ],
+      "correct": 12,
+      "answer": {
+        "en": "6-m: do not pronounce (silent letter)."
+      },
+      "source": "p. 29; key p. 176",
+      "step": 1
+    },
+    {
+      "id": "ch02-e007",
+      "task": "Task 1.7",
+      "kind": "choice",
+      "prompt": {
+        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "ar": "ـۡ"
+      },
+      "options": [
+        {
+          "en": "better stop"
+        },
+        {
+          "en": "better keep going"
+        },
+        {
+          "en": "you must stop"
+        },
+        {
+          "en": "stop at either"
+        },
+        {
+          "en": "momentary pause"
+        },
+        {
+          "en": "don't end here"
+        },
+        {
+          "en": "do nothing"
+        },
+        {
+          "en": "pronounce mīm"
+        },
+        {
+          "en": "pronounce sīn"
+        },
+        {
+          "en": "pronounce lām"
+        },
+        {
+          "en": "stop / keep on reading"
+        },
+        {
+          "en": "sukūn"
+        },
+        {
+          "en": "do not pronounce"
+        },
+        {
+          "en": "pronounce yāʾ"
+        },
+        {
+          "en": "end of the sūrah"
+        }
+      ],
+      "correct": 11,
+      "answer": {
+        "en": "7-l: sukūn (sukūn)."
+      },
+      "source": "p. 29; key p. 176",
+      "step": 1
+    },
+    {
+      "id": "ch02-e008",
+      "task": "Task 1.8",
+      "kind": "choice",
+      "prompt": {
+        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "ar": "ـۗ"
+      },
+      "options": [
+        {
+          "en": "better stop"
+        },
+        {
+          "en": "better keep going"
+        },
+        {
+          "en": "you must stop"
+        },
+        {
+          "en": "stop at either"
+        },
+        {
+          "en": "momentary pause"
+        },
+        {
+          "en": "don't end here"
+        },
+        {
+          "en": "do nothing"
+        },
+        {
+          "en": "pronounce mīm"
+        },
+        {
+          "en": "pronounce sīn"
+        },
+        {
+          "en": "pronounce lām"
+        },
+        {
+          "en": "stop / keep on reading"
+        },
+        {
+          "en": "sukūn"
+        },
+        {
+          "en": "do not pronounce"
+        },
+        {
+          "en": "pronounce yāʾ"
+        },
+        {
+          "en": "end of the sūrah"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "8-a: better stop (Qila)."
+      },
+      "source": "p. 29; key p. 176",
+      "step": 1
+    },
+    {
+      "id": "ch02-e009",
+      "task": "Task 1.9",
+      "kind": "choice",
+      "prompt": {
+        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "ar": "ـۦ"
+      },
+      "options": [
+        {
+          "en": "better stop"
+        },
+        {
+          "en": "better keep going"
+        },
+        {
+          "en": "you must stop"
+        },
+        {
+          "en": "stop at either"
+        },
+        {
+          "en": "momentary pause"
+        },
+        {
+          "en": "don't end here"
+        },
+        {
+          "en": "do nothing"
+        },
+        {
+          "en": "pronounce mīm"
+        },
+        {
+          "en": "pronounce sīn"
+        },
+        {
+          "en": "pronounce lām"
+        },
+        {
+          "en": "stop / keep on reading"
+        },
+        {
+          "en": "sukūn"
+        },
+        {
+          "en": "do not pronounce"
+        },
+        {
+          "en": "pronounce yāʾ"
+        },
+        {
+          "en": "end of the sūrah"
+        }
+      ],
+      "correct": 13,
+      "answer": {
+        "en": "9-n: pronounce yāʾ (small yāʾ)."
+      },
+      "source": "p. 29; key p. 176",
+      "step": 1
+    },
+    {
+      "id": "ch02-e010",
+      "task": "Task 1.10",
+      "kind": "choice",
+      "prompt": {
+        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "ar": "ـۜ"
+      },
+      "options": [
+        {
+          "en": "better stop"
+        },
+        {
+          "en": "better keep going"
+        },
+        {
+          "en": "you must stop"
+        },
+        {
+          "en": "stop at either"
+        },
+        {
+          "en": "momentary pause"
+        },
+        {
+          "en": "don't end here"
+        },
+        {
+          "en": "do nothing"
+        },
+        {
+          "en": "pronounce mīm"
+        },
+        {
+          "en": "pronounce sīn"
+        },
+        {
+          "en": "pronounce lām"
+        },
+        {
+          "en": "stop / keep on reading"
+        },
+        {
+          "en": "sukūn"
+        },
+        {
+          "en": "do not pronounce"
+        },
+        {
+          "en": "pronounce yāʾ"
+        },
+        {
+          "en": "end of the sūrah"
+        }
+      ],
+      "correct": 4,
+      "answer": {
+        "en": "10-e: momentary pause (Saktah)."
+      },
+      "source": "p. 29; key p. 176",
+      "step": 1
+    },
+    {
+      "id": "ch02-e011",
+      "task": "Task 1.11",
+      "kind": "choice",
+      "prompt": {
+        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "ar": "ـۘ"
+      },
+      "options": [
+        {
+          "en": "better stop"
+        },
+        {
+          "en": "better keep going"
+        },
+        {
+          "en": "you must stop"
+        },
+        {
+          "en": "stop at either"
+        },
+        {
+          "en": "momentary pause"
+        },
+        {
+          "en": "don't end here"
+        },
+        {
+          "en": "do nothing"
+        },
+        {
+          "en": "pronounce mīm"
+        },
+        {
+          "en": "pronounce sīn"
+        },
+        {
+          "en": "pronounce lām"
+        },
+        {
+          "en": "stop / keep on reading"
+        },
+        {
+          "en": "sukūn"
+        },
+        {
+          "en": "do not pronounce"
+        },
+        {
+          "en": "pronounce yāʾ"
+        },
+        {
+          "en": "end of the sūrah"
+        }
+      ],
+      "correct": 2,
+      "answer": {
+        "en": "11-c: you must stop (Lāzim)."
+      },
+      "source": "p. 29; key p. 176",
+      "step": 1
+    },
+    {
+      "id": "ch02-e012",
+      "task": "Task 1.12",
+      "kind": "choice",
+      "prompt": {
+        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "ar": "ـۛ ـۛ"
+      },
+      "options": [
+        {
+          "en": "better stop"
+        },
+        {
+          "en": "better keep going"
+        },
+        {
+          "en": "you must stop"
+        },
+        {
+          "en": "stop at either"
+        },
+        {
+          "en": "momentary pause"
+        },
+        {
+          "en": "don't end here"
+        },
+        {
+          "en": "do nothing"
+        },
+        {
+          "en": "pronounce mīm"
+        },
+        {
+          "en": "pronounce sīn"
+        },
+        {
+          "en": "pronounce lām"
+        },
+        {
+          "en": "stop / keep on reading"
+        },
+        {
+          "en": "sukūn"
+        },
+        {
+          "en": "do not pronounce"
+        },
+        {
+          "en": "pronounce yāʾ"
+        },
+        {
+          "en": "end of the sūrah"
+        }
+      ],
+      "correct": 3,
+      "answer": {
+        "en": "12-d: stop at either (Mutaʿāniq)."
+      },
+      "source": "p. 29; key p. 176",
+      "step": 1
+    }
   ]
 }

@@ -2043,5 +2043,820 @@
       "explanation": "Answer key Task 1.2: Iqlāb cannot be applied to mīm sākinah; nor is it divided like nūn into four rules.",
       "source": "p. 177"
     }
+  ],
+  "spot": [
+    {
+      "id": "ch09-s001",
+      "quran": "2:93",
+      "ar": "وَإِذْ أَخَذْنَا مِيثَٰقَكُمْ وَرَفَعْنَا فَوْقَكُمُ ٱلطُّورَ خُذُوا۟ مَآ ءَاتَيْنَٰكُم بِقُوَّةٍ وَٱسْمَعُوا۟ ۖ قَالُوا۟ سَمِعْنَا وَعَصَيْنَا وَأُشْرِبُوا۟ فِى قُلُوبِهِمُ ٱلْعِجْلَ بِكُفْرِهِمْ ۚ قُلْ بِئْسَمَا يَأْمُرُكُم بِهِۦٓ إِيمَٰنُكُمْ إِن كُنتُم مُّؤْمِنِينَ",
+      "word": "ءَاتَيْنَٰكُم",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Bare mīm sākinah at the end of ءَاتَيْنَٰكُم, next word starts with ب -> Ikhfāʾ Shafawī, ghunnah 2 counts.",
+      "source": "p. 106",
+      "step": 3
+    },
+    {
+      "id": "ch09-s002",
+      "quran": "105:4",
+      "ar": "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ",
+      "word": "تَرْمِيهِم",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Mīm sākinah at the end of the word, ب starts the next word -> Ikhfāʾ Shafawī, ghunnah 2 counts.",
+      "source": "p. 106",
+      "step": 3
+    },
+    {
+      "id": "ch09-s003",
+      "quran": "100:11",
+      "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ",
+      "word": "رَبَّهُم",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Bare mīm of رَبَّهُم before the ب of بِهِمْ -> Ikhfāʾ Shafawī, lips touching, ghunnah 2 counts.",
+      "source": "p. 106",
+      "step": 3
+    },
+    {
+      "id": "ch09-s004",
+      "quran": "11:61",
+      "ar": "۞ وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَٰلِحًا ۚ قَالَ يَٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥ ۖ هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَٱسْتَعْمَرَكُمْ فِيهَا فَٱسْتَغْفِرُوهُ ثُمَّ تُوبُوٓا۟ إِلَيْهِ ۚ إِنَّ رَبِّى قَرِيبٌ مُّجِيبٌ",
+      "word": "أَنشَأَكُم",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Mīm sākinah before the mīm of مِّنَ -> Idghām: one doubled mīm with ghunnah of 2 counts.",
+      "source": "p. 106",
+      "step": 3
+    },
+    {
+      "id": "ch09-s005",
+      "quran": "2:10",
+      "ar": "فِى قُلُوبِهِم مَّرَضٌ فَزَادَهُمُ ٱللَّهُ مَرَضًا ۖ وَلَهُمْ عَذَابٌ أَلِيمٌۢ بِمَا كَانُوا۟ يَكْذِبُونَ",
+      "word": "قُلُوبِهِم",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Mīm sākinah before the mīm of مَّرَضٌ (shaddah shown) -> Idghām, one doubled mīm, ghunnah 2 counts.",
+      "source": "p. 107",
+      "step": 3
+    },
+    {
+      "id": "ch09-s006",
+      "quran": "2:20",
+      "ar": "يَكَادُ ٱلْبَرْقُ يَخْطَفُ أَبْصَٰرَهُمْ ۖ كُلَّمَآ أَضَآءَ لَهُم مَّشَوْا۟ فِيهِ وَإِذَآ أَظْلَمَ عَلَيْهِمْ قَامُوا۟ ۚ وَلَوْ شَآءَ ٱللَّهُ لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَٰرِهِمْ ۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+      "word": "لَهُم",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Mīm sākinah of لَهُم before the mīm of مَّشَوْا۟ -> Idghām, ghunnah 2 counts.",
+      "source": "p. 107",
+      "step": 3
+    },
+    {
+      "id": "ch09-s007",
+      "quran": "1:2",
+      "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "word": "ٱلْحَمْدُ",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Mīm sākinah before د (not ب, not م) -> Iẓhār: a clear mīm, sukūn sign shown, no extended ghunnah.",
+      "source": "p. 108",
+      "step": 3
+    },
+    {
+      "id": "ch09-s008",
+      "quran": "7:194",
+      "ar": "إِنَّ ٱلَّذِينَ تَدْعُونَ مِن دُونِ ٱللَّهِ عِبَادٌ أَمْثَالُكُمْ ۖ فَٱدْعُوهُمْ فَلْيَسْتَجِيبُوا۟ لَكُمْ إِن كُنتُمْ صَٰدِقِينَ",
+      "word": "كُنتُمْ",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Mīm sākinah before ص -> Iẓhār: say the mīm normally; its sukūn sign is written.",
+      "source": "p. 108",
+      "step": 3
+    },
+    {
+      "id": "ch09-s009",
+      "quran": "6:127",
+      "ar": "۞ لَهُمْ دَارُ ٱلسَّلَٰمِ عِندَ رَبِّهِمْ ۖ وَهُوَ وَلِيُّهُم بِمَا كَانُوا۟ يَعْمَلُونَ",
+      "word": "وَلِيُّهُم",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Bare mīm (no sukūn sign) before the ب of بِمَا -> Ikhfāʾ Shafawī, ghunnah 2 counts.",
+      "source": "p. 108",
+      "step": 3
+    },
+    {
+      "id": "ch09-s010",
+      "quran": "6:40",
+      "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ أَوْ أَتَتْكُمُ ٱلسَّاعَةُ أَغَيْرَ ٱللَّهِ تَدْعُونَ إِن كُنتُمْ صَٰدِقِينَ",
+      "word": "أَتَىٰكُمْ",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Mīm sākinah before ع of عَذَابُ -> Iẓhār: clear mīm, no extended ghunnah.",
+      "source": "p. 108",
+      "step": 3
+    },
+    {
+      "id": "ch09-s011",
+      "quran": "2:188",
+      "ar": "وَلَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ وَتُدْلُوا۟ بِهَآ إِلَى ٱلْحُكَّامِ لِتَأْكُلُوا۟ فَرِيقًا مِّنْ أَمْوَٰلِ ٱلنَّاسِ بِٱلْإِثْمِ وَأَنتُمْ تَعْلَمُونَ",
+      "word": "بَيْنَكُم",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Bare mīm of بَيْنَكُم before the ب of بِٱلْبَٰطِلِ -> Ikhfāʾ: start with mīm, end with bāʾ (poster).",
+      "source": "p. 109",
+      "step": 3
+    },
+    {
+      "id": "ch09-s012",
+      "quran": "16:57",
+      "ar": "وَيَجْعَلُونَ لِلَّهِ ٱلْبَنَٰتِ سُبْحَٰنَهُۥ ۙ وَلَهُم مَّا يَشْتَهُونَ",
+      "word": "وَلَهُم",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Mīm sākinah before the mīm of مَّا (two words) -> Idghām: ghunnah on, shaddah on (poster).",
+      "source": "p. 110",
+      "step": 3
+    },
+    {
+      "id": "ch09-s013",
+      "quran": "2:115",
+      "ar": "وَلِلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ ۚ فَأَيْنَمَا تُوَلُّوا۟ فَثَمَّ وَجْهُ ٱللَّهِ ۚ إِنَّ ٱللَّهَ وَٰسِعٌ عَلِيمٌ",
+      "word": "فَثَمَّ",
+      "prompt": "The highlighted word has a mīm with shaddah. Which mīm sākinah rule does it carry?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Mīm with shaddah = mīm sākinah + mīm -> Idghām: doubled mīm with ghunnah of 2 counts.",
+      "source": "p. 107",
+      "step": 4
+    },
+    {
+      "id": "ch09-s014",
+      "quran": "55:39",
+      "ar": "فَيَوْمَئِذٍ لَّا يُسْـَٔلُ عَن ذَنۢبِهِۦٓ إِنسٌ وَلَا جَآنٌّ",
+      "word": "جَآنٌّ",
+      "prompt": "If you stop at the highlighted word, what happens to the ghunnah of its nūn with shaddah?",
+      "options": [
+        {
+          "en": "Ghunnah kept in full (2 counts)"
+        },
+        {
+          "en": "Ghunnah dropped because you stop"
+        },
+        {
+          "en": "Ghunnah shortened to 1 count"
+        },
+        {
+          "en": "Ghunnah lengthened to 4 counts at the stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nūn (or mīm) with shaddah keeps its full ghunnah even when you stop on it, to show the shaddah.",
+      "source": "p. 107",
+      "step": 4
+    },
+    {
+      "id": "ch09-s015",
+      "quran": "6:122",
+      "ar": "أَوَمَن كَانَ مَيْتًا فَأَحْيَيْنَٰهُ وَجَعَلْنَا لَهُۥ نُورًا يَمْشِى بِهِۦ فِى ٱلنَّاسِ كَمَن مَّثَلُهُۥ فِى ٱلظُّلُمَٰتِ لَيْسَ بِخَارِجٍ مِّنْهَا ۚ كَذَٰلِكَ زُيِّنَ لِلْكَٰفِرِينَ مَا كَانُوا۟ يَعْمَلُونَ",
+      "word": "يَمْشِى",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The letter right after the mīm sākinah is ش, so Iẓhār (sukūn sign shown); the later ب of بِهِۦ does not count.",
+      "source": "p. 108",
+      "step": 4
+    },
+    {
+      "id": "ch09-s016",
+      "quran": "100:11",
+      "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ",
+      "word": "بِهِمْ",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Unlike رَبَّهُم just before it, the mīm of بِهِمْ is followed by ي -> Iẓhār, sukūn sign shown.",
+      "source": "p. 108",
+      "step": 4
+    },
+    {
+      "id": "ch09-s017",
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "عَلَيْهِمْ",
+      "occurrence": 2,
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word (the one before وَلَا)?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Mīm sākinah before و -> Iẓhār: only م gives Idghām of mīm (و is an Idghām letter of nūn sākinah only). Keep it clear.",
+      "source": "p. 108",
+      "step": 4
+    },
+    {
+      "id": "ch09-s018",
+      "quran": "2:39",
+      "ar": "وَٱلَّذِينَ كَفَرُوا۟ وَكَذَّبُوا۟ بِـَٔايَٰتِنَآ أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَٰلِدُونَ",
+      "word": "هُمْ",
+      "prompt": "Which rule applies to the mīm sākinah in the highlighted word?",
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Mīm sākinah before ف -> Iẓhār: ف is an Ikhfāʾ letter of nūn sākinah, not of mīm. Keep the mīm clear.",
+      "source": "p. 108",
+      "step": 4
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ch09-e001",
+      "task": "Task 1.1",
+      "kind": "choice",
+      "prompt": {
+        "en": "True or false: Mīm Sākinah will always require you to extend its ghunnah.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "False (ghunnah in terms of tajweed is extending the nasal sound for two ḥarakāt).",
+        "ar": ""
+      },
+      "source": "p. 111; key p. 177",
+      "step": 2
+    },
+    {
+      "id": "ch09-e002",
+      "task": "Task 1.2",
+      "kind": "choice",
+      "prompt": {
+        "en": "True or false: Iẓhār and Iqlāb can be applied on Mīm Sākinah just like Nūn Sākinah.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "False (Iqlāb cannot be applied on Mīm Sākinah).",
+        "ar": ""
+      },
+      "source": "p. 111; key p. 177",
+      "step": 4
+    },
+    {
+      "id": "ch09-e003",
+      "task": "Task 1.3",
+      "kind": "choice",
+      "prompt": {
+        "en": "True or false: Ikhfāʾ of Mīm Sākinah requires leaving no gap between the lips.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "True.",
+        "ar": ""
+      },
+      "source": "p. 111; key p. 177",
+      "step": 2
+    },
+    {
+      "id": "ch09-e004",
+      "task": "Task 1.4",
+      "kind": "choice",
+      "prompt": {
+        "en": "True or false: Mīm with shaddah is also a case of Mīm Sākinah.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "True.",
+        "ar": ""
+      },
+      "source": "p. 111; key p. 177",
+      "step": 1
+    },
+    {
+      "id": "ch09-e005",
+      "task": "Task 1.5",
+      "kind": "choice",
+      "prompt": {
+        "en": "True or false: The length of the ghunnah of Mīm Sākinah depends on its position in the sentence.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "False (the ghunnah of Mīm Sākinah is two counts regardless of where it is in the sentence).",
+        "ar": ""
+      },
+      "source": "p. 111; key p. 177",
+      "step": 2
+    },
+    {
+      "id": "ch09-e006",
+      "task": "Task 1.6",
+      "kind": "choice",
+      "prompt": {
+        "en": "True or false: Mīm Sākinah cannot come at the beginning of a word.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "True.",
+        "ar": ""
+      },
+      "source": "p. 111; key p. 177",
+      "step": 1
+    },
+    {
+      "id": "ch09-e007",
+      "task": "Task 2.1",
+      "kind": "choice",
+      "prompt": {
+        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ"
+      },
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "a -- Iẓhār (أَرَءَيْتَكُمْ before إ, أَتَىٰكُمْ before ع).",
+        "ar": ""
+      },
+      "quran": "6:40",
+      "source": "p. 111; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch09-e008",
+      "task": "Task 2.2",
+      "kind": "choice",
+      "prompt": {
+        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "ar": "وَمَآ أَنتُم بِمُعْجِزِينَ"
+      },
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "b -- Ikhfāʾ (bare mīm of أَنتُم before ب).",
+        "ar": ""
+      },
+      "quran": "6:134",
+      "source": "p. 111; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch09-e009",
+      "task": "Task 2.3",
+      "kind": "choice",
+      "prompt": {
+        "en": "Choose the correct case of Mīm Sākinah (highlighted word).",
+        "ar": "وَكُفْرِهِم بِـَٔايَٰتِ ٱللَّهِ وَقَتْلِهِمُ ٱلْأَنۢبِيَآءَ"
+      },
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "b -- Ikhfāʾ (وَكُفْرِهِم before ب; the mīm of وَقَتْلِهِمُ has ḍammah, so it is not sākinah).",
+        "ar": ""
+      },
+      "quran": "4:155",
+      "highlight": "وَكُفْرِهِم",
+      "source": "p. 112; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch09-e010",
+      "task": "Task 2.4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Choose the correct case of Mīm Sākinah (highlighted word).",
+        "ar": "وَإِن مِّنْ أَهْلِ ٱلْكِتَٰبِ إِلَّا لَيُؤْمِنَنَّ بِهِۦ قَبْلَ مَوْتِهِۦ ۖ وَيَوْمَ ٱلْقِيَٰمَةِ يَكُونُ عَلَيْهِمْ شَهِيدًا"
+      },
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "a -- Iẓhār (mīm sākinah of عَلَيْهِمْ before ش). The book prints the āyah only up to مَوْتِهِۦ (no mīm sākinah there); the full āyah is shown so the key's answer has its word.",
+        "ar": ""
+      },
+      "quran": "4:159",
+      "highlight": "عَلَيْهِمْ",
+      "source": "p. 112; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch09-e011",
+      "task": "Task 2.5",
+      "kind": "choice",
+      "prompt": {
+        "en": "Choose the correct case of Mīm Sākinah (highlighted word).",
+        "ar": "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ"
+      },
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "b -- Ikhfāʾ (تَرْمِيهِم before ب).",
+        "ar": ""
+      },
+      "quran": "105:4",
+      "highlight": "تَرْمِيهِم",
+      "source": "p. 112; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch09-e012",
+      "task": "Task 2.6",
+      "kind": "choice",
+      "prompt": {
+        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "ar": "هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ"
+      },
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 2,
+      "answer": {
+        "en": "c -- Idghām (mīm sākinah of أَنشَأَكُم before the mīm of مِّنَ).",
+        "ar": ""
+      },
+      "quran": "11:61",
+      "source": "p. 112; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch09-e013",
+      "task": "Task 2.7",
+      "kind": "choice",
+      "prompt": {
+        "en": "Choose the correct case of Mīm Sākinah (highlighted word).",
+        "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ"
+      },
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "b -- Ikhfāʾ (رَبَّهُم before ب). The mīm of بِهِمْ, before ي, is Iẓhār.",
+        "ar": ""
+      },
+      "quran": "100:11",
+      "highlight": "رَبَّهُم",
+      "source": "p. 112; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch09-e014",
+      "task": "Challenge",
+      "kind": "self",
+      "prompt": {
+        "en": "How many 'Mīm' should you pronounce in this āyah?",
+        "ar": "وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ"
+      },
+      "answer": {
+        "en": "There are 5 mīms following one another. (Written mīm letters: أُمَمٍ 2, مِّمَّن 2, مَّعَكَ 1; three carry shaddah, so the mīm is held with ghunnah through them.)",
+        "ar": ""
+      },
+      "quran": "11:48",
+      "source": "p. 112; key p. 178",
+      "step": 3
+    }
   ]
 }

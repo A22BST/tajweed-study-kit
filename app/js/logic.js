@@ -1,4 +1,4 @@
-export const emptyProgress = () => ({ boxes: {}, mistakes: {}, history: [] });
+export const emptyProgress = () => ({ boxes: {}, mistakes: {}, history: [], scores: {} });
 export function inScope(chapters, { mode, from = 0, to }) {
   const start = Math.min(from, to), end = Math.max(from, to);
   return chapters.filter(c => mode === 'range' ? start <= c.chapter && c.chapter <= end : c.chapter === to);
@@ -32,7 +32,7 @@ export function orderCards(cards, progress, now = Date.now(), random = Math.rand
 }
 export const NEW_PER_SESSION = 15;
 const stepOf = x => Number.isInteger(x?.step) && x.step >= 1 && x.step <= 4 ? x.step : 5;
-const chapterOf = x => Number(/^ch(\d{2})-/.exec(x?.id)?.[1] ?? 99);
+export const chapterOf = x => Number(/^ch(\d{2})-/.exec(x?.id)?.[1] ?? 99);
 export const isNew = (card, progress) => !(card.id in progress.boxes);
 /** Flashcard session: due reviews, then up to 15 new cards in learning order (chapter, step, file position), then reviews not yet due. */
 export function orderFlashcards(cards, progress, now = Date.now(), random = Math.random) {
@@ -56,14 +56,57 @@ export const signShift = text => {
   const c = text.codePointAt(1);
   return c >= 0x06D6 && c <= 0x06DC ? 0.9 : c === 0x0670 ? 0 : c === 0x06EB ? -0.2 : c === 0x06EA ? -1.2 : c === 0x06ED ? -1 : 0.33;
 };
+const SCORE_KINDS = ['quiz', 'spot', 'exercises'];
+/** Candidate b replaces best a when its ratio is higher; equal ratio: larger total, then later (or equal) time. */
+export function pickBest(a, b) {
+  if (!a) return b; if (!b) return a;
+  const d = b.score * a.total - a.score * b.total;
+  return d > 0 || (d === 0 && (b.total > a.total || (b.total === a.total && b.at >= a.at))) ? b : a;
+}
+/** Finished quiz/spot/exercises session: split answers [{id, correct}] by chapter and update each chapter's last and best. */
+export function recordScores(progress, kind, results, at = Date.now()) {
+  progress.scores ??= {};
+  const by = {};
+  for (const r of results) { const n = chapterOf(r); (by[n] ??= { score: 0, total: 0 }); by[n].total++; if (r.correct) by[n].score++; }
+  for (const [n, v] of Object.entries(by)) {
+    const entry = { score: v.score, total: v.total, at }, slot = (progress.scores[n] ??= {})[kind];
+    slot ? (slot.last = entry, slot.best = pickBest(slot.best, entry)) : (progress.scores[n][kind] = { last: entry, best: { ...entry } });
+  }
+  return progress;
+}
+/** Older saved progress has no scores: give it an empty map. */
+export const normalizeProgress = p => ({ ...p, scores: p.scores ?? {} });
+/** Whole-word split of text at the occ-th match of word: [before, word, after], or null. Whitespace is kept as is. */
+export function splitWord(text, word, occ = 1) {
+  const hay = ` ${text} `, needle = ` ${word} `;
+  let i = word ? hay.indexOf(needle) : -1;
+  for (let n = 1; i >= 0 && n < occ; n++) i = hay.indexOf(needle, i + 1);
+  return i < 0 ? null : [hay.slice(1, i), word, hay.slice(i + needle.length, hay.length - 1)];
+}
+export const STEP_NAMES = ['', 'Recognise', 'Rule', 'Apply', 'Contrast'];
+/** Per-chapter card numbers: seen = has a box entry, learned = box >= 3, due = seen with due <= end of today (local time). */
+export function cardStats(cards, progress, now = Date.now()) {
+  const end = new Date(now); end.setHours(23, 59, 59, 999);
+  const seen = cards.filter(c => c.id in progress.boxes);
+  return { total: cards.length, seen: seen.length, learned: seen.filter(c => progress.boxes[c.id].box >= 3).length,
+    due: seen.filter(c => progress.boxes[c.id].due <= end.getTime()).length, step: Math.max(0, ...seen.map(c => stepOf(c) <= 4 ? stepOf(c) : 0)) };
+}
 export function validateProgress(p) {
   const object = x => x && typeof x === 'object' && !Array.isArray(x);
   if (!object(p) || !object(p.boxes) || !object(p.mistakes) || !Array.isArray(p.history)) return false;
-  const id = s => /^ch\d{2}-[cq]\d{3}$/.test(s);
+  const id = s => /^ch\d{2}-[cqse]\d{3}$/.test(s);
+  const entry = v => object(v) && Number.isInteger(v.score) && Number.isInteger(v.total) && v.total > 0 && v.score >= 0 && v.score <= v.total && Number.isFinite(v.at);
   return Object.entries(p.boxes).every(([k,v]) => id(k) && object(v) && Number.isInteger(v.box) && v.box >= 1 && v.box <= 5 && Number.isFinite(v.due) && v.due >= 0)
     && Object.entries(p.mistakes).every(([k,v]) => id(k) && (v === 0 || v === 1))
-    && p.history.every(v => object(v) && Number.isInteger(v.score) && Number.isInteger(v.total) && v.total > 0 && v.score >= 0 && v.score <= v.total && Number.isFinite(v.at));
+    && p.history.every(entry)
+    && (p.scores === undefined || (object(p.scores) && Object.entries(p.scores).every(([n, kinds]) => /^\d+$/.test(n) && object(kinds)
+      && Object.entries(kinds).every(([k, v]) => SCORE_KINDS.includes(k) && object(v) && entry(v.last) && entry(v.best)))));
 }
 export function mergeProgress(a, b) {
-  return { boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20) };
+  const scores = {};
+  for (const src of [a.scores || {}, b.scores || {}]) for (const [n, kinds] of Object.entries(src)) for (const [k, v] of Object.entries(kinds)) {
+    const have = (scores[n] ??= {})[k];
+    scores[n][k] = have ? { last: v.last.at >= have.last.at ? v.last : have.last, best: pickBest(have.best, v.best) } : { last: v.last, best: v.best };
+  }
+  return { boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20), scores };
 }

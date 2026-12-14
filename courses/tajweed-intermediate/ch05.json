@@ -240,7 +240,7 @@
         "exercise": 1,
         "pages": "63",
         "task": "Circle all the Madd letters in this āyah (69:25), then recite it extending each Natural Madd for 2 counts.",
-        "method": "Test each ا و ى: no vowel on it and a matching short vowel before it; count the small alif too. Skip the yāʾ of ʾūtiya (it has fatḥah) and the yāʾ sākinah of laytanī (a līn letter). The key circles 9 Madd letters.",
+        "method": "Test each ا و ى: no vowel on it and a matching short vowel before it; count the small alif too. Skip the yāʾ of ʾūtiya (it has fatḥah) and the yāʾ sākinah of laytanī (a līn letter). The key circles 10 Madd letters.",
         "example": {
           "ar": "يَٰلَيْتَنِى",
           "quran": "69:25",
@@ -2164,6 +2164,1246 @@
       "correct": 1,
       "explanation": "Stopping turns the fatḥah into sukūn, so the wāw becomes a Madd letter: Natural Madd, 2 counts.",
       "source": "p. 64"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch05-s001",
+      "quran": "2:4",
+      "ar": "وَٱلَّذِينَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ وَبِٱلْـَٔاخِرَةِ هُمْ يُوقِنُونَ",
+      "word": "بِمَآ",
+      "prompt": "Which Madd applies to the alif of the highlighted word (reading on without stopping)?",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The alif ends بِمَآ and the next word أُنزِلَ starts with hamzah: Disconnected Madd, 4 counts (optional).",
+      "source": "p. 53",
+      "step": 3
+    },
+    {
+      "id": "ch05-s002",
+      "quran": "12:16",
+      "ar": "وَجَآءُوٓ أَبَاهُمْ عِشَآءً يَبْكُونَ",
+      "word": "عِشَآءً",
+      "prompt": "Which Madd applies to the alif before the hamzah in the highlighted word?",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif and hamzah are in the same word: Connected Madd, always 5 counts.",
+      "source": "p. 54",
+      "step": 3
+    },
+    {
+      "id": "ch05-s003",
+      "quran": "2:40",
+      "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟ نِعْمَتِىَ ٱلَّتِىٓ أَنْعَمْتُ عَلَيْكُمْ وَأَوْفُوا۟ بِعَهْدِىٓ أُوفِ بِعَهْدِكُمْ وَإِيَّٰىَ فَٱرْهَبُونِ",
+      "word": "إِسْرَٰٓءِيلَ",
+      "prompt": "Which Madd applies to the alif before the hamzah (ءِ) in the highlighted word?",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif and hamzah are inside one word (ʾisrāʾīla): Connected Madd, always 5 counts.",
+      "source": "p. 54",
+      "step": 3
+    },
+    {
+      "id": "ch05-s004",
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "ٱلضَّآلِّينَ",
+      "prompt": "Which Madd applies to the alif (before the doubled lām) in the highlighted word?",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The alif is followed by لّ; the shaddah contains a sukūn: Madd Lāzim, 6 counts.",
+      "source": "p. 56",
+      "step": 3
+    },
+    {
+      "id": "ch05-s005",
+      "quran": "2:139",
+      "ar": "قُلْ أَتُحَآجُّونَنَا فِى ٱللَّهِ وَهُوَ رَبُّنَا وَرَبُّكُمْ وَلَنَآ أَعْمَٰلُنَا وَلَكُمْ أَعْمَٰلُكُمْ وَنَحْنُ لَهُۥ مُخْلِصُونَ",
+      "word": "أَتُحَآجُّونَنَا",
+      "prompt": "Which Madd applies to the alif in the highlighted word?",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The alif is followed by جّ (جْ + جُ), a sukūn inside the shaddah: Madd Lāzim, 6 counts.",
+      "source": "p. 56",
+      "step": 3
+    },
+    {
+      "id": "ch05-s006",
+      "quran": "10:91",
+      "ar": "ءَآلْـَٰٔنَ وَقَدْ عَصَيْتَ قَبْلُ وَكُنتَ مِنَ ٱلْمُفْسِدِينَ",
+      "word": "ءَآلْـَٰٔنَ",
+      "prompt": "Which Madd applies to the alif right after the opening hamzah (before the lām with sukūn)?",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The alif is followed by lām sākinah (لْ) in the same word: Madd Lāzim, 6 counts.",
+      "source": "p. 57",
+      "step": 3
+    },
+    {
+      "id": "ch05-s007",
+      "quran": "1:2",
+      "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "word": "ٱلْعَٰلَمِينَ",
+      "prompt": "Which Madd applies to the yāʾ of the highlighted word if you stop at the highlighted word?",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Stopping puts a temporary sukūn on the nūn; the yāʾ is the letter before last: Temporary Madd, 2, 4 or 6.",
+      "source": "p. 57",
+      "step": 3
+    },
+    {
+      "id": "ch05-s008",
+      "quran": "2:131",
+      "ar": "إِذْ قَالَ لَهُۥ رَبُّهُۥٓ أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ ٱلْعَٰلَمِينَ",
+      "word": "لَهُۥ",
+      "prompt": "How long is the small wāw after لَهُ, reading on without stopping?",
+      "options": [
+        {
+          "en": "No Madd"
+        },
+        {
+          "en": "2 counts"
+        },
+        {
+          "en": "2 or 4 counts"
+        },
+        {
+          "en": "5 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Madd letter symbol between two words, not followed by hamzah (next word رَبُّهُۥٓ): 2 counts when you read on.",
+      "source": "p. 59",
+      "step": 3
+    },
+    {
+      "id": "ch05-s009",
+      "quran": "2:131",
+      "ar": "إِذْ قَالَ لَهُۥ رَبُّهُۥٓ أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ ٱلْعَٰلَمِينَ",
+      "word": "رَبُّهُۥٓ",
+      "prompt": "How long is the small wāw after رَبُّهُ, reading on without stopping?",
+      "options": [
+        {
+          "en": "No Madd"
+        },
+        {
+          "en": "2 or 4 counts"
+        },
+        {
+          "en": "5 counts"
+        },
+        {
+          "en": "6 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The small wāw carries the Madd symbol because أَسْلِمْ starts with hamzah: 2 or 4 counts when you read on.",
+      "source": "p. 59",
+      "step": 3
+    },
+    {
+      "id": "ch05-s010",
+      "quran": "106:1",
+      "ar": "لِإِيلَٰفِ قُرَيْشٍ",
+      "word": "قُرَيْشٍ",
+      "prompt": "How long is the yāʾ sākinah (līn letter) if you stop at the highlighted word?",
+      "options": [
+        {
+          "en": "No Madd"
+        },
+        {
+          "en": "2 counts only"
+        },
+        {
+          "en": "2, 4 or 6 counts"
+        },
+        {
+          "en": "5 counts"
+        }
+      ],
+      "correct": 2,
+      "explanation": "يْ after fatḥah is a līn letter and the letter before last: at a stop, 2, 4 or 6 counts.",
+      "source": "p. 60",
+      "step": 3
+    },
+    {
+      "id": "ch05-s011",
+      "quran": "12:16",
+      "ar": "وَجَآءُوٓ أَبَاهُمْ عِشَآءً يَبْكُونَ",
+      "word": "وَجَآءُوٓ",
+      "prompt": "Which Madd applies to the final wāw of the highlighted word (before أَبَاهُمْ)?",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The wāw ends the word and أَبَاهُمْ starts with hamzah: Disconnected, 4 counts (the alif before ء is Connected).",
+      "source": "p. 54",
+      "step": 4
+    },
+    {
+      "id": "ch05-s012",
+      "quran": "2:40",
+      "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟ نِعْمَتِىَ ٱلَّتِىٓ أَنْعَمْتُ عَلَيْكُمْ وَأَوْفُوا۟ بِعَهْدِىٓ أُوفِ بِعَهْدِكُمْ وَإِيَّٰىَ فَٱرْهَبُونِ",
+      "word": "يَٰبَنِىٓ",
+      "prompt": "Which Madd applies to the final yāʾ of the highlighted word (before إِسْرَٰٓءِيلَ)?",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The yāʾ ends بَنِى and the hamzah starts the next word: Disconnected, 4 counts (optional), unlike the Connected alif after it.",
+      "source": "p. 54",
+      "step": 4
+    },
+    {
+      "id": "ch05-s013",
+      "quran": "28:38",
+      "ar": "وَقَالَ فِرْعَوْنُ يَٰٓأَيُّهَا ٱلْمَلَأُ مَا عَلِمْتُ لَكُم مِّنْ إِلَٰهٍ غَيْرِى فَأَوْقِدْ لِى يَٰهَٰمَٰنُ عَلَى ٱلطِّينِ فَٱجْعَل لِّى صَرْحًا لَّعَلِّىٓ أَطَّلِعُ إِلَىٰٓ إِلَٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ مِنَ ٱلْكَٰذِبِينَ",
+      "word": "يَٰٓأَيُّهَا",
+      "prompt": "Which Madd applies to the highlighted word (the alif before the hamzah)?",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Written as one word but it is yā + ʾayyuhā: the hamzah starts a new word, so Disconnected, 4 counts.",
+      "source": "p. 55",
+      "step": 4
+    },
+    {
+      "id": "ch05-s014",
+      "quran": "2:31",
+      "ar": "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمْ صَٰدِقِينَ",
+      "word": "هَٰٓؤُلَآءِ",
+      "prompt": "Which Madd applies to the FIRST Madd of the highlighted word (the alif of hā, before ؤ)?",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "hā + ʾulāʾi are two words written as one: the first Madd is Disconnected, 4 counts; the second is Connected, 5.",
+      "source": "p. 55",
+      "step": 4
+    },
+    {
+      "id": "ch05-s015",
+      "quran": "12:64",
+      "ar": "قَالَ هَلْ ءَامَنُكُمْ عَلَيْهِ إِلَّا كَمَآ أَمِنتُكُمْ عَلَىٰٓ أَخِيهِ مِن قَبْلُ ۖ فَٱللَّهُ خَيْرٌ حَٰفِظًا ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+      "word": "ءَامَنُكُمْ",
+      "prompt": "Which Madd applies to the alif right after the hamzah in the highlighted word?",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The hamzah comes before the alif, not after it, so nothing triggers Secondary Madd: Natural Madd, 2 counts.",
+      "source": "p. 64",
+      "step": 4
+    },
+    {
+      "id": "ch05-s016",
+      "quran": "2:53",
+      "ar": "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَٰبَ وَٱلْفُرْقَانَ لَعَلَّكُمْ تَهْتَدُونَ",
+      "word": "وَٱلْفُرْقَانَ",
+      "prompt": "How is the alif of the highlighted word read, reading on without stopping?",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Without a stop there is no temporary sukūn, so the alif is Natural Madd, 2 counts.",
+      "source": "p. 58",
+      "step": 4
+    },
+    {
+      "id": "ch05-s017",
+      "quran": "2:272",
+      "ar": "۞ لَّيْسَ عَلَيْكَ هُدَىٰهُمْ وَلَٰكِنَّ ٱللَّهَ يَهْدِى مَن يَشَآءُ ۗ وَمَا تُنفِقُوا۟ مِنْ خَيْرٍ فَلِأَنفُسِكُمْ ۚ وَمَا تُنفِقُونَ إِلَّا ٱبْتِغَآءَ وَجْهِ ٱللَّهِ ۚ وَمَا تُنفِقُوا۟ مِنْ خَيْرٍ يُوَفَّ إِلَيْكُمْ وَأَنتُمْ لَا تُظْلَمُونَ",
+      "word": "خَيْرٍ",
+      "occurrence": 1,
+      "prompt": "Madd on the yāʾ sākinah of the highlighted word, reading on without stopping?",
+      "options": [
+        {
+          "en": "No Madd"
+        },
+        {
+          "en": "2 counts"
+        },
+        {
+          "en": "4 counts"
+        },
+        {
+          "en": "2, 4 or 6 counts"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A līn letter gets Madd only when you stop on the word; reading on, there is none.",
+      "source": "p. 60",
+      "step": 4
+    },
+    {
+      "id": "ch05-s018",
+      "quran": "2:259",
+      "ar": "قَالَ كَمْ لَبِثْتَ ۖ قَالَ لَبِثْتُ يَوْمًا أَوْ بَعْضَ يَوْمٍ ۖ قَالَ بَل لَّبِثْتَ مِا۟ئَةَ عَامٍ",
+      "word": "يَوْمًا",
+      "prompt": "If you stop at the highlighted word, how much Madd does its wāw sākinah get?",
+      "options": [
+        {
+          "en": "No Madd"
+        },
+        {
+          "en": "2 counts"
+        },
+        {
+          "en": "2, 4 or 6 counts"
+        },
+        {
+          "en": "6 counts"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The wāw is a līn letter but not the letter before last (yawmā at a stop), so it gets no Madd.",
+      "source": "p. 60",
+      "step": 4
+    },
+    {
+      "id": "ch05-s019",
+      "quran": "2:258",
+      "ar": "أَلَمْ تَرَ إِلَى ٱلَّذِى حَآجَّ إِبْرَٰهِـۧمَ فِى رَبِّهِۦٓ أَنْ ءَاتَىٰهُ ٱللَّهُ ٱلْمُلْكَ",
+      "word": "إِبْرَٰهِـۧمَ",
+      "prompt": "How long is the small yāʾ inside the highlighted word?",
+      "options": [
+        {
+          "en": "No Madd"
+        },
+        {
+          "en": "2 counts only if you read on"
+        },
+        {
+          "en": "Always 2 counts"
+        },
+        {
+          "en": "2 or 4 counts"
+        }
+      ],
+      "correct": 2,
+      "explanation": "A Madd letter symbol inside a word is part of the word: always 2 counts, never skipped.",
+      "source": "p. 59",
+      "step": 4
+    },
+    {
+      "id": "ch05-s020",
+      "quran": "20:98",
+      "ar": "إِنَّمَآ إِلَٰهُكُمُ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ ۚ وَسِعَ كُلَّ شَىْءٍ عِلْمًا",
+      "word": "هُوَ",
+      "prompt": "How is the wāw of the highlighted word read if you stop at the highlighted word?",
+      "options": [
+        {
+          "en": "No Madd (huwa)"
+        },
+        {
+          "en": "Natural Madd, 2 counts (hū)"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Stopping turns the wāw's fatḥah into sukūn after a ḍammah, so it becomes a Madd letter: Natural Madd, 2 counts.",
+      "source": "p. 64",
+      "step": 4
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ch05-e001",
+      "task": "Task 1",
+      "kind": "multi",
+      "prompt": {
+        "en": "Circle all the Madd letters in this āyah: which words contain a Madd letter?",
+        "ar": "وَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَٰلَيْتَنِى لَمْ أُوتَ كِتَٰبِيَهْ"
+      },
+      "quran": "69:25",
+      "options": [
+        {
+          "ar": "وَأَمَّا"
+        },
+        {
+          "ar": "مَنْ"
+        },
+        {
+          "ar": "أُوتِىَ"
+        },
+        {
+          "ar": "كِتَٰبَهُۥ"
+        },
+        {
+          "ar": "بِشِمَالِهِۦ"
+        },
+        {
+          "ar": "فَيَقُولُ"
+        },
+        {
+          "ar": "يَٰلَيْتَنِى"
+        },
+        {
+          "ar": "لَمْ"
+        },
+        {
+          "ar": "أُوتَ"
+        },
+        {
+          "ar": "كِتَٰبِيَهْ"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "answer": {
+        "en": "The key circles 10 Madd letters: the alif of wa ʾammā, the wāw of ʾūtiya, the small alif and the small wāw of kitābahū, the alif of bishimālihī, the wāw of fa yaqūlu, the small alif and the final yāʾ of yā laytanī, the wāw of ʾūta and the small alif of kitābiyah. Not man, not lam. By p. 58 the small yāʾ of bishimālihī is also read 2 counts when you read on; the key does not circle it.",
+        "ar": ""
+      },
+      "source": "p. 63; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e002",
+      "task": "Task 2",
+      "kind": "choice",
+      "prompt": {
+        "en": "There are three types of Madd in this āyah. Which type is in the highlighted word?",
+        "ar": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ"
+      },
+      "quran": "26:136",
+      "highlight": "قَالُوا۟",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "Natural Madd in the alif and the wāw, 2 ḥarakāt.",
+        "ar": "قَالُوا۟"
+      },
+      "source": "p. 63; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e003",
+      "task": "Task 2",
+      "kind": "choice",
+      "prompt": {
+        "en": "There are three types of Madd in this āyah. Which type is in the highlighted word?",
+        "ar": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ"
+      },
+      "quran": "26:136",
+      "highlight": "سَوَآءٌ",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "Secondary Madd: mandatory Madd of 5 ḥarakāt.",
+        "ar": "سَوَآءٌ"
+      },
+      "source": "p. 63; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e004",
+      "task": "Task 2",
+      "kind": "choice",
+      "prompt": {
+        "en": "There are three types of Madd in this āyah. Which type is in the highlighted word?",
+        "ar": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ"
+      },
+      "quran": "26:136",
+      "highlight": "عَلَيْنَآ",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "Secondary Madd: optional Madd of 4 ḥarakāt.",
+        "ar": "عَلَيْنَآ"
+      },
+      "source": "p. 63; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e005",
+      "task": "Task 2",
+      "kind": "choice",
+      "prompt": {
+        "en": "There are three types of Madd in this āyah. Which type is in the highlighted word (reading on, as the key treats it)?",
+        "ar": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ"
+      },
+      "quran": "26:136",
+      "highlight": "ٱلْوَٰعِظِينَ",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd, 4 counts (optional)"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "Natural Madd in the alif and the yāʾ, 2 ḥarakāt (reading on). If you stop at the āyah end, the yāʾ takes Temporary Madd, 2, 4 or 6 (p. 57).",
+        "ar": "ٱلْوَٰعِظِينَ"
+      },
+      "source": "p. 63; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e006",
+      "task": "Task 3",
+      "kind": "choice",
+      "prompt": {
+        "en": "Find a word containing a līn letter.",
+        "ar": "ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ"
+      },
+      "quran": "2:3",
+      "options": [
+        {
+          "ar": "ٱلَّذِينَ"
+        },
+        {
+          "ar": "يُؤْمِنُونَ"
+        },
+        {
+          "ar": "بِٱلْغَيْبِ"
+        },
+        {
+          "ar": "وَيُقِيمُونَ"
+        },
+        {
+          "ar": "ٱلصَّلَوٰةَ"
+        },
+        {
+          "ar": "وَمِمَّا"
+        },
+        {
+          "ar": "رَزَقْنَٰهُمْ"
+        },
+        {
+          "ar": "يُنفِقُونَ"
+        }
+      ],
+      "correct": 2,
+      "answer": {
+        "en": "The word is بِٱلْغَيْبِ.",
+        "ar": "بِٱلْغَيْبِ"
+      },
+      "source": "p. 63; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e007",
+      "task": "Task 3",
+      "kind": "choice",
+      "prompt": {
+        "en": "Does this āyah contain Temporary Madd? Pick the word (stopping at the āyah end).",
+        "ar": "ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ"
+      },
+      "quran": "2:3",
+      "options": [
+        {
+          "ar": "ٱلَّذِينَ"
+        },
+        {
+          "ar": "يُؤْمِنُونَ"
+        },
+        {
+          "ar": "بِٱلْغَيْبِ"
+        },
+        {
+          "ar": "وَيُقِيمُونَ"
+        },
+        {
+          "ar": "ٱلصَّلَوٰةَ"
+        },
+        {
+          "ar": "وَمِمَّا"
+        },
+        {
+          "ar": "رَزَقْنَٰهُمْ"
+        },
+        {
+          "ar": "يُنفِقُونَ"
+        }
+      ],
+      "correct": 7,
+      "answer": {
+        "en": "Yes, in the word يُنفِقُونَ.",
+        "ar": "يُنفِقُونَ"
+      },
+      "source": "p. 63; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e008",
+      "task": "Task 4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Which rule of Madd applies to the highlighted alif after the hamzah in ءَامَنُكُمْ?",
+        "ar": "هَلْ ءَامَنُكُمْ عَلَيْهِ"
+      },
+      "quran": "12:64",
+      "highlight": "ءَامَنُكُمْ",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd (optional), 4 or 2 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "Natural Madd on ءَامَنُكُمْ, 2 ḥarakāt.",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 4
+    },
+    {
+      "id": "ch05-e009",
+      "task": "Task 4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Which rule of Madd applies to the highlighted yāʾ in عَلَيْهِ if you stop at it?",
+        "ar": "هَلْ ءَامَنُكُمْ عَلَيْهِ"
+      },
+      "quran": "12:64",
+      "highlight": "عَلَيْهِ",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd (optional), 4 or 2 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 4,
+      "answer": {
+        "en": "Temporary Madd on عَلَيْهِ, 2, 4 or 6 ḥarakāt (a līn letter at a stop, p. 60).",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 4
+    },
+    {
+      "id": "ch05-e010",
+      "task": "Task 4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Which rule of Madd applies to the highlighted first wāw (qū-) of قُولُوٓا۟?",
+        "ar": "قُولُوٓا۟ ءَامَنَّا بِٱللَّهِ"
+      },
+      "quran": "2:136",
+      "highlight": "قُولُوٓا۟",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd (optional), 4 or 2 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "Natural Madd, 2 ḥarakāt.",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e011",
+      "task": "Task 4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Which rule of Madd applies to the highlighted alif of مَآ?",
+        "ar": "مَآ أَنَا۠ بِبَاسِطٍ"
+      },
+      "quran": "5:28",
+      "highlight": "مَآ",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd (optional), 4 or 2 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "مَآ: Optional Madd, 2 or 4 ḥarakāt.",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e012",
+      "task": "Task 4",
+      "kind": "choice",
+      "prompt": {
+        "en": "How is the highlighted final alif of أَنَا۠ read?",
+        "ar": "مَآ أَنَا۠ بِبَاسِطٍ"
+      },
+      "quran": "5:28",
+      "highlight": "أَنَا۠",
+      "options": [
+        {
+          "en": "Stop at it: 2 counts; keep reading: dropped completely"
+        },
+        {
+          "en": "Always 2 counts"
+        },
+        {
+          "en": "Disconnected Madd (optional), 4 or 2 counts"
+        },
+        {
+          "en": "Always dropped"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "If you stop at it: 2 ḥarakāt. If you keep reading: drop the alif completely.",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 4
+    },
+    {
+      "id": "ch05-e013",
+      "task": "Task 4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Which rule of Madd applies to the highlighted alif at the end of بَعْدِهَا?",
+        "ar": "إِنَّ رَبَّكَ مِنۢ بَعْدِهَا لَغَفُورٌ رَّحِيمٌ"
+      },
+      "quran": "7:153",
+      "highlight": "بَعْدِهَا",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd (optional), 4 or 2 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "All cases are Natural Madd of 2 ḥarakāt.",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e014",
+      "task": "Task 4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Which rule of Madd applies to the highlighted wāw of لَغَفُورٌ, reading on without stopping?",
+        "ar": "إِنَّ رَبَّكَ مِنۢ بَعْدِهَا لَغَفُورٌ رَّحِيمٌ"
+      },
+      "quran": "7:153",
+      "highlight": "لَغَفُورٌ",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd (optional), 4 or 2 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "All cases are Natural Madd of 2 ḥarakāt (if you stop at لَغَفُورٌ: Temporary Madd, 2, 4 or 6).",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e015",
+      "task": "Task 4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Which rule of Madd applies to the highlighted yāʾ of رَّحِيمٌ if you stop at it?",
+        "ar": "إِنَّ رَبَّكَ مِنۢ بَعْدِهَا لَغَفُورٌ رَّحِيمٌ"
+      },
+      "quran": "7:153",
+      "highlight": "رَّحِيمٌ",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd (optional), 4 or 2 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 4,
+      "answer": {
+        "en": "If you stop at رَّحِيمٌ it is a case of Temporary Madd (2, 4 or 6 ḥarakāt); reading on, Natural Madd, 2.",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e016",
+      "task": "Task 4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Which rule of Madd applies to the highlighted small wāw of مَالُهُۥ, reading on without stopping?",
+        "ar": "مَالُهُۥ وَمَا كَسَبَ"
+      },
+      "quran": "111:2",
+      "highlight": "مَالُهُۥ",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd (optional), 4 or 2 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "For both cases, Natural Madd, 2 ḥarakāt.",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e017",
+      "task": "Task 4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Which rule of Madd applies to the highlighted alif of وَمَا?",
+        "ar": "مَالُهُۥ وَمَا كَسَبَ"
+      },
+      "quran": "111:2",
+      "highlight": "وَمَا",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd (optional), 4 or 2 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "For both cases, Natural Madd, 2 ḥarakāt.",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e018",
+      "task": "Task 4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Which rule of Madd applies to the highlighted final wāw of لِيَزْدَادُوٓا۟?",
+        "ar": "لِيَزْدَادُوٓا۟ إِيمَٰنًا مَّعَ إِيمَٰنِهِمْ"
+      },
+      "quran": "48:4",
+      "highlight": "لِيَزْدَادُوٓا۟",
+      "options": [
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd (optional), 4 or 2 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "Disconnected Madd or Natural Madd, 4 or 2 ḥarakāt.",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e019",
+      "task": "Task 4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Which rule of Madd applies to the highlighted yāʾ of إِيمَٰنًا?",
+        "ar": "لِيَزْدَادُوٓا۟ إِيمَٰنًا مَّعَ إِيمَٰنِهِمْ"
+      },
+      "quran": "48:4",
+      "highlight": "إِيمَٰنًا",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd (optional), 4 or 2 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "Natural Madd, 2 ḥarakāt.",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e020",
+      "task": "Task 4",
+      "kind": "choice",
+      "prompt": {
+        "en": "Which rule of Madd applies to the highlighted yāʾ of إِيمَٰنِهِمْ?",
+        "ar": "لِيَزْدَادُوٓا۟ إِيمَٰنًا مَّعَ إِيمَٰنِهِمْ"
+      },
+      "quran": "48:4",
+      "highlight": "إِيمَٰنِهِمْ",
+      "options": [
+        {
+          "en": "Natural Madd, 2 counts"
+        },
+        {
+          "en": "Connected Madd, 5 counts"
+        },
+        {
+          "en": "Disconnected Madd (optional), 4 or 2 counts"
+        },
+        {
+          "en": "Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Temporary Madd, 2, 4 or 6 counts"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "Natural Madd, 2 ḥarakāt.",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 3
+    },
+    {
+      "id": "ch05-e021",
+      "task": "Task 5",
+      "kind": "self",
+      "prompt": {
+        "en": "The word هُوَ can be pronounced in two ways. What are they, and why is there a difference?",
+        "ar": "إِنَّمَآ إِلَٰهُكُمُ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ ۚ وَسِعَ كُلَّ شَىْءٍ عِلْمًا"
+      },
+      "quran": "20:98",
+      "highlight": "هُوَ",
+      "answer": {
+        "en": "Stop at هُوَ: the wāw takes Natural Madd (hū, 2 counts), because the fatḥah turns into sukūn and the wāw meets the Madd-letter conditions. Keep reading: no Madd; the wāw is pronounced with its fatḥah (huwa), as a semi-vowel. Revise Chapter 4.",
+        "ar": ""
+      },
+      "source": "p. 64; key p. 176",
+      "step": 4
     }
   ]
 }

@@ -2171,5 +2171,1056 @@
       "explanation": "The first و has shaddah with kasrah, not sukūn, so it cannot be assimilated (key, Task 2 #3).",
       "source": "p. 134"
     }
+  ],
+  "spot": [
+    {
+      "id": "ch11-s001",
+      "quran": "23:4",
+      "ar": "وَٱلَّذِينَ هُمْ لِلزَّكَوٰةِ فَٰعِلُونَ",
+      "word": "لِلزَّكَوٰةِ",
+      "prompt": "Which kind of assimilation affects the second lām (the lām before ز) in the highlighted word?",
+      "options": [
+        {
+          "en": "Sun Lām assimilation"
+        },
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "Nūn/Mīm Sākinah assimilation (Idghām)"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The article lām has no sign and ز has shaddah: Sun Lām, fully assimilated (Idghām Shamsī, Chapter 7).",
+      "source": "p. 124",
+      "step": 3
+    },
+    {
+      "id": "ch11-s002",
+      "quran": "2:61",
+      "ar": "وَإِذْ قُلْتُمْ يَٰمُوسَىٰ لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَٰحِدٍ فَٱدْعُ لَنَا رَبَّكَ",
+      "word": "طَعَامٍ وَٰحِدٍ",
+      "prompt": "Reading on without stopping, which kind of assimilation affects the tanwīn of طَعَامٍ?",
+      "options": [
+        {
+          "en": "Nūn/Mīm Sākinah assimilation (Idghām)"
+        },
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanwīn is a nūn sākinah; before و it is Idghām with ghunnah, the Nūn/Mīm Sākinah category (Chapter 8).",
+      "source": "p. 124",
+      "step": 3
+    },
+    {
+      "id": "ch11-s003",
+      "quran": "17:33",
+      "ar": "وَلَا تَقْتُلُوا۟ ٱلنَّفْسَ ٱلَّتِى حَرَّمَ ٱللَّهُ إِلَّا بِٱلْحَقِّ ۗ وَمَن قُتِلَ مَظْلُومًا فَقَدْ جَعَلْنَا لِوَلِيِّهِۦ سُلْطَٰنًا فَلَا يُسْرِف فِّى ٱلْقَتْلِ ۖ إِنَّهُۥ كَانَ مَنصُورًا",
+      "word": "يُسْرِف فِّى",
+      "prompt": "Reading on without stopping, which kind of assimilation happens at the highlighted words?",
+      "options": [
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sākin ف with no sign before فِّ: identical letters, fully assimilated -- one ف with shaddah.",
+      "source": "p. 125",
+      "step": 3
+    },
+    {
+      "id": "ch11-s004",
+      "quran": "5:61",
+      "ar": "وَإِذَا جَآءُوكُمْ قَالُوٓا۟ ءَامَنَّا وَقَد دَّخَلُوا۟ بِٱلْكُفْرِ وَهُمْ قَدْ خَرَجُوا۟ بِهِۦ ۚ وَٱللَّهُ أَعْلَمُ بِمَا كَانُوا۟ يَكْتُمُونَ",
+      "word": "وَقَد دَّخَلُوا۟",
+      "prompt": "Reading on without stopping, which kind of assimilation happens at the highlighted words?",
+      "options": [
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Sun Lām assimilation"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 0,
+      "explanation": "د with no sign before دَّ: identical letters, fully assimilated -- one د with shaddah.",
+      "source": "p. 125",
+      "step": 3
+    },
+    {
+      "id": "ch11-s005",
+      "quran": "4:78",
+      "ar": "أَيْنَمَا تَكُونُوا۟ يُدْرِككُّمُ ٱلْمَوْتُ وَلَوْ كُنتُمْ فِى بُرُوجٍ مُّشَيَّدَةٍ",
+      "word": "يُدْرِككُّمُ",
+      "prompt": "Which kind of assimilation happens inside the highlighted word?",
+      "options": [
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ك with no sign before كُّ in the same word: identical letters, fully assimilated.",
+      "source": "p. 125",
+      "step": 3
+    },
+    {
+      "id": "ch11-s006",
+      "quran": "3:72",
+      "ar": "وَقَالَت طَّآئِفَةٌ مِّنْ أَهْلِ ٱلْكِتَٰبِ ءَامِنُوا۟ بِٱلَّذِىٓ أُنزِلَ عَلَى ٱلَّذِينَ ءَامَنُوا۟ وَجْهَ ٱلنَّهَارِ وَٱكْفُرُوٓا۟ ءَاخِرَهُۥ لَعَلَّهُمْ يَرْجِعُونَ",
+      "word": "وَقَالَت طَّآئِفَةٌ",
+      "prompt": "Reading on without stopping, which kind of assimilation happens at the highlighted words?",
+      "options": [
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ت with no sign before طَّ: similar letters (ت + ط), ت fully assimilated into ط.",
+      "source": "p. 127",
+      "step": 3
+    },
+    {
+      "id": "ch11-s007",
+      "quran": "4:64",
+      "ar": "وَمَآ أَرْسَلْنَا مِن رَّسُولٍ إِلَّا لِيُطَاعَ بِإِذْنِ ٱللَّهِ ۚ وَلَوْ أَنَّهُمْ إِذ ظَّلَمُوٓا۟ أَنفُسَهُمْ جَآءُوكَ فَٱسْتَغْفَرُوا۟ ٱللَّهَ وَٱسْتَغْفَرَ لَهُمُ ٱلرَّسُولُ لَوَجَدُوا۟ ٱللَّهَ تَوَّابًا رَّحِيمًا",
+      "word": "إِذ ظَّلَمُوٓا۟",
+      "prompt": "Reading on without stopping, which kind of assimilation happens at the highlighted words?",
+      "options": [
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ذ with no sign before ظَّ: similar letters (ذ + ظ), ذ fully assimilated into ظ.",
+      "source": "p. 127",
+      "step": 3
+    },
+    {
+      "id": "ch11-s008",
+      "quran": "11:42",
+      "ar": "وَهِىَ تَجْرِى بِهِمْ فِى مَوْجٍ كَٱلْجِبَالِ وَنَادَىٰ نُوحٌ ٱبْنَهُۥ وَكَانَ فِى مَعْزِلٍ يَٰبُنَىَّ ٱرْكَب مَّعَنَا وَلَا تَكُن مَّعَ ٱلْكَٰفِرِينَ",
+      "word": "ٱرْكَب مَّعَنَا",
+      "prompt": "Reading on without stopping, which kind of assimilation happens at the highlighted words?",
+      "options": [
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "Nūn/Mīm Sākinah assimilation (Idghām)"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ب with no sign before مَّ: similar letters (ب + م), ب fully assimilated into م -- the only case in the Qurʾān.",
+      "source": "p. 128",
+      "step": 3
+    },
+    {
+      "id": "ch11-s009",
+      "quran": "77:20",
+      "ar": "أَلَمْ نَخْلُقكُّم مِّن مَّآءٍ مَّهِينٍ",
+      "word": "نَخْلُقكُّم",
+      "prompt": "Which kind of assimilation happens inside the highlighted word?",
+      "options": [
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        },
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ق with no sign before كُّ: similar letters (ق + ك), ق fully assimilated into ك -- the only case.",
+      "source": "p. 128",
+      "step": 3
+    },
+    {
+      "id": "ch11-s010",
+      "quran": "2:256",
+      "ar": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+      "word": "قَد تَّبَيَّنَ",
+      "prompt": "Reading on without stopping, which kind of assimilation affects the د of قَد?",
+      "options": [
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 1,
+      "explanation": "د with no sign before تَّ: similar letters (د + ت), د fully assimilated into ت.",
+      "source": "p. 128",
+      "step": 3
+    },
+    {
+      "id": "ch11-s011",
+      "quran": "7:189",
+      "ar": "۞ هُوَ ٱلَّذِى خَلَقَكُم مِّن نَّفْسٍ وَٰحِدَةٍ وَجَعَلَ مِنْهَا زَوْجَهَا لِيَسْكُنَ إِلَيْهَا ۖ فَلَمَّا تَغَشَّىٰهَا حَمَلَتْ حَمْلًا خَفِيفًا فَمَرَّتْ بِهِۦ ۖ فَلَمَّآ أَثْقَلَت دَّعَوَا ٱللَّهَ رَبَّهُمَا لَئِنْ ءَاتَيْتَنَا صَٰلِحًا لَّنَكُونَنَّ مِنَ ٱلشَّٰكِرِينَ",
+      "word": "أَثْقَلَت دَّعَوَا",
+      "prompt": "Reading on without stopping, which kind of assimilation happens at the highlighted words?",
+      "options": [
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ت with no sign before دَّ: similar letters (ت + د), ت fully assimilated into د.",
+      "source": "p. 129",
+      "step": 3
+    },
+    {
+      "id": "ch11-s012",
+      "quran": "12:80",
+      "ar": "قَدْ أَخَذَ عَلَيْكُم مَّوْثِقًا مِّنَ ٱللَّهِ وَمِن قَبْلُ مَا فَرَّطتُمْ فِى يُوسُفَ",
+      "word": "فَرَّطتُمْ",
+      "prompt": "Which kind of assimilation affects the ط in the highlighted word?",
+      "options": [
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        },
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ط before ت: the one partial case -- begin ط without Qalqalah, release as ت; no shaddah on ت.",
+      "source": "p. 130",
+      "step": 3
+    },
+    {
+      "id": "ch11-s013",
+      "quran": "21:87",
+      "ar": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ",
+      "word": "إِذ ذَّهَبَ",
+      "prompt": "Reading on without stopping, which kind of assimilation affects the ذ of إِذ?",
+      "options": [
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "Similar letters assimilation (ذ + ظ)"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ذ with no sign before ذَّ -- the same letter, so identical letters (not ذ + ظ): one ذ with shaddah.",
+      "source": "p. 125",
+      "step": 4
+    },
+    {
+      "id": "ch11-s014",
+      "quran": "4:150",
+      "ar": "إِنَّ ٱلَّذِينَ يَكْفُرُونَ بِٱللَّهِ وَرُسُلِهِۦ وَيُرِيدُونَ أَن يُفَرِّقُوا۟ بَيْنَ ٱللَّهِ وَرُسُلِهِۦ وَيَقُولُونَ نُؤْمِنُ بِبَعْضٍ وَنَكْفُرُ بِبَعْضٍ وَيُرِيدُونَ أَن يَتَّخِذُوا۟ بَيْنَ ذَٰلِكَ سَبِيلًا",
+      "word": "بِبَعْضٍ",
+      "prompt": "Is the first ب of the highlighted word assimilated into the second ب?",
+      "options": [
+        {
+          "en": "Identical letters assimilation -- one ب with shaddah"
+        },
+        {
+          "en": "No assimilation -- the first ب has a vowel"
+        },
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The first ب has kasrah, not sukūn; only a sākin letter can be assimilated, so both ب are pronounced.",
+      "source": "p. 126",
+      "step": 4
+    },
+    {
+      "id": "ch11-s015",
+      "quran": "12:7",
+      "ar": "۞ لَّقَدْ كَانَ فِى يُوسُفَ وَإِخْوَتِهِۦٓ ءَايَٰتٌ لِّلسَّآئِلِينَ",
+      "word": "فِى يُوسُفَ",
+      "prompt": "Is the ى of فِى assimilated into the يُ that follows?",
+      "options": [
+        {
+          "en": "Identical letters assimilation -- read with one يّ"
+        },
+        {
+          "en": "No assimilation -- the ى of فِى is a Madd letter"
+        },
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "A Madd ى is not treated as identical to a consonant يُ (different makhraj), so there is no assimilation.",
+      "source": "p. 126",
+      "step": 4
+    },
+    {
+      "id": "ch11-s016",
+      "quran": "13:15",
+      "ar": "وَلِلَّهِ يَسْجُدُ مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ طَوْعًا وَكَرْهًا وَظِلَٰلُهُم بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ ۩",
+      "word": "بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ",
+      "prompt": "Is the و at the end of بِٱلْغُدُوِّ assimilated into the وَ that follows?",
+      "options": [
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "No assimilation -- the first و has a vowel"
+        },
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Sun Lām assimilation"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The first و has shaddah with kasrah, not sukūn, so it cannot be assimilated (key, Ch. 11 Task 2.3).",
+      "source": "p. 126",
+      "step": 4
+    },
+    {
+      "id": "ch11-s017",
+      "quran": "109:4",
+      "ar": "وَلَآ أَنَا۠ عَابِدٌ مَّا عَبَدتُّمْ",
+      "word": "عَبَدتُّمْ",
+      "prompt": "Which kind of assimilation affects the د in the highlighted word?",
+      "options": [
+        {
+          "en": "Identical letters assimilation (ت + ت)"
+        },
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 1,
+      "explanation": "د with no sign before تُّ: د and ت are similar, not identical -- full assimilation inside one word.",
+      "source": "p. 128",
+      "step": 4
+    },
+    {
+      "id": "ch11-s018",
+      "quran": "4:158",
+      "ar": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًا",
+      "word": "بَل رَّفَعَهُ",
+      "prompt": "Reading on without stopping, which kind of assimilation affects the lām of بَل?",
+      "options": [
+        {
+          "en": "Sun Lām assimilation"
+        },
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": 1,
+      "explanation": "بَل is not the article ٱل, so this is not Sun Lām: ل + ر are similar letters, ل fully assimilated into ر.",
+      "source": "p. 129",
+      "step": 4
+    },
+    {
+      "id": "ch11-s019",
+      "quran": "5:28",
+      "ar": "لَئِنۢ بَسَطتَ إِلَىَّ يَدَكَ لِتَقْتُلَنِى مَآ أَنَا۠ بِبَاسِطٍ يَدِىَ إِلَيْكَ لِأَقْتُلَكَ ۖ إِنِّىٓ أَخَافُ ٱللَّهَ رَبَّ ٱلْعَٰلَمِينَ",
+      "word": "بَسَطتَ",
+      "prompt": "Which kind of assimilation affects the ط in the highlighted word?",
+      "options": [
+        {
+          "en": "Similar letters assimilation (full)"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        },
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "No assimilation -- ط with Qalqalah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ط + ت is partial, never full: ط is begun without Qalqalah and released as ت; ت has no shaddah.",
+      "source": "p. 130",
+      "step": 4
+    },
+    {
+      "id": "ch11-s020",
+      "quran": "7:176",
+      "ar": "وَلَوْ شِئْنَا لَرَفَعْنَٰهُ بِهَا وَلَٰكِنَّهُۥٓ أَخْلَدَ إِلَى ٱلْأَرْضِ وَٱتَّبَعَ هَوَىٰهُ ۚ فَمَثَلُهُۥ كَمَثَلِ ٱلْكَلْبِ إِن تَحْمِلْ عَلَيْهِ يَلْهَثْ أَوْ تَتْرُكْهُ يَلْهَث ۚ ذَّٰلِكَ مَثَلُ ٱلْقَوْمِ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَٰتِنَا ۚ فَٱقْصُصِ ٱلْقَصَصَ لَعَلَّهُمْ يَتَفَكَّرُونَ",
+      "word": "يَلْهَث",
+      "prompt": "If you stop at the highlighted word, how is its ث read?",
+      "options": [
+        {
+          "en": "No assimilation -- ث pronounced fully"
+        },
+        {
+          "en": "Similar letters assimilation -- ث into ذ"
+        },
+        {
+          "en": "Identical letters assimilation"
+        },
+        {
+          "en": "Similar letters assimilation (partial)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Assimilation between two words happens only when you connect them; stopping at يَلْهَث keeps ث fully (Iẓhār).",
+      "source": "p. 130",
+      "step": 4
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ch11-e001",
+      "task": "Task 1.1",
+      "kind": "multi",
+      "prompt": {
+        "en": "Match the āyah with the proper condition(s) on the right; choose more than one if the āyah requires it.",
+        "ar": "وَٱلَّذِينَ هُمْ لِلزَّكَوٰةِ فَٰعِلُونَ"
+      },
+      "quran": "23:4",
+      "options": [
+        {
+          "en": "a -- Sun Lām Assimilation"
+        },
+        {
+          "en": "b -- Nūn/Mīm Assimilation"
+        },
+        {
+          "en": "c -- Identical Letter Assimilation"
+        },
+        {
+          "en": "d -- Similar Letters Assimilation"
+        },
+        {
+          "en": "e -- No Assimilation"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "answer": {
+        "en": "a -- Sun Lām: the article lām of لِلزَّكَوٰةِ merges into زَّ."
+      },
+      "source": "p. 133; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e002",
+      "task": "Task 1.2",
+      "kind": "self",
+      "prompt": {
+        "en": "Match the āyah with the proper condition(s) on the right; choose more than one if the āyah requires it. (Name the letters, then compare.)",
+        "ar": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبًا"
+      },
+      "quran": "21:87",
+      "answer": {
+        "en": "The key says b + c. By the chapter: إِذ ذَّهَبَ is identical letters (c), and the unmarked lām of ٱلنُّونِ before نُّ is a Sun Lām (a, p. 124); no nūn/mīm sākinah is written in this excerpt."
+      },
+      "source": "p. 133; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e003",
+      "task": "Task 1.3",
+      "kind": "self",
+      "prompt": {
+        "en": "Match the āyah with the proper condition(s) on the right; choose more than one if the āyah requires it. (Name the letters, then compare.)",
+        "ar": "وَهُوَ ٱلَّذِى يُحْىِۦ وَيُمِيتُ"
+      },
+      "quran": "23:80",
+      "answer": {
+        "en": "The key says e -- no assimilation: no letter here is written without a sign (ى of ٱلَّذِى before يُ is a Madd letter). Chapter 7 (p. 79) counts the lām of ٱلَّذِى as a Sun Lām built into the word."
+      },
+      "source": "p. 133; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e004",
+      "task": "Task 1.4",
+      "kind": "multi",
+      "prompt": {
+        "en": "Match the āyah with the proper condition(s) on the right; choose more than one if the āyah requires it.",
+        "ar": "يُسَبِّحُ لَهُۥ فِيهَا بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ"
+      },
+      "quran": "24:36",
+      "options": [
+        {
+          "en": "a -- Sun Lām Assimilation"
+        },
+        {
+          "en": "b -- Nūn/Mīm Assimilation"
+        },
+        {
+          "en": "c -- Identical Letter Assimilation"
+        },
+        {
+          "en": "d -- Similar Letters Assimilation"
+        },
+        {
+          "en": "e -- No Assimilation"
+        }
+      ],
+      "correct": [
+        4
+      ],
+      "answer": {
+        "en": "e -- No assimilation: the first و of بِٱلْغُدُوِّ has kasrah; the lāms of ٱلْغُدُوِّ and ٱلْـَٔاصَالِ carry sukūn."
+      },
+      "source": "p. 133; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e005",
+      "task": "Task 1.5",
+      "kind": "multi",
+      "prompt": {
+        "en": "Match the āyah with the proper condition(s) on the right; choose more than one if the āyah requires it.",
+        "ar": "لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَٰحِدٍ"
+      },
+      "quran": "2:61",
+      "options": [
+        {
+          "en": "a -- Sun Lām Assimilation"
+        },
+        {
+          "en": "b -- Nūn/Mīm Assimilation"
+        },
+        {
+          "en": "c -- Identical Letter Assimilation"
+        },
+        {
+          "en": "d -- Similar Letters Assimilation"
+        },
+        {
+          "en": "e -- No Assimilation"
+        }
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "answer": {
+        "en": "c + b -- the unmarked ن of لَن into نَّ (identical letters and Nūn Sākinah Idghām); also the tanwīn of طَعَامٍ before و."
+      },
+      "source": "p. 133; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e006",
+      "task": "Task 1.6",
+      "kind": "multi",
+      "prompt": {
+        "en": "Match the āyah with the proper condition(s) on the right; choose more than one if the āyah requires it.",
+        "ar": "قَدْ جَآءَتْكُم مَّوْعِظَةٌ"
+      },
+      "quran": "10:57",
+      "options": [
+        {
+          "en": "a -- Sun Lām Assimilation"
+        },
+        {
+          "en": "b -- Nūn/Mīm Assimilation"
+        },
+        {
+          "en": "c -- Identical Letter Assimilation"
+        },
+        {
+          "en": "d -- Similar Letters Assimilation"
+        },
+        {
+          "en": "e -- No Assimilation"
+        }
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "answer": {
+        "en": "c + b -- the mīm sākinah of جَآءَتْكُم into مَّ (identical letters and Mīm Sākinah Idghām)."
+      },
+      "source": "p. 133; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e007",
+      "task": "Task 1.7",
+      "kind": "multi",
+      "prompt": {
+        "en": "Match the āyah with the proper condition(s) on the right; choose more than one if the āyah requires it.",
+        "ar": "قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ"
+      },
+      "quran": "2:256",
+      "options": [
+        {
+          "en": "a -- Sun Lām Assimilation"
+        },
+        {
+          "en": "b -- Nūn/Mīm Assimilation"
+        },
+        {
+          "en": "c -- Identical Letter Assimilation"
+        },
+        {
+          "en": "d -- Similar Letters Assimilation"
+        },
+        {
+          "en": "e -- No Assimilation"
+        }
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "answer": {
+        "en": "d + a -- د into تّ (similar letters) and the Sun Lām of ٱلرُّشْدُ."
+      },
+      "source": "p. 133; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e008",
+      "task": "Task 1.8",
+      "kind": "self",
+      "prompt": {
+        "en": "Match the āyah with the proper condition(s) on the right; choose more than one if the āyah requires it.",
+        "ar": "مَا فَرَّطتُمْ فِى يُوسُفَ"
+      },
+      "quran": "12:80",
+      "answer": {
+        "en": "The key says e (no assimilation). But فَرَّطتُمْ is the chapter's own example of ط + ت partial assimilation, a similar-letters case (p. 130), so by the chapter d applies. The ى of فِى is a Madd letter. Mark yourself right for d or e."
+      },
+      "source": "p. 133; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e009",
+      "task": "Task 2.1",
+      "kind": "multi",
+      "prompt": {
+        "en": "Is there assimilation at the highlighted words? What kind? If none, why not?",
+        "ar": "فَمَا رَبِحَت تِّجَٰرَتُهُمْ وَمَا كَانُوا۟ مُهْتَدِينَ"
+      },
+      "quran": "2:16",
+      "highlight": "رَبِحَت تِّجَٰرَتُهُمْ",
+      "options": [
+        {
+          "en": "Identical letter assimilation"
+        },
+        {
+          "en": "Similar letter assimilation"
+        },
+        {
+          "en": "Sun Lām assimilation"
+        },
+        {
+          "en": "Nūn/Mīm Sākinah assimilation"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "answer": {
+        "en": "Identical assimilation: ت into تِّ."
+      },
+      "source": "p. 134; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e010",
+      "task": "Task 2.2",
+      "kind": "multi",
+      "prompt": {
+        "en": "Is there assimilation at the highlighted words? What kind? If none, why not?",
+        "ar": "أَيْنَمَا تَكُونُوا۟ يُدْرِككُّمُ ٱلْمَوْتُ"
+      },
+      "quran": "4:78",
+      "highlight": "يُدْرِككُّمُ",
+      "options": [
+        {
+          "en": "Identical letter assimilation"
+        },
+        {
+          "en": "Similar letter assimilation"
+        },
+        {
+          "en": "Sun Lām assimilation"
+        },
+        {
+          "en": "Nūn/Mīm Sākinah assimilation"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "answer": {
+        "en": "Identical assimilation: ك into كُّ inside one word."
+      },
+      "source": "p. 134; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e011",
+      "task": "Task 2.3",
+      "kind": "multi",
+      "prompt": {
+        "en": "Is there assimilation at the highlighted words? What kind? If none, why not?",
+        "ar": "وَظِلَٰلُهُم بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ"
+      },
+      "quran": "13:15",
+      "highlight": "بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ",
+      "options": [
+        {
+          "en": "Identical letter assimilation"
+        },
+        {
+          "en": "Similar letter assimilation"
+        },
+        {
+          "en": "Sun Lām assimilation"
+        },
+        {
+          "en": "Nūn/Mīm Sākinah assimilation"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": [
+        4
+      ],
+      "answer": {
+        "en": "No assimilation -- the first و has kasrah under it, so it cannot be assimilated."
+      },
+      "source": "p. 134; key p. 178",
+      "step": 4
+    },
+    {
+      "id": "ch11-e012",
+      "task": "Task 2.4",
+      "kind": "multi",
+      "prompt": {
+        "en": "Is there assimilation at the highlighted words? What kind? If none, why not?",
+        "ar": "ٱذْهَب بِّكِتَٰبِى هَٰذَا"
+      },
+      "quran": "27:28",
+      "highlight": "ٱذْهَب بِّكِتَٰبِى",
+      "options": [
+        {
+          "en": "Identical letter assimilation"
+        },
+        {
+          "en": "Similar letter assimilation"
+        },
+        {
+          "en": "Sun Lām assimilation"
+        },
+        {
+          "en": "Nūn/Mīm Sākinah assimilation"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "answer": {
+        "en": "Identical assimilation: ب into بِّ."
+      },
+      "source": "p. 134; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e013",
+      "task": "Task 2.5",
+      "kind": "multi",
+      "prompt": {
+        "en": "Is there assimilation at the highlighted words? What kind? If none, why not?",
+        "ar": "وَلَوْ أَنَّهُمْ إِذ ظَّلَمُوٓا۟ أَنفُسَهُمْ"
+      },
+      "quran": "4:64",
+      "highlight": "إِذ ظَّلَمُوٓا۟",
+      "options": [
+        {
+          "en": "Identical letter assimilation"
+        },
+        {
+          "en": "Similar letter assimilation"
+        },
+        {
+          "en": "Sun Lām assimilation"
+        },
+        {
+          "en": "Nūn/Mīm Sākinah assimilation"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "answer": {
+        "en": "Similar letter assimilation: ذ into ظّ."
+      },
+      "source": "p. 134; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e014",
+      "task": "Task 2.6",
+      "kind": "multi",
+      "prompt": {
+        "en": "Is there assimilation at the highlighted words? What kind? If none, why not?",
+        "ar": "وَلَٰكِن يُؤَاخِذُكُم بِمَا عَقَّدتُّمُ ٱلْأَيْمَٰنَ"
+      },
+      "quran": "5:89",
+      "highlight": "عَقَّدتُّمُ",
+      "options": [
+        {
+          "en": "Identical letter assimilation"
+        },
+        {
+          "en": "Similar letter assimilation"
+        },
+        {
+          "en": "Sun Lām assimilation"
+        },
+        {
+          "en": "Nūn/Mīm Sākinah assimilation"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "answer": {
+        "en": "Similar letter assimilation: د into تّ."
+      },
+      "source": "p. 134; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e015",
+      "task": "Task 2.7",
+      "kind": "multi",
+      "prompt": {
+        "en": "Is there assimilation at the highlighted words? What kind? If none, why not?",
+        "ar": "وَقُل رَّبِّ زِدْنِى عِلْمًا"
+      },
+      "quran": "20:114",
+      "highlight": "وَقُل رَّبِّ",
+      "options": [
+        {
+          "en": "Identical letter assimilation"
+        },
+        {
+          "en": "Similar letter assimilation"
+        },
+        {
+          "en": "Sun Lām assimilation"
+        },
+        {
+          "en": "Nūn/Mīm Sākinah assimilation"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "answer": {
+        "en": "Similar letter assimilation: ل into رّ."
+      },
+      "source": "p. 134; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e016",
+      "task": "Task 2.8",
+      "kind": "multi",
+      "prompt": {
+        "en": "Is there assimilation at the highlighted words? What kind? If none, why not?",
+        "ar": "لَئِنۢ بَسَطتَ إِلَىَّ يَدَكَ لِتَقْتُلَنِى"
+      },
+      "quran": "5:28",
+      "highlight": "لَئِنۢ بَسَطتَ",
+      "options": [
+        {
+          "en": "Identical letter assimilation"
+        },
+        {
+          "en": "Similar letter assimilation"
+        },
+        {
+          "en": "Sun Lām assimilation"
+        },
+        {
+          "en": "Nūn/Mīm Sākinah assimilation"
+        },
+        {
+          "en": "No assimilation"
+        }
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "answer": {
+        "en": "Nūn Sākinah assimilation + similar letter assimilation: the nūn before ب (Iqlāb) and ط + ت (partial)."
+      },
+      "source": "p. 134; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch11-e017",
+      "task": "Task 3",
+      "kind": "multi",
+      "prompt": {
+        "en": "Mention two signs through which we can identify a case of assimilation easily.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "The letter has no diacritic on it"
+        },
+        {
+          "en": "The letter after it has shaddah"
+        },
+        {
+          "en": "The letter carries a sukūn symbol"
+        },
+        {
+          "en": "The letter after it has sukūn"
+        },
+        {
+          "en": "The two letters are in the same word"
+        }
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "answer": {
+        "en": "1. The letter has no diacritics on it. 2. The letter after it has shaddah."
+      },
+      "source": "p. 134; key p. 178",
+      "step": 1
+    }
   ]
 }

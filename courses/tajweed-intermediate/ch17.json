@@ -2061,5 +2061,382 @@
       "explanation": "ض has istiṭālah and its own makhraj; it must be distinguished from ظ.",
       "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah, ḍād and ẓāʾ section"
     }
+  ],
+  "spot": [
+    {
+      "id": "ch17-s001",
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "غَيْرِ",
+      "prompt": "Is the fatḥah on the غ in the highlighted word heavy or light?",
+      "options": [
+        {
+          "en": "Light -- غ is a throat letter, like ع"
+        },
+        {
+          "en": "Heavy -- غ is one of the 7 heavy letters"
+        },
+        {
+          "en": "Light -- the yāʾ after it is a light letter"
+        },
+        {
+          "en": "Light -- a fatḥah without alif is always light"
+        }
+      ],
+      "correct": 1,
+      "explanation": "غ is one of the 7 heavy letters (خُصَّ ضَغْطٍ قِظْ), so its fatḥah is heavy (Tafkhīm), whatever follows.",
+      "source": "p. 136",
+      "step": 3
+    },
+    {
+      "id": "ch17-s002",
+      "quran": "101:1",
+      "ar": "ٱلْقَارِعَةُ",
+      "word": "ٱلْقَارِعَةُ",
+      "prompt": "Is the alif after the ق heavy or light?",
+      "options": [
+        {
+          "en": "Light -- alif is always light"
+        },
+        {
+          "en": "Light -- the rāʾ after it has kasrah"
+        },
+        {
+          "en": "Light -- ق is a light letter, like ك"
+        },
+        {
+          "en": "Heavy -- ق is a heavy letter and the alif follows it"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Alif follows the letter before it: ق is heavy, so the alif is heavy -- the heaviest degree (heavy letter + alif).",
+      "source": "p. 137",
+      "step": 3
+    },
+    {
+      "id": "ch17-s003",
+      "quran": "2:9",
+      "ar": "يُخَٰدِعُونَ ٱللَّهَ وَٱلَّذِينَ ءَامَنُوا۟ وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
+      "word": "يُخَٰدِعُونَ",
+      "prompt": "Is the alif after the خ heavy or light?",
+      "options": [
+        {
+          "en": "Light -- خ is a throat letter, like ح"
+        },
+        {
+          "en": "Light -- the دِ after it has kasrah"
+        },
+        {
+          "en": "Heavy -- خ is one of the 7 heavy letters"
+        },
+        {
+          "en": "Light -- alif is always light"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The letter before the alif is خ, one of the 7 heavy letters, so the alif is heavy (Tafkhīm). The book uses this word.",
+      "source": "p. 138",
+      "step": 3
+    },
+    {
+      "id": "ch17-s004",
+      "quran": "19:3",
+      "ar": "إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا",
+      "word": "نَادَىٰ",
+      "prompt": "Is the alif after the ن heavy or light?",
+      "options": [
+        {
+          "en": "Light -- ن is a light letter and the alif follows it"
+        },
+        {
+          "en": "Heavy -- an alif with madd is always heavy"
+        },
+        {
+          "en": "Heavy -- alif is a hybrid letter, heavy by default"
+        },
+        {
+          "en": "Heavy -- the heavy rāʾ of the next word spreads to it"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif follows the letter before it: ن is light, so the alif is light (Tarqīq), \"a\" as in cat. The book uses this word.",
+      "source": "p. 138",
+      "step": 3
+    },
+    {
+      "id": "ch17-s005",
+      "quran": "76:5",
+      "ar": "إِنَّ ٱلْأَبْرَارَ يَشْرَبُونَ مِن كَأْسٍ كَانَ مِزَاجُهَا كَافُورًا",
+      "word": "ٱلْأَبْرَارَ",
+      "prompt": "Is the alif after the first rāʾ heavy or light?",
+      "options": [
+        {
+          "en": "Light -- the ب before the rāʾ is a light letter"
+        },
+        {
+          "en": "Heavy -- rāʾ with fatḥah is heavy and the alif follows it"
+        },
+        {
+          "en": "Light -- rāʾ is a hybrid, so its alif stays light"
+        },
+        {
+          "en": "Light -- alif is always light"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Rāʾ with fatḥah is heavy (its default), and the alif copies the letter before it: heavy alif.",
+      "source": "p. 140",
+      "step": 3
+    },
+    {
+      "id": "ch17-s006",
+      "quran": "112:1",
+      "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "word": "ٱللَّهُ",
+      "prompt": "Is the lām in the Honored Word heavy or light here?",
+      "options": [
+        {
+          "en": "Light -- lām is a light letter in the entire Qurʾān"
+        },
+        {
+          "en": "Light -- the wāw before it is a light letter"
+        },
+        {
+          "en": "Heavy -- the vowel before it is a fatḥah (هُوَ)"
+        },
+        {
+          "en": "Light -- the vowel before it is a kasrah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Lām is always light except in the Honored Word (p. 141); after a fatḥah its lām is heavy (Chapter 7).",
+      "source": "pp. 80-81",
+      "step": 3
+    },
+    {
+      "id": "ch17-s007",
+      "quran": "1:1",
+      "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "word": "ٱللَّهِ",
+      "prompt": "Is the lām in the Honored Word heavy or light here?",
+      "options": [
+        {
+          "en": "Heavy -- the lām of the Honored Word is always heavy"
+        },
+        {
+          "en": "Heavy -- the vowel before it is a fatḥah"
+        },
+        {
+          "en": "Heavy -- the mīm before it is a heavy letter"
+        },
+        {
+          "en": "Light -- the vowel before it is a kasrah (بِسْمِ)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The Honored Word is the only exception to light lām (p. 141), and only after fatḥah or ḍammah; after the kasrah of بِسْمِ it is light.",
+      "source": "pp. 80-81",
+      "step": 3
+    },
+    {
+      "id": "ch17-s008",
+      "quran": "1:2",
+      "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "word": "ٱلْعَٰلَمِينَ",
+      "prompt": "Is the alif after the ع heavy or light?",
+      "options": [
+        {
+          "en": "Heavy -- ع is a deep throat letter"
+        },
+        {
+          "en": "Light -- ع is not one of the 7 heavy letters"
+        },
+        {
+          "en": "Heavy -- an alif with madd is always heavy"
+        },
+        {
+          "en": "Heavy -- alif is a hybrid letter, heavy by default"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ع is a light letter (not in خُصَّ ضَغْطٍ قِظْ), and the alif follows it: light, \"a\" as in cat.",
+      "source": "p. 138",
+      "step": 4
+    },
+    {
+      "id": "ch17-s009",
+      "quran": "23:5",
+      "ar": "وَٱلَّذِينَ هُمْ لِفُرُوجِهِمْ حَٰفِظُونَ",
+      "word": "حَٰفِظُونَ",
+      "prompt": "Is the alif after the ح heavy or light?",
+      "options": [
+        {
+          "en": "Heavy -- the heavy ظ later in the word makes it heavy"
+        },
+        {
+          "en": "Heavy -- ح is a throat letter, like خ"
+        },
+        {
+          "en": "Heavy -- an alif with madd is always heavy"
+        },
+        {
+          "en": "Light -- ح is a light letter; the ظ after it does not change it"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The alif follows only the letter before it: ح is light, so the alif is light. The later ظ does not spread back.",
+      "source": "p. 138",
+      "step": 4
+    },
+    {
+      "id": "ch17-s010",
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "ٱلضَّآلِّينَ",
+      "prompt": "The alif after the ض carries a madd, and the ض has a shaddah. Is the alif heavy or light?",
+      "options": [
+        {
+          "en": "Light -- the madd makes the alif light"
+        },
+        {
+          "en": "Heavy -- it follows ض; madd and shaddah change nothing"
+        },
+        {
+          "en": "Light -- the shaddah blocks the rule"
+        },
+        {
+          "en": "Light -- the lām after it is a light letter"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif follows the letter before it even with a madd or after a shaddah: ض is heavy, so the alif is heavy. The book uses this word.",
+      "source": "p. 138",
+      "step": 4
+    },
+    {
+      "id": "ch17-s011",
+      "quran": "1:5",
+      "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "word": "إِيَّاكَ",
+      "prompt": "Is the alif after the يَّ heavy or light?",
+      "options": [
+        {
+          "en": "Heavy -- the shaddah makes the letter before the alif heavy"
+        },
+        {
+          "en": "Heavy -- an alif with madd is always heavy"
+        },
+        {
+          "en": "Light -- ي is a light letter; the shaddah changes nothing"
+        },
+        {
+          "en": "Heavy -- alif is a hybrid letter, heavy by default"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ي is light and the alif follows it; a shaddah has no effect on the rule. Light alif, as the book shows with this word.",
+      "source": "p. 138",
+      "step": 4
+    },
+    {
+      "id": "ch17-s012",
+      "quran": "73:4",
+      "ar": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+      "word": "ٱلْقُرْءَانَ",
+      "prompt": "Is the alif after the hamzah (ءَ) heavy or light?",
+      "options": [
+        {
+          "en": "Heavy -- the word begins with the heavy ق"
+        },
+        {
+          "en": "Light -- hamzah is a light letter and the alif follows it"
+        },
+        {
+          "en": "Heavy -- hamzah is a hybrid letter, like alif"
+        },
+        {
+          "en": "Heavy -- the rāʾ sākinah before it is heavy"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The alif rules apply to alif, not hamzah: hamzah is always light, so the alif after it is light. Only the letter right before counts.",
+      "source": "p. 138",
+      "step": 4
+    },
+    {
+      "id": "ch17-s013",
+      "quran": "2:102",
+      "ar": "وَلَٰكِنَّ ٱلشَّيَٰطِينَ كَفَرُوا۟ يُعَلِّمُونَ ٱلنَّاسَ ٱلسِّحْرَ وَمَآ أُنزِلَ عَلَى ٱلْمَلَكَيْنِ بِبَابِلَ هَٰرُوتَ وَمَٰرُوتَ",
+      "word": "ٱلسِّحْرَ",
+      "prompt": "Reading on without stopping, is the rāʾ (with its fatḥah) heavy or light?",
+      "options": [
+        {
+          "en": "Light -- sukūn before it and a kasrah before that"
+        },
+        {
+          "en": "Light -- the ح before it is a light letter"
+        },
+        {
+          "en": "Light -- the word has a kasrah on the س"
+        },
+        {
+          "en": "Heavy -- the rāʾ has a fatḥah"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Reading on, the rāʾ has fatḥah: heavy. Only when stopping (sukūn, then sukūn before it, kasrah before that) is it light (p. 139).",
+      "source": "pp. 139-140",
+      "step": 4
+    },
+    {
+      "id": "ch17-s014",
+      "quran": "1:6",
+      "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "word": "ٱلصِّرَٰطَ",
+      "prompt": "Is the alif after the rāʾ heavy or light?",
+      "options": [
+        {
+          "en": "Heavy -- the rāʾ has fatḥah, so it is heavy and the alif follows it"
+        },
+        {
+          "en": "Light -- the ص before it has kasrah"
+        },
+        {
+          "en": "Light -- a rāʾ after a kasrah is light"
+        },
+        {
+          "en": "Light -- alif is always light"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Rāʾ with fatḥah is heavy; the kasrah on the ص before it does not matter (that rule needs a rāʾ with sukūn). The alif follows: heavy.",
+      "source": "p. 140",
+      "step": 4
+    },
+    {
+      "id": "ch17-s015",
+      "quran": "2:29",
+      "ar": "هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًا ثُمَّ ٱسْتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبْعَ سَمَٰوَٰتٍ ۚ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
+      "word": "خَلَقَ",
+      "prompt": "Is the fatḥah on the lām heavy or light?",
+      "options": [
+        {
+          "en": "Heavy -- it sits between two heavy letters"
+        },
+        {
+          "en": "Light -- lām is light; the heavy خ and ق around it do not change it"
+        },
+        {
+          "en": "Heavy -- lām is a hybrid letter, heavy with fatḥah"
+        },
+        {
+          "en": "Heavy -- it follows the heavy خ, like an alif"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Lām is light everywhere except the Honored Word. Keep each letter on its own: heavy kha, light la, heavy qa (the book uses this word).",
+      "source": "p. 142",
+      "step": 4
+    }
   ]
 }

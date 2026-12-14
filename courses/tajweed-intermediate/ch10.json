@@ -1826,5 +1826,827 @@
       "explanation": "Answer key Task 1.2: false; sukūn alone is not enough, it must be one of the five letters.",
       "source": "p. 178"
     }
+  ],
+  "spot": [
+    {
+      "id": "ch10-s001",
+      "quran": "7:13",
+      "ar": "قَالَ فَٱهْبِطْ مِنْهَا فَمَا يَكُونُ لَكَ أَن تَتَكَبَّرَ فِيهَا فَٱخْرُجْ إِنَّكَ مِنَ ٱلصَّٰغِرِينَ",
+      "word": "فَٱهْبِطْ",
+      "prompt": "When does the ط in the highlighted word get Qalqalah?",
+      "options": [
+        {
+          "en": "Always: original sukūn"
+        },
+        {
+          "en": "Only if you stop at the word: temporary sukūn"
+        },
+        {
+          "en": "Never: the letter has a vowel"
+        },
+        {
+          "en": "Never: not a Qalqalah letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The ط carries a written sukūn (original sukūn): Qalqalah whether you stop or link to the next word.",
+      "source": "p. 116",
+      "step": 3
+    },
+    {
+      "id": "ch10-s002",
+      "quran": "113:1",
+      "ar": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+      "word": "ٱلْفَلَقِ",
+      "prompt": "When does the final ق of the highlighted word get Qalqalah?",
+      "options": [
+        {
+          "en": "Always: original sukūn"
+        },
+        {
+          "en": "Only if you stop at the word: temporary sukūn"
+        },
+        {
+          "en": "Never: the letter has a vowel"
+        },
+        {
+          "en": "Never: not a Qalqalah letter"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The ق has kasrah; stopping gives it a temporary sukūn, so Qalqalah only on a stop. Reading on: none.",
+      "source": "p. 116",
+      "step": 3
+    },
+    {
+      "id": "ch10-s003",
+      "quran": "90:1",
+      "ar": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ",
+      "word": "أُقْسِمُ",
+      "prompt": "When does the ق in the highlighted word get Qalqalah?",
+      "options": [
+        {
+          "en": "Always: original sukūn"
+        },
+        {
+          "en": "Only if you stop at the word: temporary sukūn"
+        },
+        {
+          "en": "Never: the letter has a vowel"
+        },
+        {
+          "en": "Never: not a Qalqalah letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "قْ has a written sukūn (original sukūn): Qalqalah always, stop or continue.",
+      "source": "p. 116",
+      "step": 3
+    },
+    {
+      "id": "ch10-s004",
+      "quran": "10:74",
+      "ar": "ثُمَّ بَعَثْنَا مِنۢ بَعْدِهِۦ رُسُلًا إِلَىٰ قَوْمِهِمْ فَجَآءُوهُم بِٱلْبَيِّنَٰتِ فَمَا كَانُوا۟ لِيُؤْمِنُوا۟ بِمَا كَذَّبُوا۟ بِهِۦ مِن قَبْلُ ۚ كَذَٰلِكَ نَطْبَعُ عَلَىٰ قُلُوبِ ٱلْمُعْتَدِينَ",
+      "word": "قُلُوبِ",
+      "prompt": "When does the final ب of the highlighted word get Qalqalah?",
+      "options": [
+        {
+          "en": "Always: original sukūn"
+        },
+        {
+          "en": "Only if you stop at the word: temporary sukūn"
+        },
+        {
+          "en": "Never: the letter has a vowel"
+        },
+        {
+          "en": "Never: not a Qalqalah letter"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The final ب has kasrah; only stopping at قُلُوبِ gives it a temporary sukūn and Qalqalah.",
+      "source": "p. 116",
+      "step": 3
+    },
+    {
+      "id": "ch10-s005",
+      "quran": "50:19",
+      "ar": "وَجَآءَتْ سَكْرَةُ ٱلْمَوْتِ بِٱلْحَقِّ ۖ ذَٰلِكَ مَا كُنتَ مِنْهُ تَحِيدُ",
+      "word": "بِٱلْحَقِّ",
+      "prompt": "If you stop at the highlighted word, which degree of Qalqalah does the ق get?",
+      "options": [
+        {
+          "en": "Major Qalqalah"
+        },
+        {
+          "en": "Minor Qalqalah"
+        },
+        {
+          "en": "No Qalqalah: the letter has a vowel"
+        },
+        {
+          "en": "No Qalqalah: not a Qalqalah letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "End of the word and you stop -> Major Qalqalah; the letter may have shaddah or not.",
+      "source": "p. 117",
+      "step": 3
+    },
+    {
+      "id": "ch10-s006",
+      "quran": "2:189",
+      "ar": "۞ يَسْـَٔلُونَكَ عَنِ ٱلْأَهِلَّةِ ۖ قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ ۗ وَلَيْسَ ٱلْبِرُّ بِأَن تَأْتُوا۟ ٱلْبُيُوتَ مِن ظُهُورِهَا وَلَٰكِنَّ ٱلْبِرَّ مَنِ ٱتَّقَىٰ ۗ وَأْتُوا۟ ٱلْبُيُوتَ مِنْ أَبْوَٰبِهَا ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ",
+      "word": "وَٱلْحَجِّ",
+      "prompt": "If you stop at the highlighted word, which degree of Qalqalah does the ج get?",
+      "options": [
+        {
+          "en": "Major Qalqalah"
+        },
+        {
+          "en": "Minor Qalqalah"
+        },
+        {
+          "en": "No Qalqalah: the letter has a vowel"
+        },
+        {
+          "en": "No Qalqalah: not a Qalqalah letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ج with shaddah at the end of the word and you stop -> Major Qalqalah.",
+      "source": "p. 117",
+      "step": 3
+    },
+    {
+      "id": "ch10-s007",
+      "quran": "85:14",
+      "ar": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ",
+      "word": "ٱلْوَدُودُ",
+      "prompt": "If you stop at the highlighted word (end of the āyah), which degree of Qalqalah does the final د get?",
+      "options": [
+        {
+          "en": "Major Qalqalah"
+        },
+        {
+          "en": "Minor Qalqalah"
+        },
+        {
+          "en": "No Qalqalah: the letter has a vowel"
+        },
+        {
+          "en": "No Qalqalah: not a Qalqalah letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stopping gives the final د a temporary sukūn at the end of the word -> Major Qalqalah.",
+      "source": "p. 117",
+      "step": 3
+    },
+    {
+      "id": "ch10-s008",
+      "quran": "53:10",
+      "ar": "فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ مَآ أَوْحَىٰ",
+      "word": "عَبْدِهِۦ",
+      "prompt": "Which degree of Qalqalah does the ب in the highlighted word get?",
+      "options": [
+        {
+          "en": "Major Qalqalah"
+        },
+        {
+          "en": "Minor Qalqalah"
+        },
+        {
+          "en": "No Qalqalah: the letter has a vowel"
+        },
+        {
+          "en": "No Qalqalah: not a Qalqalah letter"
+        }
+      ],
+      "correct": 1,
+      "explanation": "بْ has original sukūn in the middle of the word -> Minor Qalqalah.",
+      "source": "p. 117",
+      "step": 3
+    },
+    {
+      "id": "ch10-s009",
+      "quran": "12:88",
+      "ar": "فَلَمَّا دَخَلُوا۟ عَلَيْهِ قَالُوا۟ يَٰٓأَيُّهَا ٱلْعَزِيزُ مَسَّنَا وَأَهْلَنَا ٱلضُّرُّ وَجِئْنَا بِبِضَٰعَةٍ مُّزْجَىٰةٍ فَأَوْفِ لَنَا ٱلْكَيْلَ وَتَصَدَّقْ عَلَيْنَآ ۖ إِنَّ ٱللَّهَ يَجْزِى ٱلْمُتَصَدِّقِينَ",
+      "word": "وَتَصَدَّقْ",
+      "prompt": "Reading on to the next word without stopping, which degree of Qalqalah does the final ق get?",
+      "options": [
+        {
+          "en": "Major Qalqalah"
+        },
+        {
+          "en": "Minor Qalqalah"
+        },
+        {
+          "en": "No Qalqalah: the letter has a vowel"
+        },
+        {
+          "en": "No Qalqalah: not a Qalqalah letter"
+        }
+      ],
+      "correct": 1,
+      "explanation": "قْ has original sukūn at the end of a word linked to the next word -> Minor Qalqalah.",
+      "source": "p. 117",
+      "step": 3
+    },
+    {
+      "id": "ch10-s010",
+      "quran": "95:4",
+      "ar": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ",
+      "word": "لَقَدْ",
+      "prompt": "Reading on without stopping, which degree of Qalqalah does the د get?",
+      "options": [
+        {
+          "en": "Major Qalqalah"
+        },
+        {
+          "en": "Minor Qalqalah"
+        },
+        {
+          "en": "No Qalqalah: the letter has a vowel"
+        },
+        {
+          "en": "No Qalqalah: not a Qalqalah letter"
+        }
+      ],
+      "correct": 1,
+      "explanation": "دْ ends the word with original sukūn, but you do not stop: it is in the middle of speech -> Minor, not Major.",
+      "source": "p. 118",
+      "step": 3
+    },
+    {
+      "id": "ch10-s011",
+      "quran": "2:75",
+      "ar": "۞ أَفَتَطْمَعُونَ أَن يُؤْمِنُوا۟ لَكُمْ وَقَدْ كَانَ فَرِيقٌ مِّنْهُمْ يَسْمَعُونَ كَلَٰمَ ٱللَّهِ ثُمَّ يُحَرِّفُونَهُۥ مِنۢ بَعْدِ مَا عَقَلُوهُ وَهُمْ يَعْلَمُونَ",
+      "word": "أَفَتَطْمَعُونَ",
+      "prompt": "When does the ط in the highlighted word get Qalqalah?",
+      "options": [
+        {
+          "en": "Always: original sukūn"
+        },
+        {
+          "en": "Only if you stop at the word: temporary sukūn"
+        },
+        {
+          "en": "Never: the letter has a vowel"
+        },
+        {
+          "en": "Never: not a Qalqalah letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "طْ has original sukūn: Qalqalah always, anywhere in the word (here Minor, mid-word).",
+      "source": "p. 120",
+      "step": 3
+    },
+    {
+      "id": "ch10-s012",
+      "quran": "95:4",
+      "ar": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ",
+      "word": "تَقْوِيمٍ",
+      "prompt": "If you stop at the highlighted word, which degree of Qalqalah does the ق get?",
+      "options": [
+        {
+          "en": "Major Qalqalah"
+        },
+        {
+          "en": "Minor Qalqalah"
+        },
+        {
+          "en": "No Qalqalah: the letter has a vowel"
+        },
+        {
+          "en": "No Qalqalah: not a Qalqalah letter"
+        }
+      ],
+      "correct": 1,
+      "explanation": "قْ is in the middle of the word (original sukūn) -> Minor; the stop affects only the final م.",
+      "source": "p. 117",
+      "step": 4
+    },
+    {
+      "id": "ch10-s013",
+      "quran": "85:19",
+      "ar": "بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى تَكْذِيبٍ",
+      "word": "تَكْذِيبٍ",
+      "prompt": "Reading on to the next āyah without stopping, is there Qalqalah on the final ب?",
+      "options": [
+        {
+          "en": "Major Qalqalah"
+        },
+        {
+          "en": "Minor Qalqalah"
+        },
+        {
+          "en": "No Qalqalah: the letter has a vowel"
+        },
+        {
+          "en": "No Qalqalah: not a Qalqalah letter"
+        }
+      ],
+      "correct": 2,
+      "explanation": "No stop -> no temporary sukūn: the ب keeps its tanwīn kasrah, so no Qalqalah at all.",
+      "source": "p. 118",
+      "step": 4
+    },
+    {
+      "id": "ch10-s014",
+      "quran": "2:34",
+      "ar": "وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ وَكَانَ مِنَ ٱلْكَٰفِرِينَ",
+      "word": "وَٱسْتَكْبَرَ",
+      "prompt": "When does the كْ in the highlighted word get Qalqalah?",
+      "options": [
+        {
+          "en": "Always: original sukūn"
+        },
+        {
+          "en": "Only if you stop at the word: temporary sukūn"
+        },
+        {
+          "en": "Never: the letter has a vowel"
+        },
+        {
+          "en": "Never: not a Qalqalah letter"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ك is not one of ق ط ب ج د; bouncing it, even with sukūn, is a mistake.",
+      "source": "p. 118",
+      "step": 4
+    },
+    {
+      "id": "ch10-s015",
+      "quran": "92:17",
+      "ar": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى",
+      "word": "ٱلْأَتْقَى",
+      "prompt": "When does the تْ in the highlighted word get Qalqalah?",
+      "options": [
+        {
+          "en": "Always: original sukūn"
+        },
+        {
+          "en": "Only if you stop at the word: temporary sukūn"
+        },
+        {
+          "en": "Never: the letter has a vowel"
+        },
+        {
+          "en": "Never: not a Qalqalah letter"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ت is not ط and not a Qalqalah letter; giving it Qalqalah is a mistake even with sukūn.",
+      "source": "p. 118",
+      "step": 4
+    },
+    {
+      "id": "ch10-s016",
+      "quran": "12:91",
+      "ar": "قَالُوا۟ تَٱللَّهِ لَقَدْ ءَاثَرَكَ ٱللَّهُ عَلَيْنَا وَإِن كُنَّا لَخَٰطِـِٔينَ",
+      "word": "لَخَٰطِـِٔينَ",
+      "prompt": "When does the ط in the highlighted word get Qalqalah?",
+      "options": [
+        {
+          "en": "Always: original sukūn"
+        },
+        {
+          "en": "Only if you stop at the word: temporary sukūn"
+        },
+        {
+          "en": "Never: the letter has a vowel"
+        },
+        {
+          "en": "Never: not a Qalqalah letter"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The ط has kasrah; a vowelled Qalqalah letter gets no Qalqalah.",
+      "source": "p. 119",
+      "step": 4
+    },
+    {
+      "id": "ch10-s017",
+      "quran": "12:94",
+      "ar": "وَلَمَّا فَصَلَتِ ٱلْعِيرُ قَالَ أَبُوهُمْ إِنِّى لَأَجِدُ رِيحَ يُوسُفَ ۖ لَوْلَآ أَن تُفَنِّدُونِ",
+      "word": "أَبُوهُمْ",
+      "prompt": "When does the ب in the highlighted word get Qalqalah?",
+      "options": [
+        {
+          "en": "Always: original sukūn"
+        },
+        {
+          "en": "Only if you stop at the word: temporary sukūn"
+        },
+        {
+          "en": "Never: the letter has a vowel"
+        },
+        {
+          "en": "Never: not a Qalqalah letter"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The ب has ḍammah in the middle of the word; a vowelled Qalqalah letter gets no Qalqalah.",
+      "source": "p. 119",
+      "step": 4
+    },
+    {
+      "id": "ch10-s018",
+      "quran": "12:92",
+      "ar": "قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ ۖ يَغْفِرُ ٱللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+      "word": "تَثْرِيبَ",
+      "prompt": "Reading on without stopping, is there Qalqalah on the final ب?",
+      "options": [
+        {
+          "en": "Major Qalqalah"
+        },
+        {
+          "en": "Minor Qalqalah"
+        },
+        {
+          "en": "No Qalqalah: the letter has a vowel"
+        },
+        {
+          "en": "No Qalqalah: not a Qalqalah letter"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The final ب has fatḥah; Qalqalah comes only with a temporary sukūn on a stop.",
+      "source": "p. 120",
+      "step": 4
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ch10-e001",
+      "task": "Task 1.1",
+      "kind": "choice",
+      "prompt": {
+        "en": "True or false: There are only two types of sukūn.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "True. (Chapter p. 116: original sukūn and temporary sukūn.)",
+        "ar": ""
+      },
+      "source": "p. 121; key p. 178",
+      "step": 1
+    },
+    {
+      "id": "ch10-e002",
+      "task": "Task 1.2",
+      "kind": "choice",
+      "prompt": {
+        "en": "True or false: Qalqalah is always applied on letters with sukūn.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "False: only on the five letters قطب جد.",
+        "ar": ""
+      },
+      "source": "p. 121; key p. 178",
+      "step": 1
+    },
+    {
+      "id": "ch10-e003",
+      "task": "Task 1.3",
+      "kind": "choice",
+      "prompt": {
+        "en": "True or false: There is one degree of Qalqalah when applied on a letter.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "False: there are two degrees depending on where they come in the word, though there are small differences between them.",
+        "ar": ""
+      },
+      "source": "p. 121; key p. 178",
+      "step": 1
+    },
+    {
+      "id": "ch10-e004",
+      "task": "Task 1.4",
+      "kind": "choice",
+      "prompt": {
+        "en": "True or false: Qalqalah is a state between real sukūn and temporary sukūn.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "False: it is a state between a vowel and sukūn.",
+        "ar": ""
+      },
+      "source": "p. 121; key p. 178",
+      "step": 1
+    },
+    {
+      "id": "ch10-e005",
+      "task": "Task 1.5",
+      "kind": "choice",
+      "prompt": {
+        "en": "True or false: Applying Qalqalah on a non-Qalqalah letter is a clear mistake.",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "True"
+        },
+        {
+          "en": "False"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "False. The key: \"Not applying Qalqalah is a subtle mistake that does not change the meaning of the word.\" The chapter (p. 118): applying it to other letters is a mistake that does not change the meaning.",
+        "ar": ""
+      },
+      "source": "p. 121; key p. 178",
+      "step": 1
+    },
+    {
+      "id": "ch10-e006",
+      "task": "Task 3.1",
+      "kind": "choice",
+      "quran": "78:36",
+      "prompt": {
+        "en": "Does this āyah contain Qalqalah? Why, or why not?",
+        "ar": "جَزَآءً مِّن رَّبِّكَ عَطَآءً حِسَابًا"
+      },
+      "options": [
+        {
+          "en": "Yes"
+        },
+        {
+          "en": "No"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "No Qalqalah can be found in this āyah: the Qalqalah letters in it do not have sukūn on them.",
+        "ar": ""
+      },
+      "source": "p. 121; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch10-e007",
+      "task": "Task 4.1",
+      "kind": "choice",
+      "quran": "78:31-32",
+      "prompt": {
+        "en": "Do these āyāt (an-Nabaʾ 31-32) contain (possible) Qalqalah?",
+        "ar": "إِنَّ لِلْمُتَّقِينَ مَفَازًا حَدَآئِقَ وَأَعْنَٰبًا"
+      },
+      "options": [
+        {
+          "en": "Yes"
+        },
+        {
+          "en": "No"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "No Qalqalah.",
+        "ar": ""
+      },
+      "source": "p. 122; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch10-e008",
+      "task": "Task 4.2",
+      "kind": "multi",
+      "quran": "40:34",
+      "prompt": {
+        "en": "Which words of this āyah contain (possible) Qalqalah? Count Qalqalah that occurs only if you stop at the word.",
+        "ar": "حَتَّىٰٓ إِذَا هَلَكَ قُلْتُمْ لَن يَبْعَثَ ٱللَّهُ مِنۢ بَعْدِهِۦ رَسُولًا"
+      },
+      "options": [
+        {
+          "ar": "حَتَّىٰٓ"
+        },
+        {
+          "ar": "إِذَا"
+        },
+        {
+          "ar": "هَلَكَ"
+        },
+        {
+          "ar": "قُلْتُمْ"
+        },
+        {
+          "ar": "لَن"
+        },
+        {
+          "ar": "يَبْعَثَ"
+        },
+        {
+          "ar": "ٱللَّهُ"
+        },
+        {
+          "ar": "مِنۢ"
+        },
+        {
+          "ar": "بَعْدِهِۦ"
+        },
+        {
+          "ar": "رَسُولًا"
+        }
+      ],
+      "correct": [
+        5
+      ],
+      "answer": {
+        "en": "Qalqalah in يَبْعَثَ.",
+        "ar": ""
+      },
+      "source": "p. 122; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch10-e009",
+      "task": "Task 4.3",
+      "kind": "multi",
+      "quran": "48:17",
+      "prompt": {
+        "en": "Which words of this āyah contain (possible) Qalqalah? Count Qalqalah that occurs only if you stop at the word.",
+        "ar": "لَّيْسَ عَلَى ٱلْأَعْمَىٰ حَرَجٌ وَلَا عَلَى ٱلْأَعْرَجِ حَرَجٌ"
+      },
+      "options": [
+        {
+          "ar": "لَّيْسَ"
+        },
+        {
+          "ar": "عَلَى"
+        },
+        {
+          "ar": "ٱلْأَعْمَىٰ"
+        },
+        {
+          "ar": "حَرَجٌ"
+        },
+        {
+          "ar": "وَلَا"
+        },
+        {
+          "ar": "ٱلْأَعْرَجِ"
+        }
+      ],
+      "correct": [
+        3,
+        5
+      ],
+      "answer": {
+        "en": "Qalqalah in حَرَجٌ - ٱلْأَعْرَجِ - حَرَجٌ (ONLY if you stopped at these words).",
+        "ar": ""
+      },
+      "source": "p. 122; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch10-e010",
+      "task": "Task 4.4",
+      "kind": "multi",
+      "quran": "40:75",
+      "prompt": {
+        "en": "Which words of this āyah contain (possible) Qalqalah? Count Qalqalah that occurs only if you stop at the word.",
+        "ar": "ذَٰلِكُم بِمَا كُنتُمْ تَفْرَحُونَ فِى ٱلْأَرْضِ بِغَيْرِ ٱلْحَقِّ"
+      },
+      "options": [
+        {
+          "ar": "ذَٰلِكُم"
+        },
+        {
+          "ar": "بِمَا"
+        },
+        {
+          "ar": "كُنتُمْ"
+        },
+        {
+          "ar": "تَفْرَحُونَ"
+        },
+        {
+          "ar": "فِى"
+        },
+        {
+          "ar": "ٱلْأَرْضِ"
+        },
+        {
+          "ar": "بِغَيْرِ"
+        },
+        {
+          "ar": "ٱلْحَقِّ"
+        }
+      ],
+      "correct": [
+        7
+      ],
+      "answer": {
+        "en": "Qalqalah in ٱلْحَقِّ (ONLY in case of stopping).",
+        "ar": ""
+      },
+      "source": "p. 122; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch10-e011",
+      "task": "Task 4.5",
+      "kind": "multi",
+      "quran": "22:27",
+      "prompt": {
+        "en": "Which words of this āyah contain (possible) Qalqalah? Count Qalqalah that occurs only if you stop at the word.",
+        "ar": "وَأَذِّن فِى ٱلنَّاسِ بِٱلْحَجِّ يَأْتُوكَ رِجَالًا وَعَلَىٰ كُلِّ ضَامِرٍ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍ"
+      },
+      "options": [
+        {
+          "ar": "وَأَذِّن"
+        },
+        {
+          "ar": "فِى"
+        },
+        {
+          "ar": "ٱلنَّاسِ"
+        },
+        {
+          "ar": "بِٱلْحَجِّ"
+        },
+        {
+          "ar": "يَأْتُوكَ"
+        },
+        {
+          "ar": "رِجَالًا"
+        },
+        {
+          "ar": "وَعَلَىٰ"
+        },
+        {
+          "ar": "كُلِّ"
+        },
+        {
+          "ar": "ضَامِرٍ"
+        },
+        {
+          "ar": "يَأْتِينَ"
+        },
+        {
+          "ar": "مِن"
+        },
+        {
+          "ar": "فَجٍّ"
+        },
+        {
+          "ar": "عَمِيقٍ"
+        }
+      ],
+      "correct": [
+        3,
+        11,
+        12
+      ],
+      "answer": {
+        "en": "Qalqalah in عَمِيقٍ - فَجٍّ - بِٱلْحَجِّ (ONLY in case of stopping).",
+        "ar": ""
+      },
+      "source": "p. 122; key p. 178",
+      "step": 3
+    }
   ]
 }
