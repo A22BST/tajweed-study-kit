@@ -1,5 +1,5 @@
 import { createReference } from './reference.js';
-import { migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES } from './logic.js';
+import { buildDaily, migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES } from './logic.js';
 import { parseRef, validClip, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
 const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
@@ -117,6 +117,7 @@ function start() {
   if (!course) return;
   sheetChapter = Number($('scope').value === 'range' ? $('from').value : $('chapter').value);
   queue = mode === 'cards' ? orderFlashcards(cardPool(), progress) : [];
+  if (mode === 'daily') queue = buildDaily({ cards: cardPool(), spots: pool('spot'), quiz: pool('quiz') }, progress);
   if (mode === 'mistakes') queue = orderCards(['cards', 'quiz', 'spot', 'exercises'].flatMap(pool).filter(x => x.id in progress.mistakes), progress);
   pos = 0; flipped = false; answered = false; score = 0; missed = []; results = []; render(); renderAudioPanel();
 }
@@ -129,14 +130,16 @@ function render() {
   if (mode === 'sheet') { renderSheet(area); return; }
   if (mode === 'progress') { renderProgress(area); return; }
   if (DRILLS[mode] && !queue.length) { startScreen(area); return; }
+  if (!queue.length && mode === 'daily') { area.append(el('h2', 'Nothing to practise today')); textBlock(area, 'No cards are due, there are no new cards, no spot items and no mistakes in this selection. Choose another chapter range.'); return; }
   if (!queue.length) { area.append(el('h2', mode === 'mistakes' ? 'No mistakes to review' : 'No cards available')); textBlock(area, mode === 'mistakes' ? 'Items you miss will appear here. Two consecutive correct answers clear an item.' : 'Choose another chapter or check the file messages above.'); return; }
   if (pos >= queue.length) {
     area.append(el('h2', DRILLS[mode] ? `Score: ${score} / ${queue.length}` : 'Session complete'));
+    if (mode === 'daily') { const nc = queue.filter(x => typeOf(x) === 'c').length, nq = queue.length - nc; textBlock(area, `Today: ${nc} cards reviewed or learned, ${nq} questions (${score} right, ${missed.filter(x => typeOf(x) !== 'c').length} missed).`, 'subtle'); }
     if (missed.length) { textBlock(area, 'Missed items'); const list = el('ul'); for (const item of missed) { const li = el('li'); noTts = Boolean(item.quran); missedEntry(li, item); const r = recite(item); if (r) li.append(r); list.append(li); } noTts = false; area.append(list); }
-    area.append(button(mode === 'mistakes' ? 'Review remaining mistakes' : 'Start another session', start, 'primary')); return;
+    area.append(button(mode === 'mistakes' ? 'Review remaining mistakes' : mode === 'daily' ? 'Build another practice' : 'Start another session', start, 'primary')); return;
   }
   const item = queue[pos]; noTts = Boolean(item.quran);
-  textBlock(area, `${pos+1} / ${queue.length}${mode === 'mistakes' ? ' · Mistakes review' : ''}`, 'meta');
+  textBlock(area, `${pos+1} / ${queue.length}${mode === 'mistakes' ? ' · Mistakes review' : mode === 'daily' ? ' · Today\'s practice' : ''}`, 'meta');
   const meter = el('progress'); meter.max = queue.length; meter.value = pos; meter.setAttribute('aria-label','Session progress'); area.append(meter);
   const type = typeOf(item);
   if (type === 'q' || type === 's') { renderQuiz(area, item.optionsShuffled ? item : prepareQuizInPlace(item)); return; }

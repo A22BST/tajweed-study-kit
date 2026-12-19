@@ -138,3 +138,16 @@ export function migrateProgress(p, map = {}) {
   }
   return { progress: { ...p, boxes, mistakes, scores }, changed: true };
 }
+/** Daily session (step 18): due cards (max 10), up to 5 new cards in learning order, 5 spot items, up to 5 recent mistakes; no id twice.
+ * cards/spots/others = the pools in scope (others = quiz items); mistakes come from cards, quiz and spot items in scope. */
+export const DAILY = { due: 10, fresh: 5, spot: 5, mistakes: 5 };
+export function buildDaily({ cards = [], spots = [], quiz = [] }, progress, now = Date.now(), random = Math.random) {
+  const seen = cards.filter(c => !isNew(c, progress)), fresh = cards.filter(c => isNew(c, progress));
+  const due = orderCards(seen.filter(c => progress.boxes[c.id].due <= now), progress, now, random).slice(0, DAILY.due);
+  const learning = fresh.map((card, i) => ({ card, i })).sort((a, b) => chapterOf(a.card) - chapterOf(b.card) || stepOf(a.card) - stepOf(b.card) || a.i - b.i).map(x => x.card).slice(0, DAILY.fresh);
+  const used = new Set([...due, ...learning].map(x => x.id));
+  const spot = shuffle(spots.filter(s => !(s.id in progress.mistakes)), random).slice(0, DAILY.spot);
+  spot.forEach(s => used.add(s.id));
+  const missed = shuffle([...cards, ...quiz, ...spots].filter(x => x.id in progress.mistakes && !used.has(x.id)), random).slice(0, DAILY.mistakes);
+  return [...due, ...learning, ...spot, ...missed];
+}

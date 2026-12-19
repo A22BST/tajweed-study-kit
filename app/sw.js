@@ -1,4 +1,4 @@
-const CACHE = 'tsk-v10-20261219-1';
+const CACHE = 'tsk-v11-20261219-1';
 // Recitation lives in 'tsk-audio-*' caches written by the page (js/audio.js). Never delete those here,
 // and never touch caches without our 'tsk-' prefix: the Arabic kit shares this origin with 'ask-' caches.
 const KEEP = k => k.startsWith('tsk-audio-');
