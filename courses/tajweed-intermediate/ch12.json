@@ -312,7 +312,10 @@
   "cards": [
     {
       "id": "ch12-c001",
-      "rules": ["heavy-letters", "light-letters"],
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -345,7 +348,10 @@
     },
     {
       "id": "ch12-c003",
-      "rules": ["heavy-letters", "light-letters"],
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -362,7 +368,9 @@
     },
     {
       "id": "ch12-c004",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -412,7 +420,9 @@
     },
     {
       "id": "ch12-c044",
-      "rules": ["light-letters"],
+      "rules": [
+        "light-letters"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -429,7 +439,10 @@
     },
     {
       "id": "ch12-c045",
-      "rules": ["heavy-letters", "light-letters"],
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -445,8 +458,51 @@
       "source": "p. 142"
     },
     {
+      "id": "ch12-c052",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "The 7 always-heavy letters and their mnemonic?"
+      },
+      "back": {
+        "ar": "خُصَّ ضَغْطٍ قِظْ",
+        "en": "خ ص ض غ ط ق ظ -- **khuṣṣa ḍaghṭin qiẓ**. Every other letter is light, except the hybrids ا ل ر."
+      },
+      "translit": "khuṣṣa ḍaghṭin qiẓ",
+      "tags": [
+        "heavy-letters"
+      ],
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-c053",
+      "rules": [
+        "light-letters",
+        "heavy-letters"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "ح ع ه come from the throat. Are they heavy?"
+      },
+      "back": {
+        "ar": "",
+        "en": "No, they are **light**: keep the \"a\" after them bright. Of the throat letters only **خ** and **غ** are heavy."
+      },
+      "tags": [
+        "throat",
+        "pair-h-kh"
+      ],
+      "source": "p. 136"
+    },
+    {
       "id": "ch12-c007",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -463,7 +519,9 @@
     },
     {
       "id": "ch12-c013",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -480,7 +538,10 @@
     },
     {
       "id": "ch12-c015",
-      "rules": ["alif-heavy", "alif-light"],
+      "rules": [
+        "alif-heavy",
+        "alif-light"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -497,7 +558,9 @@
     },
     {
       "id": "ch12-c023",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -514,7 +577,9 @@
     },
     {
       "id": "ch12-c024",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "step": 2,
       "front": {
         "ar": "رِجَالٌ",
@@ -534,7 +599,9 @@
     },
     {
       "id": "ch12-c025",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -552,7 +619,9 @@
     },
     {
       "id": "ch12-c031",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -570,7 +639,9 @@
     },
     {
       "id": "ch12-c038",
-      "rules": ["lam-light"],
+      "rules": [
+        "lam-light"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -587,7 +658,10 @@
     },
     {
       "id": "ch12-c039",
-      "rules": ["lam-allah-heavy", "lam-allah-light"],
+      "rules": [
+        "lam-allah-heavy",
+        "lam-allah-light"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -605,7 +679,10 @@
     },
     {
       "id": "ch12-c049",
-      "rules": ["heavy-letters", "light-letters"],
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -621,8 +698,192 @@
       "source": "p. 142"
     },
     {
+      "id": "ch12-c054",
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "What decides whether a fatḥah (and the alif after it) sounds heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The **letter it sits on**. After one of the 7 heavy letters it is heavy, \"a\" as in **car**; after a light letter it is light, \"a\" as in **cat**."
+      },
+      "tags": [
+        "heavy-light",
+        "rule"
+      ],
+      "source": "pp. 136-138"
+    },
+    {
+      "id": "ch12-c055",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "What does the mouth do for a heavy letter?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Raise the **back of the tongue** so the mouth is hollow and the sound fills it. The lips stay neutral."
+      },
+      "tags": [
+        "mouth"
+      ],
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-c056",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "When is a heavy letter heaviest? When least heavy?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heaviest** when followed by **alif**. **Least heavy** with **kasrah**: then it is close to a light letter."
+      },
+      "tags": [
+        "degrees"
+      ],
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-c057",
+      "rules": [
+        "alif-heavy",
+        "alif-light"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Is alif heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Neither by itself: alif **copies the letter before it**. Heavy letter before -> heavy alif; light letter before -> light alif."
+      },
+      "tags": [
+        "alif"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c058",
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "خَلَقَ",
+        "en": "How do you practise a word that switches heavy and light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Five steps: the letter alone -> with the next letter -> the letter before alone -> both parts with a short pause -> the whole word. Here: heavy kha, light la, heavy qa."
+      },
+      "quran": "2:29",
+      "translit": "khalaqa",
+      "tags": [
+        "practice"
+      ],
+      "source": "p. 142"
+    },
+    {
+      "id": "ch12-c059",
+      "rules": [
+        "dad"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Where is ض made?"
+      },
+      "back": {
+        "ar": "",
+        "en": "One **side (edge) of the tongue** against the **upper molars** and the gum next to them: left, right, or both sides at once."
+      },
+      "tags": [
+        "dad",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: al-Jazariyyah (makhārij); abouttajweed.com, \"The Side of the Tongue\""
+    },
+    {
+      "id": "ch12-c060",
+      "rules": [
+        "dad"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "وَالضَّادُ مِنْ حَافَتِهِ إِذْ وَلِيَا الْأَضْرَاسَ مِنْ أَيْسَرَ أَوْ يُمْنَاهَا",
+        "en": "What does this line of al-Jazariyyah say about ض?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ض comes from the **edge of the tongue** where it meets the **molars**, on the left or on the right."
+      },
+      "tags": [
+        "dad",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah, makhārij section"
+    },
+    {
+      "id": "ch12-c061",
+      "rules": [
+        "dad"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Which side of the tongue is easier for ض?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The **left** side is easier and more common; the right side or both sides together are also correct."
+      },
+      "tags": [
+        "dad",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: abouttajweed.com, \"The Side of the Tongue\""
+    },
+    {
+      "id": "ch12-c062",
+      "rules": [
+        "dad",
+        "heavy-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Two qualities of ض to keep?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** (one of the 7, p. 136: back of the tongue raised) and **voiced** (jahr: the voice sounds through it)."
+      },
+      "tags": [
+        "dad",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: islamweb.net fatwa 292798 (ḍād and ẓāʾ)"
+    },
+    {
       "id": "ch12-c005",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 3,
       "front": {
         "ar": "وَٱلضُّحَىٰ",
@@ -641,7 +902,9 @@
     },
     {
       "id": "ch12-c006",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 3,
       "front": {
         "ar": "غَيْرِ ٱلْمَغْضُوبِ",
@@ -660,7 +923,9 @@
     },
     {
       "id": "ch12-c008",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 3,
       "front": {
         "ar": "صِرَٰطَ",
@@ -679,7 +944,9 @@
     },
     {
       "id": "ch12-c009",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 3,
       "front": {
         "ar": "ٱلْقِيَٰمَةِ",
@@ -698,7 +965,9 @@
     },
     {
       "id": "ch12-c010",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 3,
       "front": {
         "ar": "ٱلْقَارِعَةُ",
@@ -717,7 +986,9 @@
     },
     {
       "id": "ch12-c011",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 3,
       "front": {
         "ar": "صَٰبِرُونَ",
@@ -736,7 +1007,9 @@
     },
     {
       "id": "ch12-c017",
-      "rules": ["alif-heavy"],
+      "rules": [
+        "alif-heavy"
+      ],
       "step": 3,
       "front": {
         "ar": "يُخَٰدِعُونَ",
@@ -755,7 +1028,9 @@
     },
     {
       "id": "ch12-c018",
-      "rules": ["alif-light"],
+      "rules": [
+        "alif-light"
+      ],
       "step": 3,
       "front": {
         "ar": "نَادَىٰ",
@@ -774,7 +1049,9 @@
     },
     {
       "id": "ch12-c020",
-      "rules": ["alif-light"],
+      "rules": [
+        "alif-light"
+      ],
       "step": 3,
       "front": {
         "ar": "إِيَّاكَ",
@@ -793,7 +1070,9 @@
     },
     {
       "id": "ch12-c026",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "step": 3,
       "front": {
         "ar": "فِرْعَوْنَ",
@@ -813,7 +1092,9 @@
     },
     {
       "id": "ch12-c027",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "step": 3,
       "front": {
         "ar": "حِجْرٍ",
@@ -834,7 +1115,9 @@
     },
     {
       "id": "ch12-c028",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "step": 3,
       "front": {
         "ar": "خَبِيرٌ",
@@ -855,7 +1138,9 @@
     },
     {
       "id": "ch12-c032",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 3,
       "front": {
         "ar": "تَرَكَ",
@@ -875,7 +1160,9 @@
     },
     {
       "id": "ch12-c033",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 3,
       "front": {
         "ar": "ٱلْقُرْبَىٰ",
@@ -895,7 +1182,9 @@
     },
     {
       "id": "ch12-c036",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 3,
       "front": {
         "ar": "وَٱلْفَجْرِ",
@@ -916,7 +1205,9 @@
     },
     {
       "id": "ch12-c043",
-      "rules": ["lam-light"],
+      "rules": [
+        "lam-light"
+      ],
       "step": 3,
       "front": {
         "ar": "لِلْحَىِّ",
@@ -935,7 +1226,10 @@
     },
     {
       "id": "ch12-c046",
-      "rules": ["lam-light", "heavy-letters"],
+      "rules": [
+        "lam-light",
+        "heavy-letters"
+      ],
       "step": 3,
       "front": {
         "ar": "خَلَقَ",
@@ -954,7 +1248,10 @@
     },
     {
       "id": "ch12-c047",
-      "rules": ["light-letters", "heavy-letters"],
+      "rules": [
+        "light-letters",
+        "heavy-letters"
+      ],
       "step": 3,
       "front": {
         "ar": "نَصِيرٍ",
@@ -973,7 +1270,10 @@
     },
     {
       "id": "ch12-c048",
-      "rules": ["heavy-letters", "light-letters"],
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
       "step": 3,
       "front": {
         "ar": "وَٱلْمُطَلَّقَٰتُ",
@@ -992,7 +1292,9 @@
     },
     {
       "id": "ch12-c040",
-      "rules": ["lam-allah-light"],
+      "rules": [
+        "lam-allah-light"
+      ],
       "step": 3,
       "front": {
         "ar": "قُلِ ٱللَّهُ",
@@ -1012,7 +1314,9 @@
     },
     {
       "id": "ch12-c041",
-      "rules": ["lam-allah-light"],
+      "rules": [
+        "lam-allah-light"
+      ],
       "step": 3,
       "front": {
         "ar": "قَوْمًا ۙ ٱللَّهُ",
@@ -1032,7 +1336,9 @@
     },
     {
       "id": "ch12-c021",
-      "rules": ["alif-light"],
+      "rules": [
+        "alif-light"
+      ],
       "step": 3,
       "front": {
         "ar": "ٱلْقُرْءَانُ",
@@ -1051,7 +1357,9 @@
     },
     {
       "id": "ch12-c022",
-      "rules": ["alif-heavy"],
+      "rules": [
+        "alif-heavy"
+      ],
       "step": 3,
       "front": {
         "ar": "مَقَامَ",
@@ -1070,7 +1378,9 @@
     },
     {
       "id": "ch12-c042",
-      "rules": ["lam-allah-heavy"],
+      "rules": [
+        "lam-allah-heavy"
+      ],
       "step": 3,
       "front": {
         "ar": "سُبْحَٰنَكَ ٱللَّهُمَّ",
@@ -1089,8 +1399,488 @@
       "source": "p. 145"
     },
     {
+      "id": "ch12-c063",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "سُبْحَٰنَكَ ٱللَّهُمَّ",
+        "en": "Is the lām of Allāh heavy or light here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy**: it comes after a fatḥah. Lām is light everywhere else."
+      },
+      "quran": "10:10",
+      "translit": "subḥānakal-lāhumma",
+      "tags": [
+        "lam"
+      ],
+      "source": "pp. 80-81"
+    },
+    {
+      "id": "ch12-c064",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قُلِ ٱللَّهُ",
+        "en": "Is the lām of Allāh heavy or light here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light**: it comes after a kasrah."
+      },
+      "quran": "4:127",
+      "translit": "qulil-lāhu",
+      "tags": [
+        "lam"
+      ],
+      "source": "p. 81"
+    },
+    {
+      "id": "ch12-c065",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْعَٰلَمِينَ",
+        "en": "Heavy or light alif after ع?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light**: ع is not one of the 7. Say al-ʿālamīn with \"a\" as in cat, not \"aw\"."
+      },
+      "quran": "1:2",
+      "translit": "al-ʿālamīna",
+      "tags": [
+        "throat",
+        "alif"
+      ],
+      "source": "pp. 136-138"
+    },
+    {
+      "id": "ch12-c066",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَأَسَرُّوا۟",
+        "en": "Is the fatḥah on س light or heavy?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light**: wa ʾasarrū (\"they concealed\"). Heavy twin: وَأَصَرُّوا۟ wa ʾaṣarrū (\"they persisted\")."
+      },
+      "quran": "10:54",
+      "translit": "wa ʾasarrū",
+      "tags": [
+        "pair-s-s"
+      ],
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-c067",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَأَصَرُّوا۟",
+        "en": "Is the fatḥah on ص light or heavy?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy**: wa ʾaṣarrū. The hamzah before it stays light; the رُّ after it (ḍammah) is heavy too."
+      },
+      "quran": "71:7",
+      "translit": "wa ʾaṣarrū",
+      "tags": [
+        "pair-s-s"
+      ],
+      "source": "pp. 136-138"
+    },
+    {
+      "id": "ch12-c068",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "حَٰفِظُونَ",
+        "en": "Light or heavy alif after ح?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light**: ḥāfiẓūna. ح is light; the heavy ظ later in the word does not change it."
+      },
+      "quran": "23:5",
+      "translit": "ḥāfiẓūna",
+      "tags": [
+        "pair-h-kh",
+        "alif"
+      ],
+      "source": "pp. 136-138"
+    },
+    {
+      "id": "ch12-c069",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "خَٰلِدِينَ",
+        "en": "Light or heavy alif after خ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy**: khālidīna. Light twin: حَٰفِظُونَ ḥāfiẓūna."
+      },
+      "quran": "2:162",
+      "translit": "khālidīna",
+      "tags": [
+        "pair-h-kh",
+        "alif"
+      ],
+      "source": "pp. 136-138"
+    },
+    {
+      "id": "ch12-c070",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "دَلَّهُمْ",
+        "en": "Light or heavy \"a\"?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light** د: dallahum (\"showed them\"). Heavy twin: ضَلَّ ḍalla (\"went astray\")."
+      },
+      "quran": "34:14",
+      "translit": "dallahum",
+      "tags": [
+        "pair-d-d"
+      ],
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-c071",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلطَّآمَّةُ",
+        "en": "How heavy is the ط here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heaviest** degree: heavy letter followed by alif."
+      },
+      "quran": "79:34",
+      "translit": "aṭ-ṭāmmatu",
+      "tags": [
+        "degrees"
+      ],
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-c072",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "صِرَٰطَ",
+        "en": "How heavy is the ص here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Least heavy**: ص has kasrah, so it comes close to a light letter. The ط after it (fatḥah, no alif) is clearly heavy again, though not at the heaviest degree."
+      },
+      "quran": "1:7",
+      "translit": "ṣirāṭa",
+      "tags": [
+        "degrees"
+      ],
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-c073",
+      "rules": [
+        "heavy-letters",
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "طَابَ",
+        "en": "Light or heavy \"a\"?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy**, the heaviest degree: ط + alif, ṭāba (\"a\" as in car). Light twin: تَابَ tāba."
+      },
+      "quran": "4:3",
+      "translit": "ṭāba",
+      "tags": [
+        "pair-t-t"
+      ],
+      "source": "pp. 137-138"
+    },
+    {
+      "id": "ch12-c074",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "صَاحِبُكُمْ",
+        "en": "Light or heavy alif after ص?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy** (heaviest degree): ṣāḥibukum. Then ح is light again."
+      },
+      "quran": "53:2",
+      "translit": "ṣāḥibukum",
+      "tags": [
+        "pair-s-s",
+        "alif"
+      ],
+      "source": "pp. 137-138"
+    },
+    {
+      "id": "ch12-c075",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ظَٰلِمُونَ",
+        "en": "Light or heavy alif after ظ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy**, heaviest degree: ẓālimūna. Light twin: ذَٰلِكَ dhālika."
+      },
+      "quran": "2:51",
+      "translit": "ẓālimūna",
+      "tags": [
+        "pair-dh-z",
+        "alif"
+      ],
+      "source": "pp. 137-138"
+    },
+    {
+      "id": "ch12-c076",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قَٰدِرِينَ",
+        "en": "Light or heavy alif after ق?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy**, heaviest degree: qādirīna."
+      },
+      "quran": "75:4",
+      "translit": "qādirīna",
+      "tags": [
+        "pair-k-q",
+        "alif"
+      ],
+      "source": "pp. 137-138"
+    },
+    {
+      "id": "ch12-c077",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قَالَ",
+        "en": "Heavy or light alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy**: ق before it is heavy, so qā sounds like \"car\". The lām after it is light again."
+      },
+      "quran": "2:30",
+      "translit": "qāla",
+      "tags": [
+        "alif",
+        "pair-k-q"
+      ],
+      "source": "pp. 138-141"
+    },
+    {
+      "id": "ch12-c078",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "كَانَ",
+        "en": "Heavy or light alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light**: ك is a light letter, so kā sounds like \"cat\". Do not darken it to the \"a\" of car."
+      },
+      "quran": "2:75",
+      "translit": "kāna",
+      "tags": [
+        "alif",
+        "pair-k-q"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c079",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "تَابَ",
+        "en": "Light or heavy \"a\"?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light**: ت + alif, tāba (\"a\" as in cat). Heavy twin: طَابَ ṭāba."
+      },
+      "quran": "5:39",
+      "translit": "tāba",
+      "tags": [
+        "pair-t-t"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c080",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "سَادَتَنَا",
+        "en": "Light or heavy alif after س?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light**: sādatanā. Compare صَاحِبُكُمْ ṣāḥibukum, where the alif after ص is heavy."
+      },
+      "quran": "33:67",
+      "translit": "sādatanā",
+      "tags": [
+        "pair-s-s",
+        "alif"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c081",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ذَٰلِكَ",
+        "en": "Light or heavy alif after ذ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light**: dhālika. Heavy twin: ظَٰلِمُونَ ẓālimūna (the small alif counts as an alif)."
+      },
+      "quran": "2:2",
+      "translit": "dhālika",
+      "tags": [
+        "pair-dh-z",
+        "alif"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c082",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "كَادُوا۟",
+        "en": "Light or heavy alif after ك?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Light**: kādū. Heavy twin: قَٰدِرِينَ qādirīna."
+      },
+      "quran": "2:71",
+      "translit": "kādū",
+      "tags": [
+        "pair-k-q",
+        "alif"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c083",
+      "rules": [
+        "alif-heavy",
+        "ra-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْأَبْرَارَ",
+        "en": "The first rā has fatḥah + alif. Heavy or light?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Heavy**: rā with fatḥah is heavy, so the alif after it is heavy too. The last rā (fatḥah) is heavy as well."
+      },
+      "quran": "76:5",
+      "translit": "al-ʾabrāra",
+      "tags": [
+        "ra",
+        "alif"
+      ],
+      "source": "pp. 138-140"
+    },
+    {
+      "id": "ch12-c084",
+      "rules": [
+        "dad"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "فَقَدْ ضَلَّ",
+        "en": "How is the ض made here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Side of the tongue at the upper molars, heavy, voiced: ḍalla (\"went astray\"). Not dalla (د), not ẓalla (ظ)."
+      },
+      "quran": "4:116",
+      "translit": "faqad ḍalla",
+      "tags": [
+        "dad",
+        "pair-d-z",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: abouttajweed.com, \"The Side of the Tongue\""
+    },
+    {
       "id": "ch12-c012",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1108,7 +1898,9 @@
     },
     {
       "id": "ch12-c016",
-      "rules": ["light-letters"],
+      "rules": [
+        "light-letters"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1126,7 +1918,9 @@
     },
     {
       "id": "ch12-c019",
-      "rules": ["alif-heavy"],
+      "rules": [
+        "alif-heavy"
+      ],
       "step": 4,
       "front": {
         "ar": "ٱلضَّآلِّينَ",
@@ -1145,7 +1939,10 @@
     },
     {
       "id": "ch12-c030",
-      "rules": ["ra-light", "ra-heavy"],
+      "rules": [
+        "ra-light",
+        "ra-heavy"
+      ],
       "step": 4,
       "front": {
         "ar": "ٱلسِّحْرَ",
@@ -1165,7 +1962,9 @@
     },
     {
       "id": "ch12-c029",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 4,
       "front": {
         "ar": "بَصِيرٌ",
@@ -1185,7 +1984,9 @@
     },
     {
       "id": "ch12-c034",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 4,
       "front": {
         "ar": "مِرْصَادًا",
@@ -1206,7 +2007,9 @@
     },
     {
       "id": "ch12-c035",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 4,
       "front": {
         "ar": "ٱرْجِعُوٓا۟",
@@ -1227,7 +2030,9 @@
     },
     {
       "id": "ch12-c050",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1245,7 +2050,10 @@
     },
     {
       "id": "ch12-c051",
-      "rules": ["ra-heavy", "ra-light"],
+      "rules": [
+        "ra-heavy",
+        "ra-light"
+      ],
       "step": 4,
       "front": {
         "ar": "فِرْقٍ",
@@ -1262,12 +2070,362 @@
         "exercise"
       ],
       "source": "p. 178"
+    },
+    {
+      "id": "ch12-c085",
+      "rules": [
+        "light-letters",
+        "heavy-letters"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "حَيْثُ خَرَجْتَ",
+        "en": "Which of the two first letters is heavy?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ḥaythu: ح is **light**. kharajta: خ is **heavy**, and the rā with fatḥah after it is heavy too. Switch cleanly between them."
+      },
+      "quran": "2:149",
+      "translit": "ḥaythu kharajta",
+      "tags": [
+        "throat",
+        "pair-h-kh"
+      ],
+      "source": "pp. 136-140"
+    },
+    {
+      "id": "ch12-c086",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "مَحْظُورًا",
+        "en": "Which letter: ذ or ظ? How does it sound?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ظ, heavy: maḥẓūran (\"restricted\"). Same sūrah, light twin: مَحْذُورًا maḥdhūran (\"to be feared\")."
+      },
+      "quran": "17:20",
+      "translit": "maḥẓūran",
+      "tags": [
+        "pair-dh-z"
+      ],
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-c087",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "خَيْرٌ",
+        "en": "Heavy sounds \"fuller\". Should the lips round here, like \"o\"?"
+      },
+      "back": {
+        "ar": "",
+        "en": "No. Rounded lips are the most common beginner mistake (the book shows it on this word). The fullness comes from the raised back of the tongue."
+      },
+      "quran": "2:54",
+      "translit": "khayrun",
+      "tags": [
+        "mouth",
+        "caution"
+      ],
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-c088",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Is hamzah (أ ء) a hybrid letter like alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "No. **Hamzah is always light.** The alif rules apply only to alif ا."
+      },
+      "tags": [
+        "alif",
+        "hamzah"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c089",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱلضَّآلِّينَ",
+        "en": "Do the madd and the shaddah change the heavy alif here?"
+      },
+      "back": {
+        "ar": "",
+        "en": "No. The alif after ض stays heavy; madd or shaddah have no effect on the rule."
+      },
+      "quran": "1:7",
+      "translit": "aḍ-ḍāllīna",
+      "tags": [
+        "alif"
+      ],
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-c090",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "وَحَاذِرَنْ تَفْخِيمَ لَفْظِ الْأَلِفِ",
+        "en": "Ibn al-Jazarī: \"beware of making the alif heavy\". What does it mean for you?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Do not darken the alif. In the book's terms (p. 138): after a light letter it stays light (kāna, al-ʿālamīna); only a heavy letter before it makes it heavy."
+      },
+      "tags": [
+        "alif",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah, tarqīq section"
+    },
+    {
+      "id": "ch12-c091",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "The most common ض mistake?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Using the **tongue tip** instead of the side. The result sounds like **د**. Pressing the middle of the tongue on the palate gives a heavy \"d\"-like sound: also wrong."
+      },
+      "tags": [
+        "dad",
+        "mistakes",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: abouttajweed.com, \"The Side of the Tongue\""
+    },
+    {
+      "id": "ch12-c092",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Your ض sounds like ظ or a buzzing \"z\". Why?"
+      },
+      "back": {
+        "ar": "",
+        "en": "The tongue **tip** went to the front teeth: that is the place of ظ (tip + edges of the upper front teeth). Keep the tip off the teeth and use the side at the molars."
+      },
+      "tags": [
+        "dad",
+        "mistakes",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: abouttajweed.com, \"The Side of the Tongue\"; islamweb.net fatwa 292798"
+    },
+    {
+      "id": "ch12-c093",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Your ض sounds like a thin, light \"d\". What is missing?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Heaviness and the right place: raise the back of the tongue (p. 137) and press the **side**, not the tip."
+      },
+      "tags": [
+        "dad",
+        "mistakes",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: abouttajweed.com, \"The Side of the Tongue\""
+    },
+    {
+      "id": "ch12-c094",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱلضَّآلِّينَ",
+        "en": "Two wrong readings of this word to avoid?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Not **ad-dāllīna** (د) and not **aẓ-ẓāllīna** or **az-zāllīna** (ظ or ز). Side of the tongue at the molars, heavy, and the alif heavy too."
+      },
+      "quran": "1:7",
+      "translit": "aḍ-ḍāllīna",
+      "tags": [
+        "dad",
+        "mistakes",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: abouttajweed.com, \"The Side of the Tongue\"; islamweb.net fatwa 292798"
+    },
+    {
+      "id": "ch12-c095",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "يَوْمَئِذٍ نَّاضِرَةٌ",
+        "en": "ض or ظ, and does it matter?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ض: nāḍiratun = \"radiant\". The next āyah has نَاظِرَةٌ nāẓiratun = \"looking\". Swapping the letters changes the meaning."
+      },
+      "quran": "75:22",
+      "translit": "yawmaʾidhin nāḍiratun",
+      "tags": [
+        "dad",
+        "pair-d-z",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah, ḍād and ẓāʾ section"
+    },
+    {
+      "id": "ch12-c096",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ظَلَّ",
+        "en": "Which letter is this, and where is it made?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ظ: tongue **tip** + edges of the upper front teeth. ẓalla = \"remained / became\". Its ض twin ضَلَّ ḍalla = \"went astray\"."
+      },
+      "quran": "16:58",
+      "translit": "ẓalla",
+      "tags": [
+        "pair-d-z",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: islamweb.net fatwa 292798 (ḍād and ẓāʾ)"
+    },
+    {
+      "id": "ch12-c097",
+      "rules": [
+        "dad-zha"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "أَنقَضَ ظَهْرَكَ",
+        "en": "ض right before ظ. What must you do?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Pronounce both clearly: ض from the side of the tongue, then ظ from the tip. Do not merge them (al-Jazariyyah gives this very example)."
+      },
+      "quran": "94:3",
+      "translit": "ʾanqaḍa ẓahraka",
+      "tags": [
+        "dad",
+        "pair-d-z",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah, ḍād and ẓāʾ section"
+    },
+    {
+      "id": "ch12-c098",
+      "rules": [
+        "dad-zha"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "يَعَضُّ ٱلظَّالِمُ",
+        "en": "Shaddah on ض, then ظ. What must you keep?"
+      },
+      "back": {
+        "ar": "",
+        "en": "A full, clear ض (shaddah: hold it), then a separate ظ: yaʿaḍḍuẓ-ẓālimu. Al-Jazariyyah lists this example too."
+      },
+      "quran": "25:27",
+      "translit": "yaʿaḍḍuẓ-ẓālimu",
+      "tags": [
+        "dad",
+        "pair-d-z",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah, ḍād and ẓāʾ section"
+    },
+    {
+      "id": "ch12-c099",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "وَالضَّادَ بِاسْتِطَالَةٍ وَمَخْرَجِ مَيِّزْ مِنَ الظَّاءِ",
+        "en": "What does Ibn al-Jazarī ask for in this line?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Distinguish ض from ظ by its **makhraj** (side of the tongue vs tongue tip) and its **istiṭālah**: the ض sound stretches along the edge of the tongue."
+      },
+      "tags": [
+        "dad",
+        "pair-d-z",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah, ḍād and ẓāʾ section"
+    },
+    {
+      "id": "ch12-c100",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "قَضَىٰٓ",
+        "en": "ض or د? How is it made?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ض, heavy: qaḍā. Compare وَقَدَّتْ waqaddat with a light د from the tongue tip."
+      },
+      "quran": "2:117",
+      "translit": "qaḍā",
+      "tags": [
+        "dad",
+        "pair-d-d",
+        "extra"
+      ],
+      "source": "Extra -- beyond the book: abouttajweed.com, \"The Side of the Tongue\""
     }
   ],
   "quiz": [
     {
       "id": "ch12-q002",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 1,
       "prompt": {
         "en": "How many letters are always heavy?",
@@ -1293,7 +2451,9 @@
     },
     {
       "id": "ch12-q003",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 1,
       "prompt": {
         "en": "Which letter is NOT one of the seven heavy letters?",
@@ -1319,7 +2479,9 @@
     },
     {
       "id": "ch12-q001",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 1,
       "prompt": {
         "en": "Which category does ر belong to?",
@@ -1342,7 +2504,9 @@
     },
     {
       "id": "ch12-q034",
-      "rules": ["light-letters"],
+      "rules": [
+        "light-letters"
+      ],
       "step": 1,
       "prompt": {
         "en": "Light letters are best learned by…",
@@ -1367,8 +2531,38 @@
       "source": "p. 141"
     },
     {
+      "id": "ch12-q035",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Which of these letters is NOT heavy?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ح"
+        },
+        {
+          "en": "خ"
+        },
+        {
+          "en": "غ"
+        },
+        {
+          "en": "ق"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ح is a light throat letter. خ غ ق are among the 7 heavy letters.",
+      "source": "p. 136"
+    },
+    {
       "id": "ch12-q004",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 2,
       "prompt": {
         "en": "A heavy letter is at its LOWEST degree of heaviness when it…",
@@ -1394,7 +2588,10 @@
     },
     {
       "id": "ch12-q033",
-      "rules": ["heavy-letters", "light-letters"],
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
       "step": 2,
       "prompt": {
         "en": "Step 1 of the book's drill for separating heavy and light letters?",
@@ -1419,8 +2616,148 @@
       "source": "p. 142"
     },
     {
+      "id": "ch12-q036",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "How do you make a letter heavy?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Raise the back of the tongue; mouth hollow, lips neutral"
+        },
+        {
+          "en": "Round the lips as for \"o\""
+        },
+        {
+          "en": "Push the tongue tip forward"
+        },
+        {
+          "en": "Say it louder"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tafkhīm comes from the raised back of the tongue. Rounding the lips is the classic beginner mistake.",
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-q037",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "An alif after a light letter sounds like the \"a\" in…",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "cat"
+        },
+        {
+          "en": "car"
+        },
+        {
+          "en": "go"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Light alif = /æ/ as in cat; heavy alif = /ɑ/ as in car.",
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-q038",
+      "rules": [
+        "dad"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Where is ض made?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Side of the tongue + upper molars"
+        },
+        {
+          "en": "Tongue tip + gum behind the upper front teeth"
+        },
+        {
+          "en": "Tongue tip + edges of the upper front teeth"
+        },
+        {
+          "en": "Back of the tongue + soft palate"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ض: edge of the tongue at the molars. The others are the places of د, ظ and ق.",
+      "source": "Extra -- beyond the book: al-Jazariyyah (makhārij); abouttajweed.com, \"The Side of the Tongue\""
+    },
+    {
+      "id": "ch12-q039",
+      "rules": [
+        "dad"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Which side(s) of the tongue may be used for ض?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Left, right, or both"
+        },
+        {
+          "en": "Only the right"
+        },
+        {
+          "en": "Only the left"
+        },
+        {
+          "en": "Only the tip"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Al-Jazariyyah: from the left or the right side. abouttajweed.com adds: both sides together is also correct, and the left is easier.",
+      "source": "Extra -- beyond the book: al-Jazariyyah (makhārij); abouttajweed.com, \"The Side of the Tongue\""
+    },
+    {
+      "id": "ch12-q040",
+      "rules": [
+        "dad",
+        "heavy-letters"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "ض is…",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Heavy and voiced"
+        },
+        {
+          "en": "Light and voiced"
+        },
+        {
+          "en": "Heavy and whispered"
+        },
+        {
+          "en": "A hybrid like rā"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ض is one of the 7 heavy letters (p. 136) and has jahr (voiced).",
+      "source": "Extra -- beyond the book: islamweb.net fatwa 292798 (ḍād and ẓāʾ)"
+    },
+    {
       "id": "ch12-q005",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 3,
       "prompt": {
         "en": "Degree of heaviness of the ط?",
@@ -1447,7 +2784,9 @@
     },
     {
       "id": "ch12-q006",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 3,
       "prompt": {
         "en": "Degree of heaviness of the ط?",
@@ -1474,7 +2813,9 @@
     },
     {
       "id": "ch12-q015",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 3,
       "prompt": {
         "en": "The خ here is…",
@@ -1501,7 +2842,9 @@
     },
     {
       "id": "ch12-q009",
-      "rules": ["alif-heavy"],
+      "rules": [
+        "alif-heavy"
+      ],
       "step": 3,
       "prompt": {
         "en": "The alif here is…",
@@ -1525,7 +2868,9 @@
     },
     {
       "id": "ch12-q010",
-      "rules": ["alif-light"],
+      "rules": [
+        "alif-light"
+      ],
       "step": 3,
       "prompt": {
         "en": "The alif here is…",
@@ -1549,7 +2894,9 @@
     },
     {
       "id": "ch12-q016",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "step": 3,
       "prompt": {
         "en": "The rā here is…",
@@ -1576,7 +2923,9 @@
     },
     {
       "id": "ch12-q017",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "step": 3,
       "prompt": {
         "en": "The rā sākinah here is…",
@@ -1603,7 +2952,9 @@
     },
     {
       "id": "ch12-q023",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "step": 3,
       "prompt": {
         "en": "Stopping on this word, the rā is…",
@@ -1630,7 +2981,9 @@
     },
     {
       "id": "ch12-q026",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "step": 3,
       "prompt": {
         "en": "Stopping on this word, the rā is…",
@@ -1657,7 +3010,9 @@
     },
     {
       "id": "ch12-q022",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 3,
       "prompt": {
         "en": "The rā sākinah here is…",
@@ -1684,7 +3039,9 @@
     },
     {
       "id": "ch12-q021",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 3,
       "prompt": {
         "en": "The rā sākinah here is…",
@@ -1711,7 +3068,9 @@
     },
     {
       "id": "ch12-q018",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 3,
       "prompt": {
         "en": "The rā sākinah here is…",
@@ -1738,7 +3097,9 @@
     },
     {
       "id": "ch12-q019",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 3,
       "prompt": {
         "en": "The rā sākinah here is…",
@@ -1765,7 +3126,9 @@
     },
     {
       "id": "ch12-q020",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 3,
       "prompt": {
         "en": "Starting at this word, the rā sākinah is…",
@@ -1792,7 +3155,9 @@
     },
     {
       "id": "ch12-q024",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 3,
       "prompt": {
         "en": "Stopping on this word, the rā is…",
@@ -1819,7 +3184,9 @@
     },
     {
       "id": "ch12-q025",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 3,
       "prompt": {
         "en": "Stopping on this word, the rā is…",
@@ -1846,7 +3213,9 @@
     },
     {
       "id": "ch12-q030",
-      "rules": ["lam-light"],
+      "rules": [
+        "lam-light"
+      ],
       "step": 3,
       "prompt": {
         "en": "The lām in this word is…",
@@ -1873,7 +3242,10 @@
     },
     {
       "id": "ch12-q032",
-      "rules": ["heavy-letters", "light-letters"],
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
       "step": 3,
       "prompt": {
         "en": "What is the pronunciation challenge in this word?",
@@ -1900,7 +3272,9 @@
     },
     {
       "id": "ch12-q028",
-      "rules": ["lam-allah-light"],
+      "rules": [
+        "lam-allah-light"
+      ],
       "step": 3,
       "prompt": {
         "en": "The lām of the name Allāh here is…",
@@ -1927,7 +3301,9 @@
     },
     {
       "id": "ch12-q029",
-      "rules": ["lam-allah-heavy"],
+      "rules": [
+        "lam-allah-heavy"
+      ],
       "step": 3,
       "prompt": {
         "en": "The lām of the Honored Word here is…",
@@ -1954,7 +3330,9 @@
     },
     {
       "id": "ch12-q013",
-      "rules": ["alif-light"],
+      "rules": [
+        "alif-light"
+      ],
       "step": 3,
       "prompt": {
         "en": "The alif after the hamzah is…",
@@ -1978,7 +3356,9 @@
     },
     {
       "id": "ch12-q014",
-      "rules": ["alif-light"],
+      "rules": [
+        "alif-light"
+      ],
       "step": 3,
       "prompt": {
         "en": "The alif (after ʿayn) is…",
@@ -2001,8 +3381,441 @@
       "source": "p. 178"
     },
     {
+      "id": "ch12-q041",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "The lām of Allāh here is…",
+        "ar": "سُبْحَٰنَكَ ٱللَّهُمَّ"
+      },
+      "quran": "10:10",
+      "options": [
+        {
+          "en": "Heavy -- after fatḥah"
+        },
+        {
+          "en": "Light -- lām is always light"
+        },
+        {
+          "en": "Light -- after a long vowel"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The lām of Allāh is heavy after fatḥah or ḍammah.",
+      "source": "pp. 80-81"
+    },
+    {
+      "id": "ch12-q042",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "The lām of Allāh here is…",
+        "ar": "قُلِ ٱللَّهُ"
+      },
+      "quran": "4:127",
+      "options": [
+        {
+          "en": "Heavy -- it is the name Allāh"
+        },
+        {
+          "en": "Light -- after kasrah"
+        },
+        {
+          "en": "Heavy -- after a sukūn"
+        }
+      ],
+      "correct": 1,
+      "explanation": "After kasrah the lām of Allāh is light.",
+      "source": "p. 81"
+    },
+    {
+      "id": "ch12-q043",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "How is the \"a\" after ع?",
+        "ar": "ٱلْعَٰلَمِينَ"
+      },
+      "quran": "1:2",
+      "options": [
+        {
+          "en": "Light, \"a\" as in cat"
+        },
+        {
+          "en": "Heavy, \"a\" as in car"
+        },
+        {
+          "en": "Heavy, because ع is a throat letter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ع is not one of the 7 heavy letters, so the alif after it is light.",
+      "source": "pp. 136-138"
+    },
+    {
+      "id": "ch12-q044",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "The fatḥah on ص here is…",
+        "ar": "وَأَصَرُّوا۟"
+      },
+      "quran": "71:7",
+      "options": [
+        {
+          "en": "Heavy"
+        },
+        {
+          "en": "Light, because the hamzah before it is light"
+        },
+        {
+          "en": "Light, because rā follows"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ص is always heavy; the light hamzah before it does not change that.",
+      "source": "pp. 136-138"
+    },
+    {
+      "id": "ch12-q045",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "The fatḥah on س here is…",
+        "ar": "وَأَسَرُّوا۟"
+      },
+      "quran": "10:54",
+      "options": [
+        {
+          "en": "Heavy, because rā follows"
+        },
+        {
+          "en": "Light"
+        },
+        {
+          "en": "Heavy, because of the shaddah after it"
+        }
+      ],
+      "correct": 1,
+      "explanation": "س is light. The neighbouring letters do not make it heavy: keep each letter on its own (p. 142).",
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-q046",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "The alif after خ here is…",
+        "ar": "خَٰلِدِينَ"
+      },
+      "quran": "2:162",
+      "options": [
+        {
+          "en": "Heavy"
+        },
+        {
+          "en": "Light -- خ is a throat letter like ح"
+        },
+        {
+          "en": "Light -- a small alif is always light"
+        }
+      ],
+      "correct": 0,
+      "explanation": "خ is one of the 7 heavy letters, so the alif after it is heavy.",
+      "source": "pp. 136-138"
+    },
+    {
+      "id": "ch12-q047",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "The alif after ح here is…",
+        "ar": "حَٰفِظُونَ"
+      },
+      "quran": "23:5",
+      "options": [
+        {
+          "en": "Heavy -- ح is a deep throat letter"
+        },
+        {
+          "en": "Light"
+        },
+        {
+          "en": "Heavy -- the ظ later in the word makes it heavy"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ح is light. Each letter keeps its own weight; the later ظ does not spread back.",
+      "source": "pp. 136-142"
+    },
+    {
+      "id": "ch12-q048",
+      "rules": [
+        "alif-heavy",
+        "heavy-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "How is this word read?",
+        "ar": "طَابَ"
+      },
+      "quran": "4:3",
+      "options": [
+        {
+          "en": "ṭāba -- heavy alif"
+        },
+        {
+          "en": "tāba -- light alif"
+        },
+        {
+          "en": "ṭāba -- light alif"
+        },
+        {
+          "en": "tāba -- heavy alif"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ط is heavy and the alif copies it: the heaviest degree.",
+      "source": "pp. 137-138"
+    },
+    {
+      "id": "ch12-q049",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "How heavy is ظ here?",
+        "ar": "ظَٰلِمُونَ"
+      },
+      "quran": "2:51",
+      "options": [
+        {
+          "en": "Heaviest -- followed by alif"
+        },
+        {
+          "en": "Least heavy -- like kasrah"
+        },
+        {
+          "en": "Light -- a small alif does not count"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A heavy letter followed by alif (here the small alif) is at the heaviest degree.",
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-q050",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "How heavy is ص here?",
+        "ar": "صِرَٰطَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "Heaviest"
+        },
+        {
+          "en": "Least heavy -- it has kasrah"
+        },
+        {
+          "en": "Light -- kasrah makes it a light letter"
+        }
+      ],
+      "correct": 1,
+      "explanation": "With kasrah a heavy letter is at its lowest degree, close to light, but it is still a heavy letter.",
+      "source": "p. 137"
+    },
+    {
+      "id": "ch12-q051",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Is the alif heavy or light here?",
+        "ar": "قَالَ"
+      },
+      "quran": "2:30",
+      "options": [
+        {
+          "en": "Heavy -- ق before it"
+        },
+        {
+          "en": "Light -- alif is always light"
+        },
+        {
+          "en": "Heavy only when stopping"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif copies the letter before it: ق is heavy, so qāla has a heavy \"a\".",
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-q052",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Is the alif heavy or light here?",
+        "ar": "كَانَ"
+      },
+      "quran": "2:75",
+      "options": [
+        {
+          "en": "Heavy -- the alif carries a madd"
+        },
+        {
+          "en": "Light -- ك before it"
+        },
+        {
+          "en": "Heavy -- every alif is full"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ك is light, so the alif is light: kāna, \"a\" as in cat.",
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-q053",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "How is this word read?",
+        "ar": "تَابَ"
+      },
+      "quran": "5:39",
+      "options": [
+        {
+          "en": "ṭāba -- heavy alif"
+        },
+        {
+          "en": "tāba -- heavy alif"
+        },
+        {
+          "en": "tāba -- light alif"
+        },
+        {
+          "en": "ṭāba -- light alif"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ت is light, so the alif is light too.",
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-q054",
+      "rules": [
+        "ra-heavy",
+        "alif-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "The alif after the first rā is…",
+        "ar": "ٱلْأَبْرَارَ"
+      },
+      "quran": "76:5",
+      "options": [
+        {
+          "en": "Heavy -- rā with fatḥah is heavy"
+        },
+        {
+          "en": "Light -- rā is a hybrid"
+        },
+        {
+          "en": "Light -- a sukūn comes before it"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Rā with fatḥah is heavy, and the alif copies it.",
+      "source": "pp. 138-140"
+    },
+    {
+      "id": "ch12-q055",
+      "rules": [
+        "dad"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Correct reading?",
+        "ar": "فَقَدْ ضَلَّ"
+      },
+      "quran": "4:116",
+      "options": [
+        {
+          "en": "ḍalla -- ض from the side of the tongue"
+        },
+        {
+          "en": "dalla -- light د"
+        },
+        {
+          "en": "ẓalla -- ظ"
+        },
+        {
+          "en": "zalla -- ز"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ض: side of the tongue at the upper molars, heavy and voiced.",
+      "source": "Extra -- beyond the book: abouttajweed.com, \"The Side of the Tongue\""
+    },
+    {
+      "id": "ch12-q056",
+      "rules": [
+        "dad",
+        "alif-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Which reading is correct?",
+        "ar": "ٱلضَّآلِّينَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "aḍ-ḍāllīna"
+        },
+        {
+          "en": "ad-dāllīna"
+        },
+        {
+          "en": "az-zāllīna"
+        },
+        {
+          "en": "aḍ-ḍallīna (short a)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ض from the side of the tongue, heavy alif, and the madd kept.",
+      "source": "Extra -- beyond the book: abouttajweed.com, \"The Side of the Tongue\""
+    },
+    {
       "id": "ch12-q007",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 4,
       "prompt": {
         "en": "Which is a MISTAKE when applying tafkhīm?",
@@ -2028,7 +3841,9 @@
     },
     {
       "id": "ch12-q011",
-      "rules": ["alif-heavy"],
+      "rules": [
+        "alif-heavy"
+      ],
       "step": 4,
       "prompt": {
         "en": "The alif (with Madd) here is…",
@@ -2055,7 +3870,9 @@
     },
     {
       "id": "ch12-q012",
-      "rules": ["light-letters"],
+      "rules": [
+        "light-letters"
+      ],
       "step": 4,
       "prompt": {
         "en": "Can hamzah (ء) ever be heavy?",
@@ -2081,7 +3898,9 @@
     },
     {
       "id": "ch12-q027",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "step": 4,
       "prompt": {
         "en": "Reading on WITHOUT stopping, the rā is…",
@@ -2108,7 +3927,10 @@
     },
     {
       "id": "ch12-q031",
-      "rules": ["ra-heavy", "heavy-letters"],
+      "rules": [
+        "ra-heavy",
+        "heavy-letters"
+      ],
       "step": 4,
       "prompt": {
         "en": "Task 1: according to the book, the letters of tafkhīm are…",
@@ -2134,7 +3956,9 @@
     },
     {
       "id": "ch12-q008",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "step": 4,
       "prompt": {
         "en": "To pronounce this word, which mouth shape is correct?",
@@ -2158,12 +3982,299 @@
       "correct": 0,
       "explanation": "Task 3, answer a: proper shape = no rounding; the heaviness is made inside the mouth.",
       "source": "p. 146"
+    },
+    {
+      "id": "ch12-q057",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Which first letter is heavy here?",
+        "ar": "حَيْثُ خَرَجْتَ"
+      },
+      "quran": "2:149",
+      "options": [
+        {
+          "en": "خ of kharajta"
+        },
+        {
+          "en": "ح of ḥaythu"
+        },
+        {
+          "en": "Both"
+        },
+        {
+          "en": "Neither"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ح is light; خ is one of the 7 heavy letters.",
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-q058",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Which letter and weight is this?",
+        "ar": "دَلَّهُمْ"
+      },
+      "quran": "34:14",
+      "options": [
+        {
+          "en": "د -- light"
+        },
+        {
+          "en": "ض -- heavy"
+        },
+        {
+          "en": "ذ -- light"
+        }
+      ],
+      "correct": 0,
+      "explanation": "dallahum: د is a light letter. Its heavy twin is ضَلَّ ḍalla.",
+      "source": "p. 136"
+    },
+    {
+      "id": "ch12-q059",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Do the madd and shaddah change the alif here?",
+        "ar": "ٱلضَّآلِّينَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "No -- the alif after ض stays heavy"
+        },
+        {
+          "en": "Yes -- madd makes it light"
+        },
+        {
+          "en": "Yes -- shaddah makes it light"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The alif follows the letter before it even with madd or shaddah.",
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-q060",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hamzah with fatḥah (أَ) is…",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Always light"
+        },
+        {
+          "en": "Heavy if a heavy letter follows"
+        },
+        {
+          "en": "A hybrid like alif"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzah is a light letter; the alif rules apply only to alif ا.",
+      "source": "p. 138"
+    },
+    {
+      "id": "ch12-q061",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "The most common ض mistake?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Using the tongue tip, so it sounds like د"
+        },
+        {
+          "en": "Rounding the lips"
+        },
+        {
+          "en": "Holding it too long"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tip instead of side is the most common mistake; it turns ض into a د.",
+      "source": "Extra -- beyond the book: abouttajweed.com, \"The Side of the Tongue\""
+    },
+    {
+      "id": "ch12-q062",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Your ض sounds like ظ or a heavy \"z\". Most likely cause?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "The tongue tip touches the front teeth"
+        },
+        {
+          "en": "The back of the tongue is raised"
+        },
+        {
+          "en": "You used the left side"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tip on the front teeth is the place of ظ. Raising the back is correct, and the left side is allowed.",
+      "source": "Extra -- beyond the book: abouttajweed.com, \"The Side of the Tongue\"; islamweb.net fatwa 292798"
+    },
+    {
+      "id": "ch12-q063",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Which letter is this, and what does the word mean?",
+        "ar": "يَوْمَئِذٍ نَّاضِرَةٌ"
+      },
+      "quran": "75:22",
+      "options": [
+        {
+          "en": "ض -- nāḍiratun, \"radiant\""
+        },
+        {
+          "en": "ظ -- nāẓiratun, \"looking\""
+        },
+        {
+          "en": "د -- nādiratun, \"rare\""
+        }
+      ],
+      "correct": 0,
+      "explanation": "ض here; the next āyah has nāẓiratun with ظ. The letter changes the meaning.",
+      "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah, ḍād and ẓāʾ section"
+    },
+    {
+      "id": "ch12-q064",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Which letter is this, and what does the word mean?",
+        "ar": "نَاظِرَةٌ"
+      },
+      "quran": "75:23",
+      "options": [
+        {
+          "en": "ض -- nāḍiratun, \"radiant\""
+        },
+        {
+          "en": "ظ -- nāẓiratun, \"looking\""
+        },
+        {
+          "en": "ز -- nāziratun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ظ, from the tongue tip at the front teeth: \"looking (at their Lord)\".",
+      "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah, ḍād and ẓāʾ section"
+    },
+    {
+      "id": "ch12-q065",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Which letter is this, and where is it made?",
+        "ar": "ظَلَّ"
+      },
+      "quran": "16:58",
+      "options": [
+        {
+          "en": "ظ -- tongue tip at the upper front teeth"
+        },
+        {
+          "en": "ض -- side of the tongue at the molars"
+        },
+        {
+          "en": "ذ -- light, tongue tip at the front teeth"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ẓalla (\"remained / became\") has ظ. ذ shares its place but is light.",
+      "source": "Extra -- beyond the book: islamweb.net fatwa 292798 (ḍād and ẓāʾ)"
+    },
+    {
+      "id": "ch12-q066",
+      "rules": [
+        "dad-zha"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "ض meets ظ here. What do you do?",
+        "ar": "أَنقَضَ ظَهْرَكَ"
+      },
+      "quran": "94:3",
+      "options": [
+        {
+          "en": "Say both clearly, each from its own place"
+        },
+        {
+          "en": "Merge the ض into the ظ"
+        },
+        {
+          "en": "Drop the ض and double the ظ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Al-Jazariyyah: when ض and ظ meet, clarity (bayān) is required, with this very example.",
+      "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah, ḍād and ẓāʾ section"
+    },
+    {
+      "id": "ch12-q067",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "What does this line of al-Jazariyyah ask?",
+        "ar": "وَالضَّادَ بِاسْتِطَالَةٍ وَمَخْرَجِ مَيِّزْ مِنَ الظَّاءِ"
+      },
+      "options": [
+        {
+          "en": "Keep ض apart from ظ by its elongation and its makhraj"
+        },
+        {
+          "en": "Read ض and ظ the same way"
+        },
+        {
+          "en": "Read ض like a heavy د"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ض has istiṭālah and its own makhraj; it must be distinguished from ظ.",
+      "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah, ḍād and ẓāʾ section"
     }
   ],
   "spot": [
     {
       "id": "ch12-s001",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "صِرَٰطَ",
@@ -2189,7 +4300,9 @@
     },
     {
       "id": "ch12-s002",
-      "rules": ["alif-heavy"],
+      "rules": [
+        "alif-heavy"
+      ],
       "quran": "2:9",
       "ar": "يُخَٰدِعُونَ ٱللَّهَ وَٱلَّذِينَ ءَامَنُوا۟ وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
       "word": "يُخَٰدِعُونَ",
@@ -2215,7 +4328,9 @@
     },
     {
       "id": "ch12-s003",
-      "rules": ["alif-light"],
+      "rules": [
+        "alif-light"
+      ],
       "quran": "19:3",
       "ar": "إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا",
       "word": "نَادَىٰ",
@@ -2241,7 +4356,9 @@
     },
     {
       "id": "ch12-s004",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "quran": "7:46",
       "ar": "وَبَيْنَهُمَا حِجَابٌ ۚ وَعَلَى ٱلْأَعْرَافِ رِجَالٌ يَعْرِفُونَ كُلًّۢا بِسِيمَىٰهُمْ ۚ وَنَادَوْا۟ أَصْحَٰبَ ٱلْجَنَّةِ أَن سَلَٰمٌ عَلَيْكُمْ ۚ لَمْ يَدْخُلُوهَا وَهُمْ يَطْمَعُونَ",
       "word": "رِجَالٌ",
@@ -2267,7 +4384,9 @@
     },
     {
       "id": "ch12-s005",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "quran": "2:49",
       "ar": "وَإِذْ نَجَّيْنَٰكُم مِّنْ ءَالِ فِرْعَوْنَ يَسُومُونَكُمْ سُوٓءَ ٱلْعَذَابِ يُذَبِّحُونَ أَبْنَآءَكُمْ وَيَسْتَحْيُونَ نِسَآءَكُمْ ۚ وَفِى ذَٰلِكُم بَلَآءٌ مِّن رَّبِّكُمْ عَظِيمٌ",
       "word": "فِرْعَوْنَ",
@@ -2293,7 +4412,9 @@
     },
     {
       "id": "ch12-s006",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "quran": "89:5",
       "ar": "هَلْ فِى ذَٰلِكَ قَسَمٌ لِّذِى حِجْرٍ",
       "word": "حِجْرٍ",
@@ -2319,7 +4440,9 @@
     },
     {
       "id": "ch12-s007",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "quran": "2:234",
       "ar": "وَٱلَّذِينَ يُتَوَفَّوْنَ مِنكُمْ وَيَذَرُونَ أَزْوَٰجًا يَتَرَبَّصْنَ بِأَنفُسِهِنَّ أَرْبَعَةَ أَشْهُرٍ وَعَشْرًا ۖ فَإِذَا بَلَغْنَ أَجَلَهُنَّ فَلَا جُنَاحَ عَلَيْكُمْ فِيمَا فَعَلْنَ فِىٓ أَنفُسِهِنَّ بِٱلْمَعْرُوفِ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ",
       "word": "خَبِيرٌ",
@@ -2345,7 +4468,9 @@
     },
     {
       "id": "ch12-s008",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "quran": "2:180",
       "ar": "كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ إِن تَرَكَ خَيْرًا ٱلْوَصِيَّةُ لِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ بِٱلْمَعْرُوفِ ۖ حَقًّا عَلَى ٱلْمُتَّقِينَ",
       "word": "تَرَكَ",
@@ -2371,7 +4496,9 @@
     },
     {
       "id": "ch12-s009",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "quran": "19:16",
       "ar": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ مَرْيَمَ إِذِ ٱنتَبَذَتْ مِنْ أَهْلِهَا مَكَانًا شَرْقِيًّا",
       "word": "مَرْيَمَ",
@@ -2397,7 +4524,9 @@
     },
     {
       "id": "ch12-s010",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "quran": "6:7",
       "ar": "وَلَوْ نَزَّلْنَا عَلَيْكَ كِتَٰبًا فِى قِرْطَاسٍ فَلَمَسُوهُ بِأَيْدِيهِمْ لَقَالَ ٱلَّذِينَ كَفَرُوٓا۟ إِنْ هَٰذَآ إِلَّا سِحْرٌ مُّبِينٌ",
       "word": "قِرْطَاسٍ",
@@ -2423,7 +4552,9 @@
     },
     {
       "id": "ch12-s011",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "quran": "89:2",
       "ar": "وَلَيَالٍ عَشْرٍ",
       "word": "عَشْرٍ",
@@ -2449,7 +4580,9 @@
     },
     {
       "id": "ch12-s012",
-      "rules": ["lam-light"],
+      "rules": [
+        "lam-light"
+      ],
       "quran": "20:111",
       "ar": "۞ وَعَنَتِ ٱلْوُجُوهُ لِلْحَىِّ ٱلْقَيُّومِ ۖ وَقَدْ خَابَ مَنْ حَمَلَ ظُلْمًا",
       "word": "لِلْحَىِّ",
@@ -2475,7 +4608,9 @@
     },
     {
       "id": "ch12-s013",
-      "rules": ["lam-allah-heavy"],
+      "rules": [
+        "lam-allah-heavy"
+      ],
       "quran": "10:10",
       "ar": "دَعْوَىٰهُمْ فِيهَا سُبْحَٰنَكَ ٱللَّهُمَّ وَتَحِيَّتُهُمْ فِيهَا سَلَٰمٌ ۚ وَءَاخِرُ دَعْوَىٰهُمْ أَنِ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
       "word": "ٱللَّهُمَّ",
@@ -2500,8 +4635,207 @@
       "step": 3
     },
     {
+      "id": "ch12-s021",
+      "rules": [
+        "heavy-letters"
+      ],
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "غَيْرِ",
+      "prompt": "Is the fatḥah on the غ in the highlighted word heavy or light?",
+      "options": [
+        {
+          "en": "Light -- غ is a throat letter, like ع"
+        },
+        {
+          "en": "Heavy -- غ is one of the 7 heavy letters"
+        },
+        {
+          "en": "Light -- the yāʾ after it is a light letter"
+        },
+        {
+          "en": "Light -- a fatḥah without alif is always light"
+        }
+      ],
+      "correct": 1,
+      "explanation": "غ is one of the 7 heavy letters (خُصَّ ضَغْطٍ قِظْ), so its fatḥah is heavy (Tafkhīm), whatever follows.",
+      "source": "p. 136",
+      "step": 3
+    },
+    {
+      "id": "ch12-s022",
+      "rules": [
+        "alif-heavy"
+      ],
+      "quran": "101:1",
+      "ar": "ٱلْقَارِعَةُ",
+      "word": "ٱلْقَارِعَةُ",
+      "prompt": "Is the alif after the ق heavy or light?",
+      "options": [
+        {
+          "en": "Light -- alif is always light"
+        },
+        {
+          "en": "Light -- the rāʾ after it has kasrah"
+        },
+        {
+          "en": "Light -- ق is a light letter, like ك"
+        },
+        {
+          "en": "Heavy -- ق is a heavy letter and the alif follows it"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Alif follows the letter before it: ق is heavy, so the alif is heavy -- the heaviest degree (heavy letter + alif).",
+      "source": "p. 137",
+      "step": 3
+    },
+    {
+      "id": "ch12-s023",
+      "rules": [
+        "alif-heavy"
+      ],
+      "quran": "2:9",
+      "ar": "يُخَٰدِعُونَ ٱللَّهَ وَٱلَّذِينَ ءَامَنُوا۟ وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
+      "word": "يُخَٰدِعُونَ",
+      "prompt": "Is the alif after the خ heavy or light?",
+      "options": [
+        {
+          "en": "Light -- خ is a throat letter, like ح"
+        },
+        {
+          "en": "Light -- the دِ after it has kasrah"
+        },
+        {
+          "en": "Heavy -- خ is one of the 7 heavy letters"
+        },
+        {
+          "en": "Light -- alif is always light"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The letter before the alif is خ, one of the 7 heavy letters, so the alif is heavy (Tafkhīm). The book uses this word.",
+      "source": "p. 138",
+      "step": 3
+    },
+    {
+      "id": "ch12-s024",
+      "rules": [
+        "alif-light"
+      ],
+      "quran": "19:3",
+      "ar": "إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا",
+      "word": "نَادَىٰ",
+      "prompt": "Is the alif after the ن heavy or light?",
+      "options": [
+        {
+          "en": "Light -- ن is a light letter and the alif follows it"
+        },
+        {
+          "en": "Heavy -- an alif with madd is always heavy"
+        },
+        {
+          "en": "Heavy -- alif is a hybrid letter, heavy by default"
+        },
+        {
+          "en": "Heavy -- the heavy rāʾ of the next word spreads to it"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif follows the letter before it: ن is light, so the alif is light (Tarqīq), \"a\" as in cat. The book uses this word.",
+      "source": "p. 138",
+      "step": 3
+    },
+    {
+      "id": "ch12-s025",
+      "rules": [
+        "ra-heavy",
+        "alif-heavy"
+      ],
+      "quran": "76:5",
+      "ar": "إِنَّ ٱلْأَبْرَارَ يَشْرَبُونَ مِن كَأْسٍ كَانَ مِزَاجُهَا كَافُورًا",
+      "word": "ٱلْأَبْرَارَ",
+      "prompt": "Is the alif after the first rāʾ heavy or light?",
+      "options": [
+        {
+          "en": "Light -- the ب before the rāʾ is a light letter"
+        },
+        {
+          "en": "Heavy -- rāʾ with fatḥah is heavy and the alif follows it"
+        },
+        {
+          "en": "Light -- rāʾ is a hybrid, so its alif stays light"
+        },
+        {
+          "en": "Light -- alif is always light"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Rāʾ with fatḥah is heavy (its default), and the alif copies the letter before it: heavy alif.",
+      "source": "p. 140",
+      "step": 3
+    },
+    {
+      "id": "ch12-s026",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "quran": "112:1",
+      "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "word": "ٱللَّهُ",
+      "prompt": "Is the lām in the Honored Word heavy or light here?",
+      "options": [
+        {
+          "en": "Light -- lām is a light letter in the entire Qurʾān"
+        },
+        {
+          "en": "Light -- the wāw before it is a light letter"
+        },
+        {
+          "en": "Heavy -- the vowel before it is a fatḥah (هُوَ)"
+        },
+        {
+          "en": "Light -- the vowel before it is a kasrah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Lām is always light except in the Honored Word (p. 141); after a fatḥah its lām is heavy (Chapter 7).",
+      "source": "pp. 80-81",
+      "step": 3
+    },
+    {
+      "id": "ch12-s027",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "quran": "1:1",
+      "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "word": "ٱللَّهِ",
+      "prompt": "Is the lām in the Honored Word heavy or light here?",
+      "options": [
+        {
+          "en": "Heavy -- the lām of the Honored Word is always heavy"
+        },
+        {
+          "en": "Heavy -- the vowel before it is a fatḥah"
+        },
+        {
+          "en": "Heavy -- the mīm before it is a heavy letter"
+        },
+        {
+          "en": "Light -- the vowel before it is a kasrah (بِسْمِ)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The Honored Word is the only exception to light lām (p. 141), and only after fatḥah or ḍammah; after the kasrah of بِسْمِ it is light.",
+      "source": "pp. 80-81",
+      "step": 3
+    },
+    {
       "id": "ch12-s014",
-      "rules": ["alif-heavy"],
+      "rules": [
+        "alif-heavy"
+      ],
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "ٱلضَّآلِّينَ",
@@ -2527,7 +4861,9 @@
     },
     {
       "id": "ch12-s015",
-      "rules": ["alif-light"],
+      "rules": [
+        "alif-light"
+      ],
       "quran": "2:185",
       "ar": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًى لِّلنَّاسِ وَبَيِّنَٰتٍ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ",
       "word": "ٱلْقُرْءَانُ",
@@ -2553,7 +4889,9 @@
     },
     {
       "id": "ch12-s016",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "quran": "2:22",
       "ar": "ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ فِرَٰشًا وَٱلسَّمَآءَ بِنَآءً وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءً فَأَخْرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزْقًا لَّكُمْ ۖ فَلَا تَجْعَلُوا۟ لِلَّهِ أَندَادًا وَأَنتُمْ تَعْلَمُونَ",
       "word": "رِزْقًا",
@@ -2579,7 +4917,9 @@
     },
     {
       "id": "ch12-s017",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "quran": "78:21",
       "ar": "إِنَّ جَهَنَّمَ كَانَتْ مِرْصَادًا",
       "word": "مِرْصَادًا",
@@ -2605,7 +4945,9 @@
     },
     {
       "id": "ch12-s018",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "quran": "12:81",
       "ar": "ٱرْجِعُوٓا۟ إِلَىٰٓ أَبِيكُمْ فَقُولُوا۟ يَٰٓأَبَانَآ إِنَّ ٱبْنَكَ سَرَقَ وَمَا شَهِدْنَآ إِلَّا بِمَا عَلِمْنَا وَمَا كُنَّا لِلْغَيْبِ حَٰفِظِينَ",
       "word": "ٱرْجِعُوٓا۟",
@@ -2631,7 +4973,9 @@
     },
     {
       "id": "ch12-s019",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "quran": "2:96",
       "ar": "وَلَتَجِدَنَّهُمْ أَحْرَصَ ٱلنَّاسِ عَلَىٰ حَيَوٰةٍ وَمِنَ ٱلَّذِينَ أَشْرَكُوا۟ ۚ يَوَدُّ أَحَدُهُمْ لَوْ يُعَمَّرُ أَلْفَ سَنَةٍ وَمَا هُوَ بِمُزَحْزِحِهِۦ مِنَ ٱلْعَذَابِ أَن يُعَمَّرَ ۗ وَٱللَّهُ بَصِيرٌۢ بِمَا يَعْمَلُونَ",
       "word": "بَصِيرٌۢ",
@@ -2657,7 +5001,9 @@
     },
     {
       "id": "ch12-s020",
-      "rules": ["lam-allah-light"],
+      "rules": [
+        "lam-allah-light"
+      ],
       "quran": "7:164",
       "ar": "وَإِذْ قَالَتْ أُمَّةٌ مِّنْهُمْ لِمَ تَعِظُونَ قَوْمًا ۙ ٱللَّهُ مُهْلِكُهُمْ أَوْ مُعَذِّبُهُمْ عَذَابًا شَدِيدًا ۖ قَالُوا۟ مَعْذِرَةً إِلَىٰ رَبِّكُمْ وَلَعَلَّهُمْ يَتَّقُونَ",
       "word": "ٱللَّهُ",
@@ -2680,12 +5026,240 @@
       "explanation": "Reading on, the tanwīn of قَوْمًا is pronounced right before the Honored Word, so its lām is light.",
       "source": "p. 143",
       "step": 4
+    },
+    {
+      "id": "ch12-s028",
+      "rules": [
+        "alif-light"
+      ],
+      "quran": "1:2",
+      "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "word": "ٱلْعَٰلَمِينَ",
+      "prompt": "Is the alif after the ع heavy or light?",
+      "options": [
+        {
+          "en": "Heavy -- ع is a deep throat letter"
+        },
+        {
+          "en": "Light -- ع is not one of the 7 heavy letters"
+        },
+        {
+          "en": "Heavy -- an alif with madd is always heavy"
+        },
+        {
+          "en": "Heavy -- alif is a hybrid letter, heavy by default"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ع is a light letter (not in خُصَّ ضَغْطٍ قِظْ), and the alif follows it: light, \"a\" as in cat.",
+      "source": "p. 138",
+      "step": 4
+    },
+    {
+      "id": "ch12-s029",
+      "rules": [
+        "alif-light"
+      ],
+      "quran": "23:5",
+      "ar": "وَٱلَّذِينَ هُمْ لِفُرُوجِهِمْ حَٰفِظُونَ",
+      "word": "حَٰفِظُونَ",
+      "prompt": "Is the alif after the ح heavy or light?",
+      "options": [
+        {
+          "en": "Heavy -- the heavy ظ later in the word makes it heavy"
+        },
+        {
+          "en": "Heavy -- ح is a throat letter, like خ"
+        },
+        {
+          "en": "Heavy -- an alif with madd is always heavy"
+        },
+        {
+          "en": "Light -- ح is a light letter; the ظ after it does not change it"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The alif follows only the letter before it: ح is light, so the alif is light. The later ظ does not spread back.",
+      "source": "p. 138",
+      "step": 4
+    },
+    {
+      "id": "ch12-s030",
+      "rules": [
+        "alif-heavy"
+      ],
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "ٱلضَّآلِّينَ",
+      "prompt": "The alif after the ض carries a madd, and the ض has a shaddah. Is the alif heavy or light?",
+      "options": [
+        {
+          "en": "Light -- the madd makes the alif light"
+        },
+        {
+          "en": "Heavy -- it follows ض; madd and shaddah change nothing"
+        },
+        {
+          "en": "Light -- the shaddah blocks the rule"
+        },
+        {
+          "en": "Light -- the lām after it is a light letter"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif follows the letter before it even with a madd or after a shaddah: ض is heavy, so the alif is heavy. The book uses this word.",
+      "source": "p. 138",
+      "step": 4
+    },
+    {
+      "id": "ch12-s031",
+      "rules": [
+        "alif-light"
+      ],
+      "quran": "1:5",
+      "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "word": "إِيَّاكَ",
+      "prompt": "Is the alif after the يَّ heavy or light?",
+      "options": [
+        {
+          "en": "Heavy -- the shaddah makes the letter before the alif heavy"
+        },
+        {
+          "en": "Heavy -- an alif with madd is always heavy"
+        },
+        {
+          "en": "Light -- ي is a light letter; the shaddah changes nothing"
+        },
+        {
+          "en": "Heavy -- alif is a hybrid letter, heavy by default"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ي is light and the alif follows it; a shaddah has no effect on the rule. Light alif, as the book shows with this word.",
+      "source": "p. 138",
+      "step": 4
+    },
+    {
+      "id": "ch12-s032",
+      "rules": [
+        "alif-light"
+      ],
+      "quran": "73:4",
+      "ar": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+      "word": "ٱلْقُرْءَانَ",
+      "prompt": "Is the alif after the hamzah (ءَ) heavy or light?",
+      "options": [
+        {
+          "en": "Heavy -- the word begins with the heavy ق"
+        },
+        {
+          "en": "Light -- hamzah is a light letter and the alif follows it"
+        },
+        {
+          "en": "Heavy -- hamzah is a hybrid letter, like alif"
+        },
+        {
+          "en": "Heavy -- the rāʾ sākinah before it is heavy"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The alif rules apply to alif, not hamzah: hamzah is always light, so the alif after it is light. Only the letter right before counts.",
+      "source": "p. 138",
+      "step": 4
+    },
+    {
+      "id": "ch12-s033",
+      "rules": [
+        "ra-heavy"
+      ],
+      "quran": "2:102",
+      "ar": "وَلَٰكِنَّ ٱلشَّيَٰطِينَ كَفَرُوا۟ يُعَلِّمُونَ ٱلنَّاسَ ٱلسِّحْرَ وَمَآ أُنزِلَ عَلَى ٱلْمَلَكَيْنِ بِبَابِلَ هَٰرُوتَ وَمَٰرُوتَ",
+      "word": "ٱلسِّحْرَ",
+      "prompt": "Reading on without stopping, is the rāʾ (with its fatḥah) heavy or light?",
+      "options": [
+        {
+          "en": "Light -- sukūn before it and a kasrah before that"
+        },
+        {
+          "en": "Light -- the ح before it is a light letter"
+        },
+        {
+          "en": "Light -- the word has a kasrah on the س"
+        },
+        {
+          "en": "Heavy -- the rāʾ has a fatḥah"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Reading on, the rāʾ has fatḥah: heavy. Only when stopping (sukūn, then sukūn before it, kasrah before that) is it light (p. 139).",
+      "source": "pp. 139-140",
+      "step": 4
+    },
+    {
+      "id": "ch12-s034",
+      "rules": [
+        "ra-heavy",
+        "alif-heavy"
+      ],
+      "quran": "1:6",
+      "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "word": "ٱلصِّرَٰطَ",
+      "prompt": "Is the alif after the rāʾ heavy or light?",
+      "options": [
+        {
+          "en": "Heavy -- the rāʾ has fatḥah, so it is heavy and the alif follows it"
+        },
+        {
+          "en": "Light -- the ص before it has kasrah"
+        },
+        {
+          "en": "Light -- a rāʾ after a kasrah is light"
+        },
+        {
+          "en": "Light -- alif is always light"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Rāʾ with fatḥah is heavy; the kasrah on the ص before it does not matter (that rule needs a rāʾ with sukūn). The alif follows: heavy.",
+      "source": "p. 140",
+      "step": 4
+    },
+    {
+      "id": "ch12-s035",
+      "rules": [
+        "lam-light"
+      ],
+      "quran": "2:29",
+      "ar": "هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًا ثُمَّ ٱسْتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبْعَ سَمَٰوَٰتٍ ۚ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
+      "word": "خَلَقَ",
+      "prompt": "Is the fatḥah on the lām heavy or light?",
+      "options": [
+        {
+          "en": "Heavy -- it sits between two heavy letters"
+        },
+        {
+          "en": "Light -- lām is light; the heavy خ and ق around it do not change it"
+        },
+        {
+          "en": "Heavy -- lām is a hybrid letter, heavy with fatḥah"
+        },
+        {
+          "en": "Heavy -- it follows the heavy خ, like an alif"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Lām is light everywhere except the Honored Word. Keep each letter on its own: heavy kha, light la, heavy qa (the book uses this word).",
+      "source": "p. 142",
+      "step": 4
     }
   ],
   "exercises": [
     {
       "id": "ch12-e001",
-      "rules": ["ra-heavy", "heavy-letters"],
+      "rules": [
+        "ra-heavy",
+        "heavy-letters"
+      ],
       "task": "Task 1",
       "kind": "choice",
       "prompt": {
@@ -2719,7 +5293,9 @@
     },
     {
       "id": "ch12-e002",
-      "rules": ["alif-light"],
+      "rules": [
+        "alif-light"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2748,7 +5324,9 @@
     },
     {
       "id": "ch12-e003",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2777,7 +5355,9 @@
     },
     {
       "id": "ch12-e004",
-      "rules": ["lam-allah-heavy"],
+      "rules": [
+        "lam-allah-heavy"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2807,7 +5387,9 @@
     },
     {
       "id": "ch12-e005",
-      "rules": ["lam-allah-light"],
+      "rules": [
+        "lam-allah-light"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2837,7 +5419,9 @@
     },
     {
       "id": "ch12-e006",
-      "rules": ["ra-light"],
+      "rules": [
+        "ra-light"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2866,7 +5450,9 @@
     },
     {
       "id": "ch12-e007",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2895,7 +5481,9 @@
     },
     {
       "id": "ch12-e008",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2924,7 +5512,9 @@
     },
     {
       "id": "ch12-e009",
-      "rules": ["ra-heavy"],
+      "rules": [
+        "ra-heavy"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2953,7 +5543,10 @@
     },
     {
       "id": "ch12-e010",
-      "rules": ["ra-heavy", "ra-light"],
+      "rules": [
+        "ra-heavy",
+        "ra-light"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2982,7 +5575,9 @@
     },
     {
       "id": "ch12-e011",
-      "rules": ["alif-light"],
+      "rules": [
+        "alif-light"
+      ],
       "task": "Task 2",
       "kind": "self",
       "prompt": {
@@ -2999,7 +5594,9 @@
     },
     {
       "id": "ch12-e012",
-      "rules": ["heavy-letters"],
+      "rules": [
+        "heavy-letters"
+      ],
       "task": "Task 3",
       "kind": "choice",
       "prompt": {

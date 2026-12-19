@@ -397,7 +397,10 @@
     },
     {
       "id": "ch03-c053",
-      "rules": ["la-no-end", "start"],
+      "rules": [
+        "la-no-end",
+        "start"
+      ],
       "front": {
         "ar": "ـۙ",
         "en": "Small لا at the end of an āyah (e.g. Al-Baqarah 219). Meaning?"
@@ -431,7 +434,9 @@
     },
     {
       "id": "ch03-c022",
-      "rules": ["resume"],
+      "rules": [
+        "resume"
+      ],
       "front": {
         "ar": "",
         "en": "**Unsound beginning** (الِابْتِدَاءُ الْقَبِيحُ)"
@@ -465,7 +470,9 @@
     },
     {
       "id": "ch03-c035",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "front": {
         "ar": "",
         "en": "What is **temporary sukūn** (سُكُونٌ عَارِضٌ)?"
@@ -516,7 +523,9 @@
     },
     {
       "id": "ch03-c007",
-      "rules": ["start"],
+      "rules": [
+        "start"
+      ],
       "front": {
         "ar": "",
         "en": "When may you start reciting at any point?"
@@ -533,7 +542,9 @@
     },
     {
       "id": "ch03-c008",
-      "rules": ["start"],
+      "rules": [
+        "start"
+      ],
       "front": {
         "ar": "",
         "en": "Beginner start rule 1"
@@ -550,7 +561,10 @@
     },
     {
       "id": "ch03-c009",
-      "rules": ["start", "la-no-end"],
+      "rules": [
+        "start",
+        "la-no-end"
+      ],
       "front": {
         "ar": "",
         "en": "Beginner start rule 2"
@@ -568,7 +582,9 @@
     },
     {
       "id": "ch03-c011",
-      "rules": ["start"],
+      "rules": [
+        "start"
+      ],
       "front": {
         "ar": "",
         "en": "Beginner start rule 3"
@@ -586,7 +602,9 @@
     },
     {
       "id": "ch03-c014",
-      "rules": ["ayah-end-stop"],
+      "rules": [
+        "ayah-end-stop"
+      ],
       "front": {
         "ar": "",
         "en": "Your two options for pausing / stopping"
@@ -603,7 +621,9 @@
     },
     {
       "id": "ch03-c015",
-      "rules": ["ayah-end-stop"],
+      "rules": [
+        "ayah-end-stop"
+      ],
       "front": {
         "ar": "",
         "en": "Why is the end of the āyah the first choice for stopping?"
@@ -620,7 +640,9 @@
     },
     {
       "id": "ch03-c017",
-      "rules": ["ayah-end-stop"],
+      "rules": [
+        "ayah-end-stop"
+      ],
       "front": {
         "ar": "",
         "en": "When do you use the stopping symbols instead of the āyah end?"
@@ -638,7 +660,9 @@
     },
     {
       "id": "ch03-c018",
-      "rules": ["resume"],
+      "rules": [
+        "resume"
+      ],
       "front": {
         "ar": "",
         "en": "Your two options for resuming"
@@ -655,7 +679,9 @@
     },
     {
       "id": "ch03-c020",
-      "rules": ["stop-and-continue"],
+      "rules": [
+        "stop-and-continue"
+      ],
       "front": {
         "ar": "",
         "en": "Method: **Stop & Continue**"
@@ -672,7 +698,9 @@
     },
     {
       "id": "ch03-c024",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "front": {
         "ar": "",
         "en": "Method: **Stop & Repeat**"
@@ -689,7 +717,9 @@
     },
     {
       "id": "ch03-c026",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "front": {
         "ar": "",
         "en": "Why does stop & repeat keep the meaning in long āyāt?"
@@ -706,7 +736,9 @@
     },
     {
       "id": "ch03-c032",
-      "rules": ["discontinue"],
+      "rules": [
+        "discontinue"
+      ],
       "front": {
         "ar": "",
         "en": "The two rules for discontinuing (ending)"
@@ -723,7 +755,9 @@
     },
     {
       "id": "ch03-c034",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "front": {
         "ar": "",
         "en": "When you stop at a word, what happens to its case ending?"
@@ -740,7 +774,9 @@
     },
     {
       "id": "ch03-c041",
-      "rules": ["stop-tanwin-fath"],
+      "rules": [
+        "stop-tanwin-fath"
+      ],
       "front": {
         "ar": "",
         "en": "Exception: when do you **add an alif** when stopping?"
@@ -758,7 +794,9 @@
     },
     {
       "id": "ch03-c045",
-      "rules": ["ta-marbutah"],
+      "rules": [
+        "ta-marbutah"
+      ],
       "front": {
         "ar": "",
         "en": "How do you stop at a word ending in ـة or ـه?"
@@ -776,7 +814,10 @@
     },
     {
       "id": "ch03-c049",
-      "rules": ["stop-and-repeat", "stop-and-continue"],
+      "rules": [
+        "stop-and-repeat",
+        "stop-and-continue"
+      ],
       "front": {
         "ar": "",
         "en": "Poster: no āyah end and no symbol -- what now?"
@@ -794,7 +835,10 @@
     },
     {
       "id": "ch03-c010",
-      "rules": ["start", "la-no-end"],
+      "rules": [
+        "start",
+        "la-no-end"
+      ],
       "front": {
         "ar": "فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ",
         "en": "Āyah 219 ends with لا. Can you start reciting at āyah 220 here?"
@@ -814,7 +858,9 @@
     },
     {
       "id": "ch03-c012",
-      "rules": ["start"],
+      "rules": [
+        "start"
+      ],
       "front": {
         "ar": "ٱللَّهِ ٱلَّذِى لَهُۥ",
         "en": "Āyah 2 of Ibrāhīm starts here. A good place to start?"
@@ -834,7 +880,10 @@
     },
     {
       "id": "ch03-c016",
-      "rules": ["ayah-end-stop", "la-no-end"],
+      "rules": [
+        "ayah-end-stop",
+        "la-no-end"
+      ],
       "front": {
         "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
         "en": "This āyah ends with لا. May you pause here?"
@@ -854,7 +903,9 @@
     },
     {
       "id": "ch03-c021",
-      "rules": ["stop-and-continue"],
+      "rules": [
+        "stop-and-continue"
+      ],
       "front": {
         "ar": "تَسُؤْهُمْ وَإِن تُصِبْكُمْ",
         "en": "Stop & continue: where can you stop here?"
@@ -873,7 +924,9 @@
     },
     {
       "id": "ch03-c023",
-      "rules": ["stop-and-continue"],
+      "rules": [
+        "stop-and-continue"
+      ],
       "front": {
         "ar": "سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ",
         "en": "You stopped at عَلَيْهِمْ. Can you resume at ءَأَنذَرْتَهُمْ?"
@@ -892,7 +945,9 @@
     },
     {
       "id": "ch03-c025",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "front": {
         "ar": "وَٱلْفُلْكِ ٱلَّتِى تَجْرِى",
         "en": "Stop & repeat: your first stop was at تَجْرِى. Where do you resume?"
@@ -911,7 +966,10 @@
     },
     {
       "id": "ch03-c031",
-      "rules": ["discontinue", "la-no-end"],
+      "rules": [
+        "discontinue",
+        "la-no-end"
+      ],
       "front": {
         "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
         "en": "Why never **end** your recitation after this āyah?"
@@ -931,7 +989,9 @@
     },
     {
       "id": "ch03-c036",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "front": {
         "ar": "ٱلرَّسُولِ",
         "en": "How do you pronounce it if you stop here?"
@@ -950,7 +1010,9 @@
     },
     {
       "id": "ch03-c037",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "front": {
         "ar": "ٱلرَّسُولِ إِلَّا ٱلْبَلَٰغُ ٱلْمُبِينُ",
         "en": "You read on and stop at the end of the āyah. How do ٱلرَّسُولِ and ٱلْمُبِينُ sound?"
@@ -969,7 +1031,9 @@
     },
     {
       "id": "ch03-c038",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "front": {
         "ar": "جَنَّٰتٍ",
         "en": "Stop form of this word?"
@@ -988,7 +1052,9 @@
     },
     {
       "id": "ch03-c039",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "front": {
         "ar": "يَسْتَهْزِئُ",
         "en": "Stop form of this word?"
@@ -1007,7 +1073,9 @@
     },
     {
       "id": "ch03-c040",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "front": {
         "ar": "عَلِيمٌ",
         "en": "Stop form of this word?"
@@ -1026,7 +1094,9 @@
     },
     {
       "id": "ch03-c042",
-      "rules": ["stop-tanwin-fath"],
+      "rules": [
+        "stop-tanwin-fath"
+      ],
       "front": {
         "ar": "قَرَارًا",
         "en": "How do you pronounce it when stopping? And when reading on?"
@@ -1046,7 +1116,9 @@
     },
     {
       "id": "ch03-c043",
-      "rules": ["stop-tanwin-fath"],
+      "rules": [
+        "stop-tanwin-fath"
+      ],
       "front": {
         "ar": "بِنَآءً",
         "en": "No alif is written at the end. How do you stop here?"
@@ -1066,7 +1138,9 @@
     },
     {
       "id": "ch03-c044",
-      "rules": ["stop-tanwin-fath"],
+      "rules": [
+        "stop-tanwin-fath"
+      ],
       "front": {
         "ar": "أَعْدَآءً",
         "en": "Stop form of this word?"
@@ -1086,7 +1160,9 @@
     },
     {
       "id": "ch03-c046",
-      "rules": ["ta-marbutah"],
+      "rules": [
+        "ta-marbutah"
+      ],
       "front": {
         "ar": "وَرَحْمَةً",
         "en": "Stop form of this word?"
@@ -1106,7 +1182,9 @@
     },
     {
       "id": "ch03-c047",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "front": {
         "ar": "وَمِن قَبْلِهِۦ",
         "en": "Stop at قَبْلِهِۦ, then read on: how does it sound each time?"
@@ -1125,7 +1203,9 @@
     },
     {
       "id": "ch03-c050",
-      "rules": ["start"],
+      "rules": [
+        "start"
+      ],
       "front": {
         "ar": "عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ",
         "en": "Task 1: pause at عَلَيْهِمْ, resume at غَيْرِ -- sound?"
@@ -1145,7 +1225,9 @@
     },
     {
       "id": "ch03-c051",
-      "rules": ["stop-tanwin-fath"],
+      "rules": [
+        "stop-tanwin-fath"
+      ],
       "front": {
         "ar": "سَوَآءً",
         "en": "Task 3: stop form of this word?"
@@ -1165,7 +1247,9 @@
     },
     {
       "id": "ch03-c052",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "front": {
         "ar": "سَوَآءٌ",
         "en": "Task 3: stop form of this word?"
@@ -1185,7 +1269,10 @@
     },
     {
       "id": "ch03-c019",
-      "rules": ["start", "resume"],
+      "rules": [
+        "start",
+        "resume"
+      ],
       "front": {
         "ar": "",
         "en": "After an āyah ending with لا: may you START there? RESUME there?"
@@ -1204,7 +1291,9 @@
     },
     {
       "id": "ch03-c027",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "front": {
         "ar": "",
         "en": "Caution: the word قَالَ / قَالُوا (said / they said)"
@@ -1222,7 +1311,9 @@
     },
     {
       "id": "ch03-c028",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "front": {
         "ar": "قَالُوٓا۟ إِنَّ ٱللَّهَ فَقِيرٌ",
         "en": "If you must stop in this āyah, where must you **not** resume?"
@@ -1242,7 +1333,9 @@
     },
     {
       "id": "ch03-c030",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "front": {
         "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ",
         "en": "Is it always bad to start after قَالُوٓا۟, as here?"
@@ -1261,7 +1354,9 @@
     },
     {
       "id": "ch03-c033",
-      "rules": ["discontinue"],
+      "rules": [
+        "discontinue"
+      ],
       "front": {
         "ar": "",
         "en": "Ending with صَدَقَ اللّٰهُ الْعَظِيمُ?"
@@ -1331,7 +1426,9 @@
     },
     {
       "id": "ch03-q013",
-      "rules": ["resume"],
+      "rules": [
+        "resume"
+      ],
       "prompt": {
         "en": "What does **unsound beginning** (al-ibtidāʾ al-qabīḥ) mean?",
         "ar": ""
@@ -1382,7 +1479,9 @@
     },
     {
       "id": "ch03-q024",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "prompt": {
         "en": "What is the sukūn added when stopping called?",
         "ar": ""
@@ -1405,7 +1504,9 @@
     },
     {
       "id": "ch03-q005",
-      "rules": ["ayah-end-stop"],
+      "rules": [
+        "ayah-end-stop"
+      ],
       "prompt": {
         "en": "What is your first priority for stopping?",
         "ar": ""
@@ -1431,7 +1532,9 @@
     },
     {
       "id": "ch03-q007",
-      "rules": ["ayah-end-stop"],
+      "rules": [
+        "ayah-end-stop"
+      ],
       "prompt": {
         "en": "The āyah is very long and you run out of breath. What is the next best stopping place?",
         "ar": ""
@@ -1457,7 +1560,9 @@
     },
     {
       "id": "ch03-q008",
-      "rules": ["resume"],
+      "rules": [
+        "resume"
+      ],
       "prompt": {
         "en": "After stopping at the end of an āyah, what is the book's first option for resuming?",
         "ar": ""
@@ -1483,7 +1588,9 @@
     },
     {
       "id": "ch03-q009",
-      "rules": ["stop-and-continue"],
+      "rules": [
+        "stop-and-continue"
+      ],
       "prompt": {
         "en": "Who should use the **stop & continue** method?",
         "ar": ""
@@ -1509,7 +1616,9 @@
     },
     {
       "id": "ch03-q014",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "prompt": {
         "en": "In stop & repeat, how much do you repeat when you resume?",
         "ar": ""
@@ -1535,7 +1644,9 @@
     },
     {
       "id": "ch03-q015",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "prompt": {
         "en": "Which method works even if you do not understand Arabic?",
         "ar": ""
@@ -1561,7 +1672,9 @@
     },
     {
       "id": "ch03-q023",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "prompt": {
         "en": "Apart from the tanwīn-fatḥ and tāʾ-marbūṭah cases, what happens to a word's final vowel or tanwīn when you stop?",
         "ar": ""
@@ -1587,7 +1700,9 @@
     },
     {
       "id": "ch03-q032",
-      "rules": ["waqf-lazim"],
+      "rules": [
+        "waqf-lazim"
+      ],
       "prompt": {
         "en": "Poster: which symbol calls for a stop 100% of the time?",
         "ar": ""
@@ -1613,7 +1728,9 @@
     },
     {
       "id": "ch03-q033",
-      "rules": ["sila"],
+      "rules": [
+        "sila"
+      ],
       "prompt": {
         "en": "Poster: which symbol is only a 30% stop (continuing is better)?",
         "ar": ""
@@ -1639,7 +1756,10 @@
     },
     {
       "id": "ch03-q003",
-      "rules": ["start", "la-no-end"],
+      "rules": [
+        "start",
+        "la-no-end"
+      ],
       "prompt": {
         "en": "Āyah 219 ends with لا. Is it sound to START your recitation at āyah 220?",
         "ar": "فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ"
@@ -1666,7 +1786,9 @@
     },
     {
       "id": "ch03-q004",
-      "rules": ["start"],
+      "rules": [
+        "start"
+      ],
       "prompt": {
         "en": "Why should you not start reciting at āyah 2 of Ibrāhīm (it begins with ٱللَّهِ)?",
         "ar": "ٱللَّهِ ٱلَّذِى لَهُۥ"
@@ -1693,7 +1815,10 @@
     },
     {
       "id": "ch03-q006",
-      "rules": ["ayah-end-stop", "la-no-end"],
+      "rules": [
+        "ayah-end-stop",
+        "la-no-end"
+      ],
       "prompt": {
         "en": "This āyah ends with لا. What may you do here?",
         "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ"
@@ -1720,7 +1845,9 @@
     },
     {
       "id": "ch03-q010",
-      "rules": ["stop-and-continue"],
+      "rules": [
+        "stop-and-continue"
+      ],
       "prompt": {
         "en": "Stop after تَسُؤْهُمْ and continue from وَإِن: is this a proper stop & continue?",
         "ar": "إِن تَمْسَسْكُمْ حَسَنَةٌ تَسُؤْهُمْ"
@@ -1744,7 +1871,9 @@
     },
     {
       "id": "ch03-q011",
-      "rules": ["stop-and-continue"],
+      "rules": [
+        "stop-and-continue"
+      ],
       "prompt": {
         "en": "You stop at عَلَيْهِمْ and resume at ءَأَنذَرْتَهُمْ. What is this?",
         "ar": "سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ"
@@ -1771,7 +1900,9 @@
     },
     {
       "id": "ch03-q016",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "prompt": {
         "en": "In the book's illustrated stop & repeat example you stop at تَجْرِى. Which word begins the suggested 2-3-word repeat?",
         "ar": "وَٱلْفُلْكِ ٱلَّتِى تَجْرِى"
@@ -1798,7 +1929,10 @@
     },
     {
       "id": "ch03-q021",
-      "rules": ["discontinue", "la-no-end"],
+      "rules": [
+        "discontinue",
+        "la-no-end"
+      ],
       "prompt": {
         "en": "Why must you not END your recitation after this āyah?",
         "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ"
@@ -1825,7 +1959,9 @@
     },
     {
       "id": "ch03-q025",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "prompt": {
         "en": "How do you pronounce it when you stop here?",
         "ar": "ٱلرَّسُولِ"
@@ -1852,7 +1988,9 @@
     },
     {
       "id": "ch03-q026",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "prompt": {
         "en": "How do you stop at جَنَّٰتٍ?",
         "ar": "جَنَّٰتٍ"
@@ -1879,7 +2017,9 @@
     },
     {
       "id": "ch03-q027",
-      "rules": ["stop-tanwin-fath"],
+      "rules": [
+        "stop-tanwin-fath"
+      ],
       "prompt": {
         "en": "How do you pronounce it when you stop here?",
         "ar": "قَرَارًا"
@@ -1906,7 +2046,9 @@
     },
     {
       "id": "ch03-q028",
-      "rules": ["stop-tanwin-fath"],
+      "rules": [
+        "stop-tanwin-fath"
+      ],
       "prompt": {
         "en": "No alif is written after the hamzah. How do you stop here?",
         "ar": "بِنَآءً"
@@ -1933,7 +2075,9 @@
     },
     {
       "id": "ch03-q029",
-      "rules": ["stop-tanwin-fath"],
+      "rules": [
+        "stop-tanwin-fath"
+      ],
       "prompt": {
         "en": "If you keep on reading (no stop), how is this word pronounced?",
         "ar": "أَعْدَآءً"
@@ -1957,7 +2101,9 @@
     },
     {
       "id": "ch03-q030",
-      "rules": ["ta-marbutah"],
+      "rules": [
+        "ta-marbutah"
+      ],
       "prompt": {
         "en": "How do you pronounce it when you stop here?",
         "ar": "وَرَحْمَةً"
@@ -1984,7 +2130,9 @@
     },
     {
       "id": "ch03-q031",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "prompt": {
         "en": "How do you pronounce قَبْلِهِۦ when you stop on it?",
         "ar": "وَمِن قَبْلِهِۦ"
@@ -2011,7 +2159,9 @@
     },
     {
       "id": "ch03-q034",
-      "rules": ["start"],
+      "rules": [
+        "start"
+      ],
       "prompt": {
         "en": "Task 1: many pause at عَلَيْهِمْ and resume at غَيْرِ. Is this sound?",
         "ar": "عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ"
@@ -2038,7 +2188,9 @@
     },
     {
       "id": "ch03-q036",
-      "rules": ["stop-tanwin-fath"],
+      "rules": [
+        "stop-tanwin-fath"
+      ],
       "prompt": {
         "en": "Task 3: how do you stop at this word?",
         "ar": "سَوَآءً"
@@ -2065,7 +2217,9 @@
     },
     {
       "id": "ch03-q037",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "prompt": {
         "en": "Task 3: how do you stop at this word?",
         "ar": "سَوَآءٌ"
@@ -2092,7 +2246,9 @@
     },
     {
       "id": "ch03-q012",
-      "rules": ["stop-and-continue"],
+      "rules": [
+        "stop-and-continue"
+      ],
       "prompt": {
         "en": "In 2:6, is stopping at عَلَيْهِمْ itself ḥarām?",
         "ar": ""
@@ -2118,7 +2274,9 @@
     },
     {
       "id": "ch03-q017",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "prompt": {
         "en": "You must stop at فَقِيرٌ in this āyah. Where should you resume?",
         "ar": "قَالُوٓا۟ إِنَّ ٱللَّهَ فَقِيرٌ"
@@ -2142,7 +2300,9 @@
     },
     {
       "id": "ch03-q018",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "prompt": {
         "en": "Why avoid starting right after قَالَ / قَالُوا?",
         "ar": ""
@@ -2168,7 +2328,9 @@
     },
     {
       "id": "ch03-q019",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "prompt": {
         "en": "Starting after قَالُوٓا۟ in 2:156: what does the book say?",
         "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ"
@@ -2195,7 +2357,9 @@
     },
     {
       "id": "ch03-q022",
-      "rules": ["discontinue"],
+      "rules": [
+        "discontinue"
+      ],
       "prompt": {
         "en": "Ending recitation with صَدَقَ اللّٰهُ الْعَظِيمُ:",
         "ar": ""
@@ -2221,7 +2385,9 @@
     },
     {
       "id": "ch03-q035",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "prompt": {
         "en": "Task 2: in this āyah, after which word should you avoid starting?",
         "ar": "قَالُوٓا۟ ءَامَنَّا"
@@ -2250,7 +2416,10 @@
   "spot": [
     {
       "id": "ch03-s001",
-      "rules": ["start", "la-no-end"],
+      "rules": [
+        "start",
+        "la-no-end"
+      ],
       "quran": "2:220",
       "ar": "فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۗ وَيَسْـَٔلُونَكَ عَنِ ٱلْيَتَٰمَىٰ ۖ قُلْ إِصْلَاحٌ لَّهُمْ خَيْرٌ ۖ وَإِن تُخَالِطُوهُمْ فَإِخْوَٰنُكُمْ ۚ وَٱللَّهُ يَعْلَمُ ٱلْمُفْسِدَ مِنَ ٱلْمُصْلِحِ ۚ وَلَوْ شَآءَ ٱللَّهُ لَأَعْنَتَكُمْ ۚ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ",
       "word": "فِى",
@@ -2276,7 +2445,9 @@
     },
     {
       "id": "ch03-s002",
-      "rules": ["start"],
+      "rules": [
+        "start"
+      ],
       "quran": "14:2",
       "ar": "ٱللَّهِ ٱلَّذِى لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَوَيْلٌ لِّلْكَٰفِرِينَ مِنْ عَذَابٍ شَدِيدٍ",
       "word": "ٱللَّهِ",
@@ -2302,7 +2473,9 @@
     },
     {
       "id": "ch03-s003",
-      "rules": ["stop-and-continue"],
+      "rules": [
+        "stop-and-continue"
+      ],
       "quran": "2:6",
       "ar": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
       "word": "ءَأَنذَرْتَهُمْ",
@@ -2328,7 +2501,9 @@
     },
     {
       "id": "ch03-s004",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "quran": "3:181",
       "ar": "لَّقَدْ سَمِعَ ٱللَّهُ قَوْلَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ فَقِيرٌ وَنَحْنُ أَغْنِيَآءُ ۘ سَنَكْتُبُ مَا قَالُوا۟ وَقَتْلَهُمُ ٱلْأَنۢبِيَآءَ بِغَيْرِ حَقٍّ وَنَقُولُ ذُوقُوا۟ عَذَابَ ٱلْحَرِيقِ",
       "word": "إِنَّ",
@@ -2354,7 +2529,10 @@
     },
     {
       "id": "ch03-s005",
-      "rules": ["discontinue", "la-no-end"],
+      "rules": [
+        "discontinue",
+        "la-no-end"
+      ],
       "quran": "107:4",
       "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
       "word": "لِّلْمُصَلِّينَ",
@@ -2380,7 +2558,9 @@
     },
     {
       "id": "ch03-s006",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "quran": "29:18",
       "ar": "وَإِن تُكَذِّبُوا۟ فَقَدْ كَذَّبَ أُمَمٌ مِّن قَبْلِكُمْ ۖ وَمَا عَلَى ٱلرَّسُولِ إِلَّا ٱلْبَلَٰغُ ٱلْمُبِينُ",
       "word": "ٱلرَّسُولِ",
@@ -2406,7 +2586,9 @@
     },
     {
       "id": "ch03-s007",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "quran": "2:25",
       "ar": "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ جَنَّٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ",
       "word": "جَنَّٰتٍ",
@@ -2432,7 +2614,9 @@
     },
     {
       "id": "ch03-s008",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "quran": "2:15",
       "ar": "ٱللَّهُ يَسْتَهْزِئُ بِهِمْ وَيَمُدُّهُمْ فِى طُغْيَٰنِهِمْ يَعْمَهُونَ",
       "word": "يَسْتَهْزِئُ",
@@ -2458,7 +2642,9 @@
     },
     {
       "id": "ch03-s009",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "quran": "2:29",
       "ar": "هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًا ثُمَّ ٱسْتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبْعَ سَمَٰوَٰتٍ ۚ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
       "word": "عَلِيمٌ",
@@ -2484,7 +2670,9 @@
     },
     {
       "id": "ch03-s010",
-      "rules": ["stop-tanwin-fath"],
+      "rules": [
+        "stop-tanwin-fath"
+      ],
       "quran": "40:64",
       "ar": "ٱللَّهُ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ قَرَارًا وَٱلسَّمَآءَ بِنَآءً وَصَوَّرَكُمْ فَأَحْسَنَ صُوَرَكُمْ وَرَزَقَكُم مِّنَ ٱلطَّيِّبَٰتِ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ ۖ فَتَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ",
       "word": "قَرَارًا",
@@ -2510,7 +2698,9 @@
     },
     {
       "id": "ch03-s011",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "quran": "46:12",
       "ar": "وَمِن قَبْلِهِۦ كِتَٰبُ مُوسَىٰٓ إِمَامًا وَرَحْمَةً ۚ وَهَٰذَا كِتَٰبٌ مُّصَدِّقٌ لِّسَانًا عَرَبِيًّا لِّيُنذِرَ ٱلَّذِينَ ظَلَمُوا۟ وَبُشْرَىٰ لِلْمُحْسِنِينَ",
       "word": "قَبْلِهِۦ",
@@ -2536,7 +2726,9 @@
     },
     {
       "id": "ch03-s012",
-      "rules": ["start"],
+      "rules": [
+        "start"
+      ],
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "غَيْرِ",
@@ -2562,7 +2754,9 @@
     },
     {
       "id": "ch03-s013",
-      "rules": ["resume"],
+      "rules": [
+        "resume"
+      ],
       "quran": "107:5",
       "ar": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
       "word": "ٱلَّذِينَ",
@@ -2588,7 +2782,9 @@
     },
     {
       "id": "ch03-s014",
-      "rules": ["stop-and-continue"],
+      "rules": [
+        "stop-and-continue"
+      ],
       "quran": "3:120",
       "ar": "إِن تَمْسَسْكُمْ حَسَنَةٌ تَسُؤْهُمْ وَإِن تُصِبْكُمْ سَيِّئَةٌ يَفْرَحُوا۟ بِهَا ۖ وَإِن تَصْبِرُوا۟ وَتَتَّقُوا۟ لَا يَضُرُّكُمْ كَيْدُهُمْ شَيْـًٔا ۗ إِنَّ ٱللَّهَ بِمَا يَعْمَلُونَ مُحِيطٌ",
       "word": "وَإِن",
@@ -2614,7 +2810,9 @@
     },
     {
       "id": "ch03-s015",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "quran": "29:18",
       "ar": "وَإِن تُكَذِّبُوا۟ فَقَدْ كَذَّبَ أُمَمٌ مِّن قَبْلِكُمْ ۖ وَمَا عَلَى ٱلرَّسُولِ إِلَّا ٱلْبَلَٰغُ ٱلْمُبِينُ",
       "word": "ٱلرَّسُولِ",
@@ -2640,7 +2838,9 @@
     },
     {
       "id": "ch03-s016",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "quran": "26:136",
       "ar": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ",
       "word": "سَوَآءٌ",
@@ -2666,7 +2866,9 @@
     },
     {
       "id": "ch03-s017",
-      "rules": ["stop-tanwin-fath"],
+      "rules": [
+        "stop-tanwin-fath"
+      ],
       "quran": "40:64",
       "ar": "ٱللَّهُ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ قَرَارًا وَٱلسَّمَآءَ بِنَآءً وَصَوَّرَكُمْ فَأَحْسَنَ صُوَرَكُمْ وَرَزَقَكُم مِّنَ ٱلطَّيِّبَٰتِ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ ۖ فَتَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ",
       "word": "بِنَآءً",
@@ -2692,7 +2894,9 @@
     },
     {
       "id": "ch03-s018",
-      "rules": ["ta-marbutah"],
+      "rules": [
+        "ta-marbutah"
+      ],
       "quran": "46:12",
       "ar": "وَمِن قَبْلِهِۦ كِتَٰبُ مُوسَىٰٓ إِمَامًا وَرَحْمَةً ۚ وَهَٰذَا كِتَٰبٌ مُّصَدِّقٌ لِّسَانًا عَرَبِيًّا لِّيُنذِرَ ٱلَّذِينَ ظَلَمُوا۟ وَبُشْرَىٰ لِلْمُحْسِنِينَ",
       "word": "وَرَحْمَةً ۚ",
@@ -2720,7 +2924,9 @@
   "exercises": [
     {
       "id": "ch03-e001",
-      "rules": ["start"],
+      "rules": [
+        "start"
+      ],
       "task": "Task 1",
       "kind": "choice",
       "prompt": {
@@ -2747,7 +2953,9 @@
     },
     {
       "id": "ch03-e002",
-      "rules": ["stop-and-repeat"],
+      "rules": [
+        "stop-and-repeat"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2779,7 +2987,9 @@
     },
     {
       "id": "ch03-e003",
-      "rules": ["stop-tanwin-fath"],
+      "rules": [
+        "stop-tanwin-fath"
+      ],
       "task": "Task 3",
       "kind": "choice",
       "prompt": {
@@ -2812,7 +3022,9 @@
     },
     {
       "id": "ch03-e004",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "task": "Task 3",
       "kind": "choice",
       "prompt": {

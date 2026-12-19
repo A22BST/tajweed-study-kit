@@ -340,7 +340,9 @@
     },
     {
       "id": "ch08-c006",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 1,
       "front": {
         "ar": "إِظْهَار",
@@ -359,7 +361,9 @@
     },
     {
       "id": "ch08-c007",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -377,7 +381,9 @@
     },
     {
       "id": "ch08-c054",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 1,
       "front": {
         "ar": "نْ",
@@ -395,7 +401,9 @@
     },
     {
       "id": "ch08-c055",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 1,
       "front": {
         "ar": "ـً ـٌ ـٍ",
@@ -414,7 +422,10 @@
     },
     {
       "id": "ch08-c014",
-      "rules": ["idgham-ghunnah", "idgham-no-ghunnah"],
+      "rules": [
+        "idgham-ghunnah",
+        "idgham-no-ghunnah"
+      ],
       "step": 1,
       "front": {
         "ar": "إِدْغَام",
@@ -433,7 +444,10 @@
     },
     {
       "id": "ch08-c015",
-      "rules": ["idgham-ghunnah", "idgham-no-ghunnah"],
+      "rules": [
+        "idgham-ghunnah",
+        "idgham-no-ghunnah"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -451,7 +465,9 @@
     },
     {
       "id": "ch08-c016",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "step": 1,
       "front": {
         "ar": "إِدْغَامٌ بِغُنَّةٍ",
@@ -471,7 +487,9 @@
     },
     {
       "id": "ch08-c017",
-      "rules": ["idgham-no-ghunnah"],
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
       "step": 1,
       "front": {
         "ar": "إِدْغَامٌ بِغَيْرِ غُنَّةٍ",
@@ -490,7 +508,9 @@
     },
     {
       "id": "ch08-c033",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "step": 1,
       "front": {
         "ar": "إِقْلَاب",
@@ -509,7 +529,9 @@
     },
     {
       "id": "ch08-c056",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "step": 1,
       "front": {
         "ar": "نۢ",
@@ -527,7 +549,9 @@
     },
     {
       "id": "ch08-c036",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "step": 1,
       "front": {
         "ar": "بِعَذَابٍۭ بَـِٔيسٍۭ بِمَا",
@@ -549,7 +573,9 @@
     },
     {
       "id": "ch08-c040",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 1,
       "front": {
         "ar": "إِخْفَاء",
@@ -568,7 +594,9 @@
     },
     {
       "id": "ch08-c041",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -603,6 +631,27 @@
       "source": "p. 97"
     },
     {
+      "id": "ch08-c057",
+      "rules": [
+        "iqlab"
+      ],
+      "front": {
+        "ar": "بٍۭ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Small mīm below (tanwīn kasrah)** -- Iqlāb: when joining, read the tanwīn as **mīm**."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "iqlab"
+      ],
+      "source": "pp. 94-95"
+    },
+    {
       "id": "ch08-c005",
       "step": 2,
       "front": {
@@ -621,7 +670,9 @@
     },
     {
       "id": "ch08-c008",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -638,7 +689,9 @@
     },
     {
       "id": "ch08-c013",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -656,7 +709,10 @@
     },
     {
       "id": "ch08-c028",
-      "rules": ["idgham-ghunnah", "idgham-no-ghunnah"],
+      "rules": [
+        "idgham-ghunnah",
+        "idgham-no-ghunnah"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -674,7 +730,10 @@
     },
     {
       "id": "ch08-c023",
-      "rules": ["idgham-ghunnah", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -693,7 +752,9 @@
     },
     {
       "id": "ch08-c034",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "step": 2,
       "front": {
         "ar": "ٱلْأَنۢبِيَآءَ",
@@ -713,7 +774,9 @@
     },
     {
       "id": "ch08-c039",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -731,7 +794,9 @@
     },
     {
       "id": "ch08-c042",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -749,7 +814,9 @@
     },
     {
       "id": "ch08-c044",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -767,7 +834,9 @@
     },
     {
       "id": "ch08-c048",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -784,7 +853,9 @@
     },
     {
       "id": "ch08-c009",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 3,
       "front": {
         "ar": "وَمِنْ أَهْلِ",
@@ -804,7 +875,9 @@
     },
     {
       "id": "ch08-c010",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 3,
       "front": {
         "ar": "مُّؤْمِنٌ خَيْرٌ",
@@ -825,7 +898,9 @@
     },
     {
       "id": "ch08-c011",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 3,
       "front": {
         "ar": "عَنْ عِبَادِهِۦ",
@@ -845,7 +920,9 @@
     },
     {
       "id": "ch08-c012",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 3,
       "front": {
         "ar": "مِّنْ غِلٍّ",
@@ -865,7 +942,9 @@
     },
     {
       "id": "ch08-c018",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "step": 3,
       "front": {
         "ar": "مَن يَعْمَلْ",
@@ -886,7 +965,9 @@
     },
     {
       "id": "ch08-c019",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "step": 3,
       "front": {
         "ar": "وَيْلٌ يَوْمَئِذٍ",
@@ -907,7 +988,9 @@
     },
     {
       "id": "ch08-c020",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "step": 3,
       "front": {
         "ar": "خَلْقٍ نُّعِيدُهُۥ",
@@ -928,7 +1011,9 @@
     },
     {
       "id": "ch08-c021",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "step": 3,
       "front": {
         "ar": "مِّن مَّغْرَمٍ مُّثْقَلُونَ",
@@ -948,7 +1033,9 @@
     },
     {
       "id": "ch08-c022",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "step": 3,
       "front": {
         "ar": "شَىْءٍ وَكِيلٌ",
@@ -969,7 +1056,10 @@
     },
     {
       "id": "ch08-c024",
-      "rules": ["idgham-ghunnah", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
       "step": 3,
       "front": {
         "ar": "ءَامَنَّا",
@@ -990,7 +1080,9 @@
     },
     {
       "id": "ch08-c025",
-      "rules": ["idgham-no-ghunnah"],
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
       "step": 3,
       "front": {
         "ar": "مِن رَّبِّكَ",
@@ -1010,7 +1102,9 @@
     },
     {
       "id": "ch08-c026",
-      "rules": ["idgham-no-ghunnah"],
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
       "step": 3,
       "front": {
         "ar": "مِن لَّدُنكَ",
@@ -1030,7 +1124,9 @@
     },
     {
       "id": "ch08-c027",
-      "rules": ["idgham-no-ghunnah"],
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
       "step": 3,
       "front": {
         "ar": "لَـَٔايَةً لَّكُمْ",
@@ -1051,7 +1147,9 @@
     },
     {
       "id": "ch08-c035",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "step": 3,
       "front": {
         "ar": "مِنۢ بَعْدِ",
@@ -1071,7 +1169,9 @@
     },
     {
       "id": "ch08-c037",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "step": 3,
       "front": {
         "ar": "رَءُوفٌۢ بِٱلْعِبَادِ",
@@ -1092,7 +1192,9 @@
     },
     {
       "id": "ch08-c043",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 3,
       "front": {
         "ar": "مَن تَابَ",
@@ -1112,7 +1214,9 @@
     },
     {
       "id": "ch08-c045",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 3,
       "front": {
         "ar": "أَن تَذْبَحُوا۟",
@@ -1132,7 +1236,9 @@
     },
     {
       "id": "ch08-c046",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 3,
       "front": {
         "ar": "مِن قَبْلِهِم",
@@ -1152,7 +1258,10 @@
     },
     {
       "id": "ch08-c047",
-      "rules": ["izhar", "ikhfa"],
+      "rules": [
+        "izhar",
+        "ikhfa"
+      ],
       "step": 3,
       "front": {
         "ar": "مِنْ أَمْوَٰلِهِمْ صَدَقَةً تُطَهِّرُهُمْ",
@@ -1173,7 +1282,9 @@
     },
     {
       "id": "ch08-c050",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 3,
       "front": {
         "ar": "مَن سَبَقَ",
@@ -1193,7 +1304,9 @@
     },
     {
       "id": "ch08-c051",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 3,
       "front": {
         "ar": "وَلَمَن صَبَرَ",
@@ -1212,8 +1325,94 @@
       "source": "p. 98"
     },
     {
+      "id": "ch08-c058",
+      "rules": [
+        "izhar"
+      ],
+      "front": {
+        "ar": "نۡ",
+        "en": "Nūn sākinah with the sukūn sign"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhār** -- the nūn shows its sukūn: pronounce it clearly."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "nun"
+      ],
+      "source": "p. 90"
+    },
+    {
+      "id": "ch08-c059",
+      "rules": [
+        "izhar"
+      ],
+      "front": {
+        "ar": "ن",
+        "en": "Nūn sākinah with no sign"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Not Iẓhār** -- Idghām or Ikhfāʾ (a small mīm instead = Iqlāb): look at the next letter."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "nun"
+      ],
+      "source": "p. 90"
+    },
+    {
+      "id": "ch08-c060",
+      "rules": [
+        "izhar"
+      ],
+      "front": {
+        "ar": "بً بٌ بٍ",
+        "en": "Tanwīn marks stacked"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhār** -- stacked tanwīn: pronounce the tanwīn clearly."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "tanwin"
+      ],
+      "source": "p. 90"
+    },
+    {
+      "id": "ch08-c061",
+      "rules": [
+        "izhar"
+      ],
+      "front": {
+        "ar": "بࣰ بࣱ بࣲ",
+        "en": "Tanwīn marks staggered"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Not Iẓhār** -- staggered tanwīn: Idghām or Ikhfāʾ (Iqlāb shows a small mīm)."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "tanwin"
+      ],
+      "source": "p. 90"
+    },
+    {
       "id": "ch08-c029",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1232,7 +1431,9 @@
     },
     {
       "id": "ch08-c030",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 4,
       "front": {
         "ar": "صِنْوَانٌ",
@@ -1253,7 +1454,9 @@
     },
     {
       "id": "ch08-c031",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 4,
       "front": {
         "ar": "قِنْوَانٌ",
@@ -1274,7 +1477,9 @@
     },
     {
       "id": "ch08-c032",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 4,
       "front": {
         "ar": "ٱلدُّنْيَا",
@@ -1295,7 +1500,10 @@
     },
     {
       "id": "ch08-c038",
-      "rules": ["iqlab", "waqf-lazim"],
+      "rules": [
+        "iqlab",
+        "waqf-lazim"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1314,7 +1522,9 @@
     },
     {
       "id": "ch08-c052",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 4,
       "front": {
         "ar": "مِنكُمْ",
@@ -1334,7 +1544,11 @@
     },
     {
       "id": "ch08-c053",
-      "rules": ["idgham-ghunnah", "iqlab", "ikhfa"],
+      "rules": [
+        "idgham-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1404,7 +1618,9 @@
     },
     {
       "id": "ch08-q004",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 1,
       "prompt": {
         "en": "Which set is the Iẓhār letters?",
@@ -1430,7 +1646,9 @@
     },
     {
       "id": "ch08-q017",
-      "rules": ["idgham-no-ghunnah"],
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
       "step": 1,
       "prompt": {
         "en": "Which set is the Idghām WITHOUT ghunnah letters?",
@@ -1456,7 +1674,9 @@
     },
     {
       "id": "ch08-q024",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "step": 1,
       "prompt": {
         "en": "The small mīm on the nūn here means...",
@@ -1486,7 +1706,9 @@
     },
     {
       "id": "ch08-q027",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 1,
       "prompt": {
         "en": "How many letters trigger Ikhfāʾ?",
@@ -1512,7 +1734,9 @@
     },
     {
       "id": "ch08-q035",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "step": 1,
       "prompt": {
         "en": "Task 2 matching: which set goes with Idghām with ghunnah?",
@@ -1535,6 +1759,37 @@
       "correct": 0,
       "explanation": "Key: 4-b (ينمو). يرملون = Idghām in general (1-a); ل ر = without ghunnah (5-g); ل ن ع م ر is the extra set.",
       "source": "p. 101"
+    },
+    {
+      "id": "ch08-q041",
+      "rules": [
+        "iqlab"
+      ],
+      "prompt": {
+        "en": "What do you do at these signs?",
+        "ar": "نۢ  بٍۭ"
+      },
+      "options": [
+        {
+          "en": "Iqlāb: read the nūn or tanwīn as mīm when joining"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A small mīm on the nūn, or below a tanwīn kasrah, is the Iqlāb sign; the mīm-shaped stop sign stands after a word.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "pp. 94-95"
     },
     {
       "id": "ch08-q003",
@@ -1563,7 +1818,9 @@
     },
     {
       "id": "ch08-q008",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 2,
       "prompt": {
         "en": "Why is Iẓhār the only option before the throat letters?",
@@ -1589,7 +1846,9 @@
     },
     {
       "id": "ch08-q009",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 2,
       "prompt": {
         "en": "In an Arabic Muṣḥaf, which sign tells you a nūn takes Iẓhār?",
@@ -1615,7 +1874,10 @@
     },
     {
       "id": "ch08-q018",
-      "rules": ["idgham-ghunnah", "idgham-no-ghunnah"],
+      "rules": [
+        "idgham-ghunnah",
+        "idgham-no-ghunnah"
+      ],
       "step": 2,
       "prompt": {
         "en": "Idghām between two words is applied...",
@@ -1641,7 +1903,9 @@
     },
     {
       "id": "ch08-q025",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "step": 2,
       "prompt": {
         "en": "How should the lips be for the mīm of Iqlāb?",
@@ -1667,7 +1931,9 @@
     },
     {
       "id": "ch08-q028",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 2,
       "prompt": {
         "en": "How is Ikhfāʾ performed?",
@@ -1693,7 +1959,9 @@
     },
     {
       "id": "ch08-q029",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 2,
       "prompt": {
         "en": "During the ghunnah of Ikhfāʾ, the lips should...",
@@ -1719,7 +1987,9 @@
     },
     {
       "id": "ch08-q005",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
@@ -1746,7 +2016,9 @@
     },
     {
       "id": "ch08-q006",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
@@ -1773,7 +2045,9 @@
     },
     {
       "id": "ch08-q007",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
@@ -1800,7 +2074,9 @@
     },
     {
       "id": "ch08-q010",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
@@ -1827,7 +2103,9 @@
     },
     {
       "id": "ch08-q011",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
@@ -1854,7 +2132,9 @@
     },
     {
       "id": "ch08-q012",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "step": 3,
       "prompt": {
         "en": "How long is the ghunnah on the nūn of مِّن here?",
@@ -1881,7 +2161,9 @@
     },
     {
       "id": "ch08-q013",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
@@ -1908,7 +2190,9 @@
     },
     {
       "id": "ch08-q014",
-      "rules": ["idgham-no-ghunnah"],
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
@@ -1935,7 +2219,9 @@
     },
     {
       "id": "ch08-q015",
-      "rules": ["idgham-no-ghunnah"],
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
@@ -1962,7 +2248,10 @@
     },
     {
       "id": "ch08-q016",
-      "rules": ["idgham-ghunnah", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
       "step": 3,
       "prompt": {
         "en": "What is applied on the nūn with shaddah here?",
@@ -1989,7 +2278,9 @@
     },
     {
       "id": "ch08-q021",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
@@ -2016,7 +2307,9 @@
     },
     {
       "id": "ch08-q022",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
@@ -2043,7 +2336,9 @@
     },
     {
       "id": "ch08-q023",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn inside this word?",
@@ -2070,7 +2365,9 @@
     },
     {
       "id": "ch08-q026",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
@@ -2097,7 +2394,9 @@
     },
     {
       "id": "ch08-q030",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the nūn sākinah here?",
@@ -2124,7 +2423,9 @@
     },
     {
       "id": "ch08-q031",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 3,
       "prompt": {
         "en": "Light or heavy ghunnah on this tanwīn?",
@@ -2151,7 +2452,9 @@
     },
     {
       "id": "ch08-q032",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 3,
       "prompt": {
         "en": "Light or heavy ghunnah here?",
@@ -2178,7 +2481,9 @@
     },
     {
       "id": "ch08-q036",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
@@ -2205,7 +2510,9 @@
     },
     {
       "id": "ch08-q037",
-      "rules": ["idgham-no-ghunnah"],
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
       "step": 3,
       "prompt": {
         "en": "Task 3.2: which rule applies to the nūn of مِّن here?",
@@ -2232,7 +2539,9 @@
     },
     {
       "id": "ch08-q038",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
@@ -2259,7 +2568,9 @@
     },
     {
       "id": "ch08-q039",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the tanwīn here?",
@@ -2286,7 +2597,10 @@
     },
     {
       "id": "ch08-q040",
-      "rules": ["ikhfa", "iqlab"],
+      "rules": [
+        "ikhfa",
+        "iqlab"
+      ],
       "step": 3,
       "prompt": {
         "en": "Task 3.7: which rules apply to أَن and to the tanwīn of أَيْمَٰنٌۢ?",
@@ -2312,8 +2626,98 @@
       "source": "p. 102"
     },
     {
+      "id": "ch08-q042",
+      "rules": [
+        "izhar",
+        "izhar-shafawi"
+      ],
+      "prompt": {
+        "en": "Nūn or mīm sākinah with the sukūn sign: which rule?",
+        "ar": "نۡ  مۡ"
+      },
+      "options": [
+        {
+          "en": "Iẓhār (for mīm: Iẓhār Shafawī)"
+        },
+        {
+          "en": "Idghām"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Only Iẓhār shows the sukūn on nūn or mīm sākinah.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "pp. 90-108"
+    },
+    {
+      "id": "ch08-q043",
+      "rules": [
+        "izhar"
+      ],
+      "prompt": {
+        "en": "Stacked tanwīn: which rule?",
+        "ar": "بً بٌ بٍ"
+      },
+      "options": [
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Idghām or Ikhfāʾ"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stacked tanwīn is the Iẓhār shape in an Arabic Muṣḥaf.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 90"
+    },
+    {
+      "id": "ch08-q044",
+      "rules": [
+        "izhar"
+      ],
+      "prompt": {
+        "en": "Staggered tanwīn: which rule?",
+        "ar": "بࣰ بࣱ بࣲ"
+      },
+      "options": [
+        {
+          "en": "Not Iẓhār: Idghām or Ikhfāʾ"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Iqlāb"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Iẓhār has stacked tanwīn; Iqlāb has a small mīm.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 90"
+    },
+    {
       "id": "ch08-q019",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 4,
       "prompt": {
         "en": "Which word keeps Iẓhār although a يَرْمَلُونَ letter follows the nūn?",
@@ -2339,7 +2743,9 @@
     },
     {
       "id": "ch08-q020",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "step": 4,
       "prompt": {
         "en": "Which rule applies to the nūn INSIDE بُنْيَٰن?",
@@ -2366,7 +2772,9 @@
     },
     {
       "id": "ch08-q034",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 4,
       "prompt": {
         "en": "Which rule has a 2-count ghunnah but NO shaddah (two separate letters)?",
@@ -2392,7 +2800,9 @@
     },
     {
       "id": "ch08-q033",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "step": 4,
       "prompt": {
         "en": "What does the book warn about Ikhfāʾ before ك and ق, as here?",
@@ -2421,7 +2831,9 @@
   "spot": [
     {
       "id": "ch08-s001",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "quran": "9:101",
       "ar": "وَمِمَّنْ حَوْلَكُم مِّنَ ٱلْأَعْرَابِ مُنَٰفِقُونَ ۖ وَمِنْ أَهْلِ ٱلْمَدِينَةِ ۖ مَرَدُوا۟ عَلَى ٱلنِّفَاقِ لَا تَعْلَمُهُمْ ۖ نَحْنُ نَعْلَمُهُمْ ۚ سَنُعَذِّبُهُم مَّرَّتَيْنِ ثُمَّ يُرَدُّونَ إِلَىٰ عَذَابٍ عَظِيمٍ",
       "word": "وَمِنْ أَهْلِ",
@@ -2447,7 +2859,9 @@
     },
     {
       "id": "ch08-s002",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "quran": "2:221",
       "ar": "وَلَا تُنكِحُوا۟ ٱلْمُشْرِكِينَ حَتَّىٰ يُؤْمِنُوا۟ ۚ وَلَعَبْدٌ مُّؤْمِنٌ خَيْرٌ مِّن مُّشْرِكٍ وَلَوْ أَعْجَبَكُمْ",
       "word": "مُّؤْمِنٌ خَيْرٌ",
@@ -2473,7 +2887,9 @@
     },
     {
       "id": "ch08-s003",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "quran": "7:43",
       "ar": "وَنَزَعْنَا مَا فِى صُدُورِهِم مِّنْ غِلٍّ تَجْرِى مِن تَحْتِهِمُ ٱلْأَنْهَٰرُ",
       "word": "مِّنْ غِلٍّ",
@@ -2499,7 +2915,9 @@
     },
     {
       "id": "ch08-s004",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "quran": "4:123",
       "ar": "لَّيْسَ بِأَمَانِيِّكُمْ وَلَآ أَمَانِىِّ أَهْلِ ٱلْكِتَٰبِ ۗ مَن يَعْمَلْ سُوٓءًا يُجْزَ بِهِۦ وَلَا يَجِدْ لَهُۥ مِن دُونِ ٱللَّهِ وَلِيًّا وَلَا نَصِيرًا",
       "word": "مَن يَعْمَلْ",
@@ -2525,7 +2943,9 @@
     },
     {
       "id": "ch08-s005",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "quran": "21:104",
       "ar": "يَوْمَ نَطْوِى ٱلسَّمَآءَ كَطَىِّ ٱلسِّجِلِّ لِلْكُتُبِ ۚ كَمَا بَدَأْنَآ أَوَّلَ خَلْقٍ نُّعِيدُهُۥ ۚ وَعْدًا عَلَيْنَآ ۚ إِنَّا كُنَّا فَٰعِلِينَ",
       "word": "خَلْقٍ نُّعِيدُهُۥ",
@@ -2551,7 +2971,9 @@
     },
     {
       "id": "ch08-s006",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "quran": "39:62",
       "ar": "ٱللَّهُ خَٰلِقُ كُلِّ شَىْءٍ ۖ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ وَكِيلٌ",
       "word": "شَىْءٍ وَكِيلٌ",
@@ -2577,7 +2999,9 @@
     },
     {
       "id": "ch08-s007",
-      "rules": ["idgham-no-ghunnah"],
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
       "quran": "22:54",
       "ar": "وَلِيَعْلَمَ ٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّكَ فَيُؤْمِنُوا۟ بِهِۦ فَتُخْبِتَ لَهُۥ قُلُوبُهُمْ ۗ وَإِنَّ ٱللَّهَ لَهَادِ ٱلَّذِينَ ءَامَنُوٓا۟ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
       "word": "مِن رَّبِّكَ",
@@ -2603,7 +3027,9 @@
     },
     {
       "id": "ch08-s008",
-      "rules": ["idgham-no-ghunnah"],
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
       "quran": "2:248",
       "ar": "وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ ءَايَةَ مُلْكِهِۦٓ أَن يَأْتِيَكُمُ ٱلتَّابُوتُ فِيهِ سَكِينَةٌ مِّن رَّبِّكُمْ وَبَقِيَّةٌ مِّمَّا تَرَكَ ءَالُ مُوسَىٰ وَءَالُ هَٰرُونَ تَحْمِلُهُ ٱلْمَلَٰٓئِكَةُ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ",
       "word": "لَـَٔايَةً لَّكُمْ",
@@ -2629,7 +3055,9 @@
     },
     {
       "id": "ch08-s009",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "quran": "10:3",
       "ar": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۖ يُدَبِّرُ ٱلْأَمْرَ ۖ مَا مِن شَفِيعٍ إِلَّا مِنۢ بَعْدِ إِذْنِهِۦ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ فَٱعْبُدُوهُ ۚ أَفَلَا تَذَكَّرُونَ",
       "word": "مِنۢ بَعْدِ",
@@ -2655,7 +3083,9 @@
     },
     {
       "id": "ch08-s010",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "quran": "2:207",
       "ar": "وَمِنَ ٱلنَّاسِ مَن يَشْرِى نَفْسَهُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ ۗ وَٱللَّهُ رَءُوفٌۢ بِٱلْعِبَادِ",
       "word": "رَءُوفٌۢ بِٱلْعِبَادِ",
@@ -2681,7 +3111,9 @@
     },
     {
       "id": "ch08-s011",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "quran": "2:67",
       "ar": "وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِۦٓ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا۟ بَقَرَةً ۖ قَالُوٓا۟ أَتَتَّخِذُنَا هُزُوًا ۖ قَالَ أَعُوذُ بِٱللَّهِ أَنْ أَكُونَ مِنَ ٱلْجَٰهِلِينَ",
       "word": "أَن تَذْبَحُوا۟",
@@ -2707,7 +3139,9 @@
     },
     {
       "id": "ch08-s012",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "quran": "9:121",
       "ar": "وَلَا يُنفِقُونَ نَفَقَةً صَغِيرَةً وَلَا كَبِيرَةً وَلَا يَقْطَعُونَ وَادِيًا إِلَّا كُتِبَ لَهُمْ لِيَجْزِيَهُمُ ٱللَّهُ أَحْسَنَ مَا كَانُوا۟ يَعْمَلُونَ",
       "word": "نَفَقَةً صَغِيرَةً",
@@ -2733,7 +3167,10 @@
     },
     {
       "id": "ch08-s013",
-      "rules": ["idgham-ghunnah", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
       "quran": "2:8",
       "ar": "وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْـَٔاخِرِ وَمَا هُم بِمُؤْمِنِينَ",
       "word": "ءَامَنَّا",
@@ -2759,7 +3196,9 @@
     },
     {
       "id": "ch08-s014",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "quran": "13:4",
       "ar": "وَفِى ٱلْأَرْضِ قِطَعٌ مُّتَجَٰوِرَٰتٌ وَجَنَّٰتٌ مِّنْ أَعْنَٰبٍ وَزَرْعٌ وَنَخِيلٌ صِنْوَانٌ وَغَيْرُ صِنْوَانٍ يُسْقَىٰ بِمَآءٍ وَٰحِدٍ وَنُفَضِّلُ بَعْضَهَا عَلَىٰ بَعْضٍ فِى ٱلْأُكُلِ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَٰتٍ لِّقَوْمٍ يَعْقِلُونَ",
       "word": "صِنْوَانٌ",
@@ -2785,7 +3224,9 @@
     },
     {
       "id": "ch08-s015",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "quran": "61:4",
       "ar": "إِنَّ ٱللَّهَ يُحِبُّ ٱلَّذِينَ يُقَٰتِلُونَ فِى سَبِيلِهِۦ صَفًّا كَأَنَّهُم بُنْيَٰنٌ مَّرْصُوصٌ",
       "word": "بُنْيَٰنٌ",
@@ -2811,7 +3252,9 @@
     },
     {
       "id": "ch08-s016",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "quran": "61:4",
       "ar": "إِنَّ ٱللَّهَ يُحِبُّ ٱلَّذِينَ يُقَٰتِلُونَ فِى سَبِيلِهِۦ صَفًّا كَأَنَّهُم بُنْيَٰنٌ مَّرْصُوصٌ",
       "word": "بُنْيَٰنٌ مَّرْصُوصٌ",
@@ -2837,7 +3280,9 @@
     },
     {
       "id": "ch08-s017",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "quran": "2:85",
       "ar": "فَمَا جَزَآءُ مَن يَفْعَلُ ذَٰلِكَ مِنكُمْ إِلَّا خِزْىٌ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا ۖ",
       "word": "ٱلدُّنْيَا",
@@ -2863,7 +3308,9 @@
     },
     {
       "id": "ch08-s018",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "quran": "3:112",
       "ar": "ذَٰلِكَ بِأَنَّهُمْ كَانُوا۟ يَكْفُرُونَ بِـَٔايَٰتِ ٱللَّهِ وَيَقْتُلُونَ ٱلْأَنۢبِيَآءَ بِغَيْرِ حَقٍّ",
       "word": "ٱلْأَنۢبِيَآءَ",
@@ -2889,7 +3336,9 @@
     },
     {
       "id": "ch08-s019",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "quran": "2:65",
       "ar": "وَلَقَدْ عَلِمْتُمُ ٱلَّذِينَ ٱعْتَدَوْا۟ مِنكُمْ فِى ٱلسَّبْتِ فَقُلْنَا لَهُمْ كُونُوا۟ قِرَدَةً خَٰسِـِٔينَ",
       "word": "مِنكُمْ",
@@ -3088,7 +3537,10 @@
     },
     {
       "id": "ch08-e005",
-      "rules": ["idgham-ghunnah", "idgham-no-ghunnah"],
+      "rules": [
+        "idgham-ghunnah",
+        "idgham-no-ghunnah"
+      ],
       "task": "Task 2.1",
       "kind": "choice",
       "plain": true,
@@ -3135,7 +3587,9 @@
     },
     {
       "id": "ch08-e006",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "task": "Task 2.2",
       "kind": "choice",
       "plain": true,
@@ -3182,7 +3636,9 @@
     },
     {
       "id": "ch08-e007",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "task": "Task 2.3",
       "kind": "choice",
       "plain": true,
@@ -3229,7 +3685,9 @@
     },
     {
       "id": "ch08-e008",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "task": "Task 2.4",
       "kind": "choice",
       "plain": true,
@@ -3276,7 +3734,9 @@
     },
     {
       "id": "ch08-e009",
-      "rules": ["idgham-no-ghunnah"],
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
       "task": "Task 2.5",
       "kind": "choice",
       "plain": true,
@@ -3323,7 +3783,9 @@
     },
     {
       "id": "ch08-e010",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "task": "Task 2.6",
       "kind": "choice",
       "plain": true,
@@ -3370,7 +3832,10 @@
     },
     {
       "id": "ch08-e011",
-      "rules": ["idgham-ghunnah", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
       "task": "Task 3.1",
       "kind": "choice",
       "quran": "26:220",
@@ -3405,7 +3870,9 @@
     },
     {
       "id": "ch08-e012",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "task": "Task 3.2",
       "kind": "choice",
       "quran": "6:37",
@@ -3440,7 +3907,10 @@
     },
     {
       "id": "ch08-e013",
-      "rules": ["idgham-ghunnah", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
       "task": "Task 3.3",
       "kind": "choice",
       "quran": "61:4",
@@ -3475,7 +3945,9 @@
     },
     {
       "id": "ch08-e014",
-      "rules": ["izhar"],
+      "rules": [
+        "izhar"
+      ],
       "task": "Task 3.3",
       "kind": "choice",
       "quran": "61:4",
@@ -3510,7 +3982,9 @@
     },
     {
       "id": "ch08-e015",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "task": "Task 3.4",
       "kind": "choice",
       "quran": "28:34",
@@ -3545,7 +4019,9 @@
     },
     {
       "id": "ch08-e016",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "task": "Task 3.4",
       "kind": "choice",
       "quran": "28:34",
@@ -3580,7 +4056,10 @@
     },
     {
       "id": "ch08-e017",
-      "rules": ["idgham-ghunnah", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
       "task": "Task 3.5",
       "kind": "choice",
       "quran": "28:38",
@@ -3615,7 +4094,10 @@
     },
     {
       "id": "ch08-e018",
-      "rules": ["idgham-ghunnah", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
       "task": "Task 3.5",
       "kind": "choice",
       "quran": "28:38",
@@ -3650,7 +4132,9 @@
     },
     {
       "id": "ch08-e019",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "task": "Task 3.6",
       "kind": "choice",
       "quran": "5:76",
@@ -3685,7 +4169,9 @@
     },
     {
       "id": "ch08-e020",
-      "rules": ["idgham-ghunnah"],
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "task": "Task 3.6",
       "kind": "choice",
       "quran": "5:76",
@@ -3720,7 +4206,9 @@
     },
     {
       "id": "ch08-e021",
-      "rules": ["ikhfa"],
+      "rules": [
+        "ikhfa"
+      ],
       "task": "Task 3.7",
       "kind": "choice",
       "quran": "5:108",
@@ -3755,7 +4243,9 @@
     },
     {
       "id": "ch08-e022",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "task": "Task 3.7",
       "kind": "choice",
       "quran": "5:108",
@@ -3790,7 +4280,10 @@
     },
     {
       "id": "ch08-e023",
-      "rules": ["idgham-ghunnah", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
       "task": "Task 3.8",
       "kind": "choice",
       "quran": "6:36",

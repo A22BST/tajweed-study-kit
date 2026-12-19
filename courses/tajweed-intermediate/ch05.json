@@ -381,7 +381,9 @@
     },
     {
       "id": "ch05-c013",
-      "rules": ["madd-connected"],
+      "rules": [
+        "madd-connected"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -398,7 +400,9 @@
     },
     {
       "id": "ch05-c022",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -416,7 +420,9 @@
     },
     {
       "id": "ch05-c055",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 1,
       "front": {
         "ar": "ـّ",
@@ -435,7 +441,9 @@
     },
     {
       "id": "ch05-c053",
-      "rules": ["madd-symbol-between"],
+      "rules": [
+        "madd-symbol-between"
+      ],
       "step": 1,
       "front": {
         "ar": "ـۥ ـۦ",
@@ -453,7 +461,9 @@
     },
     {
       "id": "ch05-c054",
-      "rules": ["madd-symbol-hamzah"],
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
       "step": 1,
       "front": {
         "ar": "ـۥٓ ـۦٓ",
@@ -472,7 +482,9 @@
     },
     {
       "id": "ch05-c041",
-      "rules": ["lin-no-madd"],
+      "rules": [
+        "lin-no-madd"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -506,7 +518,9 @@
     },
     {
       "id": "ch05-c005",
-      "rules": ["madd-connected"],
+      "rules": [
+        "madd-connected"
+      ],
       "step": 2,
       "front": {
         "ar": "الْمَدُّ الْمُتَّصِلُ",
@@ -524,7 +538,9 @@
     },
     {
       "id": "ch05-c006",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 2,
       "front": {
         "ar": "الْمَدُّ الْمُنْفَصِلُ",
@@ -542,7 +558,10 @@
     },
     {
       "id": "ch05-c016",
-      "rules": ["madd-connected", "madd-disconnected"],
+      "rules": [
+        "madd-connected",
+        "madd-disconnected"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -560,7 +579,9 @@
     },
     {
       "id": "ch05-c024",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 2,
       "front": {
         "ar": "مَدٌّ لَازِمٌ",
@@ -578,7 +599,9 @@
     },
     {
       "id": "ch05-c023",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 2,
       "front": {
         "ar": "ٱلْحَآقَّةُ",
@@ -598,7 +621,9 @@
     },
     {
       "id": "ch05-c029",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -616,7 +641,9 @@
     },
     {
       "id": "ch05-c031",
-      "rules": ["madd-temporary"],
+      "rules": [
+        "madd-temporary"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -634,7 +661,9 @@
     },
     {
       "id": "ch05-c042",
-      "rules": ["madd-lin"],
+      "rules": [
+        "madd-lin"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -652,7 +681,9 @@
     },
     {
       "id": "ch05-c008",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 3,
       "front": {
         "ar": "بِمَآ أُنزِلَ",
@@ -671,7 +702,9 @@
     },
     {
       "id": "ch05-c009",
-      "rules": ["madd-connected"],
+      "rules": [
+        "madd-connected"
+      ],
       "step": 3,
       "front": {
         "ar": "أُو۟لَٰٓئِكَ",
@@ -690,7 +723,9 @@
     },
     {
       "id": "ch05-c010",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 3,
       "front": {
         "ar": "حَتَّىٰٓ إِذَا",
@@ -709,7 +744,9 @@
     },
     {
       "id": "ch05-c007",
-      "rules": ["madd-connected"],
+      "rules": [
+        "madd-connected"
+      ],
       "step": 3,
       "front": {
         "ar": "عِشَآءً",
@@ -728,7 +765,10 @@
     },
     {
       "id": "ch05-c011",
-      "rules": ["madd-connected", "madd-disconnected"],
+      "rules": [
+        "madd-connected",
+        "madd-disconnected"
+      ],
       "step": 3,
       "front": {
         "ar": "وَجَآءُوٓ أَبَاهُمْ",
@@ -748,7 +788,10 @@
     },
     {
       "id": "ch05-c012",
-      "rules": ["madd-disconnected", "madd-connected"],
+      "rules": [
+        "madd-disconnected",
+        "madd-connected"
+      ],
       "step": 3,
       "front": {
         "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ",
@@ -768,7 +811,9 @@
     },
     {
       "id": "ch05-c025",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 3,
       "front": {
         "ar": "ٱلضَّآلِّينَ",
@@ -787,7 +832,9 @@
     },
     {
       "id": "ch05-c026",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 3,
       "front": {
         "ar": "أَتُحَآجُّونَنَا",
@@ -806,7 +853,9 @@
     },
     {
       "id": "ch05-c027",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 3,
       "front": {
         "ar": "ءَآلْـَٰٔنَ",
@@ -825,7 +874,9 @@
     },
     {
       "id": "ch05-c028",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 3,
       "front": {
         "ar": "ءَآللَّهُ",
@@ -844,7 +895,9 @@
     },
     {
       "id": "ch05-c032",
-      "rules": ["madd-temporary"],
+      "rules": [
+        "madd-temporary"
+      ],
       "step": 3,
       "front": {
         "ar": "ٱلْعَٰلَمِينَ",
@@ -863,7 +916,9 @@
     },
     {
       "id": "ch05-c033",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "step": 3,
       "front": {
         "ar": "وَٱلْفُرْقَانَ",
@@ -883,7 +938,9 @@
     },
     {
       "id": "ch05-c035",
-      "rules": ["madd-symbol-between"],
+      "rules": [
+        "madd-symbol-between"
+      ],
       "step": 3,
       "front": {
         "ar": "بِهِۦ وَذِكْرَىٰ",
@@ -902,7 +959,9 @@
     },
     {
       "id": "ch05-c037",
-      "rules": ["madd-symbol-hamzah"],
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
       "step": 3,
       "front": {
         "ar": "أَضْطَرُّهُۥٓ إِلَىٰ",
@@ -921,7 +980,9 @@
     },
     {
       "id": "ch05-c036",
-      "rules": ["madd-symbol-hamzah"],
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
       "step": 3,
       "front": {
         "ar": "رَبِّهِۦٓ أَنْ",
@@ -941,7 +1002,10 @@
     },
     {
       "id": "ch05-c038",
-      "rules": ["madd-symbol-between", "madd-symbol-hamzah"],
+      "rules": [
+        "madd-symbol-between",
+        "madd-symbol-hamzah"
+      ],
       "step": 3,
       "front": {
         "ar": "لَهُۥ رَبُّهُۥٓ",
@@ -960,7 +1024,9 @@
     },
     {
       "id": "ch05-c043",
-      "rules": ["madd-lin"],
+      "rules": [
+        "madd-lin"
+      ],
       "step": 3,
       "front": {
         "ar": "قُرَيْشٍ",
@@ -979,7 +1045,9 @@
     },
     {
       "id": "ch05-c045",
-      "rules": ["lin-no-madd"],
+      "rules": [
+        "lin-no-madd"
+      ],
       "step": 3,
       "front": {
         "ar": "مِنْ خَيْرٍ",
@@ -998,7 +1066,9 @@
     },
     {
       "id": "ch05-c050",
-      "rules": ["madd-temporary"],
+      "rules": [
+        "madd-temporary"
+      ],
       "step": 3,
       "front": {
         "ar": "نَسْتَعِينُ",
@@ -1016,8 +1086,31 @@
       "source": "p. 62"
     },
     {
+      "id": "ch05-c056",
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
+      "front": {
+        "ar": "ـۥٓ  ـۦٓ",
+        "en": "Small wāw or yāʾ with the madd sign, at the end of a word"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd letter symbol before a hamzah** -- when you join to the next word, extend **2 or 4 counts**. Stop on the word: no Madd. (Without the madd sign: 2 counts when joining.)"
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "madd"
+      ],
+      "source": "p. 58"
+    },
+    {
       "id": "ch05-c014",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1035,7 +1128,9 @@
     },
     {
       "id": "ch05-c015",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1054,7 +1149,9 @@
     },
     {
       "id": "ch05-c017",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 4,
       "front": {
         "ar": "يَٰٓأَيُّهَا",
@@ -1074,7 +1171,9 @@
     },
     {
       "id": "ch05-c020",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 4,
       "front": {
         "ar": "يَٰٓأَهْلَ",
@@ -1093,7 +1192,10 @@
     },
     {
       "id": "ch05-c018",
-      "rules": ["madd-disconnected", "madd-connected"],
+      "rules": [
+        "madd-disconnected",
+        "madd-connected"
+      ],
       "step": 4,
       "front": {
         "ar": "هَٰٓؤُلَآءِ",
@@ -1114,7 +1216,9 @@
     },
     {
       "id": "ch05-c019",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 4,
       "front": {
         "ar": "هَٰٓأَنتُمْ",
@@ -1134,7 +1238,9 @@
     },
     {
       "id": "ch05-c021",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1152,7 +1258,9 @@
     },
     {
       "id": "ch05-c030",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1169,7 +1277,9 @@
     },
     {
       "id": "ch05-c034",
-      "rules": ["madd-temporary"],
+      "rules": [
+        "madd-temporary"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1188,7 +1298,9 @@
     },
     {
       "id": "ch05-c039",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "step": 4,
       "front": {
         "ar": "إِبْرَٰهِـۧمَ",
@@ -1208,7 +1320,9 @@
     },
     {
       "id": "ch05-c040",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "step": 4,
       "front": {
         "ar": "يَسْتَوُۥنَ",
@@ -1228,7 +1342,9 @@
     },
     {
       "id": "ch05-c044",
-      "rules": ["lin-no-madd"],
+      "rules": [
+        "lin-no-madd"
+      ],
       "step": 4,
       "front": {
         "ar": "يَوْمًا",
@@ -1248,7 +1364,9 @@
     },
     {
       "id": "ch05-c046",
-      "rules": ["lin-no-madd"],
+      "rules": [
+        "lin-no-madd"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1265,7 +1383,9 @@
     },
     {
       "id": "ch05-c047",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "step": 4,
       "front": {
         "ar": "هَلْ ءَامَنُكُمْ",
@@ -1285,7 +1405,9 @@
     },
     {
       "id": "ch05-c048",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 4,
       "front": {
         "ar": "مَآ أَنَا۠",
@@ -1305,7 +1427,9 @@
     },
     {
       "id": "ch05-c049",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "step": 4,
       "front": {
         "ar": "إِلَّا هُوَ",
@@ -1327,7 +1451,9 @@
   "quiz": [
     {
       "id": "ch05-q026",
-      "rules": ["lin-no-madd"],
+      "rules": [
+        "lin-no-madd"
+      ],
       "step": 1,
       "prompt": {
         "en": "Which letters are līn letters?",
@@ -1350,6 +1476,34 @@
       "correct": 0,
       "explanation": "Līn letters are wāw sākinah and yāʾ sākinah preceded by fatḥah; after a matching vowel they would be Madd letters.",
       "source": "p. 60"
+    },
+    {
+      "id": "ch05-q036",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـٓ"
+      },
+      "options": [
+        {
+          "en": "Extend for more than 2 counts"
+        },
+        {
+          "en": "Exactly 2 counts"
+        },
+        {
+          "en": "The letter is silent"
+        },
+        {
+          "en": "Pause without a breath"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The madd sign marks a Secondary Madd.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 52"
     },
     {
       "id": "ch05-q005",
@@ -1378,7 +1532,9 @@
     },
     {
       "id": "ch05-q021",
-      "rules": ["madd-temporary"],
+      "rules": [
+        "madd-temporary"
+      ],
       "step": 2,
       "prompt": {
         "en": "Which Secondary Madd is NOT marked with the Madd symbol ـٓ?",
@@ -1404,7 +1560,9 @@
     },
     {
       "id": "ch05-q001",
-      "rules": ["madd-connected"],
+      "rules": [
+        "madd-connected"
+      ],
       "step": 2,
       "prompt": {
         "en": "How many counts for Connected Madd (الْمَدُّ الْمُتَّصِلُ)?",
@@ -1430,7 +1588,9 @@
     },
     {
       "id": "ch05-q002",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 2,
       "prompt": {
         "en": "How many counts for Disconnected Madd (الْمَدُّ الْمُنْفَصِلُ) when you apply it?",
@@ -1456,7 +1616,9 @@
     },
     {
       "id": "ch05-q003",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 2,
       "prompt": {
         "en": "How many counts for Madd Lāzim?",
@@ -1482,7 +1644,9 @@
     },
     {
       "id": "ch05-q034",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 2,
       "prompt": {
         "en": "What is the longest any letter is extended in the Qurʾān?",
@@ -1508,7 +1672,9 @@
     },
     {
       "id": "ch05-q004",
-      "rules": ["madd-temporary"],
+      "rules": [
+        "madd-temporary"
+      ],
       "step": 2,
       "prompt": {
         "en": "How many counts for Temporary Madd?",
@@ -1534,7 +1700,9 @@
     },
     {
       "id": "ch05-q016",
-      "rules": ["madd-connected"],
+      "rules": [
+        "madd-connected"
+      ],
       "step": 3,
       "prompt": {
         "en": "How long is the alif in ʾisrāʾīla?",
@@ -1561,7 +1729,9 @@
     },
     {
       "id": "ch05-q017",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 3,
       "prompt": {
         "en": "How long is the final wāw of jāʾū?",
@@ -1588,7 +1758,9 @@
     },
     {
       "id": "ch05-q008",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 3,
       "prompt": {
         "en": "How many counts for the alif immediately before the doubled lām in aḍ-ḍāllīn?",
@@ -1615,7 +1787,9 @@
     },
     {
       "id": "ch05-q009",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 3,
       "prompt": {
         "en": "What triggers the Madd on the alif in this word?",
@@ -1642,7 +1816,9 @@
     },
     {
       "id": "ch05-q010",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which Madd is on the first alif?",
@@ -1669,7 +1845,9 @@
     },
     {
       "id": "ch05-q011",
-      "rules": ["madd-temporary"],
+      "rules": [
+        "madd-temporary"
+      ],
       "step": 3,
       "prompt": {
         "en": "You stop on this word. How long can the yāʾ be?",
@@ -1696,7 +1874,9 @@
     },
     {
       "id": "ch05-q012",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "step": 3,
       "prompt": {
         "en": "You do NOT stop on wal-furqāna. How long is its alif?",
@@ -1723,7 +1903,9 @@
     },
     {
       "id": "ch05-q023",
-      "rules": ["madd-symbol-between"],
+      "rules": [
+        "madd-symbol-between"
+      ],
       "step": 3,
       "prompt": {
         "en": "You keep reading. How long is the small wāw of lahū?",
@@ -1750,7 +1932,9 @@
     },
     {
       "id": "ch05-q022",
-      "rules": ["madd-symbol-hamzah"],
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
       "step": 3,
       "prompt": {
         "en": "You keep reading. How long is the small wāw of rabbuhū?",
@@ -1777,7 +1961,9 @@
     },
     {
       "id": "ch05-q024",
-      "rules": ["madd-symbol-hamzah"],
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
       "step": 3,
       "prompt": {
         "en": "You stop on rabbuhū. What happens to the small wāw?",
@@ -1804,7 +1990,9 @@
     },
     {
       "id": "ch05-q027",
-      "rules": ["madd-lin"],
+      "rules": [
+        "madd-lin"
+      ],
       "step": 3,
       "prompt": {
         "en": "You stop here. How long is the yāʾ?",
@@ -1831,7 +2019,9 @@
     },
     {
       "id": "ch05-q029",
-      "rules": ["lin-no-madd"],
+      "rules": [
+        "lin-no-madd"
+      ],
       "step": 3,
       "prompt": {
         "en": "You keep reading. Madd on the yāʾ of khayrin?",
@@ -1858,7 +2048,9 @@
     },
     {
       "id": "ch05-q006",
-      "rules": ["madd-connected"],
+      "rules": [
+        "madd-connected"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which Madd applies to the alif in sawāʾun?",
@@ -1885,7 +2077,9 @@
     },
     {
       "id": "ch05-q007",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which Madd applies to the alif at the end of ʿalaynā?",
@@ -1912,7 +2106,9 @@
     },
     {
       "id": "ch05-q032",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which Madd applies to the wāw of liyazdādū?",
@@ -1938,8 +2134,38 @@
       "source": "p. 64"
     },
     {
+      "id": "ch05-q037",
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
+      "prompt": {
+        "en": "Small wāw or yāʾ with the madd sign, at the end of a word: how long when you join it to the next word?",
+        "ar": "ـۥٓ  ـۦٓ"
+      },
+      "options": [
+        {
+          "en": "2 or 4 counts"
+        },
+        {
+          "en": "6 counts"
+        },
+        {
+          "en": "No Madd at all"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The madd sign shows that a hamzah follows: 2 or 4 counts when joining. Stopping on the word: no Madd.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 58"
+    },
+    {
       "id": "ch05-q018",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 4,
       "prompt": {
         "en": "You choose not to apply Disconnected Madd. How long is the Madd letter then?",
@@ -1965,7 +2191,9 @@
     },
     {
       "id": "ch05-q019",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 4,
       "prompt": {
         "en": "You extended the first Disconnected Madd to 4. What about the next one in the same recitation?",
@@ -1991,7 +2219,9 @@
     },
     {
       "id": "ch05-q013",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 4,
       "prompt": {
         "en": "Which Madd applies here?",
@@ -2018,7 +2248,10 @@
     },
     {
       "id": "ch05-q014",
-      "rules": ["madd-disconnected", "madd-connected"],
+      "rules": [
+        "madd-disconnected",
+        "madd-connected"
+      ],
       "step": 4,
       "prompt": {
         "en": "This word has two Madds. Which pair is right (first, second)?",
@@ -2045,7 +2278,9 @@
     },
     {
       "id": "ch05-q015",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "step": 4,
       "prompt": {
         "en": "Which Madd applies here?",
@@ -2069,7 +2304,9 @@
     },
     {
       "id": "ch05-q020",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "step": 4,
       "prompt": {
         "en": "Which Madd can never happen across two words?",
@@ -2092,7 +2329,9 @@
     },
     {
       "id": "ch05-q025",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "step": 4,
       "prompt": {
         "en": "How long is the small yāʾ inside this word?",
@@ -2119,7 +2358,9 @@
     },
     {
       "id": "ch05-q028",
-      "rules": ["lin-no-madd"],
+      "rules": [
+        "lin-no-madd"
+      ],
       "step": 4,
       "prompt": {
         "en": "You stop on yawman (read yawmā). Madd on the wāw?",
@@ -2146,7 +2387,9 @@
     },
     {
       "id": "ch05-q035",
-      "rules": ["lin-no-madd"],
+      "rules": [
+        "lin-no-madd"
+      ],
       "step": 4,
       "prompt": {
         "en": "Why can alif never be a līn letter?",
@@ -2169,7 +2412,9 @@
     },
     {
       "id": "ch05-q030",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "step": 4,
       "prompt": {
         "en": "The alif after the hamzah in ʾāmanukum: which Madd?",
@@ -2196,7 +2441,9 @@
     },
     {
       "id": "ch05-q031",
-      "rules": ["oval-zero"],
+      "rules": [
+        "oval-zero"
+      ],
       "step": 4,
       "prompt": {
         "en": "What happens to the final alif of ʾanā when you keep reading?",
@@ -2223,7 +2470,9 @@
     },
     {
       "id": "ch05-q033",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "step": 4,
       "prompt": {
         "en": "You stop on huwa. How is it read?",
@@ -2252,7 +2501,9 @@
   "spot": [
     {
       "id": "ch05-s001",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "quran": "2:4",
       "ar": "وَٱلَّذِينَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ وَبِٱلْـَٔاخِرَةِ هُمْ يُوقِنُونَ",
       "word": "بِمَآ",
@@ -2278,7 +2529,9 @@
     },
     {
       "id": "ch05-s002",
-      "rules": ["madd-connected"],
+      "rules": [
+        "madd-connected"
+      ],
       "quran": "12:16",
       "ar": "وَجَآءُوٓ أَبَاهُمْ عِشَآءً يَبْكُونَ",
       "word": "عِشَآءً",
@@ -2304,7 +2557,9 @@
     },
     {
       "id": "ch05-s003",
-      "rules": ["madd-connected"],
+      "rules": [
+        "madd-connected"
+      ],
       "quran": "2:40",
       "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟ نِعْمَتِىَ ٱلَّتِىٓ أَنْعَمْتُ عَلَيْكُمْ وَأَوْفُوا۟ بِعَهْدِىٓ أُوفِ بِعَهْدِكُمْ وَإِيَّٰىَ فَٱرْهَبُونِ",
       "word": "إِسْرَٰٓءِيلَ",
@@ -2330,7 +2585,9 @@
     },
     {
       "id": "ch05-s004",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "ٱلضَّآلِّينَ",
@@ -2356,7 +2613,9 @@
     },
     {
       "id": "ch05-s005",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "quran": "2:139",
       "ar": "قُلْ أَتُحَآجُّونَنَا فِى ٱللَّهِ وَهُوَ رَبُّنَا وَرَبُّكُمْ وَلَنَآ أَعْمَٰلُنَا وَلَكُمْ أَعْمَٰلُكُمْ وَنَحْنُ لَهُۥ مُخْلِصُونَ",
       "word": "أَتُحَآجُّونَنَا",
@@ -2382,7 +2641,9 @@
     },
     {
       "id": "ch05-s006",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "quran": "10:91",
       "ar": "ءَآلْـَٰٔنَ وَقَدْ عَصَيْتَ قَبْلُ وَكُنتَ مِنَ ٱلْمُفْسِدِينَ",
       "word": "ءَآلْـَٰٔنَ",
@@ -2408,7 +2669,9 @@
     },
     {
       "id": "ch05-s007",
-      "rules": ["madd-temporary"],
+      "rules": [
+        "madd-temporary"
+      ],
       "quran": "1:2",
       "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
       "word": "ٱلْعَٰلَمِينَ",
@@ -2434,7 +2697,9 @@
     },
     {
       "id": "ch05-s008",
-      "rules": ["madd-symbol-between"],
+      "rules": [
+        "madd-symbol-between"
+      ],
       "quran": "2:131",
       "ar": "إِذْ قَالَ لَهُۥ رَبُّهُۥٓ أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ ٱلْعَٰلَمِينَ",
       "word": "لَهُۥ",
@@ -2460,7 +2725,9 @@
     },
     {
       "id": "ch05-s009",
-      "rules": ["madd-symbol-hamzah"],
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
       "quran": "2:131",
       "ar": "إِذْ قَالَ لَهُۥ رَبُّهُۥٓ أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ ٱلْعَٰلَمِينَ",
       "word": "رَبُّهُۥٓ",
@@ -2486,7 +2753,9 @@
     },
     {
       "id": "ch05-s010",
-      "rules": ["madd-lin"],
+      "rules": [
+        "madd-lin"
+      ],
       "quran": "106:1",
       "ar": "لِإِيلَٰفِ قُرَيْشٍ",
       "word": "قُرَيْشٍ",
@@ -2512,7 +2781,9 @@
     },
     {
       "id": "ch05-s011",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "quran": "12:16",
       "ar": "وَجَآءُوٓ أَبَاهُمْ عِشَآءً يَبْكُونَ",
       "word": "وَجَآءُوٓ",
@@ -2538,7 +2809,9 @@
     },
     {
       "id": "ch05-s012",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "quran": "2:40",
       "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟ نِعْمَتِىَ ٱلَّتِىٓ أَنْعَمْتُ عَلَيْكُمْ وَأَوْفُوا۟ بِعَهْدِىٓ أُوفِ بِعَهْدِكُمْ وَإِيَّٰىَ فَٱرْهَبُونِ",
       "word": "يَٰبَنِىٓ",
@@ -2564,7 +2837,9 @@
     },
     {
       "id": "ch05-s013",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "quran": "28:38",
       "ar": "وَقَالَ فِرْعَوْنُ يَٰٓأَيُّهَا ٱلْمَلَأُ مَا عَلِمْتُ لَكُم مِّنْ إِلَٰهٍ غَيْرِى فَأَوْقِدْ لِى يَٰهَٰمَٰنُ عَلَى ٱلطِّينِ فَٱجْعَل لِّى صَرْحًا لَّعَلِّىٓ أَطَّلِعُ إِلَىٰٓ إِلَٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ مِنَ ٱلْكَٰذِبِينَ",
       "word": "يَٰٓأَيُّهَا",
@@ -2590,7 +2865,9 @@
     },
     {
       "id": "ch05-s014",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "quran": "2:31",
       "ar": "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمْ صَٰدِقِينَ",
       "word": "هَٰٓؤُلَآءِ",
@@ -2616,7 +2893,9 @@
     },
     {
       "id": "ch05-s015",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "quran": "12:64",
       "ar": "قَالَ هَلْ ءَامَنُكُمْ عَلَيْهِ إِلَّا كَمَآ أَمِنتُكُمْ عَلَىٰٓ أَخِيهِ مِن قَبْلُ ۖ فَٱللَّهُ خَيْرٌ حَٰفِظًا ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
       "word": "ءَامَنُكُمْ",
@@ -2642,7 +2921,9 @@
     },
     {
       "id": "ch05-s016",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "quran": "2:53",
       "ar": "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَٰبَ وَٱلْفُرْقَانَ لَعَلَّكُمْ تَهْتَدُونَ",
       "word": "وَٱلْفُرْقَانَ",
@@ -2668,7 +2949,9 @@
     },
     {
       "id": "ch05-s017",
-      "rules": ["lin-no-madd"],
+      "rules": [
+        "lin-no-madd"
+      ],
       "quran": "2:272",
       "ar": "۞ لَّيْسَ عَلَيْكَ هُدَىٰهُمْ وَلَٰكِنَّ ٱللَّهَ يَهْدِى مَن يَشَآءُ ۗ وَمَا تُنفِقُوا۟ مِنْ خَيْرٍ فَلِأَنفُسِكُمْ ۚ وَمَا تُنفِقُونَ إِلَّا ٱبْتِغَآءَ وَجْهِ ٱللَّهِ ۚ وَمَا تُنفِقُوا۟ مِنْ خَيْرٍ يُوَفَّ إِلَيْكُمْ وَأَنتُمْ لَا تُظْلَمُونَ",
       "word": "خَيْرٍ",
@@ -2695,7 +2978,9 @@
     },
     {
       "id": "ch05-s018",
-      "rules": ["lin-no-madd"],
+      "rules": [
+        "lin-no-madd"
+      ],
       "quran": "2:259",
       "ar": "قَالَ كَمْ لَبِثْتَ ۖ قَالَ لَبِثْتُ يَوْمًا أَوْ بَعْضَ يَوْمٍ ۖ قَالَ بَل لَّبِثْتَ مِا۟ئَةَ عَامٍ",
       "word": "يَوْمًا",
@@ -2721,7 +3006,9 @@
     },
     {
       "id": "ch05-s019",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "quran": "2:258",
       "ar": "أَلَمْ تَرَ إِلَى ٱلَّذِى حَآجَّ إِبْرَٰهِـۧمَ فِى رَبِّهِۦٓ أَنْ ءَاتَىٰهُ ٱللَّهُ ٱلْمُلْكَ",
       "word": "إِبْرَٰهِـۧمَ",
@@ -2747,7 +3034,9 @@
     },
     {
       "id": "ch05-s020",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "quran": "20:98",
       "ar": "إِنَّمَآ إِلَٰهُكُمُ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ ۚ وَسِعَ كُلَّ شَىْءٍ عِلْمًا",
       "word": "هُوَ",
@@ -2775,7 +3064,9 @@
   "exercises": [
     {
       "id": "ch05-e001",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "task": "Task 1",
       "kind": "multi",
       "prompt": {
@@ -2834,7 +3125,9 @@
     },
     {
       "id": "ch05-e002",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2867,7 +3160,9 @@
     },
     {
       "id": "ch05-e003",
-      "rules": ["madd-connected"],
+      "rules": [
+        "madd-connected"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2900,7 +3195,9 @@
     },
     {
       "id": "ch05-e004",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2933,7 +3230,9 @@
     },
     {
       "id": "ch05-e005",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2966,7 +3265,9 @@
     },
     {
       "id": "ch05-e006",
-      "rules": ["lin-no-madd"],
+      "rules": [
+        "lin-no-madd"
+      ],
       "task": "Task 3",
       "kind": "choice",
       "prompt": {
@@ -3010,7 +3311,9 @@
     },
     {
       "id": "ch05-e007",
-      "rules": ["madd-temporary"],
+      "rules": [
+        "madd-temporary"
+      ],
       "task": "Task 3",
       "kind": "choice",
       "prompt": {
@@ -3054,7 +3357,9 @@
     },
     {
       "id": "ch05-e008",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3090,7 +3395,9 @@
     },
     {
       "id": "ch05-e009",
-      "rules": ["madd-lin"],
+      "rules": [
+        "madd-lin"
+      ],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3126,7 +3433,9 @@
     },
     {
       "id": "ch05-e010",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3162,7 +3471,9 @@
     },
     {
       "id": "ch05-e011",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3195,7 +3506,9 @@
     },
     {
       "id": "ch05-e012",
-      "rules": ["oval-zero"],
+      "rules": [
+        "oval-zero"
+      ],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3228,7 +3541,9 @@
     },
     {
       "id": "ch05-e013",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3264,7 +3579,9 @@
     },
     {
       "id": "ch05-e014",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3300,7 +3617,10 @@
     },
     {
       "id": "ch05-e015",
-      "rules": ["madd-temporary", "madd-natural"],
+      "rules": [
+        "madd-temporary",
+        "madd-natural"
+      ],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3336,7 +3656,9 @@
     },
     {
       "id": "ch05-e016",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3372,7 +3694,9 @@
     },
     {
       "id": "ch05-e017",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3408,7 +3732,9 @@
     },
     {
       "id": "ch05-e018",
-      "rules": ["madd-disconnected"],
+      "rules": [
+        "madd-disconnected"
+      ],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3441,7 +3767,9 @@
     },
     {
       "id": "ch05-e019",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3477,7 +3805,9 @@
     },
     {
       "id": "ch05-e020",
-      "rules": ["madd-natural"],
+      "rules": [
+        "madd-natural"
+      ],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3513,7 +3843,10 @@
     },
     {
       "id": "ch05-e021",
-      "rules": ["madd-natural", "not-madd-letter"],
+      "rules": [
+        "madd-natural",
+        "not-madd-letter"
+      ],
       "task": "Task 5",
       "kind": "self",
       "prompt": {

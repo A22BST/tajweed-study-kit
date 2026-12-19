@@ -340,7 +340,9 @@
     },
     {
       "id": "ch02-c004",
-      "rules": ["ayah-end-stop"],
+      "rules": [
+        "ayah-end-stop"
+      ],
       "front": {
         "ar": "",
         "en": "End-of-āyah circle: what should you do there?"
@@ -358,7 +360,9 @@
     },
     {
       "id": "ch02-c005",
-      "rules": ["waqf-lazim"],
+      "rules": [
+        "waqf-lazim"
+      ],
       "front": {
         "ar": "ـۘ",
         "en": "Name and meaning of this sign?"
@@ -377,7 +381,9 @@
     },
     {
       "id": "ch02-c008",
-      "rules": ["waqf-muanaqah"],
+      "rules": [
+        "waqf-muanaqah"
+      ],
       "front": {
         "ar": "ـۛ ـۛ",
         "en": "Name and rule of this pair of three-dot signs?"
@@ -396,7 +402,9 @@
     },
     {
       "id": "ch02-c010",
-      "rules": ["la-no-end"],
+      "rules": [
+        "la-no-end"
+      ],
       "front": {
         "ar": "ـۙ",
         "en": "Meaning of this sign?"
@@ -415,7 +423,9 @@
     },
     {
       "id": "ch02-c013",
-      "rules": ["sila"],
+      "rules": [
+        "sila"
+      ],
       "front": {
         "ar": "ـۖ",
         "en": "Name and meaning of this sign?"
@@ -434,7 +444,9 @@
     },
     {
       "id": "ch02-c015",
-      "rules": ["qila"],
+      "rules": [
+        "qila"
+      ],
       "front": {
         "ar": "ـۗ",
         "en": "Name and meaning of this sign?"
@@ -453,7 +465,9 @@
     },
     {
       "id": "ch02-c017",
-      "rules": ["waqf-jaiz"],
+      "rules": [
+        "waqf-jaiz"
+      ],
       "front": {
         "ar": "ـۚ",
         "en": "Name and meaning of this sign?"
@@ -472,7 +486,9 @@
     },
     {
       "id": "ch02-c019",
-      "rules": ["saktah"],
+      "rules": [
+        "saktah"
+      ],
       "front": {
         "ar": "ـۜ",
         "en": "Name and meaning of this sign?"
@@ -491,7 +507,9 @@
     },
     {
       "id": "ch02-c023",
-      "rules": ["dagger-alif"],
+      "rules": [
+        "dagger-alif"
+      ],
       "front": {
         "ar": "ٱلْكِتَٰبُ",
         "en": "What does the small upright alif tell you?"
@@ -512,7 +530,9 @@
     },
     {
       "id": "ch02-c055",
-      "rules": ["small-waw"],
+      "rules": [
+        "small-waw"
+      ],
       "front": {
         "ar": "ـۥ",
         "en": "A tiny wāw, inside a word or between two words. Meaning?"
@@ -531,7 +551,9 @@
     },
     {
       "id": "ch02-c056",
-      "rules": ["small-ya"],
+      "rules": [
+        "small-ya"
+      ],
       "front": {
         "ar": "ـۦ",
         "en": "A tiny yāʾ. Meaning?"
@@ -550,7 +572,9 @@
     },
     {
       "id": "ch02-c028",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "front": {
         "ar": "ٱلضَّآلِّينَ",
         "en": "What does the wavy sign over the alif mean? How long here?"
@@ -589,7 +613,9 @@
     },
     {
       "id": "ch02-c030",
-      "rules": ["assimilation-identical"],
+      "rules": [
+        "assimilation-identical"
+      ],
       "front": {
         "ar": "يُدْرِككُّمُ",
         "en": "The first kāf has no sign at all. What does that tell you?"
@@ -610,7 +636,9 @@
     },
     {
       "id": "ch02-c031",
-      "rules": ["silent-letter"],
+      "rules": [
+        "silent-letter"
+      ],
       "front": {
         "ar": "يَفْرَحُوا۟",
         "en": "What does the small round zero on the final alif mean?"
@@ -631,7 +659,9 @@
     },
     {
       "id": "ch02-c036",
-      "rules": ["oval-zero"],
+      "rules": [
+        "oval-zero"
+      ],
       "front": {
         "ar": "أَنَا۠",
         "en": "What does the small oval zero on the alif mean?"
@@ -652,7 +682,9 @@
     },
     {
       "id": "ch02-c057",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "front": {
         "ar": "ـۢ",
         "en": "A small mīm on top of a nūn or a tanwīn. Meaning?"
@@ -671,7 +703,9 @@
     },
     {
       "id": "ch02-c043",
-      "rules": ["sajdah"],
+      "rules": [
+        "sajdah"
+      ],
       "front": {
         "ar": "يَسْجُدُونَ ۩",
         "en": "What does the sign after the āyah mean?"
@@ -691,7 +725,9 @@
     },
     {
       "id": "ch02-c044",
-      "rules": ["sajdah"],
+      "rules": [
+        "sajdah"
+      ],
       "front": {
         "ar": "",
         "en": "In a sajdah āyah, what is the line drawn over one word?"
@@ -848,7 +884,10 @@
     },
     {
       "id": "ch02-c053",
-      "rules": ["la-no-end", "ayah-end-stop"],
+      "rules": [
+        "la-no-end",
+        "ayah-end-stop"
+      ],
       "front": {
         "ar": "",
         "en": "Urdu/Turkish Muṣḥaf: an āyah sign with لا on top. What may you do?"
@@ -864,6 +903,146 @@
       ],
       "step": 1,
       "source": "p. 26"
+    },
+    {
+      "id": "ch02-c058",
+      "rules": [
+        "ayah-end-stop"
+      ],
+      "front": {
+        "ar": "۝١",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**End of āyah** -- stop here (the Sunnah). Not stopping is not ḥarām."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "stop"
+      ],
+      "source": "p. 11"
+    },
+    {
+      "id": "ch02-c059",
+      "rules": [
+        "dagger-alif"
+      ],
+      "front": {
+        "ar": "ـٰ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Dagger alif** -- read a full alif: long ā. Never skip it."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani"
+      ],
+      "source": "p. 16"
+    },
+    {
+      "id": "ch02-c060",
+      "rules": [
+        "silent-letter"
+      ],
+      "front": {
+        "ar": "ـ۟",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Round zero** -- the letter is **always silent**, stopping or joining."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "zero"
+      ],
+      "source": "p. 19"
+    },
+    {
+      "id": "ch02-c061",
+      "rules": [
+        "oval-zero"
+      ],
+      "front": {
+        "ar": "ـ۠",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Oval zero** -- silent when **joining**, pronounced when **stopping** (e.g. ʾana / ʾanā)."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "zero"
+      ],
+      "source": "p. 20"
+    },
+    {
+      "id": "ch02-c062",
+      "rules": [
+        "iqlab"
+      ],
+      "front": {
+        "ar": "بٌۢ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Small mīm with tanwīn** -- Iqlāb: when joining, read the tanwīn as **mīm**."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "iqlab"
+      ],
+      "source": "p. 21"
+    },
+    {
+      "id": "ch02-c063",
+      "rules": [
+        "sajdah"
+      ],
+      "front": {
+        "ar": "۩",
+        "en": "Arch-shaped sign at the end of an āyah"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sajdah** -- perform **sujūd** after reading this āyah (Sunnah). A line over a word in that āyah marks the word that calls for sujūd."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "other"
+      ],
+      "source": "p. 22"
+    },
+    {
+      "id": "ch02-c064",
+      "front": {
+        "ar": "۞",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ḥizb quarter** -- **do nothing**: it only marks a new quarter of a ḥizb (1/8 juzʾ)."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "other"
+      ],
+      "source": "p. 22"
     },
     {
       "id": "ch02-c022",
@@ -884,7 +1063,9 @@
     },
     {
       "id": "ch02-c038",
-      "rules": ["oval-zero"],
+      "rules": [
+        "oval-zero"
+      ],
       "front": {
         "ar": "",
         "en": "Where does the oval zero appear? (al-alifāt as-sabʿ)"
@@ -903,7 +1084,9 @@
     },
     {
       "id": "ch02-c042",
-      "rules": ["stop-sukun"],
+      "rules": [
+        "stop-sukun"
+      ],
       "front": {
         "ar": "",
         "en": "When is tanwīn pronounced?"
@@ -920,8 +1103,199 @@
       "source": "p. 21"
     },
     {
+      "id": "ch02-c065",
+      "rules": [
+        "waqf-lazim"
+      ],
+      "front": {
+        "ar": "",
+        "en": "You **must stop** here. Which sign?"
+      },
+      "back": {
+        "ar": "ـۘ",
+        "en": "Lāzim"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "p. 11"
+    },
+    {
+      "id": "ch02-c066",
+      "rules": [
+        "waqf-muanaqah"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Stop at **one of two** places, never both. Which sign?"
+      },
+      "back": {
+        "ar": "ـۛ ـۛ",
+        "en": "Muʿānaqah: stop at one, not both"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "p. 12"
+    },
+    {
+      "id": "ch02-c067",
+      "rules": [
+        "sila"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Better to **continue**. Which sign?"
+      },
+      "back": {
+        "ar": "ـۖ",
+        "en": "Ṣila (al-waṣlu awlā)"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "p. 13"
+    },
+    {
+      "id": "ch02-c068",
+      "rules": [
+        "la-no-end"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Do **not end** your recitation here. Which sign?"
+      },
+      "back": {
+        "ar": "ـۙ",
+        "en": "Lā"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "p. 13"
+    },
+    {
+      "id": "ch02-c069",
+      "rules": [
+        "qila"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Better to **stop**, then continue. Which sign?"
+      },
+      "back": {
+        "ar": "ـۗ",
+        "en": "Qila (al-waqfu awlā)"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "p. 14"
+    },
+    {
+      "id": "ch02-c070",
+      "rules": [
+        "saktah"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Pause **without a breath**. Which sign?"
+      },
+      "back": {
+        "ar": "ـۜ",
+        "en": "Saktah"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "p. 15"
+    },
+    {
+      "id": "ch02-c071",
+      "rules": [
+        "silent-letter"
+      ],
+      "front": {
+        "ar": "",
+        "en": "The letter is **always silent**. Which sign?"
+      },
+      "back": {
+        "ar": "ـ۟",
+        "en": "Round zero"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "zero"
+      ],
+      "source": "p. 19"
+    },
+    {
+      "id": "ch02-c072",
+      "rules": [
+        "oval-zero"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Silent when joining, read when stopping. Which sign?"
+      },
+      "back": {
+        "ar": "ـ۠",
+        "en": "Oval zero"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "zero"
+      ],
+      "source": "p. 20"
+    },
+    {
+      "id": "ch02-c073",
+      "rules": [
+        "iqlab"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Read the nūn or tanwīn as **mīm**. Which sign?"
+      },
+      "back": {
+        "ar": "نۢ",
+        "en": "Small mīm (Iqlāb)"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "iqlab"
+      ],
+      "source": "p. 21"
+    },
+    {
       "id": "ch02-c006",
-      "rules": ["waqf-lazim"],
+      "rules": [
+        "waqf-lazim"
+      ],
       "front": {
         "ar": "يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ",
         "en": "Why must you stop at the sign?"
@@ -940,7 +1314,9 @@
     },
     {
       "id": "ch02-c009",
-      "rules": ["waqf-muanaqah"],
+      "rules": [
+        "waqf-muanaqah"
+      ],
       "front": {
         "ar": "لَا رَيْبَ ۛ فِيهِ ۛ هُدًى",
         "en": "What do the two possible stops give?"
@@ -959,7 +1335,9 @@
     },
     {
       "id": "ch02-c012",
-      "rules": ["la-no-end"],
+      "rules": [
+        "la-no-end"
+      ],
       "front": {
         "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
         "en": "The book shows لا on this āyah end. What if you END here?"
@@ -978,7 +1356,9 @@
     },
     {
       "id": "ch02-c014",
-      "rules": ["sila"],
+      "rules": [
+        "sila"
+      ],
       "front": {
         "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ",
         "en": "What does the sign after كَلَّا ask of you?"
@@ -997,7 +1377,9 @@
     },
     {
       "id": "ch02-c016",
-      "rules": ["qila"],
+      "rules": [
+        "qila"
+      ],
       "front": {
         "ar": "بِرُوحِ ٱلْقُدُسِ ۗ أَفَكُلَّمَا",
         "en": "Stop or continue at the sign?"
@@ -1016,7 +1398,9 @@
     },
     {
       "id": "ch02-c018",
-      "rules": ["waqf-jaiz"],
+      "rules": [
+        "waqf-jaiz"
+      ],
       "front": {
         "ar": "وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ",
         "en": "Stop or continue at the sign?"
@@ -1035,7 +1419,9 @@
     },
     {
       "id": "ch02-c020",
-      "rules": ["saktah"],
+      "rules": [
+        "saktah"
+      ],
       "front": {
         "ar": "عِوَجَا ۜ",
         "en": "Al-Kahf 1-2: why the saktah here?"
@@ -1055,7 +1441,9 @@
     },
     {
       "id": "ch02-c024",
-      "rules": ["small-waw"],
+      "rules": [
+        "small-waw"
+      ],
       "front": {
         "ar": "يَلْوُۥنَ",
         "en": "How many wāws do you pronounce?"
@@ -1075,7 +1463,9 @@
     },
     {
       "id": "ch02-c025",
-      "rules": ["small-waw"],
+      "rules": [
+        "small-waw"
+      ],
       "front": {
         "ar": "حَوْلَهُۥ ذَهَبَ",
         "en": "When is the small wāw pronounced here?"
@@ -1095,7 +1485,10 @@
     },
     {
       "id": "ch02-c026",
-      "rules": ["small-ya", "dagger-alif"],
+      "rules": [
+        "small-ya",
+        "dagger-alif"
+      ],
       "front": {
         "ar": "إِۦلَٰفِهِمْ",
         "en": "How is it read?"
@@ -1115,7 +1508,9 @@
     },
     {
       "id": "ch02-c027",
-      "rules": ["small-ya"],
+      "rules": [
+        "small-ya"
+      ],
       "front": {
         "ar": "مِّثْلِهِۦ وَٱدْعُوا۟",
         "en": "Stopping on مِّثْلِهِۦ vs joining: what changes?"
@@ -1135,7 +1530,9 @@
     },
     {
       "id": "ch02-c032",
-      "rules": ["silent-letter"],
+      "rules": [
+        "silent-letter"
+      ],
       "front": {
         "ar": "لِشَا۟ىْءٍ",
         "en": "How is it pronounced?"
@@ -1155,7 +1552,9 @@
     },
     {
       "id": "ch02-c033",
-      "rules": ["silent-letter"],
+      "rules": [
+        "silent-letter"
+      ],
       "front": {
         "ar": "مِا۟ئَةَ",
         "en": "How is it pronounced?"
@@ -1175,7 +1574,9 @@
     },
     {
       "id": "ch02-c034",
-      "rules": ["silent-letter"],
+      "rules": [
+        "silent-letter"
+      ],
       "front": {
         "ar": "أُو۟لُوا۟",
         "en": "Which letters are silent?"
@@ -1195,7 +1596,9 @@
     },
     {
       "id": "ch02-c035",
-      "rules": ["silent-letter"],
+      "rules": [
+        "silent-letter"
+      ],
       "front": {
         "ar": "تَا۟يْـَٔسُوا۟",
         "en": "How is it pronounced?"
@@ -1215,7 +1618,9 @@
     },
     {
       "id": "ch02-c039",
-      "rules": ["oval-zero"],
+      "rules": [
+        "oval-zero"
+      ],
       "front": {
         "ar": "لَّٰكِنَّا۠",
         "en": "You stop on this word. How is it read?"
@@ -1235,7 +1640,9 @@
     },
     {
       "id": "ch02-c040",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "front": {
         "ar": "ٱلْأَنۢبِيَآءَ",
         "en": "How is the nūn pronounced?"
@@ -1255,7 +1662,10 @@
     },
     {
       "id": "ch02-c041",
-      "rules": ["iqlab", "stop-sukun"],
+      "rules": [
+        "iqlab",
+        "stop-sukun"
+      ],
       "front": {
         "ar": "بِعَذَابٍۭ بَـِٔيسٍۭ",
         "en": "Small mīm on tanwīn: how do you read it joining, and stopping on بَـِٔيسٍۭ?"
@@ -1292,7 +1702,9 @@
     },
     {
       "id": "ch02-c007",
-      "rules": ["waqf-lazim"],
+      "rules": [
+        "waqf-lazim"
+      ],
       "front": {
         "ar": "",
         "en": "Is ignoring a Lāzim sign a sin?"
@@ -1311,7 +1723,9 @@
     },
     {
       "id": "ch02-c011",
-      "rules": ["la-no-end"],
+      "rules": [
+        "la-no-end"
+      ],
       "front": {
         "ar": "",
         "en": "Stopping/pausing vs ending: what is the difference?"
@@ -1330,7 +1744,9 @@
     },
     {
       "id": "ch02-c021",
-      "rules": ["saktah"],
+      "rules": [
+        "saktah"
+      ],
       "front": {
         "ar": "",
         "en": "The saktah occurs in three other places (juzʾ 23, 29, 30). Where?"
@@ -1349,7 +1765,10 @@
     },
     {
       "id": "ch02-c037",
-      "rules": ["silent-letter", "oval-zero"],
+      "rules": [
+        "silent-letter",
+        "oval-zero"
+      ],
       "front": {
         "ar": "",
         "en": "Round zero ـ۟ vs oval zero ـ۠: the difference?"
@@ -1382,12 +1801,69 @@
       ],
       "step": 4,
       "source": "p. 20"
+    },
+    {
+      "id": "ch02-c074",
+      "front": {
+        "ar": "ق",
+        "en": "Also written ز"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Better keep going** (Urdu/Turkish Muṣḥaf) -- stopping weakens the meaning. ز means the same."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "urdu"
+      ],
+      "source": "p. 24"
+    },
+    {
+      "id": "ch02-c075",
+      "front": {
+        "ar": "۵",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Āyah end in another qirāʾah** (Urdu/Turkish Muṣḥaf) -- you may stop and continue, as at an āyah end."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "urdu"
+      ],
+      "source": "pp. 25-26"
+    },
+    {
+      "id": "ch02-c076",
+      "rules": [
+        "la-no-end",
+        "ayah-end-stop"
+      ],
+      "front": {
+        "ar": "ـۙ",
+        "en": "Written on top of an āyah circle"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lā on an āyah end** (Urdu/Turkish Muṣḥaf) -- stop there as usual, but do **not end** your recitation."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "urdu"
+      ],
+      "source": "p. 26"
     }
   ],
   "quiz": [
     {
       "id": "ch02-q001",
-      "rules": ["waqf-lazim"],
+      "rules": [
+        "waqf-lazim"
+      ],
       "prompt": {
         "en": "What does this sign mean?",
         "ar": "ـۘ"
@@ -1416,7 +1892,9 @@
     },
     {
       "id": "ch02-q006",
-      "rules": ["waqf-muanaqah"],
+      "rules": [
+        "waqf-muanaqah"
+      ],
       "prompt": {
         "en": "What do these paired signs mean?",
         "ar": "ـۛ ـۛ"
@@ -1445,7 +1923,9 @@
     },
     {
       "id": "ch02-q007",
-      "rules": ["la-no-end"],
+      "rules": [
+        "la-no-end"
+      ],
       "prompt": {
         "en": "What does this sign mean?",
         "ar": "ـۙ"
@@ -1474,7 +1954,9 @@
     },
     {
       "id": "ch02-q003",
-      "rules": ["sila"],
+      "rules": [
+        "sila"
+      ],
       "prompt": {
         "en": "What does this sign mean?",
         "ar": "ـۖ"
@@ -1503,7 +1985,9 @@
     },
     {
       "id": "ch02-q002",
-      "rules": ["qila"],
+      "rules": [
+        "qila"
+      ],
       "prompt": {
         "en": "What does this sign mean?",
         "ar": "ـۗ"
@@ -1532,7 +2016,9 @@
     },
     {
       "id": "ch02-q004",
-      "rules": ["waqf-jaiz"],
+      "rules": [
+        "waqf-jaiz"
+      ],
       "prompt": {
         "en": "What does this sign mean?",
         "ar": "ـۚ"
@@ -1561,7 +2047,9 @@
     },
     {
       "id": "ch02-q005",
-      "rules": ["saktah"],
+      "rules": [
+        "saktah"
+      ],
       "prompt": {
         "en": "What does this sign mean?",
         "ar": "ـۜ"
@@ -1590,7 +2078,9 @@
     },
     {
       "id": "ch02-q022",
-      "rules": ["assimilation-identical"],
+      "rules": [
+        "assimilation-identical"
+      ],
       "prompt": {
         "en": "The first kāf carries no sign at all. It is:",
         "ar": "يُدْرِككُّمُ"
@@ -1620,7 +2110,9 @@
     },
     {
       "id": "ch02-q023",
-      "rules": ["silent-letter"],
+      "rules": [
+        "silent-letter"
+      ],
       "prompt": {
         "en": "The final alif of يَفْرَحُوا۟ is:",
         "ar": "يَفْرَحُوا۟ بِهَا"
@@ -1650,7 +2142,9 @@
     },
     {
       "id": "ch02-q029",
-      "rules": ["sajdah"],
+      "rules": [
+        "sajdah"
+      ],
       "prompt": {
         "en": "What should you do here?",
         "ar": "يَسْجُدُونَ ۩"
@@ -1868,7 +2362,10 @@
     },
     {
       "id": "ch02-q037",
-      "rules": ["la-no-end", "ayah-end-stop"],
+      "rules": [
+        "la-no-end",
+        "ayah-end-stop"
+      ],
       "prompt": {
         "en": "Urdu/Turkish Muṣḥaf: an āyah sign topped with لا means:"
       },
@@ -1895,8 +2392,469 @@
       ]
     },
     {
+      "id": "ch02-q038",
+      "rules": [
+        "ayah-end-stop"
+      ],
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "۝١"
+      },
+      "options": [
+        {
+          "en": "Stop: the Sunnah"
+        },
+        {
+          "en": "Must stop: joining is ḥarām"
+        },
+        {
+          "en": "Never stop here"
+        },
+        {
+          "en": "Do not end here"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stopping at each āyah end is the Sunnah; not stopping is not ḥarām.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 11"
+    },
+    {
+      "id": "ch02-q039",
+      "rules": [
+        "waqf-lazim"
+      ],
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۘ"
+      },
+      "options": [
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Better to stop"
+        },
+        {
+          "en": "Stop or continue, 50/50"
+        },
+        {
+          "en": "Do not end here"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lāzim: joining would change the meaning.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 11"
+    },
+    {
+      "id": "ch02-q040",
+      "rules": [
+        "waqf-muanaqah"
+      ],
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۛ ـۛ"
+      },
+      "options": [
+        {
+          "en": "Stop at one of the two, not both"
+        },
+        {
+          "en": "Stop at both"
+        },
+        {
+          "en": "Must stop at the first one"
+        },
+        {
+          "en": "Pause without a breath at each"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Al-Waqf al-Mutaʿāniq: stop at either one, then read through the other.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 12"
+    },
+    {
+      "id": "ch02-q041",
+      "rules": [
+        "la-no-end"
+      ],
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۙ"
+      },
+      "options": [
+        {
+          "en": "Do not end here; a breath is fine"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Better to stop"
+        },
+        {
+          "en": "Stop at one of two places"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lā: do not end your recitation (or go to rukūʿ) here.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 13"
+    },
+    {
+      "id": "ch02-q042",
+      "rules": [
+        "sila"
+      ],
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۖ"
+      },
+      "options": [
+        {
+          "en": "Better to continue"
+        },
+        {
+          "en": "Better to stop, then continue"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Stop or continue, 50/50"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ṣila (al-waṣlu awlā): continuing is better. Qila is the opposite.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 13"
+    },
+    {
+      "id": "ch02-q043",
+      "rules": [
+        "qila"
+      ],
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۗ"
+      },
+      "options": [
+        {
+          "en": "Better to continue"
+        },
+        {
+          "en": "Better to stop, then continue"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Pause without a breath"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Qila (al-waqfu awlā): stopping is better. Ṣila is the opposite.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 14"
+    },
+    {
+      "id": "ch02-q044",
+      "rules": [
+        "waqf-jaiz"
+      ],
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۚ"
+      },
+      "options": [
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Better to continue"
+        },
+        {
+          "en": "Stop or continue, equally good"
+        },
+        {
+          "en": "Pause without a breath"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Jīm = waqf jāʾiz, 50/50.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 14"
+    },
+    {
+      "id": "ch02-q045",
+      "rules": [
+        "saktah"
+      ],
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۜ"
+      },
+      "options": [
+        {
+          "en": "Short pause without a breath"
+        },
+        {
+          "en": "Stop and take a breath"
+        },
+        {
+          "en": "Do not end here"
+        },
+        {
+          "en": "Must stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Saktah: a momentary pause, no breath.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 15"
+    },
+    {
+      "id": "ch02-q046",
+      "rules": [
+        "dagger-alif"
+      ],
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـٰ"
+      },
+      "options": [
+        {
+          "en": "Read a long ā"
+        },
+        {
+          "en": "Silent"
+        },
+        {
+          "en": "Read a hamzah"
+        },
+        {
+          "en": "Extend 6 counts"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The dagger alif is a full alif.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 16"
+    },
+    {
+      "id": "ch02-q047",
+      "rules": [
+        "small-waw"
+      ],
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۥ"
+      },
+      "options": [
+        {
+          "en": "Read a long ū (at a word end: only when joining)"
+        },
+        {
+          "en": "Always silent"
+        },
+        {
+          "en": "Read a long ū, even when stopping at the word end"
+        },
+        {
+          "en": "Read a hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "At the end of a word the small wāw is read only when joining.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 17"
+    },
+    {
+      "id": "ch02-q048",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـۡ"
+      },
+      "options": [
+        {
+          "en": "No vowel: pronounce the letter fully"
+        },
+        {
+          "en": "The letter is silent"
+        },
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Silent only when joining"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The head-of-khāʾ sukūn means no vowel. Silence is the round zero.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 18"
+    },
+    {
+      "id": "ch02-q049",
+      "rules": [
+        "silent-letter"
+      ],
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـ۟"
+      },
+      "options": [
+        {
+          "en": "Always silent"
+        },
+        {
+          "en": "Silent only when joining"
+        },
+        {
+          "en": "No vowel: pronounce the letter"
+        },
+        {
+          "en": "Read a long ā"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Round zero = always silent. The oval zero is silent only when joining.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 19"
+    },
+    {
+      "id": "ch02-q050",
+      "rules": [
+        "oval-zero"
+      ],
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "ـ۠"
+      },
+      "options": [
+        {
+          "en": "Silent when joining, read when stopping"
+        },
+        {
+          "en": "Always silent"
+        },
+        {
+          "en": "Always read"
+        },
+        {
+          "en": "Read when joining, silent when stopping"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Oval zero: conditional silent alif (e.g. ʾana / ʾanā).",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 20"
+    },
+    {
+      "id": "ch02-q051",
+      "rules": [
+        "sajdah"
+      ],
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "۩"
+      },
+      "options": [
+        {
+          "en": "Perform sujūd after the āyah"
+        },
+        {
+          "en": "Nothing: a new ḥizb quarter"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Pause without a breath"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sajdah sign: sujūd after the āyah (Sunnah).",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 22"
+    },
+    {
+      "id": "ch02-q052",
+      "prompt": {
+        "en": "What do you do at this sign?",
+        "ar": "۞"
+      },
+      "options": [
+        {
+          "en": "Nothing: a new ḥizb quarter"
+        },
+        {
+          "en": "Perform sujūd"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Better to stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The ḥizb sign has nothing to do with how you read.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 22"
+    },
+    {
       "id": "ch02-q014",
-      "rules": ["ayah-end-stop"],
+      "rules": [
+        "ayah-end-stop"
+      ],
       "prompt": {
         "en": "Not stopping at the end of an āyah is…"
       },
@@ -1965,8 +2923,66 @@
       "source": "pp. 18-20"
     },
     {
+      "id": "ch02-q053",
+      "rules": [
+        "small-ya"
+      ],
+      "prompt": {
+        "en": "Which sign means \"read a long ī\"?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "ar": "ـۦ"
+        },
+        {
+          "ar": "ـۥ"
+        },
+        {
+          "ar": "ـٰ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Small yāʾ = long ī; small wāw = long ū; dagger alif = long ā. At a word end the small yāʾ is read only when joining.",
+      "step": 2,
+      "tags": [
+        "symbol"
+      ],
+      "source": "pp. 16-17"
+    },
+    {
+      "id": "ch02-q054",
+      "rules": [
+        "iqlab"
+      ],
+      "prompt": {
+        "en": "Which sign tells you to read a tanwīn as mīm when joining (Iqlāb)?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "ar": "بٌۢ"
+        },
+        {
+          "ar": "بٌ"
+        },
+        {
+          "ar": "ـۘ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The small mīm on the tanwīn. Plain tanwīn has no mīm; the mīm-shaped stop sign is Lāzim.",
+      "step": 2,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 21"
+    },
+    {
       "id": "ch02-q009",
-      "rules": ["waqf-lazim"],
+      "rules": [
+        "waqf-lazim"
+      ],
       "prompt": {
         "en": "What happens if you join across the sign?",
         "ar": "يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ"
@@ -1993,7 +3009,9 @@
     },
     {
       "id": "ch02-q008",
-      "rules": ["waqf-muanaqah"],
+      "rules": [
+        "waqf-muanaqah"
+      ],
       "prompt": {
         "en": "You stopped at رَيْبَ. What now?",
         "ar": "لَا رَيْبَ ۛ فِيهِ ۛ هُدًى"
@@ -2020,7 +3038,9 @@
     },
     {
       "id": "ch02-q013",
-      "rules": ["la-no-end"],
+      "rules": [
+        "la-no-end"
+      ],
       "prompt": {
         "en": "Why is ENDING your recitation after this āyah wrong?",
         "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ"
@@ -2047,7 +3067,9 @@
     },
     {
       "id": "ch02-q011",
-      "rules": ["qila"],
+      "rules": [
+        "qila"
+      ],
       "prompt": {
         "en": "Which is better at this sign?",
         "ar": "بِرُوحِ ٱلْقُدُسِ ۗ أَفَكُلَّمَا"
@@ -2074,7 +3096,9 @@
     },
     {
       "id": "ch02-q012",
-      "rules": ["sila"],
+      "rules": [
+        "sila"
+      ],
       "prompt": {
         "en": "Which is better at the sign after كَلَّا?",
         "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ"
@@ -2101,7 +3125,9 @@
     },
     {
       "id": "ch02-q010",
-      "rules": ["saktah"],
+      "rules": [
+        "saktah"
+      ],
       "prompt": {
         "en": "If you choose a momentary saktah before āyah 2, how do you treat the sign?",
         "ar": "عِوَجَا ۜ"
@@ -2128,7 +3154,9 @@
     },
     {
       "id": "ch02-q016",
-      "rules": ["small-waw"],
+      "rules": [
+        "small-waw"
+      ],
       "prompt": {
         "en": "How is it read?",
         "ar": "يَلْوُۥنَ"
@@ -2155,7 +3183,9 @@
     },
     {
       "id": "ch02-q017",
-      "rules": ["small-waw"],
+      "rules": [
+        "small-waw"
+      ],
       "prompt": {
         "en": "You STOP on حَوْلَهُۥ. What about the small wāw?",
         "ar": "حَوْلَهُۥ ذَهَبَ"
@@ -2182,7 +3212,9 @@
     },
     {
       "id": "ch02-q018",
-      "rules": ["small-ya"],
+      "rules": [
+        "small-ya"
+      ],
       "prompt": {
         "en": "Joining without a stop, what do you add at the end of مِّثْلِهِۦ?",
         "ar": "مِّثْلِهِۦ وَٱدْعُوا۟"
@@ -2209,7 +3241,10 @@
     },
     {
       "id": "ch02-q019",
-      "rules": ["small-ya", "dagger-alif"],
+      "rules": [
+        "small-ya",
+        "dagger-alif"
+      ],
       "prompt": {
         "en": "How is it read?",
         "ar": "إِۦلَٰفِهِمْ"
@@ -2236,7 +3271,9 @@
     },
     {
       "id": "ch02-q020",
-      "rules": ["madd-lazim"],
+      "rules": [
+        "madd-lazim"
+      ],
       "prompt": {
         "en": "How many counts on the alif here?",
         "ar": "ٱلضَّآلِّينَ"
@@ -2263,7 +3300,9 @@
     },
     {
       "id": "ch02-q024",
-      "rules": ["oval-zero"],
+      "rules": [
+        "oval-zero"
+      ],
       "prompt": {
         "en": "Reading on without stopping, how is أَنَا۠ said?",
         "ar": "قَالَ أَنَا۠ خَيْرٌ"
@@ -2290,7 +3329,9 @@
     },
     {
       "id": "ch02-q025",
-      "rules": ["oval-zero"],
+      "rules": [
+        "oval-zero"
+      ],
       "prompt": {
         "en": "You stop on this word. How is it read?",
         "ar": "لَّٰكِنَّا۠"
@@ -2317,7 +3358,9 @@
     },
     {
       "id": "ch02-q026",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "prompt": {
         "en": "How is the nūn pronounced?",
         "ar": "ٱلْأَنۢبِيَآءَ"
@@ -2344,7 +3387,9 @@
     },
     {
       "id": "ch02-q027",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "prompt": {
         "en": "Joining the two words, how is the tanwīn read?",
         "ar": "رَءُوفٌۢ بِٱلْعِبَادِ"
@@ -2371,7 +3416,10 @@
     },
     {
       "id": "ch02-q028",
-      "rules": ["stop-sukun", "iqlab"],
+      "rules": [
+        "stop-sukun",
+        "iqlab"
+      ],
       "prompt": {
         "en": "You stop on بَـِٔيسٍۭ. What happens to its tanwīn and small mīm?",
         "ar": "بِعَذَابٍۭ بَـِٔيسٍۭ"
@@ -2395,12 +3443,169 @@
       "explanation": "Tanwīn is pronounced only when you keep reading; on a stop it disappears, and the Iqlāb sign with it.",
       "step": 3,
       "source": "p. 21"
+    },
+    {
+      "id": "ch02-q055",
+      "prompt": {
+        "en": "Urdu/Turkish Muṣḥaf: what does this sign mean?",
+        "ar": "ع"
+      },
+      "options": [
+        {
+          "en": "Rukūʿ: a good place to end"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Do not end here"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ع = rukūʿ: a story or teaching ends.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 23"
+    },
+    {
+      "id": "ch02-q056",
+      "prompt": {
+        "en": "Urdu/Turkish Muṣḥaf: what does this sign mean?",
+        "ar": "ص"
+      },
+      "options": [
+        {
+          "en": "May pause for breath; do not end here"
+        },
+        {
+          "en": "Better keep going"
+        },
+        {
+          "en": "Rukūʿ: a good place to end"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ص = rukhṣah, a licence to pause.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 24"
+    },
+    {
+      "id": "ch02-q057",
+      "prompt": {
+        "en": "Urdu/Turkish Muṣḥaf: what do both of these signs mean?",
+        "ar": "ق ز"
+      },
+      "options": [
+        {
+          "en": "Better keep going"
+        },
+        {
+          "en": "Better to stop"
+        },
+        {
+          "en": "May pause; do not end here"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ق and ز are the same: stopping there weakens the meaning.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 24",
+      "plain": true
+    },
+    {
+      "id": "ch02-q058",
+      "prompt": {
+        "en": "Urdu/Turkish Muṣḥaf: what does this sign mean?",
+        "ar": "ط"
+      },
+      "options": [
+        {
+          "en": "Better to stop, but do not end here"
+        },
+        {
+          "en": "Better keep going"
+        },
+        {
+          "en": "Must stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ط = end of a sentence; important information follows.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "pp. 24-25"
+    },
+    {
+      "id": "ch02-q059",
+      "prompt": {
+        "en": "Urdu/Turkish Muṣḥaf: what does this sign mean?",
+        "ar": "۵"
+      },
+      "options": [
+        {
+          "en": "Āyah end in another qirāʾah: you may stop and continue"
+        },
+        {
+          "en": "Must stop"
+        },
+        {
+          "en": "Do nothing: a new ḥizb quarter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "۵ marks an āyah end in another riwāyah (e.g. Warsh); treat it like an āyah end.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 25"
+    },
+    {
+      "id": "ch02-q060",
+      "rules": [
+        "la-no-end",
+        "ayah-end-stop"
+      ],
+      "prompt": {
+        "en": "Urdu/Turkish Muṣḥaf: لا written on top of an āyah circle. What do you do?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Stop there as usual, but do not end your recitation"
+        },
+        {
+          "en": "Do not stop there at all"
+        },
+        {
+          "en": "You must end your recitation there"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stopping at the āyah end is still the Sunnah; you only may not end there (or go to rukūʿ).",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "p. 26"
     }
   ],
   "spot": [
     {
       "id": "ch02-s001",
-      "rules": ["waqf-lazim"],
+      "rules": [
+        "waqf-lazim"
+      ],
       "quran": "6:36",
       "ar": "۞ إِنَّمَا يَسْتَجِيبُ ٱلَّذِينَ يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ يَبْعَثُهُمُ ٱللَّهُ ثُمَّ إِلَيْهِ يُرْجَعُونَ",
       "word": "يَسْمَعُونَ ۘ",
@@ -2426,7 +3631,9 @@
     },
     {
       "id": "ch02-s002",
-      "rules": ["waqf-lazim"],
+      "rules": [
+        "waqf-lazim"
+      ],
       "quran": "10:65",
       "ar": "وَلَا يَحْزُنكَ قَوْلُهُمْ ۘ إِنَّ ٱلْعِزَّةَ لِلَّهِ جَمِيعًا ۚ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
       "word": "قَوْلُهُمْ ۘ",
@@ -2452,7 +3659,9 @@
     },
     {
       "id": "ch02-s003",
-      "rules": ["waqf-muanaqah"],
+      "rules": [
+        "waqf-muanaqah"
+      ],
       "quran": "2:2",
       "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
       "word": "رَيْبَ ۛ",
@@ -2478,7 +3687,9 @@
     },
     {
       "id": "ch02-s004",
-      "rules": ["waqf-muanaqah"],
+      "rules": [
+        "waqf-muanaqah"
+      ],
       "quran": "5:26",
       "ar": "قَالَ فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ ۛ أَرْبَعِينَ سَنَةً ۛ يَتِيهُونَ فِى ٱلْأَرْضِ ۚ فَلَا تَأْسَ عَلَى ٱلْقَوْمِ ٱلْفَٰسِقِينَ",
       "word": "عَلَيْهِمْ ۛ",
@@ -2504,7 +3715,9 @@
     },
     {
       "id": "ch02-s005",
-      "rules": ["la-no-end"],
+      "rules": [
+        "la-no-end"
+      ],
       "quran": "5:9",
       "ar": "وَعَدَ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ ۙ لَهُم مَّغْفِرَةٌ وَأَجْرٌ عَظِيمٌ",
       "word": "ٱلصَّٰلِحَٰتِ ۙ",
@@ -2530,7 +3743,9 @@
     },
     {
       "id": "ch02-s006",
-      "rules": ["sila"],
+      "rules": [
+        "sila"
+      ],
       "quran": "104:4",
       "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ",
       "word": "كَلَّا ۖ",
@@ -2556,7 +3771,9 @@
     },
     {
       "id": "ch02-s007",
-      "rules": ["sila"],
+      "rules": [
+        "sila"
+      ],
       "quran": "6:2",
       "ar": "هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا ۖ وَأَجَلٌ مُّسَمًّى عِندَهُۥ ۖ ثُمَّ أَنتُمْ تَمْتَرُونَ",
       "word": "أَجَلًا ۖ",
@@ -2582,7 +3799,9 @@
     },
     {
       "id": "ch02-s008",
-      "rules": ["qila"],
+      "rules": [
+        "qila"
+      ],
       "quran": "2:87",
       "ar": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَٰبَ وَقَفَّيْنَا مِنۢ بَعْدِهِۦ بِٱلرُّسُلِ ۖ وَءَاتَيْنَا عِيسَى ٱبْنَ مَرْيَمَ ٱلْبَيِّنَٰتِ وَأَيَّدْنَٰهُ بِرُوحِ ٱلْقُدُسِ ۗ أَفَكُلَّمَا جَآءَكُمْ رَسُولٌۢ بِمَا لَا تَهْوَىٰٓ أَنفُسُكُمُ ٱسْتَكْبَرْتُمْ فَفَرِيقًا كَذَّبْتُمْ وَفَرِيقًا تَقْتُلُونَ",
       "word": "ٱلْقُدُسِ ۗ",
@@ -2608,7 +3827,9 @@
     },
     {
       "id": "ch02-s009",
-      "rules": ["waqf-jaiz"],
+      "rules": [
+        "waqf-jaiz"
+      ],
       "quran": "110:3",
       "ar": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
       "word": "وَٱسْتَغْفِرْهُ ۚ",
@@ -2634,7 +3855,9 @@
     },
     {
       "id": "ch02-s010",
-      "rules": ["waqf-jaiz"],
+      "rules": [
+        "waqf-jaiz"
+      ],
       "quran": "6:70",
       "ar": "وَذَرِ ٱلَّذِينَ ٱتَّخَذُوا۟ دِينَهُمْ لَعِبًا وَلَهْوًا وَغَرَّتْهُمُ ٱلْحَيَوٰةُ ٱلدُّنْيَا ۚ وَذَكِّرْ بِهِۦٓ أَن تُبْسَلَ نَفْسٌۢ بِمَا",
       "word": "ٱلدُّنْيَا ۚ",
@@ -2660,7 +3883,9 @@
     },
     {
       "id": "ch02-s011",
-      "rules": ["saktah"],
+      "rules": [
+        "saktah"
+      ],
       "quran": "18:1",
       "ar": "ٱلْحَمْدُ لِلَّهِ ٱلَّذِىٓ أَنزَلَ عَلَىٰ عَبْدِهِ ٱلْكِتَٰبَ وَلَمْ يَجْعَل لَّهُۥ عِوَجَا ۜ",
       "word": "عِوَجَا ۜ",
@@ -2686,7 +3911,9 @@
     },
     {
       "id": "ch02-s012",
-      "rules": ["saktah"],
+      "rules": [
+        "saktah"
+      ],
       "quran": "83:14",
       "ar": "كَلَّا ۖ بَلْ ۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا۟ يَكْسِبُونَ",
       "word": "بَلْ ۜ",
@@ -2712,7 +3939,9 @@
     },
     {
       "id": "ch02-s013",
-      "rules": ["small-waw"],
+      "rules": [
+        "small-waw"
+      ],
       "quran": "3:78",
       "ar": "وَإِنَّ مِنْهُمْ لَفَرِيقًا يَلْوُۥنَ أَلْسِنَتَهُم بِٱلْكِتَٰبِ لِتَحْسَبُوهُ مِنَ ٱلْكِتَٰبِ وَمَا هُوَ مِنَ ٱلْكِتَٰبِ وَيَقُولُونَ هُوَ مِنْ عِندِ ٱللَّهِ وَمَا هُوَ مِنْ عِندِ ٱللَّهِ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ",
       "word": "يَلْوُۥنَ",
@@ -2738,7 +3967,9 @@
     },
     {
       "id": "ch02-s014",
-      "rules": ["silent-letter"],
+      "rules": [
+        "silent-letter"
+      ],
       "quran": "3:120",
       "ar": "إِن تَمْسَسْكُمْ حَسَنَةٌ تَسُؤْهُمْ وَإِن تُصِبْكُمْ سَيِّئَةٌ يَفْرَحُوا۟ بِهَا ۖ وَإِن تَصْبِرُوا۟ وَتَتَّقُوا۟ لَا يَضُرُّكُمْ كَيْدُهُمْ شَيْـًٔا ۗ إِنَّ ٱللَّهَ بِمَا يَعْمَلُونَ مُحِيطٌ",
       "word": "يَفْرَحُوا۟",
@@ -2764,7 +3995,9 @@
     },
     {
       "id": "ch02-s015",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "quran": "2:207",
       "ar": "وَمِنَ ٱلنَّاسِ مَن يَشْرِى نَفْسَهُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ ۗ وَٱللَّهُ رَءُوفٌۢ بِٱلْعِبَادِ",
       "word": "رَءُوفٌۢ",
@@ -2790,7 +4023,9 @@
     },
     {
       "id": "ch02-s016",
-      "rules": ["sajdah"],
+      "rules": [
+        "sajdah"
+      ],
       "quran": "7:206",
       "ar": "إِنَّ ٱلَّذِينَ عِندَ رَبِّكَ لَا يَسْتَكْبِرُونَ عَنْ عِبَادَتِهِۦ وَيُسَبِّحُونَهُۥ وَلَهُۥ يَسْجُدُونَ ۩",
       "word": "يَسْجُدُونَ ۩",
@@ -2841,7 +4076,9 @@
     },
     {
       "id": "ch02-s018",
-      "rules": ["waqf-muanaqah"],
+      "rules": [
+        "waqf-muanaqah"
+      ],
       "quran": "2:2",
       "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
       "word": "فِيهِ ۛ",
@@ -2867,7 +4104,9 @@
     },
     {
       "id": "ch02-s019",
-      "rules": ["small-waw"],
+      "rules": [
+        "small-waw"
+      ],
       "quran": "2:17",
       "ar": "مَثَلُهُمْ كَمَثَلِ ٱلَّذِى ٱسْتَوْقَدَ نَارًا فَلَمَّآ أَضَآءَتْ مَا حَوْلَهُۥ ذَهَبَ ٱللَّهُ بِنُورِهِمْ وَتَرَكَهُمْ فِى ظُلُمَٰتٍ لَّا يُبْصِرُونَ",
       "word": "حَوْلَهُۥ",
@@ -2893,7 +4132,9 @@
     },
     {
       "id": "ch02-s020",
-      "rules": ["oval-zero"],
+      "rules": [
+        "oval-zero"
+      ],
       "quran": "38:76",
       "ar": "قَالَ أَنَا۠ خَيْرٌ مِّنْهُ ۖ خَلَقْتَنِى مِن نَّارٍ وَخَلَقْتَهُۥ مِن طِينٍ",
       "word": "أَنَا۠",
@@ -2921,7 +4162,9 @@
   "exercises": [
     {
       "id": "ch02-e001",
-      "rules": ["sila"],
+      "rules": [
+        "sila"
+      ],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -2984,7 +4227,9 @@
     },
     {
       "id": "ch02-e002",
-      "rules": ["la-no-end"],
+      "rules": [
+        "la-no-end"
+      ],
       "task": "Task 1.2",
       "kind": "choice",
       "prompt": {
@@ -3109,7 +4354,9 @@
     },
     {
       "id": "ch02-e004",
-      "rules": ["iqlab"],
+      "rules": [
+        "iqlab"
+      ],
       "task": "Task 1.4",
       "kind": "choice",
       "prompt": {
@@ -3172,7 +4419,9 @@
     },
     {
       "id": "ch02-e005",
-      "rules": ["waqf-jaiz"],
+      "rules": [
+        "waqf-jaiz"
+      ],
       "task": "Task 1.5",
       "kind": "choice",
       "prompt": {
@@ -3235,7 +4484,9 @@
     },
     {
       "id": "ch02-e006",
-      "rules": ["silent-letter"],
+      "rules": [
+        "silent-letter"
+      ],
       "task": "Task 1.6",
       "kind": "choice",
       "prompt": {
@@ -3360,7 +4611,9 @@
     },
     {
       "id": "ch02-e008",
-      "rules": ["qila"],
+      "rules": [
+        "qila"
+      ],
       "task": "Task 1.8",
       "kind": "choice",
       "prompt": {
@@ -3423,7 +4676,9 @@
     },
     {
       "id": "ch02-e009",
-      "rules": ["small-ya"],
+      "rules": [
+        "small-ya"
+      ],
       "task": "Task 1.9",
       "kind": "choice",
       "prompt": {
@@ -3486,7 +4741,9 @@
     },
     {
       "id": "ch02-e010",
-      "rules": ["saktah"],
+      "rules": [
+        "saktah"
+      ],
       "task": "Task 1.10",
       "kind": "choice",
       "prompt": {
@@ -3549,7 +4806,9 @@
     },
     {
       "id": "ch02-e011",
-      "rules": ["waqf-lazim"],
+      "rules": [
+        "waqf-lazim"
+      ],
       "task": "Task 1.11",
       "kind": "choice",
       "prompt": {
@@ -3612,7 +4871,9 @@
     },
     {
       "id": "ch02-e012",
-      "rules": ["waqf-muanaqah"],
+      "rules": [
+        "waqf-muanaqah"
+      ],
       "task": "Task 1.12",
       "kind": "choice",
       "prompt": {

@@ -1,5 +1,5 @@
 import { createReference } from './reference.js';
-import { emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES } from './logic.js';
+import { migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES } from './logic.js';
 import { parseRef, validClip, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
 const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
@@ -12,12 +12,18 @@ let sheetChapter, reference, ruleFilter = null;
 let course, chapters = [], progress = emptyProgress(), mode = 'cards', queue = [], pos = 0, flipped = false, answered = false, score = 0, missed = [], results = [], voice;
 let noTts = false; // items with a verse use the recitation button, never the device voice
 let prefs = read('tsk:selection') || {}, loadGeneration = 0;
-// Selections saved before chapter 0 existed (no v:2) start the range at 1; move them to the new first chapter once.
-if (prefs.v !== 2 && prefs.from === 1) prefs.from = 0;
+// Release A2 dissolved chapters 0 and 17 into the book chapters. Old selections move once (prefs.v 3): chapter 0 -> 1, a single chapter 17 -> 12, a range end 17 -> 16.
+if (prefs.v !== 3) {
+  const single = prefs.mode !== 'range';
+  if (prefs.from === 0) prefs.from = 1; else if (prefs.from === 17) prefs.from = 12;
+  for (const k of ['to', 'chapter']) { if (prefs[k] === 0) prefs[k] = 1; else if (prefs[k] === 17) prefs[k] = single ? 12 : 16; }
+}
+let idmap = {};
 const key = () => `tsk:v1:${course.id}`;
 const selection = () => ({ mode: $('scope').value, from: Number($('from').value), to: Number($('chapter').value) });
 const scope = () => inScope(chapters, selection());
-const pool = type => scope().flatMap(c => c[type]);
+const symbolsOnly = () => $('symbols').checked;
+const pool = type => scope().flatMap(c => c[type]).filter(x => !(symbolsOnly() && (type === 'cards' || type === 'quiz') && !x.tags?.includes('symbol')));
 const cardPool = () => ruleFilter ? chapters.flatMap(c => c.cards).filter(c => Array.isArray(c.rules) && c.rules.includes(ruleFilter.id)) : pool('cards');
 function el(tag, text, cls) { const e = document.createElement(tag); if (text !== undefined) e.textContent = text; if (cls) e.className = cls; return e; }
 function button(text, action, cls) { const b = el('button', text, cls); b.type = 'button'; b.onclick = action; return b; }
@@ -97,7 +103,7 @@ function stats() {
   $('mistake-count').textContent = Object.keys(progress.mistakes).length;
   $('history').textContent = progress.history.length ? 'Recent quiz scores: ' + progress.history.slice(-5).map(h => `${h.score}/${h.total}`).join(' · ') : 'Your study progress is saved on this device.';
 }
-function remember() { prefs = { v: 2, course: course.id, ...selection() }; write('tsk:selection', prefs); }
+function remember() { prefs = { v: 3, course: course.id, ...selection(), symbols: symbolsOnly() }; write('tsk:selection', prefs); }
 function updateScope(changed) {
   if (Number($('from').value) > Number($('chapter').value)) {
     if (changed === 'from') $('chapter').value = $('from').value;
@@ -396,7 +402,10 @@ async function loadCourse(id) {
     try { const t = await json(new URL(`${id}/audio.json`,root)); clips = t && typeof t.items === 'object' && t.items ? t.items : {}; } catch { clips = {}; }
     if (generation !== loadGeneration) return;
     if (course.id !== id || !Array.isArray(course.chapters)) throw new Error('Invalid course metadata');
+    try { const m = await json(new URL(`${id}/idmap.json`,root)); idmap = m && typeof m.map === 'object' && m.map ? m.map : {}; } catch { idmap = {}; }
+    if (generation !== loadGeneration) return;
     const stored = read(key()); progress = validateProgress(stored) ? normalizeProgress(stored) : emptyProgress();
+    { const moved = migrateProgress(progress, idmap); if (moved.changed) { progress = moved.progress; write(key(), progress); } }
     const results = await Promise.all(course.chapters.map(async c => {
       const file = `${id}/ch${String(c.n).padStart(2,'0')}.json`;
       try { const data = await json(new URL(file,root)); if (!validChapter(data,c.n)) throw new Error('Invalid chapter data'); return data; } catch(e) { if (generation === loadGeneration) error(file,e); return null; }
@@ -412,6 +421,7 @@ async function loadCourse(id) {
       const saved = id === 'from' ? (prefs.from ?? course.chapters[0]?.n ?? 0) : (prefs.to ?? prefs.chapter);
       if ([...$(id).options].some(o => o.value === String(saved))) $(id).value = saved;
     }
+    $('symbols').checked = prefs.symbols === true;
     $('scope').value = prefs.mode === 'range' || prefs.scope === 'cumulative' ? 'range' : 'single';
     updateScope();
     $('course-title').replaceChildren(); rich($('course-title'),course.title); $('loading').textContent = ''; remember(); start();
@@ -443,7 +453,7 @@ reference = createReference({ el, button, textBlock, rich, ayah, recite, render,
   showRules: () => { mode = 'rules'; render(); },
   practiseCards: r => { document.querySelectorAll('dialog[open]').forEach(d => d.close()); ruleFilter = r; mode = 'cards'; start(); }
 });
-for (const id of ['scope', 'from', 'chapter']) $(id).onchange = () => { ruleFilter = null; updateScope(id); remember(); start(); };
+for (const id of ['scope', 'from', 'chapter', 'symbols']) $(id).onchange = () => { ruleFilter = null; updateScope(id); remember(); start(); };
 $('course').onchange = () => loadCourse($('course').value);
 document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { mode = b.dataset.mode; start(); });
 function theme(value) { if (value) document.documentElement.dataset.theme = value; const dark = value ? value === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches; $('theme').textContent = dark ? 'Light mode' : 'Dark mode'; $('theme').setAttribute('aria-pressed',String(dark)); }
@@ -463,7 +473,8 @@ $('import').onchange = async () => {
     if (![1, 2].includes(data.version) || data.courseId !== course.id || !validateProgress(data.progress)) throw new Error('Invalid backup or different course.');
     const replace = $('import-method').value === 'replace';
     if (!confirm(`${replace ? 'Replace' : 'Merge'} progress for ${course.title}?`)) return;
-    progress = replace ? normalizeProgress(data.progress) : mergeProgress(progress,data.progress); save(); start(); $('backup-status').textContent = 'Progress imported.';
+    const incoming = migrateProgress(normalizeProgress(data.progress), idmap).progress;
+    progress = replace ? incoming : mergeProgress(progress,incoming); save(); start(); $('backup-status').textContent = 'Progress imported.';
   } catch(e) { $('backup-status').textContent = `Import failed: ${e.message}`; }
   finally { $('import').value = ''; }
 };

@@ -110,3 +110,31 @@ export function mergeProgress(a, b) {
   }
   return { boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20), scores };
 }
+/** Release A2: ch00/ch17 were dissolved into book chapters. Rewrites old item ids in boxes and mistakes through map (courses/<id>/idmap.json),
+ * folds chapter 17 scores into chapter 12 and drops chapter 0 scores (its items went to many chapters). Ids with no map entry are dropped.
+ * Without a map nothing changes. Returns { progress, changed }; the input is not modified. */
+const OLD_ID = /^ch(00|17)-/;
+export function migrateProgress(p, map = {}) {
+  if (!p || !Object.keys(map).length) return { progress: p, changed: false };
+  const hasOld = Object.keys(p.boxes || {}).concat(Object.keys(p.mistakes || {})).some(k => OLD_ID.test(k)) || Boolean(p.scores?.['0'] || p.scores?.['17']);
+  if (!hasOld) return { progress: p, changed: false };
+  const boxes = {}, mistakes = {};
+  for (const [k, v] of Object.entries(p.boxes)) {
+    const to = OLD_ID.test(k) ? map[k] : k; if (!to) continue;
+    const have = boxes[to]; boxes[to] = !have || v.box > have.box || (v.box === have.box && v.due < have.due) ? v : have;
+  }
+  for (const [k, v] of Object.entries(p.mistakes)) {
+    const to = OLD_ID.test(k) ? map[k] : k; if (!to) continue;
+    mistakes[to] = to in mistakes ? Math.min(mistakes[to], v) : v;
+  }
+  const scores = {};
+  for (const [n, kinds] of Object.entries(p.scores || {})) {
+    if (n === '0') continue;
+    const target = n === '17' ? '12' : n;
+    for (const [kind, v] of Object.entries(kinds)) {
+      const have = (scores[target] ??= {})[kind];
+      scores[target][kind] = have ? { last: v.last.at >= have.last.at ? v.last : have.last, best: pickBest(have.best, v.best) } : v;
+    }
+  }
+  return { progress: { ...p, boxes, mistakes, scores }, changed: true };
+}

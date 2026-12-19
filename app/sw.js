@@ -1,4 +1,4 @@
-const CACHE = 'tsk-v9-20261219-1';
+const CACHE = 'tsk-v10-20261219-1';
 // Recitation lives in 'tsk-audio-*' caches written by the page (js/audio.js). Never delete those here,
 // and never touch caches without our 'tsk-' prefix: the Arabic kit shares this origin with 'ask-' caches.
 const KEEP = k => k.startsWith('tsk-audio-');
@@ -20,6 +20,7 @@ async function cacheContent(root) {
     const course = await get(`${id}/course.json`);
     await Promise.all(['rules', 'glossary', 'trees'].map(name => get(`${id}/${name}.json`, true, true)));
     await get(`${id}/audio.json`, true, true); // optional fragment timings
+    await get(`${id}/idmap.json`, true, true); // optional one-time id migration map
     await Promise.all((course?.chapters || []).flatMap(ch => {
       const name = `ch${String(ch.n).padStart(2,'0')}`;
       return [get(`${id}/${name}.json`), ...[1,2].map(n => get(`../out/${id}/web/${name}-p${n}.webp`, false))];

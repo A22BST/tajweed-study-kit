@@ -272,7 +272,11 @@
     },
     {
       "id": "ch09-c003",
-      "rules": ["ikhfa-shafawi", "idgham-shafawi", "izhar-shafawi"],
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi",
+        "izhar-shafawi"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -305,7 +309,9 @@
     },
     {
       "id": "ch09-c005",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -323,7 +329,9 @@
     },
     {
       "id": "ch09-c006",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -341,7 +349,9 @@
     },
     {
       "id": "ch09-c017",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -359,7 +369,10 @@
     },
     {
       "id": "ch09-c021",
-      "rules": ["idgham-shafawi", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -378,7 +391,10 @@
     },
     {
       "id": "ch09-c051",
-      "rules": ["idgham-shafawi", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
       "step": 1,
       "front": {
         "ar": "مَّ",
@@ -397,7 +413,9 @@
     },
     {
       "id": "ch09-c028",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -415,7 +433,9 @@
     },
     {
       "id": "ch09-c029",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 1,
       "front": {
         "ar": "",
@@ -433,7 +453,9 @@
     },
     {
       "id": "ch09-c049",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 1,
       "front": {
         "ar": "مْ",
@@ -451,7 +473,10 @@
     },
     {
       "id": "ch09-c050",
-      "rules": ["ikhfa-shafawi", "idgham-shafawi"],
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
       "step": 1,
       "front": {
         "ar": "م",
@@ -487,7 +512,9 @@
     },
     {
       "id": "ch09-c007",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -505,7 +532,9 @@
     },
     {
       "id": "ch09-c008",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -523,7 +552,9 @@
     },
     {
       "id": "ch09-c009",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -541,7 +572,9 @@
     },
     {
       "id": "ch09-c011",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -559,7 +592,9 @@
     },
     {
       "id": "ch09-c012",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -577,7 +612,9 @@
     },
     {
       "id": "ch09-c018",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -595,7 +632,9 @@
     },
     {
       "id": "ch09-c024",
-      "rules": ["ghunnah-mushaddad"],
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -614,7 +653,9 @@
     },
     {
       "id": "ch09-c025",
-      "rules": ["ghunnah-mushaddad"],
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -632,7 +673,9 @@
     },
     {
       "id": "ch09-c030",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -650,7 +693,11 @@
     },
     {
       "id": "ch09-c036",
-      "rules": ["ikhfa-shafawi", "idgham-shafawi", "izhar-shafawi"],
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi",
+        "izhar-shafawi"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -685,7 +732,11 @@
     },
     {
       "id": "ch09-c042",
-      "rules": ["ikhfa-shafawi", "idgham-shafawi", "izhar-shafawi"],
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi",
+        "izhar-shafawi"
+      ],
       "step": 2,
       "front": {
         "ar": "",
@@ -703,7 +754,9 @@
     },
     {
       "id": "ch09-c013",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "ءَاتَيْنَٰكُم بِقُوَّةٍ",
@@ -723,7 +776,9 @@
     },
     {
       "id": "ch09-c014",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "تَرْمِيهِم بِحِجَارَةٍ",
@@ -743,7 +798,9 @@
     },
     {
       "id": "ch09-c015",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "إِنَّ رَبَّهُم بِهِمْ",
@@ -763,7 +820,9 @@
     },
     {
       "id": "ch09-c016",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "بِهِمْ يَوْمَئِذٍ",
@@ -783,7 +842,9 @@
     },
     {
       "id": "ch09-c019",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "فِى قُلُوبِهِم مَّرَضٌ",
@@ -803,7 +864,9 @@
     },
     {
       "id": "ch09-c020",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "كُلَّمَآ أَضَآءَ لَهُم مَّشَوْا۟",
@@ -823,7 +886,10 @@
     },
     {
       "id": "ch09-c022",
-      "rules": ["idgham-shafawi", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
       "step": 3,
       "front": {
         "ar": "عَمَّا تَعْمَلُونَ",
@@ -844,7 +910,10 @@
     },
     {
       "id": "ch09-c023",
-      "rules": ["idgham-shafawi", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
       "step": 3,
       "front": {
         "ar": "فَثَمَّ وَجْهُ ٱللَّهِ",
@@ -865,7 +934,9 @@
     },
     {
       "id": "ch09-c026",
-      "rules": ["ghunnah-mushaddad"],
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
       "step": 3,
       "front": {
         "ar": "إِنسٌ وَلَا جَآنٌّ",
@@ -886,7 +957,9 @@
     },
     {
       "id": "ch09-c027",
-      "rules": ["ghunnah-mushaddad"],
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
       "step": 3,
       "front": {
         "ar": "فِى ٱلْيَمِّ فَلْيُلْقِهِ ٱلْيَمُّ",
@@ -907,7 +980,9 @@
     },
     {
       "id": "ch09-c031",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "ٱلْحَمْدُ لِلَّهِ",
@@ -927,7 +1002,9 @@
     },
     {
       "id": "ch09-c032",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "إِن كُنتُمْ صَٰدِقِينَ",
@@ -947,7 +1024,9 @@
     },
     {
       "id": "ch09-c034",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "نُورًا يَمْشِى بِهِۦ",
@@ -968,7 +1047,9 @@
     },
     {
       "id": "ch09-c035",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "وَهُوَ وَلِيُّهُم بِمَا",
@@ -989,7 +1070,9 @@
     },
     {
       "id": "ch09-c037",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ",
@@ -1010,7 +1093,10 @@
     },
     {
       "id": "ch09-c038",
-      "rules": ["idgham-shafawi", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
       "step": 3,
       "front": {
         "ar": "وَلَمَّا يَدْخُلِ",
@@ -1031,7 +1117,9 @@
     },
     {
       "id": "ch09-c039",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "وَلَهُم مَّا يَشْتَهُونَ",
@@ -1052,7 +1140,9 @@
     },
     {
       "id": "ch09-c044",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ",
@@ -1072,7 +1162,9 @@
     },
     {
       "id": "ch09-c045",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "وَمَآ أَنتُم بِمُعْجِزِينَ",
@@ -1092,7 +1184,9 @@
     },
     {
       "id": "ch09-c046",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "وَكُفْرِهِم بِـَٔايَٰتِ ٱللَّهِ وَقَتْلِهِمُ ٱلْأَنۢبِيَآءَ",
@@ -1113,7 +1207,9 @@
     },
     {
       "id": "ch09-c047",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "step": 3,
       "front": {
         "ar": "هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ",
@@ -1133,7 +1229,10 @@
     },
     {
       "id": "ch09-c048",
-      "rules": ["ghunnah-mushaddad", "idgham-ghunnah"],
+      "rules": [
+        "ghunnah-mushaddad",
+        "idgham-ghunnah"
+      ],
       "step": 3,
       "front": {
         "ar": "وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ",
@@ -1152,8 +1251,32 @@
       "source": "p. 178"
     },
     {
+      "id": "ch09-c052",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "front": {
+        "ar": "مۡ",
+        "en": "Mīm sākinah with the sukūn sign"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhār Shafawī** -- mīm with the sukūn sign: pronounce the mīm clearly."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "mim"
+      ],
+      "source": "p. 108"
+    },
+    {
       "id": "ch09-c010",
-      "rules": ["ikhfa-shafawi", "iqlab"],
+      "rules": [
+        "ikhfa-shafawi",
+        "iqlab"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1171,7 +1294,11 @@
     },
     {
       "id": "ch09-c033",
-      "rules": ["izhar-shafawi", "ikhfa-shafawi", "idgham-shafawi"],
+      "rules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
       "step": 4,
       "front": {
         "ar": "",
@@ -1207,7 +1334,9 @@
   "quiz": [
     {
       "id": "ch09-q008",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 1,
       "prompt": {
         "en": "What does 'Ikhfāʾ Shafawī' mean?"
@@ -1232,7 +1361,9 @@
     },
     {
       "id": "ch09-q005",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 1,
       "prompt": {
         "en": "What is the trigger letter of Ikhfāʾ Shafawī?"
@@ -1257,7 +1388,9 @@
     },
     {
       "id": "ch09-q006",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "step": 1,
       "prompt": {
         "en": "What is the trigger letter of Idghām of mīm sākinah?"
@@ -1282,7 +1415,10 @@
     },
     {
       "id": "ch09-q012",
-      "rules": ["idgham-shafawi", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
       "step": 1,
       "prompt": {
         "en": "A mīm with shaddah (مَّ) is essentially:"
@@ -1310,7 +1446,9 @@
     },
     {
       "id": "ch09-q023",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 1,
       "prompt": {
         "en": "Which letters trigger Iẓhār of mīm sākinah?"
@@ -1335,7 +1473,9 @@
     },
     {
       "id": "ch09-q010",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 1,
       "prompt": {
         "en": "In the Muṣḥaf, a mīm written with the sukūn sign (مْ) means:"
@@ -1360,7 +1500,10 @@
     },
     {
       "id": "ch09-q011",
-      "rules": ["ikhfa-shafawi", "idgham-shafawi"],
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
       "step": 1,
       "prompt": {
         "en": "A mīm sākinah written bare, with no sign at all, tells you the rule is:"
@@ -1433,7 +1576,9 @@
     },
     {
       "id": "ch09-q007",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 2,
       "prompt": {
         "en": "How long is the ghunnah in Ikhfāʾ Shafawī?"
@@ -1458,7 +1603,9 @@
     },
     {
       "id": "ch09-q015",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 2,
       "prompt": {
         "en": "Where does Ikhfāʾ Shafawī occur?"
@@ -1483,7 +1630,9 @@
     },
     {
       "id": "ch09-q021",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 2,
       "prompt": {
         "en": "Why is mīm sākinah concealed before bāʾ?"
@@ -1508,7 +1657,9 @@
     },
     {
       "id": "ch09-q009",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 2,
       "prompt": {
         "en": "What should the lips do on the mīm of Ikhfāʾ Shafawī?"
@@ -1533,7 +1684,9 @@
     },
     {
       "id": "ch09-q014",
-      "rules": ["ghunnah-mushaddad"],
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
       "step": 2,
       "prompt": {
         "en": "Which ghunnah is the heaviest and clearest?"
@@ -1558,7 +1711,9 @@
     },
     {
       "id": "ch09-q017",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 2,
       "prompt": {
         "en": "How is a mīm sākinah in Iẓhār pronounced?"
@@ -1583,7 +1738,9 @@
     },
     {
       "id": "ch09-q022",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "step": 2,
       "prompt": {
         "en": "On the poster, which rule has both 'Ghunnah' and 'Shaddah' switched on?"
@@ -1605,7 +1762,10 @@
     },
     {
       "id": "ch09-q024",
-      "rules": ["ikhfa-shafawi", "idgham-shafawi"],
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
       "step": 2,
       "prompt": {
         "en": "True or false: mīm sākinah always requires you to extend its ghunnah."
@@ -1648,7 +1808,9 @@
     },
     {
       "id": "ch09-q001",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the mīm sākinah here?",
@@ -1675,7 +1837,9 @@
     },
     {
       "id": "ch09-q002",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the mīm sākinah here?",
@@ -1699,7 +1863,9 @@
     },
     {
       "id": "ch09-q020",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the mīm of لَهُم?",
@@ -1726,7 +1892,10 @@
     },
     {
       "id": "ch09-q036",
-      "rules": ["idgham-shafawi", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
       "step": 3,
       "prompt": {
         "en": "How is the mīm of فَثَمَّ read?",
@@ -1753,7 +1922,9 @@
     },
     {
       "id": "ch09-q013",
-      "rules": ["ghunnah-mushaddad"],
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
       "step": 3,
       "prompt": {
         "en": "You stop on the last word. What happens to the ghunnah of the nūn with shaddah?",
@@ -1780,7 +1951,9 @@
     },
     {
       "id": "ch09-q003",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the mīm here?",
@@ -1804,7 +1977,9 @@
     },
     {
       "id": "ch09-q004",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the mīm of كُنتُمْ?",
@@ -1831,7 +2006,9 @@
     },
     {
       "id": "ch09-q019",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the mīm of يَمْشِى?",
@@ -1855,7 +2032,9 @@
     },
     {
       "id": "ch09-q018",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the mīm of وَلِيُّهُم?",
@@ -1879,7 +2058,9 @@
     },
     {
       "id": "ch09-q034",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the mīm of بَيْنَكُم?",
@@ -1903,7 +2084,10 @@
     },
     {
       "id": "ch09-q035",
-      "rules": ["idgham-shafawi", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
       "step": 3,
       "prompt": {
         "en": "Why is the mīm of وَلَمَّا doubled with ghunnah?",
@@ -1930,7 +2114,9 @@
     },
     {
       "id": "ch09-q028",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "step": 3,
       "prompt": {
         "en": "Choose the correct case of mīm sākinah.",
@@ -1954,7 +2140,9 @@
     },
     {
       "id": "ch09-q029",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 3,
       "prompt": {
         "en": "Choose the correct case of mīm sākinah.",
@@ -1978,7 +2166,9 @@
     },
     {
       "id": "ch09-q030",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 3,
       "prompt": {
         "en": "Choose the correct case of mīm sākinah.",
@@ -2002,7 +2192,9 @@
     },
     {
       "id": "ch09-q031",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "step": 3,
       "prompt": {
         "en": "Choose the correct case of mīm sākinah.",
@@ -2026,7 +2218,9 @@
     },
     {
       "id": "ch09-q032",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the mīm of رَبَّهُم?",
@@ -2050,7 +2244,10 @@
     },
     {
       "id": "ch09-q033",
-      "rules": ["ghunnah-mushaddad", "idgham-ghunnah"],
+      "rules": [
+        "ghunnah-mushaddad",
+        "idgham-ghunnah"
+      ],
       "step": 3,
       "prompt": {
         "en": "Challenge: how many mīms should you pronounce (count each doubled mīm once)?",
@@ -2077,7 +2274,10 @@
     },
     {
       "id": "ch09-q016",
-      "rules": ["ikhfa-shafawi", "iqlab"],
+      "rules": [
+        "ikhfa-shafawi",
+        "iqlab"
+      ],
       "step": 4,
       "prompt": {
         "en": "Ikhfāʾ Shafawī is nearly identical to which nūn sākinah rule?"
@@ -2125,7 +2325,9 @@
   "spot": [
     {
       "id": "ch09-s001",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "quran": "2:93",
       "ar": "وَإِذْ أَخَذْنَا مِيثَٰقَكُمْ وَرَفَعْنَا فَوْقَكُمُ ٱلطُّورَ خُذُوا۟ مَآ ءَاتَيْنَٰكُم بِقُوَّةٍ وَٱسْمَعُوا۟ ۖ قَالُوا۟ سَمِعْنَا وَعَصَيْنَا وَأُشْرِبُوا۟ فِى قُلُوبِهِمُ ٱلْعِجْلَ بِكُفْرِهِمْ ۚ قُلْ بِئْسَمَا يَأْمُرُكُم بِهِۦٓ إِيمَٰنُكُمْ إِن كُنتُم مُّؤْمِنِينَ",
       "word": "ءَاتَيْنَٰكُم",
@@ -2151,7 +2353,9 @@
     },
     {
       "id": "ch09-s002",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "quran": "105:4",
       "ar": "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ",
       "word": "تَرْمِيهِم",
@@ -2177,7 +2381,9 @@
     },
     {
       "id": "ch09-s003",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "quran": "100:11",
       "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ",
       "word": "رَبَّهُم",
@@ -2203,7 +2409,9 @@
     },
     {
       "id": "ch09-s004",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "quran": "11:61",
       "ar": "۞ وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَٰلِحًا ۚ قَالَ يَٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥ ۖ هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَٱسْتَعْمَرَكُمْ فِيهَا فَٱسْتَغْفِرُوهُ ثُمَّ تُوبُوٓا۟ إِلَيْهِ ۚ إِنَّ رَبِّى قَرِيبٌ مُّجِيبٌ",
       "word": "أَنشَأَكُم",
@@ -2229,7 +2437,9 @@
     },
     {
       "id": "ch09-s005",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "quran": "2:10",
       "ar": "فِى قُلُوبِهِم مَّرَضٌ فَزَادَهُمُ ٱللَّهُ مَرَضًا ۖ وَلَهُمْ عَذَابٌ أَلِيمٌۢ بِمَا كَانُوا۟ يَكْذِبُونَ",
       "word": "قُلُوبِهِم",
@@ -2255,7 +2465,9 @@
     },
     {
       "id": "ch09-s006",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "quran": "2:20",
       "ar": "يَكَادُ ٱلْبَرْقُ يَخْطَفُ أَبْصَٰرَهُمْ ۖ كُلَّمَآ أَضَآءَ لَهُم مَّشَوْا۟ فِيهِ وَإِذَآ أَظْلَمَ عَلَيْهِمْ قَامُوا۟ ۚ وَلَوْ شَآءَ ٱللَّهُ لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَٰرِهِمْ ۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
       "word": "لَهُم",
@@ -2281,7 +2493,9 @@
     },
     {
       "id": "ch09-s007",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "quran": "1:2",
       "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
       "word": "ٱلْحَمْدُ",
@@ -2307,7 +2521,9 @@
     },
     {
       "id": "ch09-s008",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "quran": "7:194",
       "ar": "إِنَّ ٱلَّذِينَ تَدْعُونَ مِن دُونِ ٱللَّهِ عِبَادٌ أَمْثَالُكُمْ ۖ فَٱدْعُوهُمْ فَلْيَسْتَجِيبُوا۟ لَكُمْ إِن كُنتُمْ صَٰدِقِينَ",
       "word": "كُنتُمْ",
@@ -2333,7 +2549,9 @@
     },
     {
       "id": "ch09-s009",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "quran": "6:127",
       "ar": "۞ لَهُمْ دَارُ ٱلسَّلَٰمِ عِندَ رَبِّهِمْ ۖ وَهُوَ وَلِيُّهُم بِمَا كَانُوا۟ يَعْمَلُونَ",
       "word": "وَلِيُّهُم",
@@ -2359,7 +2577,9 @@
     },
     {
       "id": "ch09-s010",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "quran": "6:40",
       "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ أَوْ أَتَتْكُمُ ٱلسَّاعَةُ أَغَيْرَ ٱللَّهِ تَدْعُونَ إِن كُنتُمْ صَٰدِقِينَ",
       "word": "أَتَىٰكُمْ",
@@ -2385,7 +2605,9 @@
     },
     {
       "id": "ch09-s011",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "quran": "2:188",
       "ar": "وَلَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ وَتُدْلُوا۟ بِهَآ إِلَى ٱلْحُكَّامِ لِتَأْكُلُوا۟ فَرِيقًا مِّنْ أَمْوَٰلِ ٱلنَّاسِ بِٱلْإِثْمِ وَأَنتُمْ تَعْلَمُونَ",
       "word": "بَيْنَكُم",
@@ -2411,7 +2633,9 @@
     },
     {
       "id": "ch09-s012",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "quran": "16:57",
       "ar": "وَيَجْعَلُونَ لِلَّهِ ٱلْبَنَٰتِ سُبْحَٰنَهُۥ ۙ وَلَهُم مَّا يَشْتَهُونَ",
       "word": "وَلَهُم",
@@ -2437,7 +2661,10 @@
     },
     {
       "id": "ch09-s013",
-      "rules": ["idgham-shafawi", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
       "quran": "2:115",
       "ar": "وَلِلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ ۚ فَأَيْنَمَا تُوَلُّوا۟ فَثَمَّ وَجْهُ ٱللَّهِ ۚ إِنَّ ٱللَّهَ وَٰسِعٌ عَلِيمٌ",
       "word": "فَثَمَّ",
@@ -2463,7 +2690,9 @@
     },
     {
       "id": "ch09-s014",
-      "rules": ["ghunnah-mushaddad"],
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
       "quran": "55:39",
       "ar": "فَيَوْمَئِذٍ لَّا يُسْـَٔلُ عَن ذَنۢبِهِۦٓ إِنسٌ وَلَا جَآنٌّ",
       "word": "جَآنٌّ",
@@ -2489,7 +2718,9 @@
     },
     {
       "id": "ch09-s015",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "quran": "6:122",
       "ar": "أَوَمَن كَانَ مَيْتًا فَأَحْيَيْنَٰهُ وَجَعَلْنَا لَهُۥ نُورًا يَمْشِى بِهِۦ فِى ٱلنَّاسِ كَمَن مَّثَلُهُۥ فِى ٱلظُّلُمَٰتِ لَيْسَ بِخَارِجٍ مِّنْهَا ۚ كَذَٰلِكَ زُيِّنَ لِلْكَٰفِرِينَ مَا كَانُوا۟ يَعْمَلُونَ",
       "word": "يَمْشِى",
@@ -2515,7 +2746,9 @@
     },
     {
       "id": "ch09-s016",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "quran": "100:11",
       "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ",
       "word": "بِهِمْ",
@@ -2541,7 +2774,9 @@
     },
     {
       "id": "ch09-s017",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "عَلَيْهِمْ",
@@ -2568,7 +2803,9 @@
     },
     {
       "id": "ch09-s018",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "quran": "2:39",
       "ar": "وَٱلَّذِينَ كَفَرُوا۟ وَكَذَّبُوا۟ بِـَٔايَٰتِنَآ أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَٰلِدُونَ",
       "word": "هُمْ",
@@ -2596,7 +2833,10 @@
   "exercises": [
     {
       "id": "ch09-e001",
-      "rules": ["ikhfa-shafawi", "idgham-shafawi"],
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -2645,7 +2885,9 @@
     },
     {
       "id": "ch09-e003",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "task": "Task 1.3",
       "kind": "choice",
       "prompt": {
@@ -2670,7 +2912,10 @@
     },
     {
       "id": "ch09-e004",
-      "rules": ["idgham-shafawi", "ghunnah-mushaddad"],
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
       "task": "Task 1.4",
       "kind": "choice",
       "prompt": {
@@ -2743,7 +2988,9 @@
     },
     {
       "id": "ch09-e007",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "task": "Task 2.1",
       "kind": "choice",
       "prompt": {
@@ -2772,7 +3019,9 @@
     },
     {
       "id": "ch09-e008",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "task": "Task 2.2",
       "kind": "choice",
       "prompt": {
@@ -2801,7 +3050,9 @@
     },
     {
       "id": "ch09-e009",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "task": "Task 2.3",
       "kind": "choice",
       "prompt": {
@@ -2831,7 +3082,9 @@
     },
     {
       "id": "ch09-e010",
-      "rules": ["izhar-shafawi"],
+      "rules": [
+        "izhar-shafawi"
+      ],
       "task": "Task 2.4",
       "kind": "choice",
       "prompt": {
@@ -2861,7 +3114,9 @@
     },
     {
       "id": "ch09-e011",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "task": "Task 2.5",
       "kind": "choice",
       "prompt": {
@@ -2891,7 +3146,9 @@
     },
     {
       "id": "ch09-e012",
-      "rules": ["idgham-shafawi"],
+      "rules": [
+        "idgham-shafawi"
+      ],
       "task": "Task 2.6",
       "kind": "choice",
       "prompt": {
@@ -2920,7 +3177,9 @@
     },
     {
       "id": "ch09-e013",
-      "rules": ["ikhfa-shafawi"],
+      "rules": [
+        "ikhfa-shafawi"
+      ],
       "task": "Task 2.7",
       "kind": "choice",
       "prompt": {
@@ -2950,7 +3209,10 @@
     },
     {
       "id": "ch09-e014",
-      "rules": ["ghunnah-mushaddad", "idgham-ghunnah"],
+      "rules": [
+        "ghunnah-mushaddad",
+        "idgham-ghunnah"
+      ],
       "task": "Challenge",
       "kind": "self",
       "prompt": {
