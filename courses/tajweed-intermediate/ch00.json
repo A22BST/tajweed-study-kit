@@ -322,6 +322,7 @@
   "cards": [
     {
       "id": "ch00-c001",
+      "rules": ["ayah-end-stop"],
       "front": {
         "ar": "۝١",
         "en": ""
@@ -339,6 +340,7 @@
     },
     {
       "id": "ch00-c002",
+      "rules": ["waqf-lazim"],
       "front": {
         "ar": "ـۘ",
         "en": ""
@@ -356,6 +358,7 @@
     },
     {
       "id": "ch00-c003",
+      "rules": ["waqf-muanaqah"],
       "front": {
         "ar": "ـۛ ـۛ",
         "en": ""
@@ -373,6 +376,7 @@
     },
     {
       "id": "ch00-c004",
+      "rules": ["la-no-end"],
       "front": {
         "ar": "ـۙ",
         "en": ""
@@ -390,6 +394,7 @@
     },
     {
       "id": "ch00-c005",
+      "rules": ["sila"],
       "front": {
         "ar": "ـۖ",
         "en": ""
@@ -407,6 +412,7 @@
     },
     {
       "id": "ch00-c006",
+      "rules": ["qila"],
       "front": {
         "ar": "ـۗ",
         "en": ""
@@ -424,6 +430,7 @@
     },
     {
       "id": "ch00-c007",
+      "rules": ["waqf-jaiz"],
       "front": {
         "ar": "ـۚ",
         "en": ""
@@ -441,6 +448,7 @@
     },
     {
       "id": "ch00-c008",
+      "rules": ["saktah"],
       "front": {
         "ar": "ـۜ",
         "en": ""
@@ -458,6 +466,7 @@
     },
     {
       "id": "ch00-c009",
+      "rules": ["dagger-alif"],
       "front": {
         "ar": "ـٰ",
         "en": ""
@@ -475,6 +484,7 @@
     },
     {
       "id": "ch00-c010",
+      "rules": ["small-waw"],
       "front": {
         "ar": "ـۥ",
         "en": ""
@@ -492,6 +502,7 @@
     },
     {
       "id": "ch00-c011",
+      "rules": ["small-ya"],
       "front": {
         "ar": "ـۦ",
         "en": ""
@@ -526,6 +537,7 @@
     },
     {
       "id": "ch00-c013",
+      "rules": ["silent-letter"],
       "front": {
         "ar": "ـ۟",
         "en": ""
@@ -544,6 +556,7 @@
     },
     {
       "id": "ch00-c014",
+      "rules": ["oval-zero"],
       "front": {
         "ar": "ـ۠",
         "en": ""
@@ -562,6 +575,7 @@
     },
     {
       "id": "ch00-c015",
+      "rules": ["iqlab"],
       "front": {
         "ar": "بٌۢ",
         "en": ""
@@ -580,6 +594,7 @@
     },
     {
       "id": "ch00-c016",
+      "rules": ["iqlab"],
       "front": {
         "ar": "نۢ",
         "en": ""
@@ -598,6 +613,7 @@
     },
     {
       "id": "ch00-c017",
+      "rules": ["iqlab"],
       "front": {
         "ar": "بٍۭ",
         "en": ""
@@ -616,6 +632,7 @@
     },
     {
       "id": "ch00-c018",
+      "rules": ["sajdah"],
       "front": {
         "ar": "۩",
         "en": "Arch-shaped sign at the end of an āyah"
@@ -668,6 +685,7 @@
     },
     {
       "id": "ch00-c021",
+      "rules": ["waqf-lazim"],
       "front": {
         "ar": "",
         "en": "You **must stop** here. Which sign?"
@@ -686,6 +704,7 @@
     },
     {
       "id": "ch00-c022",
+      "rules": ["waqf-muanaqah"],
       "front": {
         "ar": "",
         "en": "Stop at **one of two** places, never both. Which sign?"
@@ -704,6 +723,7 @@
     },
     {
       "id": "ch00-c023",
+      "rules": ["sila"],
       "front": {
         "ar": "",
         "en": "Better to **continue**. Which sign?"
@@ -722,6 +742,7 @@
     },
     {
       "id": "ch00-c024",
+      "rules": ["la-no-end"],
       "front": {
         "ar": "",
         "en": "Do **not end** your recitation here. Which sign?"
@@ -740,6 +761,7 @@
     },
     {
       "id": "ch00-c025",
+      "rules": ["qila"],
       "front": {
         "ar": "",
         "en": "Better to **stop**, then continue. Which sign?"
@@ -758,6 +780,7 @@
     },
     {
       "id": "ch00-c026",
+      "rules": ["saktah"],
       "front": {
         "ar": "",
         "en": "Pause **without a breath**. Which sign?"
@@ -776,6 +799,7 @@
     },
     {
       "id": "ch00-c027",
+      "rules": ["silent-letter"],
       "front": {
         "ar": "",
         "en": "The letter is **always silent**. Which sign?"
@@ -794,6 +818,7 @@
     },
     {
       "id": "ch00-c028",
+      "rules": ["oval-zero"],
       "front": {
         "ar": "",
         "en": "Silent when joining, read when stopping. Which sign?"
@@ -812,6 +837,7 @@
     },
     {
       "id": "ch00-c029",
+      "rules": ["iqlab"],
       "front": {
         "ar": "",
         "en": "Read the nūn or tanwīn as **mīm**. Which sign?"
@@ -830,6 +856,7 @@
     },
     {
       "id": "ch00-c030",
+      "rules": ["madd-symbol-hamzah"],
       "front": {
         "ar": "ـۥٓ  ـۦٓ",
         "en": "Small wāw or yāʾ with the madd sign, at the end of a word"
@@ -848,6 +875,7 @@
     },
     {
       "id": "ch00-c031",
+      "rules": ["hamzat-qat"],
       "front": {
         "ar": "ء",
         "en": "Hamzah head, alone or on a seat (أ إ ؤ ئ)"
@@ -866,6 +894,7 @@
     },
     {
       "id": "ch00-c032",
+      "rules": ["hamzat-wasl"],
       "front": {
         "ar": "ٱ",
         "en": ""
@@ -884,6 +913,7 @@
     },
     {
       "id": "ch00-c033",
+      "rules": ["lam-qamariyyah"],
       "front": {
         "ar": "ٱلۡقَ",
         "en": "Lām with sukūn"
@@ -902,6 +932,7 @@
     },
     {
       "id": "ch00-c034",
+      "rules": ["lam-shamsiyyah"],
       "front": {
         "ar": "ٱلشَّ",
         "en": "Bare lām, shaddah after it"
@@ -920,6 +951,7 @@
     },
     {
       "id": "ch00-c035",
+      "rules": ["izhar"],
       "front": {
         "ar": "نۡ",
         "en": "Nūn sākinah with the sukūn sign"
@@ -938,6 +970,7 @@
     },
     {
       "id": "ch00-c036",
+      "rules": ["izhar"],
       "front": {
         "ar": "ن",
         "en": "Nūn sākinah with no sign"
@@ -956,6 +989,7 @@
     },
     {
       "id": "ch00-c037",
+      "rules": ["izhar"],
       "front": {
         "ar": "بً بٌ بٍ",
         "en": "Tanwīn marks stacked"
@@ -974,6 +1008,7 @@
     },
     {
       "id": "ch00-c038",
+      "rules": ["izhar"],
       "front": {
         "ar": "بࣰ بࣱ بࣲ",
         "en": "Tanwīn marks staggered"
@@ -992,6 +1027,7 @@
     },
     {
       "id": "ch00-c039",
+      "rules": ["izhar-shafawi"],
       "front": {
         "ar": "مۡ",
         "en": "Mīm sākinah with the sukūn sign"
@@ -1010,6 +1046,7 @@
     },
     {
       "id": "ch00-c040",
+      "rules": ["ikhfa-shafawi", "idgham-shafawi"],
       "front": {
         "ar": "م",
         "en": "Mīm sākinah with no sign"
@@ -1046,6 +1083,7 @@
     },
     {
       "id": "ch00-c042",
+      "rules": ["assimilation-identical", "assimilation-similar-full"],
       "front": {
         "ar": "ت تِّ",
         "en": "No sign on a letter, shaddah on the next"
@@ -1064,6 +1102,7 @@
     },
     {
       "id": "ch00-c043",
+      "rules": ["disjointed-six"],
       "front": {
         "ar": "مٓ",
         "en": "Madd sign on a disjointed letter (sūrah opening)"
@@ -1167,6 +1206,7 @@
     },
     {
       "id": "ch00-c049",
+      "rules": ["la-no-end", "ayah-end-stop"],
       "front": {
         "ar": "ـۙ",
         "en": "Written on top of an āyah circle"
@@ -1184,6 +1224,7 @@
     },
     {
       "id": "ch00-c050",
+      "rules": ["sakinain-tanwin-kasrah"],
       "front": {
         "ar": "بًۨ",
         "en": "Small nūn on top of a tanwīn"
@@ -1201,6 +1242,7 @@
     },
     {
       "id": "ch00-c051",
+      "rules": ["imalah"],
       "front": {
         "ar": "ـ۪",
         "en": ""
@@ -1218,6 +1260,7 @@
     },
     {
       "id": "ch00-c052",
+      "rules": ["tashil"],
       "front": {
         "ar": "ـ۬",
         "en": ""
@@ -1235,6 +1278,7 @@
     },
     {
       "id": "ch00-c053",
+      "rules": ["ishmam"],
       "front": {
         "ar": "ـ۫",
         "en": ""
@@ -1254,6 +1298,7 @@
   "quiz": [
     {
       "id": "ch00-q001",
+      "rules": ["ayah-end-stop"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "۝١"
@@ -1282,6 +1327,7 @@
     },
     {
       "id": "ch00-q002",
+      "rules": ["waqf-lazim"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "ـۘ"
@@ -1310,6 +1356,7 @@
     },
     {
       "id": "ch00-q003",
+      "rules": ["waqf-muanaqah"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "ـۛ ـۛ"
@@ -1338,6 +1385,7 @@
     },
     {
       "id": "ch00-q004",
+      "rules": ["la-no-end"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "ـۙ"
@@ -1366,6 +1414,7 @@
     },
     {
       "id": "ch00-q005",
+      "rules": ["sila"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "ـۖ"
@@ -1394,6 +1443,7 @@
     },
     {
       "id": "ch00-q006",
+      "rules": ["qila"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "ـۗ"
@@ -1422,6 +1472,7 @@
     },
     {
       "id": "ch00-q007",
+      "rules": ["waqf-jaiz"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "ـۚ"
@@ -1450,6 +1501,7 @@
     },
     {
       "id": "ch00-q008",
+      "rules": ["saktah"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "ـۜ"
@@ -1478,6 +1530,7 @@
     },
     {
       "id": "ch00-q009",
+      "rules": ["dagger-alif"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "ـٰ"
@@ -1506,6 +1559,7 @@
     },
     {
       "id": "ch00-q010",
+      "rules": ["small-waw"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "ـۥ"
@@ -1562,6 +1616,7 @@
     },
     {
       "id": "ch00-q012",
+      "rules": ["silent-letter"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "ـ۟"
@@ -1590,6 +1645,7 @@
     },
     {
       "id": "ch00-q013",
+      "rules": ["oval-zero"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "ـ۠"
@@ -1618,6 +1674,7 @@
     },
     {
       "id": "ch00-q014",
+      "rules": ["iqlab"],
       "prompt": {
         "en": "What do you do at these signs?",
         "ar": "نۢ  بٍۭ"
@@ -1646,6 +1703,7 @@
     },
     {
       "id": "ch00-q015",
+      "rules": ["sajdah"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "۩"
@@ -1730,6 +1788,7 @@
     },
     {
       "id": "ch00-q018",
+      "rules": ["small-ya"],
       "prompt": {
         "en": "Which sign means \"read a long ī\"?",
         "ar": ""
@@ -1755,6 +1814,7 @@
     },
     {
       "id": "ch00-q019",
+      "rules": ["iqlab"],
       "prompt": {
         "en": "Which sign tells you to read a tanwīn as mīm when joining (Iqlāb)?",
         "ar": ""
@@ -1780,6 +1840,7 @@
     },
     {
       "id": "ch00-q020",
+      "rules": ["madd-symbol-hamzah"],
       "prompt": {
         "en": "Small wāw or yāʾ with the madd sign, at the end of a word: how long when you join it to the next word?",
         "ar": "ـۥٓ  ـۦٓ"
@@ -1805,6 +1866,7 @@
     },
     {
       "id": "ch00-q021",
+      "rules": ["hamzat-qat"],
       "prompt": {
         "en": "What do you do with this hamzah?",
         "ar": "ء"
@@ -1830,6 +1892,7 @@
     },
     {
       "id": "ch00-q022",
+      "rules": ["hamzat-wasl"],
       "prompt": {
         "en": "What do you do at this sign?",
         "ar": "ٱ"
@@ -1858,6 +1921,7 @@
     },
     {
       "id": "ch00-q023",
+      "rules": ["lam-qamariyyah"],
       "prompt": {
         "en": "Lām with sukūn, no shaddah after it: the lām is…",
         "ar": "ٱلۡقَ"
@@ -1883,6 +1947,7 @@
     },
     {
       "id": "ch00-q024",
+      "rules": ["lam-shamsiyyah"],
       "prompt": {
         "en": "Bare lām, shaddah on the next letter: the lām is…",
         "ar": "ٱلشَّ"
@@ -1908,6 +1973,7 @@
     },
     {
       "id": "ch00-q025",
+      "rules": ["izhar", "izhar-shafawi"],
       "prompt": {
         "en": "Nūn or mīm sākinah with the sukūn sign: which rule?",
         "ar": "نۡ  مۡ"
@@ -1936,6 +2002,7 @@
     },
     {
       "id": "ch00-q026",
+      "rules": ["izhar"],
       "prompt": {
         "en": "Stacked tanwīn: which rule?",
         "ar": "بً بٌ بٍ"
@@ -1961,6 +2028,7 @@
     },
     {
       "id": "ch00-q027",
+      "rules": ["izhar"],
       "prompt": {
         "en": "Staggered tanwīn: which rule?",
         "ar": "بࣰ بࣱ بࣲ"
@@ -1986,6 +2054,7 @@
     },
     {
       "id": "ch00-q028",
+      "rules": ["izhar"],
       "prompt": {
         "en": "A sākin nūn or mīm with no sign at all: what does it tell you?",
         "ar": "ن  م"
@@ -2015,6 +2084,7 @@
     },
     {
       "id": "ch00-q029",
+      "rules": ["assimilation-identical", "assimilation-similar-full"],
       "prompt": {
         "en": "No sign on a letter, shaddah on the next: what happens?",
         "ar": "ت تِّ"
@@ -2040,6 +2110,7 @@
     },
     {
       "id": "ch00-q030",
+      "rules": ["disjointed-six"],
       "prompt": {
         "en": "Madd sign on a disjointed letter at a sūrah opening: how long?",
         "ar": "مٓ"
@@ -2191,6 +2262,7 @@
     },
     {
       "id": "ch00-q036",
+      "rules": ["la-no-end", "ayah-end-stop"],
       "prompt": {
         "en": "Urdu/Turkish Muṣḥaf: لا written on top of an āyah circle. What do you do?",
         "ar": ""
@@ -2216,6 +2288,7 @@
     },
     {
       "id": "ch00-q037",
+      "rules": ["sakinain-tanwin-kasrah"],
       "prompt": {
         "en": "Urdu/Turkish Muṣḥaf: a small nūn on top of a tanwīn. How do you read it?",
         "ar": "بًۨ"
@@ -2241,6 +2314,7 @@
     },
     {
       "id": "ch00-q038",
+      "rules": ["imalah"],
       "prompt": {
         "en": "Which special rule does this sign mark?",
         "ar": "ـ۪"
@@ -2266,6 +2340,7 @@
     },
     {
       "id": "ch00-q039",
+      "rules": ["tashil"],
       "prompt": {
         "en": "Which special rule does this sign mark?",
         "ar": "ـ۬"
@@ -2291,6 +2366,7 @@
     },
     {
       "id": "ch00-q040",
+      "rules": ["ishmam"],
       "prompt": {
         "en": "Which special rule does this sign mark?",
         "ar": "ـ۫"

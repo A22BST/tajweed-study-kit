@@ -1,0 +1,1814 @@
+{
+  "families": [
+    {
+      "id": "stop-signs",
+      "title": "Stopping signs",
+      "chapters": [
+        2
+      ]
+    },
+    {
+      "id": "uthmani-signs",
+      "title": "Uthmānī Codex signs",
+      "chapters": [
+        2
+      ]
+    },
+    {
+      "id": "other-signs",
+      "title": "Other Qurʾān symbols",
+      "chapters": [
+        2
+      ]
+    },
+    {
+      "id": "stopping-resuming",
+      "title": "Starting, stopping, resuming and ending",
+      "chapters": [
+        3
+      ]
+    },
+    {
+      "id": "stop-forms",
+      "title": "How the last word sounds on a stop",
+      "chapters": [
+        3
+      ]
+    },
+    {
+      "id": "madd",
+      "title": "Madd (Elongation)",
+      "chapters": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "hamzah",
+      "title": "Hamzah: Qaṭʿ and Waṣl",
+      "chapters": [
+        6
+      ]
+    },
+    {
+      "id": "lam-sakinah",
+      "title": "Lām Sākinah: Moon, Sun and the Honored Word",
+      "chapters": [
+        7
+      ]
+    },
+    {
+      "id": "nun-sakinah",
+      "title": "Nūn Sākinah and Tanwīn",
+      "chapters": [
+        8
+      ]
+    },
+    {
+      "id": "ghunnah-shaddah",
+      "title": "Ghunnah of nūn and mīm with shaddah",
+      "chapters": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "mim-sakinah",
+      "title": "Mīm Sākinah",
+      "chapters": [
+        9
+      ]
+    },
+    {
+      "id": "qalqalah",
+      "title": "Qalqalah",
+      "chapters": [
+        10
+      ]
+    },
+    {
+      "id": "assimilation",
+      "title": "Assimilation (identical and similar letters)",
+      "chapters": [
+        11
+      ]
+    },
+    {
+      "id": "heavy-light",
+      "title": "Heavy and Light Letters",
+      "chapters": [
+        12
+      ]
+    },
+    {
+      "id": "two-sakins",
+      "title": "Iltiqāʾ As-Sākinain (two sākins meet)",
+      "chapters": [
+        13
+      ]
+    },
+    {
+      "id": "disjointed-letters",
+      "title": "Disjointed Letters",
+      "chapters": [
+        14
+      ]
+    },
+    {
+      "id": "comparisons",
+      "title": "Important comparisons: ـه / ة / ت and final ى",
+      "chapters": [
+        15
+      ]
+    },
+    {
+      "id": "special-cases",
+      "title": "Special Cases",
+      "chapters": [
+        16
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "ayah-end-stop",
+      "family": "stop-signs",
+      "chapter": 2,
+      "name": "Stopping at the end of an āyah",
+      "what": "The circle with a number marks the **end of an āyah**. Stopping at every āyah end is the sunnah: it is how the Prophet recited.",
+      "when": "At every āyah-end circle ۝, even when the āyāt are very short or close together, and whatever other sign stands there (p. 11). When you need to pause, it is your first priority; if an āyah is too long for one breath, a stopping sign inside it is the next best place (p. 33).",
+      "sound": "Stop at the end of the āyah, take a breath, then resume at the beginning of the next āyah. The last word is pronounced as a stopped word (see Temporary sukūn).",
+      "mistake": "Reading on past the āyah end is not ḥarām, but it is not what the Prophet did. Pausing is not ending: at an āyah end marked with a small لا you may pause, but not end your recitation.",
+      "example": {
+        "item": "ch03-c016",
+        "quran": "107:4",
+        "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+        "translit": "fa waylul lil-muṣallīn",
+        "note": "Āyah end: pause here (sunnah), even though the book prints لا above it; just do not end here."
+      },
+      "source": "p. 11"
+    },
+    {
+      "id": "waqf-lazim",
+      "family": "stop-signs",
+      "chapter": 2,
+      "name": "Al-Waqf al-Lāzim (mandatory stop)",
+      "ar": "الْوَقْفُ اللَّازِمُ",
+      "translit": "al-waqf al-lāzim",
+      "what": "A small mīm ـۘ after a word means **you must stop** there: joining the two words would change the meaning of the āyah.",
+      "when": "When the small mīm ـۘ stands at the end of a word, e.g. after يَسْمَعُونَ in Al-Anʿām 36.",
+      "sound": "Stop at the word with the sign, then continue from the next word. Do not read across the sign.",
+      "mistake": "Joining across it: in Al-Anʿām 36 the dead would \"respond\" together with those who listen. Doing this deliberately to change the meaning is prohibited; a genuine mistake is forgiven, in shāʾ Allāh (p. 12).",
+      "example": {
+        "item": "ch02-s001",
+        "quran": "6:36",
+        "ar": "يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ",
+        "word": "يَسْمَعُونَ ۘ",
+        "translit": "yasmaʿūn, wal-mawtā",
+        "note": "Small mīm after يَسْمَعُونَ: stop, then start a new sentence."
+      },
+      "source": "pp. 11-12"
+    },
+    {
+      "id": "waqf-muanaqah",
+      "family": "stop-signs",
+      "chapter": 2,
+      "name": "Al-Waqf al-Mutaʿāniq (interconnected stop)",
+      "ar": "الْوَقْفُ الْمُتَعَانِقُ",
+      "translit": "al-waqf al-mutaʿāniq",
+      "what": "A pair of three-dot signs ـۛ … ـۛ close together: you must stop at **one** of them, but **not both**.",
+      "when": "When two three-dot signs ـۛ appear near each other, as on رَيْبَ and فِيهِ in Al-Baqarah 2. More common in Urdu/Turkish Muṣḥafs than Arabic ones.",
+      "sound": "Choose one of the two places. If you stop at the first, read through the second; if you read through the first, stop at the second.",
+      "mistake": "Stopping at both signs. Each single stop gives a correct meaning (\"no doubt; in it is guidance\" or \"in which there is no doubt; it is guidance\").",
+      "example": {
+        "item": "ch02-s003",
+        "quran": "2:2",
+        "ar": "لَا رَيْبَ ۛ فِيهِ ۛ هُدًى",
+        "word": "رَيْبَ ۛ",
+        "translit": "lā rayb fīhi hudā",
+        "note": "Three dots on رَيْبَ and on فِيهِ: stop at one of them only."
+      },
+      "source": "p. 12"
+    },
+    {
+      "id": "la-no-end",
+      "family": "stop-signs",
+      "chapter": 2,
+      "name": "Lā sign (do not end here)",
+      "ar": "لَا",
+      "translit": "lā",
+      "what": "A small لا ـۙ means **you must not end** your recitation (or go to rukūʿ) at this point: the meaning is not complete yet.",
+      "when": "When ـۙ stands after a word inside an āyah, or above an āyah-end circle (e.g. Al-Māʿūn 4). Urdu/Turkish Muṣḥafs often put لا on the āyah sign (p. 26); some Arabic Muṣḥafs do not print it.",
+      "sound": "You may pause here for a breath and then go on; at an āyah end, stopping stays the sunnah. Never end your recitation here, and never start a new recitation right after it (p. 32).",
+      "mistake": "Confusing pausing with ending: ending at Al-Māʿūn 4 leaves \"Woe to those who pray\", the wrong message, prohibited if deliberate. The poster (p. 28) says \"do not stop\", but the text means \"do not end\".",
+      "example": {
+        "item": "ch02-s005",
+        "quran": "5:9",
+        "ar": "وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ ۙ لَهُم مَّغْفِرَةٌ",
+        "word": "ٱلصَّٰلِحَٰتِ ۙ",
+        "translit": "wa ʿamiluṣ-ṣāliḥāti lahum maghfiratun",
+        "note": "لا after ٱلصَّٰلِحَٰتِ: the promise that follows completes the meaning, so do not end here."
+      },
+      "source": "p. 13"
+    },
+    {
+      "id": "sila",
+      "family": "stop-signs",
+      "chapter": 2,
+      "name": "Ṣila (better to continue)",
+      "ar": "الْوَصْلُ أَوْلَى",
+      "translit": "al-waṣlu ʾawlā",
+      "what": "The sign ـۖ (ṣila, from al-waṣlu ʾawlā, \"joining is better\") marks a place where stopping is allowed but **continuing is better**.",
+      "when": "When ـۖ stands after a word. The book compares it to 70% go, 30% stop.",
+      "sound": "Keep reading across the sign. If you need a breath, it is a good place: stop, then continue from after the sign without repeating any words.",
+      "mistake": "Mixing it up with Qila ـۗ, its opposite (better to stop). Neither is mandatory.",
+      "example": {
+        "item": "ch02-s006",
+        "quran": "104:4",
+        "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ",
+        "word": "كَلَّا ۖ",
+        "translit": "kallā layunbadhanna",
+        "note": "Ṣila after كَلَّا: the meaning does not change, but reading on is better."
+      },
+      "source": "pp. 13-14"
+    },
+    {
+      "id": "qila",
+      "family": "stop-signs",
+      "chapter": 2,
+      "name": "Qila (better to stop)",
+      "ar": "الْوَقْفُ أَوْلَى",
+      "translit": "al-waqfu ʾawlā",
+      "what": "The sign ـۗ (qila, from al-waqfu ʾawlā, \"stopping is better\") marks a place where you may continue, but **stopping is better**, like a full stop between sentences.",
+      "when": "When ـۗ stands after a word. The book compares it to 30% go, 70% stop.",
+      "sound": "Stop at the sign so the first sentence is complete, then continue with the next word.",
+      "mistake": "Mixing it up with Ṣila ـۖ (better to continue). Neither is mandatory; only the small mīm ـۘ obliges you to stop.",
+      "example": {
+        "item": "ch02-s008",
+        "quran": "2:87",
+        "ar": "بِرُوحِ ٱلْقُدُسِ ۗ أَفَكُلَّمَا",
+        "word": "ٱلْقُدُسِ ۗ",
+        "translit": "birūḥil-qudus, ʾafakullamā",
+        "note": "Qila after ٱلْقُدُسِ: finish the first sentence before the new one."
+      },
+      "source": "p. 14"
+    },
+    {
+      "id": "waqf-jaiz",
+      "family": "stop-signs",
+      "chapter": 2,
+      "name": "Jīm: waqf jāʾiz (permissible stop)",
+      "ar": "وَقْفٌ جَائِزٌ",
+      "translit": "waqf jāʾiz",
+      "what": "The sign ـۚ (jīm, for waqf jāʾiz) marks a **permissible stop**: stopping and continuing are equally good.",
+      "when": "When ـۚ stands after a word (50% stop, 50% go).",
+      "sound": "Stop or continue, as you like: the meaning becomes neither clearer nor more ambiguous. A good spot to take a breath.",
+      "mistake": "Reading it as \"must stop\" (that is the small mīm ـۘ) or as \"better to stop\" (Qila ـۗ).",
+      "example": {
+        "item": "ch02-s009",
+        "quran": "110:3",
+        "ar": "وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ",
+        "word": "وَٱسْتَغْفِرْهُ ۚ",
+        "translit": "wastaghfirhu ʾinnahū",
+        "note": "Jīm after وَٱسْتَغْفِرْهُ: stop or go on, both equally good."
+      },
+      "source": "p. 14"
+    },
+    {
+      "id": "saktah",
+      "family": "stop-signs",
+      "chapter": 2,
+      "name": "Saktah (momentary pause)",
+      "ar": "سَكْتَة",
+      "translit": "saktah",
+      "what": "A small sīn ـۜ marks a **saktah**: a short, momentary pause without taking a breath, so that the words before and after it are not joined.",
+      "when": "When ـۜ stands after a word. Most famous at the end of Al-Kahf 1 (عِوَجَا); the book says it occurs in three other places, in juzʾ 23, 29 and 30.",
+      "sound": "If you keep reading: pause briefly, without a breath, then go on. You may also stop fully and take a breath, then continue from after the sign.",
+      "mistake": "Joining the words across it: in Al-Kahf 1-2, joining \"no deviance\" to qayyiman gives \"no deviance or value\", not the intended meaning.",
+      "example": {
+        "item": "ch02-s011",
+        "quran": "18:1",
+        "ar": "عِوَجَا ۜ",
+        "translit": "ʿiwajā",
+        "note": "Small sīn after عِوَجَا: pause without a breath before qayyiman."
+      },
+      "source": "p. 15"
+    },
+    {
+      "id": "dagger-alif",
+      "family": "uthmani-signs",
+      "chapter": 2,
+      "name": "Al-Alif al-Khinjariyyah (dagger alif)",
+      "ar": "الْأَلِفُ الْخَنْجَرِيَّةُ",
+      "translit": "al-alif al-khinjariyyah",
+      "what": "A small upright alif ـٰ written on a letter means **pronounce an alif**: a long ā, exactly like a normal alif.",
+      "when": "Wherever ـٰ appears: inside a word, or on a final ى (see Alif maqṣūrah with dagger alif, Ch 15).",
+      "sound": "Read a long ā, as if a full alif were written: ٱلْكِتَٰبُ = al-kitābu.",
+      "mistake": "Skipping it (al-kitabu) is a clear mistake because it changes the meaning. Following the Uthmānī Codex signs is never optional (p. 16).",
+      "example": {
+        "item": "ch02-c023",
+        "quran": "2:2",
+        "ar": "ٱلْكِتَٰبُ",
+        "translit": "al-kitābu",
+        "note": "Dagger alif on the tāʾ: a long ā."
+      },
+      "source": "p. 16"
+    },
+    {
+      "id": "small-waw",
+      "family": "uthmani-signs",
+      "chapter": 2,
+      "name": "Small wāw (pronounce wāw)",
+      "what": "A tiny wāw ـۥ means **pronounce wāw**: a long ū, like the letter و.",
+      "when": "Inside a word it is always pronounced (يَلْوُۥنَ: two wāws are heard). Between two words, after a final hāʾ (حَوْلَهُۥ ذَهَبَ), it is pronounced only when you join the two words.",
+      "sound": "Read a long ū. When you stop on a word ending in ـهُۥ, the small wāw is not pronounced.",
+      "mistake": "Skipping it inside a word or when joining (a clear mistake), or pronouncing it when you stop on the word.",
+      "example": {
+        "item": "ch02-s013",
+        "quran": "3:78",
+        "ar": "يَلْوُۥنَ",
+        "translit": "yalwūna",
+        "note": "Small wāw inside the word: yalwūna, a long ū after the written wāw."
+      },
+      "source": "pp. 16-17"
+    },
+    {
+      "id": "small-ya",
+      "family": "uthmani-signs",
+      "chapter": 2,
+      "name": "Small yāʾ (pronounce yāʾ)",
+      "what": "A tiny yāʾ ـۦ means **pronounce yāʾ**: a long ī.",
+      "when": "Inside a word it is always pronounced (إِۦلَٰفِهِمْ = ʾīlāfihim). Between two words (مِّثْلِهِۦ وَٱدْعُوا۟) it is pronounced only when you join them.",
+      "sound": "Read a long ī. When you stop on a word ending in ـهِۦ, the small yāʾ is not pronounced.",
+      "mistake": "Skipping it when joining, or adding it when you stop on the word.",
+      "example": {
+        "item": "ch02-c027",
+        "quran": "2:23",
+        "ar": "مِّثْلِهِۦ وَٱدْعُوا۟",
+        "word": "مِّثْلِهِۦ",
+        "translit": "mithlihī wadʿū",
+        "note": "Small yāʾ between two words: read ī only when joining."
+      },
+      "source": "p. 17"
+    },
+    {
+      "id": "silent-letter",
+      "family": "uthmani-signs",
+      "chapter": 2,
+      "name": "Silent letter (round zero)",
+      "what": "A small round zero ـ۟ on a letter means the letter is **silent**: read the word as if it were not written.",
+      "when": "On letters the Uthmānī Codex writes but does not pronounce: the final alif of يَفْرَحُوا۟, and words such as لِشَا۟ىْءٍ، مِا۟ئَةَ، أُو۟لُوا۟، تَا۟يْـَٔسُوا۟ (table, p. 19).",
+      "sound": "Never pronounced, whether you stop at the word or keep reading: يَفْرَحُوا۟ is read yafraḥū.",
+      "mistake": "Confusing it with the oval zero ـ۠ (silent only when joining). The book warns that the two must not be confused.",
+      "example": {
+        "item": "ch02-s014",
+        "quran": "3:120",
+        "ar": "يَفْرَحُوا۟ بِهَا",
+        "word": "يَفْرَحُوا۟",
+        "translit": "yafraḥū bihā",
+        "note": "Round zero on the final alif: never pronounced."
+      },
+      "source": "p. 19"
+    },
+    {
+      "id": "oval-zero",
+      "family": "uthmani-signs",
+      "chapter": 2,
+      "name": "Conditional silent alif (oval zero)",
+      "what": "An oval zero ـ۠ on a final alif means the alif is **silent when you keep reading** and **pronounced when you stop** on the word.",
+      "when": "Only on a final alif, in the seven cases of al-alifāt as-sabʿ: every ʾanā, lākinnā (18:38), aẓ-ẓunūnā (33:10), ar-rasūlā (33:66), as-sabīlā (33:67), salāsilā (76:4) and qawārīrā (76:15).",
+      "sound": "Joining: drop the alif (ʾana khayrun). Stopping: read the alif (ʾanā).",
+      "mistake": "Confusing it with the round zero ـ۟, which is silent in every case.",
+      "example": {
+        "item": "ch02-s020",
+        "quran": "38:76",
+        "ar": "قَالَ أَنَا۠ خَيْرٌ",
+        "word": "أَنَا۠",
+        "translit": "qāla ʾana khayrun",
+        "note": "Oval zero on the alif of أَنَا: dropped when reading on."
+      },
+      "source": "p. 20"
+    },
+    {
+      "id": "sajdah",
+      "family": "other-signs",
+      "chapter": 2,
+      "name": "Sajdah sign (perform sujūd)",
+      "ar": "سُجُود",
+      "translit": "sujūd",
+      "what": "The sign ۩ at the end of an āyah means **perform sujūd** (prostrate) after reading that āyah.",
+      "when": "At an āyah ending with ۩. A line drawn over one word marks the word that triggers the sujūd (يَسْجُدُونَ in Al-Aʿrāf 206).",
+      "sound": "Finish the āyah, then prostrate, whether in prayer or not.",
+      "mistake": "Taking it for a stopping or ending sign. Sujūd here is sunnah, so it is better to do it if possible (mandatory in the Ḥanafī madhhab).",
+      "example": {
+        "item": "ch02-s016",
+        "quran": "7:206",
+        "ar": "يَسْجُدُونَ ۩",
+        "translit": "yasjudūn",
+        "note": "The sajdah sign closes the āyah: prostrate after reading it."
+      },
+      "source": "p. 22"
+    },
+    {
+      "id": "start",
+      "family": "stopping-resuming",
+      "chapter": 3,
+      "name": "Start (where to begin reciting)",
+      "what": "**Start** your recitation at a point that is not tied, in meaning or grammar, to what comes before it.",
+      "when": "If you do not understand Arabic yet, follow three rules: (1) always start at the beginning of an āyah; (2) never start after an āyah that ends with the لا sign; (3) do not start at a word with a kasrah case ending, at the beginning or in the middle of an āyah (p. 33). The answer key applies rule 3 to resuming too (غَيْرِ in Al-Fātiḥah 7, p. 176).",
+      "sound": "Begin at the start of an āyah whose meaning does not depend on the āyah before it.",
+      "mistake": "Starting where the meaning continues: Al-Baqarah 220 after the لا of āyah 219, or Ibrāhīm 2, which begins with ٱللَّهِ (kasrah case ending, tied to āyah 1).",
+      "example": {
+        "item": "ch03-s001",
+        "quran": "2:220",
+        "ar": "فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ",
+        "word": "فِى",
+        "translit": "fid-dunyā wal-ʾākhirati",
+        "note": "Āyah 219 ends with لا: do not start at āyah 220."
+      },
+      "source": "pp. 32-33"
+    },
+    {
+      "id": "resume",
+      "family": "stopping-resuming",
+      "chapter": 3,
+      "name": "Resume (where to continue after a pause)",
+      "what": "After a pause, **resume** at a place where the meaning stays complete.",
+      "when": "Option 1: at the beginning of the next āyah; this always works, even after an āyah that ends with لا. Option 2: right after any stopping sign. Anywhere else, use stop & continue or stop & repeat.",
+      "sound": "Read on from the start of the next āyah, or from the word after the sign, without repeating.",
+      "mistake": "Resuming right after a word with no sign and no āyah end without checking the sentence: that can be an unsound beginning (al-ibtidāʾ al-qabīḥ).",
+      "example": {
+        "item": "ch03-s013",
+        "quran": "107:5",
+        "ar": "ٱلَّذِينَ هُمْ عَن",
+        "word": "ٱلَّذِينَ",
+        "translit": "alladhīna hum ʿan",
+        "note": "After a pause at the end of āyah 4 (with لا), resuming at āyah 5 is fine."
+      },
+      "source": "p. 34"
+    },
+    {
+      "id": "stop-and-continue",
+      "family": "stopping-resuming",
+      "chapter": 3,
+      "name": "Stop & Continue",
+      "what": "For readers who understand Arabic: stop in the middle of an āyah (not at a sign) and **continue from the next word**, without repeating.",
+      "when": "Only if you follow the meaning and the stop does not split one sentence into two, as after تَسُؤْهُمْ in Āl ʿImrān 120.",
+      "sound": "Stop where a sentence is complete, take a breath, then continue from the very next word (وَإِن).",
+      "mistake": "Using it inside a sentence: stopping at عَلَيْهِمْ in Al-Baqarah 6 and starting at ءَأَنذَرْتَهُمْ is an **unsound beginning** (al-ibtidāʾ al-qabīḥ). The stop itself is not ḥarām; the restart is the problem.",
+      "example": {
+        "item": "ch03-s014",
+        "quran": "3:120",
+        "ar": "تَسُؤْهُمْ وَإِن تُصِبْكُمْ",
+        "word": "وَإِن",
+        "translit": "tasuʾhum wa ʾin tuṣibkum",
+        "note": "Stop after تَسُؤْهُمْ, continue from وَإِن: no sentence is split."
+      },
+      "source": "p. 34"
+    },
+    {
+      "id": "stop-and-repeat",
+      "family": "stopping-resuming",
+      "chapter": 3,
+      "name": "Stop & Repeat",
+      "what": "For every reader: if you must stop where there is no āyah end and no sign, **repeat two or three words** from before the stop when you resume.",
+      "when": "An emergency stop: you run out of breath, or you are not sure whether the sentence has ended. Works whether or not you understand Arabic.",
+      "sound": "Stop, take a breath, go back 2-3 words and read on, so the sentence stays linked (Al-Baqarah 164: stop at تَجْرِى, resume from وَٱلْفُلْكِ).",
+      "mistake": "Resuming right after qāla / qālū (said / they said): what follows is a quote, and isolating it corrupts the meaning (Āl ʿImrān 181: go back to قَالُوٓا۟, not إِنَّ). Beginners should avoid starting after qālū even where the meaning stays sound (p. 36). (The book calls going back to قَالُوٓا۟ a stop & continue; since you go back, it works as a stop & repeat.)",
+      "example": {
+        "item": "ch03-c025",
+        "quran": "2:164",
+        "ar": "وَٱلْفُلْكِ ٱلَّتِى تَجْرِى",
+        "translit": "wal-fulkil-latī tajrī",
+        "note": "Stopped at تَجْرِى: resume from وَٱلْفُلْكِ, two words back."
+      },
+      "source": "p. 35"
+    },
+    {
+      "id": "discontinue",
+      "family": "stopping-resuming",
+      "chapter": 3,
+      "name": "Discontinue (ending your recitation)",
+      "what": "**Discontinue** means ending your recitation, or going to rukūʿ in prayer. It must happen where the meaning is complete.",
+      "when": "Two rules: (1) never end at the لا sign; (2) never end in the middle of a sentence.",
+      "sound": "To end, simply stop reciting at a sound place. Ending with the phrase ṣadaqallāhul-ʿaẓīm was never reported from the Prophet; he simply stopped.",
+      "mistake": "Ending at Al-Māʿūn 4 (marked لا) closes the recitation with a warning to those who pray, which is not the intended meaning.",
+      "example": {
+        "item": "ch03-s005",
+        "quran": "107:4",
+        "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+        "word": "لِّلْمُصَلِّينَ",
+        "translit": "fa waylul lil-muṣallīn",
+        "note": "Āyah end with لا: you may pause, but never end here."
+      },
+      "source": "p. 37"
+    },
+    {
+      "id": "stop-sukun",
+      "family": "stop-forms",
+      "chapter": 3,
+      "name": "Temporary sukūn (stopping on a case ending)",
+      "ar": "سُكُونٌ عَارِضٌ",
+      "translit": "sukūn ʿāriḍ",
+      "what": "When you stop at a word, its last vowel or tanwīn (fatḥah, ḍammah, kasrah, tanwīn) turns into **sukūn**. This sukūn is temporary: it is not part of the word.",
+      "when": "On the word you stop at, whatever its case ending. Exceptions: tanwīn fatḥ (add an alif) and ة (read /h/). Tanwīn is pronounced only when you keep reading (p. 21).",
+      "sound": "Drop the final vowel and any tanwīn: ٱلرَّسُولِ -> ar-rasūl, عَلِيمٌ -> ʿalīm, جَنَّٰتٍ -> jannāt.",
+      "mistake": "Changing the ending of a word you read through: reading on, ٱلرَّسُولِ keeps its kasrah; only the word you stop at (ٱلْمُبِينُ) takes sukūn.",
+      "example": {
+        "item": "ch03-s006",
+        "quran": "29:18",
+        "ar": "ٱلرَّسُولِ",
+        "translit": "ar-rasūl",
+        "note": "Stopping here: the kasrah becomes sukūn (ar-rasūl)."
+      },
+      "source": "p. 37"
+    },
+    {
+      "id": "stop-tanwin-fath",
+      "family": "stop-forms",
+      "chapter": 3,
+      "name": "Stopping on tanwīn fatḥ (add an alif)",
+      "what": "When you stop at a word ending in alif or hamzah with **tanwīn fatḥ**, drop the n-sound and read a long **ā**.",
+      "when": "Words ending in tanwīn fatḥ with an alif written (قَرَارًا) or on a hamzah with no alif written (بِنَآءً). Not for ة with tanwīn fatḥ, which stops with /h/.",
+      "sound": "Stop: qarārā, bināʾā. Reading on: qarāran, bināʾan.",
+      "mistake": "Stopping with plain sukūn (qarār), or adding an alif to tanwīn ḍamm or kasr: سَوَآءٌ stops as sawāʾ (Task 3, key p. 176).",
+      "example": {
+        "item": "ch03-s010",
+        "quran": "40:64",
+        "ar": "قَرَارًا",
+        "translit": "qarārā",
+        "note": "Tanwīn fatḥ on a stop: a long ā."
+      },
+      "source": "pp. 37-38"
+    },
+    {
+      "id": "ta-marbutah",
+      "family": "stop-forms",
+      "chapter": 3,
+      "name": "Tāʾ marbūṭah: /h/ on a stop, /t/ reading on",
+      "ar": "تَاءٌ مَرْبُوطَةٌ",
+      "translit": "tāʾ marbūṭah",
+      "what": "A word ending in **tāʾ marbūṭah** ة / ـة (round, two dots) is read with **/h/** when you stop on it, and with **/t/** when you keep reading.",
+      "when": "Only at the end of words. Ch 3 (p. 38) teaches the stop; Ch 15 (pp. 165-166) adds the /t/ when reading on, and that the spelling decides: ٱمْرَأَةٌ (4:128) stops with /h/, ٱمْرَأَتُ (3:35) with /t/. With a suffix it becomes ت and stays /t/.",
+      "sound": "Stop: وَرَحْمَةً -> wa raḥmah, even with tanwīn fatḥ (no alif added). Reading on: aṣ-ṣalāta, aḍ-ḍalālata.",
+      "mistake": "Adding an alif for its tanwīn fatḥ (raḥmatā), or keeping /t/ on a stop. You may not stop on a word just to show the /h/: you need a valid reason to stop (p. 166).",
+      "example": {
+        "item": "ch03-s018",
+        "quran": "46:12",
+        "ar": "وَرَحْمَةً",
+        "translit": "wa raḥmah",
+        "note": "ة on a stop: /h/, and no alif for the tanwīn fatḥ."
+      },
+      "source": "p. 38"
+    },
+    {
+      "id": "madd-natural",
+      "family": "madd",
+      "chapter": 4,
+      "name": "Natural Madd",
+      "ar": "الْمَدُّ الطَّبِيعِيُّ",
+      "translit": "al-madd aṭ-ṭabīʿī",
+      "what": "The basic length of every **Madd letter**: the alif, wāw or yāʾ is stretched for exactly 2 counts. Also called Basic Madd (al-madd al-aṣlī).",
+      "when": "An alif, wāw or yāʾ with no vowel of its own, after a letter whose short vowel matches it: fatḥah before ا, ḍammah before و, kasrah before ى (memory word نُوحِيهَآ). The small alif, small wāw and small yāʾ inside a word count too. Nothing that triggers Secondary Madd (a hamzah or a sukūn) comes right after it. A final wāw after ḍammah or yāʾ after kasrah that carries a fatḥah (هُوَ، مَعِىَ) becomes Natural Madd only when you stop on it (p. 48).",
+      "sound": "Stretch the long vowel for **2 counts** (ḥarakāt): بَا takes as long as بَ + بَ, about 1 second. Never shorter, never longer. It is mandatory.",
+      "mistake": "Shortening it is laḥn jaliyy and can change the meaning: أَخَذْنَا 'we took' cut short sounds like 'the women took'. Over-extending (صِرَٰطَ in al-Fātiḥah) does not change the meaning but is still a mistake. A hamzah before the Madd letter (ءَامَنُكُمْ) does not lengthen it (answer key, p. 176).",
+      "example": {
+        "item": "ch04-s008",
+        "quran": "2:8",
+        "ar": "يَقُولُ",
+        "translit": "yaqūlu",
+        "note": "wāw with no vowel after ḍammah on the qāf: 2 counts"
+      },
+      "source": "pp. 44-48"
+    },
+    {
+      "id": "lin-no-madd",
+      "family": "madd",
+      "chapter": 4,
+      "name": "Līn letter (no Madd)",
+      "ar": "حَرْفُ لِينٍ",
+      "translit": "ḥarfu līn",
+      "what": "A wāw or yāʾ sākinah after a fatḥah is a **līn letter** ('easy letter'). It is pronounced normally, without Madd.",
+      "when": "وْ or يْ with no vowel of its own, and the letter before it has fatḥah (ـَوْ ـَيْ): قُرَيْشٍ، ٱلْمَوْتَ. Only wāw and yāʾ: alif can never be a līn letter. This holds while you read on, and also at a stop when the līn letter is not the letter before last (يَوْمًا, p. 60).",
+      "sound": "Say it lightly at normal length (aw, ay): no counts are added.",
+      "mistake": "Do not treat it as a Madd letter just because it has sukūn: the vowel before it is fatḥah, not the matching ḍammah or kasrah (عَلَيْهِمُ is ʿalayhim). Līn letters have no small symbols in the Muṣḥaf.",
+      "example": {
+        "item": "ch04-s009",
+        "quran": "28:66",
+        "ar": "عَلَيْهِمُ",
+        "translit": "ʿalayhimu",
+        "note": "yāʾ sākinah after fatḥah on the lām: līn letter, no Madd"
+      },
+      "source": "pp. 44-60"
+    },
+    {
+      "id": "not-madd-letter",
+      "family": "madd",
+      "chapter": 4,
+      "name": "Not a Madd letter (no Madd)",
+      "what": "A wāw or yāʾ that carries its own vowel or a shaddah is a normal consonant, not a Madd letter: it gets no Madd at all.",
+      "when": "The wāw or yāʾ has a fatḥah, ḍammah, kasrah or shaddah on it (فَعَمِيَتْ، قُوَّةٍ، ٱلْغَىِّ), or it opens the word (يَوْمَئِذٍ: a Madd letter can never begin a word). A final wāw or yāʾ with fatḥah (هُوَ) belongs here only while you read on. Alif never belongs here: it can only be a Madd letter.",
+      "sound": "Pronounce the letter as a consonant with its own vowel (huwa, faʿamiyat, quwwatin); do not stretch it.",
+      "mistake": "Do not stretch a yāʾ just because kasrah comes before it: in فَعَمِيَتْ the yāʾ itself has fatḥah. But if you stop on هُوَ, the fatḥah turns into sukūn and it becomes Natural Madd (hū, 2 counts).",
+      "example": {
+        "item": "ch04-s012",
+        "quran": "28:66",
+        "ar": "فَعَمِيَتْ",
+        "translit": "faʿamiyat",
+        "note": "the yāʾ carries a fatḥah: no Madd"
+      },
+      "source": "p. 48"
+    },
+    {
+      "id": "madd-connected",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Connected Madd",
+      "ar": "الْمَدُّ الْمُتَّصِلُ",
+      "translit": "al-madd al-muttaṣil",
+      "what": "Secondary Madd caused by a hamzah in the **same word** as the Madd letter. Also called مَدٌّ وَاجِبٌ, mandatory Madd.",
+      "when": "A Madd letter followed by a hamzah (ء, or on a seat: أ إ ؤ ئ) inside one word: عِشَآءً، أُو۟لَٰٓئِكَ، إِسْرَٰٓءِيلَ. The Madd letter carries the Madd symbol ـٓ. Not the vocative يَٰٓ or هَٰٓ joined to a hamzah-word (يَٰٓأَيُّهَا، يَٰٓأَهْلَ، يَٰٓـَٔادَمُ، هَٰٓأَنتُمْ, first Madd of هَٰٓؤُلَآءِ): two words written as one, so Disconnected (p. 55).",
+      "sound": "Stretch the Madd letter for **5 counts**, always, even when you say the word on its own.",
+      "mistake": "Do not shorten it to the 4 (or 2) counts of Disconnected Madd: it is not optional. A hamzah before the Madd letter (ءَامَنُكُمْ) is no trigger: that alif is Natural Madd, 2 counts.",
+      "example": {
+        "item": "ch05-s002",
+        "quran": "12:16",
+        "ar": "عِشَآءً",
+        "translit": "ʿishāʾan",
+        "note": "alif and hamzah in one word: 5 counts"
+      },
+      "source": "pp. 53-54"
+    },
+    {
+      "id": "madd-disconnected",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Disconnected Madd",
+      "ar": "الْمَدُّ الْمُنْفَصِلُ",
+      "translit": "al-madd al-munfaṣil",
+      "what": "Secondary Madd where the Madd letter **ends one word** and the hamzah **starts the next**. Also called مَدٌّ جَائِزٌ, optional Madd.",
+      "when": "A word ends in a Madd letter and the next word begins with a hamzah: بِمَآ أُنزِلَ، حَتَّىٰٓ إِذَا. The Madd letter carries the Madd symbol ـٓ. Phrases written as one word but made of two belong here too: the vocative يَٰٓ or هَٰٓ joined to a hamzah-word (يَٰٓأَيُّهَا (yā + ʾayyuhā)، يَٰٓأَهْلَ، يَٰٓـَٔادَمُ، يَٰٓأَبَتِ، هَٰٓأَنتُمْ, the first Madd of هَٰٓؤُلَآءِ, p. 55). Only when you read on: if you stop on the first word, the Madd letter has only its Natural Madd, 2 counts (p. 53).",
+      "sound": "**4 counts** if you apply it. If you choose not to, it is still 2 counts as Natural Madd, never shorter. The book advises beginners to always extend it.",
+      "mistake": "Optional does not mean mix and match: decide at the first case (4 or 2) and keep that choice until the end of your recitation. Do not read يَٰٓأَيُّهَا as Connected Madd (5).",
+      "example": {
+        "item": "ch05-s001",
+        "quran": "2:4",
+        "ar": "بِمَآ أُنزِلَ",
+        "word": "بِمَآ",
+        "translit": "bimā ʾunzila",
+        "note": "alif ends bimā, hamzah starts ʾunzila: 4 counts (or 2)"
+      },
+      "source": "pp. 53-55"
+    },
+    {
+      "id": "madd-lazim",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Madd Lāzim",
+      "ar": "مَدٌّ لَازِمٌ",
+      "translit": "madd lāzim",
+      "what": "Secondary Madd caused by a sukūn right after the Madd letter in the same word. 'Binding/necessary Madd': it is mandatory.",
+      "when": "A Madd letter followed in the same word by a letter with the sukūn symbol (ءَآلْـَٰٔنَ) or by a shaddah, which contains a sukūn (ٱلضَّآلِّينَ، أَتُحَآجُّونَنَا). It never happens across two words, because no word starts with sukūn or shaddah. The 6-count disjointed letters (Ch 14) are Madd Lāzim too.",
+      "sound": "Stretch the Madd letter for **6 counts**, the longest length in the Qurʾān. Never skip it, shorten it or read it as Natural Madd.",
+      "mistake": "Anything longer than 6 counts is a mistake. Do not confuse it with Temporary Madd: Madd Lāzim has a written sukūn or shaddah; Temporary Madd comes only from stopping.",
+      "example": {
+        "item": "ch05-s004",
+        "quran": "1:7",
+        "ar": "ٱلضَّآلِّينَ",
+        "translit": "aḍ-ḍāllīn",
+        "note": "alif before the doubled lām (لّ): 6 counts"
+      },
+      "source": "pp. 56-57"
+    },
+    {
+      "id": "madd-temporary",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Temporary Madd",
+      "ar": "الْمَدُّ الْعَارِضُ لِلسُّكُونِ",
+      "translit": "al-madd al-ʿāriḍ lis-sukūn",
+      "what": "Secondary Madd caused by the **temporary sukūn** that appears when you stop on a word.",
+      "when": "You stop on a word and a Madd letter is the letter before last: ٱلْعَٰلَمِينَ، يُوقِنُونَ، نَسْتَعِينُ. No symbol marks it in the Muṣḥaf. It is most common at the ends of āyāt.",
+      "sound": "Choose **2, 4 or 6 counts**. If you read on without stopping, it is just Natural Madd, 2 counts (وَٱلْفُرْقَانَ).",
+      "mistake": "Keep the length you chose (for example 6) for every Temporary Madd until the end of your recitation; do not switch between 2, 4 and 6.",
+      "example": {
+        "item": "ch05-s007",
+        "quran": "1:2",
+        "ar": "ٱلْعَٰلَمِينَ",
+        "translit": "al-ʿālamīn",
+        "note": "stop: the yāʾ is before the last letter, 2, 4 or 6 counts"
+      },
+      "source": "pp. 57-58"
+    },
+    {
+      "id": "madd-symbol-between",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Small wāw or yāʾ between words",
+      "what": "A small wāw ـۥ or small yāʾ ـۦ at the end of a word (a Madd letter symbol between two words), with no Madd symbol on it, is read only when you join the two words.",
+      "when": "The small letter ends the word and the next word does not start with a hamzah: بِهِۦ وَذِكْرَىٰ، لَهُۥ رَبُّهُۥٓ.",
+      "sound": "Reading on: **2 counts** (Natural Madd). Stopping on the word: ignore the symbol, no Madd at all.",
+      "mistake": "Do not pronounce it when you stop on the word. A small wāw or yāʾ inside a word (إِبْرَٰهِـۧمَ، يَسْتَوُۥنَ) is different: it is part of the word and always gets 2 counts.",
+      "example": {
+        "item": "ch05-s008",
+        "quran": "2:131",
+        "ar": "لَهُۥ رَبُّهُۥٓ",
+        "word": "لَهُۥ",
+        "translit": "lahū rabbuhū",
+        "note": "small wāw, no hamzah next: 2 counts when you read on"
+      },
+      "source": "pp. 58-59"
+    },
+    {
+      "id": "madd-symbol-hamzah",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Small wāw or yāʾ before hamzah",
+      "what": "A small wāw or small yāʾ at the end of a word carries the Madd symbol (ـۥٓ ـۦٓ) when the next word starts with a hamzah.",
+      "when": "The small letter with ـٓ ends the word and the next word begins with a hamzah: أَضْطَرُّهُۥٓ إِلَىٰ، رَبُّهُۥٓ أَسْلِمْ، رَبِّهِۦٓ أَنْ.",
+      "sound": "Reading on: **2 or 4 counts**. Stopping on the word: ignore the symbol, no Madd at all.",
+      "mistake": "Do not give it the 5 counts of Connected Madd: the hamzah is in the next word. When you stop on the word, the small letter is not pronounced.",
+      "example": {
+        "item": "ch05-s009",
+        "quran": "2:131",
+        "ar": "رَبُّهُۥٓ أَسْلِمْ",
+        "word": "رَبُّهُۥٓ",
+        "translit": "rabbuhū ʾaslim",
+        "note": "small wāw with ـٓ before ʾaslim: 2 or 4 counts when you read on"
+      },
+      "source": "pp. 58-59"
+    },
+    {
+      "id": "madd-lin",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Līn letter at a stop",
+      "what": "A **līn letter** gets Madd in one case only: when you stop on the word and it is the letter before last.",
+      "when": "وْ or يْ after fatḥah is the letter before last of the word you stop on: قُرَيْشٍ، خَيْرٍ، وَٱلصَّيْفِ. The answer key (p. 176) treats عَلَيْهِ at a stop as Temporary Madd; the poster (pp. 61-62) gives the same 2, 4 or 6.",
+      "sound": "Stopping: stretch it **2, 4 or 6 counts**. Reading on: no Madd at all.",
+      "mistake": "Only the letter before last: in يَوْمًا the wāw is followed by more letters, so even at a stop it gets no Madd. Never stretch a līn letter while reading on.",
+      "example": {
+        "item": "ch05-s010",
+        "quran": "106:1",
+        "ar": "قُرَيْشٍ",
+        "translit": "quraysh",
+        "note": "stop: yāʾ sākinah after fatḥah, before the last letter: 2, 4 or 6 counts"
+      },
+      "source": "p. 60"
+    },
+    {
+      "id": "hamzat-qat",
+      "family": "hamzah",
+      "chapter": 6,
+      "name": "Hamzat al-Qaṭʿ",
+      "ar": "هَمْزَةُ الْقَطْعِ",
+      "translit": "hamzat al-qaṭʿ",
+      "what": "The 'cutting hamzah': a real consonant that is **always pronounced**, whether you start at its word or read on from the word before.",
+      "when": "Any hamzah written as a hamzah sign with its own vowel or sukūn, in any shape: ء alone, أ (with fatḥah, ḍammah or sukūn), إ (with kasrah), ؤ (on a wāw), ئ / ـئـ (on a yāʾ seat). It can stand at the start, in the middle or at the end of a word.",
+      "sound": "Cut the air briefly to produce the hamzah, then say its vowel. Reading on, it is still said: qālū innā lillāhi.",
+      "example": {
+        "item": "ch06-s002",
+        "quran": "2:156",
+        "ar": "إِذَآ أَصَٰبَتْهُم",
+        "word": "أَصَٰبَتْهُم",
+        "translit": "idhā aṣābathum",
+        "note": "Hamzah with fatḥah on the alif (أَ): said even after إِذَآ."
+      },
+      "mistake": "Do not drop it when reading on, as you drop Hamzat al-Waṣl. And do not confuse hamzah, a consonant, with alif, a long vowel (Madd letter).",
+      "source": "pp. 66-67"
+    },
+    {
+      "id": "hamzat-wasl",
+      "family": "hamzah",
+      "chapter": 6,
+      "name": "Hamzat al-Waṣl",
+      "ar": "هَمْزَةُ الْوَصْلِ",
+      "translit": "hamzat al-waṣl",
+      "what": "The 'connecting hamzah' at the start of a word: pronounced **only when you start** at its word with nothing said before the ٱ, and **completely dropped** otherwise (after the word before, or after a prefix such as وَ or بِ).",
+      "when": "An alif with a small ص on top and no vowel mark: ٱ. It occurs only at the beginning of a word, never in the middle or at the end; most often in the definite article ٱلْ. (Urdu and Turkish Muṣḥafs leave out the small ص.)",
+      "sound": "Reading on: skip the ٱ and join the previous word straight to the next letter: ḥajja l-bayta, awi ʿtamara. Starting at the word: say it as a hamzah with the start vowel the book gives (fatḥah, kasrah or ḍammah). The same when a prefix is written before it: وَٱلشَّمْسِ = wa-sh-shamsi (p. 79).",
+      "example": {
+        "item": "ch06-s017",
+        "quran": "2:40",
+        "ar": "إِسْرَٰٓءِيلَ ٱذْكُرُوا۟",
+        "word": "ٱذْكُرُوا۟",
+        "translit": "isrāʾīla dhkurū",
+        "note": "ٱ at the start of ٱذْكُرُوا۟, reading on from إِسْرَٰٓءِيلَ: dropped."
+      },
+      "mistake": "Do not pronounce ٱ in the middle of your recitation; the starting vowels apply only when you start at the word. With a Sun Lām both the ٱ and the lām drop: māliki yawmi-d-dīn (p. 79).",
+      "source": "pp. 67-68"
+    },
+    {
+      "id": "wasl-start-fathah",
+      "family": "hamzah",
+      "chapter": 6,
+      "name": "Starting Hamzat al-Waṣl with fatḥah",
+      "what": "When you start at a word whose ٱ belongs to the **definite article** ٱلْ, the Hamzat al-Waṣl is read with **fatḥah**: al-.",
+      "when": "Only when you start at the word. The word begins with the article ٱلْ (a definite noun), e.g. ٱلْبَيْتَ; the same holds for ٱلَّذِينَ and for the Honored Word ٱللَّه (p. 81).",
+      "sound": "Say a hamzah with fatḥah, then the lām as the Moon or Sun Lām rule says: al-bayta, aṣ-ṣalāta.",
+      "example": {
+        "item": "ch06-c017",
+        "quran": "2:158",
+        "ar": "ٱلْبَيْتَ",
+        "translit": "al-bayta",
+        "note": "Started as اَلْبَيْتَ: the article takes fatḥah."
+      },
+      "mistake": "Do not give the article the kasrah of the four nouns (ism, ibn, imraʾah, ithnān); and when reading on, the ٱ is dropped, so no vowel is said at all.",
+      "source": "p. 68"
+    },
+    {
+      "id": "wasl-start-kasrah",
+      "family": "hamzah",
+      "chapter": 6,
+      "name": "Starting Hamzat al-Waṣl with kasrah",
+      "what": "When you start at certain words beginning with ٱ, the Hamzat al-Waṣl is read with **kasrah**: i-.",
+      "when": "Only when you start at the word. (1) The four nouns ism, ibn, imraʾah, ithnān (ٱسْمُهُۥٓ، ٱبْنَ، ٱمْرَأَتُ، ٱثْنَانِ). (2) A verb whose 3rd letter, counting ٱ as letter 1, has fatḥah or kasrah (ٱقْتَرَبَتِ، ٱهْدِنَا). (3) Verbal nouns such as ٱسْتِغْفَارُ، ٱسْتِكْبَارًا (p. 69). (4) The five exception verbs, although their 3rd letter has ḍammah: ٱبْنُوا۟، ٱقْضُوٓا۟، ٱمْشُوا۟، ٱئْتُونِى، ٱئْتُوا۟ (p. 70).",
+      "sound": "Say a hamzah with kasrah, then go on: ibna, ihdinā, iqtarabati, istikbāran, ibnū.",
+      "example": {
+        "item": "ch06-s012",
+        "quran": "1:6",
+        "ar": "ٱهْدِنَا",
+        "translit": "ihdinā",
+        "note": "Verb: 3rd letter دِ has kasrah, so start with kasrah."
+      },
+      "mistake": "For the five exception verbs, do not follow the ḍammah on the 3rd letter; verbal nouns take kasrah, not the fatḥah of ٱلْ. Knowing a start vowel is no permission to restart anywhere: the book gives it for necessity or a teacher's test (p. 70).",
+      "source": "pp. 68-70"
+    },
+    {
+      "id": "wasl-start-dammah",
+      "family": "hamzah",
+      "chapter": 6,
+      "name": "Starting Hamzat al-Waṣl with ḍammah",
+      "what": "When you start at a **verb** beginning with ٱ whose **3rd letter has ḍammah**, the Hamzat al-Waṣl is read with **ḍammah**: u-.",
+      "when": "Only when you start at the word. Count ٱ as letter 1 and look at the vowel on letter 3, however long the verb is: ٱدْعُ، ٱرْكُضْ، ٱضْطُرَّ، ٱنظُرْ. Not for the five exception verbs ٱبْنُوا۟، ٱقْضُوٓا۟، ٱمْشُوا۟، ٱئْتُونِى، ٱئْتُوا۟, which take kasrah (p. 70).",
+      "sound": "Say a hamzah with ḍammah, then go on: udʿu, urkuḍ, uḍṭurra, unẓur.",
+      "example": {
+        "item": "ch06-s010",
+        "quran": "16:125",
+        "ar": "ٱدْعُ",
+        "translit": "udʿu",
+        "note": "Verb: ٱ (1), د (2), عُ (3) has ḍammah, so start with ḍammah."
+      },
+      "mistake": "Count from ٱ itself, not from the first written vowel. Check the five exception verbs before choosing ḍammah. The starting vowel is for when you must start there, not permission to restart mid-āyah (p. 70).",
+      "source": "pp. 69-70"
+    },
+    {
+      "id": "lam-qamariyyah",
+      "family": "lam-sakinah",
+      "chapter": 7,
+      "name": "Lām Qamaryyah (Moon Lām)",
+      "ar": "اللَّامُ الْقَمَرِيَّةُ",
+      "translit": "al-lām al-qamariyyah",
+      "what": "The lām of the definite article ٱلْ is **pronounced clearly**, with no assimilation.",
+      "when": "The letter right after the lām is one of the 14 moon letters: أ ب غ ح ج ك و خ ف ع ق ي م ه (mnemonic إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ). In the Muṣḥaf the lām carries a sukūn and the next letter has no shaddah: ٱلْكِتَٰبُ.",
+      "sound": "Say the lām with its sukūn, then the next letter: al-kitāb, al-ḥamd, al-ʾarḍ, al-qamar.",
+      "example": {
+        "item": "ch07-s001",
+        "quran": "2:2",
+        "ar": "ذَٰلِكَ ٱلْكِتَٰبُ",
+        "word": "ٱلْكِتَٰبُ",
+        "translit": "dhālika-l-kitābu",
+        "note": "Lām with sukūn before ك, a moon letter: the lām is heard."
+      },
+      "mistake": "Reading on, the ٱ still drops but the lām stays: aʿṭaynāka-l-kawthar. A prefix such as بِ or وَ does not change the rule; look only at the letter after the lām.",
+      "source": "pp. 76-78"
+    },
+    {
+      "id": "lam-shamsiyyah",
+      "family": "lam-sakinah",
+      "chapter": 7,
+      "name": "Lām Shamsyyah (Sun Lām)",
+      "ar": "اللَّامُ الشَّمْسِيَّةُ",
+      "translit": "al-lām ash-shamsiyyah",
+      "what": "The lām of the definite article is **not pronounced**: it is fully assimilated into the letter after it, which is said doubled.",
+      "when": "The letter right after the lām is one of the 14 sun letters: ط ث ص ر ت ض ذ ن د س ظ ز ش ل (any letter not in إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ). In the Muṣḥaf the lām has no sukūn or other sign and the next letter has shaddah: ٱلصَّمَدُ. The same in ٱلَّذِى، ٱلَّتِى، ٱلَّذِينَ، ٱلَّٰٓـِٔى and the first lām of ٱللَّه, where the article cannot be removed (pp. 79-80).",
+      "sound": "Skip the lām and go straight to the doubled letter: aṣ-ṣalāh, ad-dīn, ar-raḥīm, ash-shams.",
+      "example": {
+        "item": "ch07-s004",
+        "quran": "2:3",
+        "ar": "وَيُقِيمُونَ ٱلصَّلَوٰةَ",
+        "word": "ٱلصَّلَوٰةَ",
+        "translit": "wa yuqīmūna-ṣ-ṣalāta",
+        "note": "Bare lām before صَّ, a sun letter with shaddah: the lām is silent."
+      },
+      "mistake": "Do not sound the lām before a letter with shaddah. Reading on, both the ٱ and the lām drop: māliki yawmi-d-dīn, wa-sh-shamsi (p. 79).",
+      "source": "pp. 77-79"
+    },
+    {
+      "id": "lam-allah-heavy",
+      "family": "lam-sakinah",
+      "chapter": 7,
+      "name": "Heavy lām in the Honored Word (mufakhkham)",
+      "what": "The second lām of the Honored Word ٱللَّه is said **heavy**: a dark, full-mouth /l/ as in 'luck' (**mufakhkham**, tafkhīm).",
+      "when": "The vowel right before the lām of ٱللَّه is a **fatḥah** or a **ḍammah**, or you **start** your recitation at ٱللَّه (its Hamzat al-Waṣl then takes fatḥah). The first lām is a Sun Lām and is not said. Ch 12 (p. 141) repeats it: lām is light everywhere except in the Honored Word.",
+      "sound": "Fill the mouth on the doubled lām: khalaqa-llāhu, yuḍillu-llāhu; starting: allāhu-ṣ-ṣamad.",
+      "example": {
+        "item": "ch07-s008",
+        "quran": "71:15",
+        "ar": "خَلَقَ ٱللَّهُ",
+        "word": "ٱللَّهُ",
+        "translit": "khalaqa-llāhu",
+        "note": "Fatḥah on the ق before it: heavy lām."
+      },
+      "mistake": "Decide by the vowel before the lām, not by the word alone: the Honored Word is not always heavy. Every other lām in the Qurʾān stays light (p. 141).",
+      "source": "pp. 80-81"
+    },
+    {
+      "id": "lam-allah-light",
+      "family": "lam-sakinah",
+      "chapter": 7,
+      "name": "Light lām in the Honored Word (muraqqaq)",
+      "what": "The second lām of the Honored Word ٱللَّه is said **light**: a thin, empty-mouth /l/ as in 'list' (**muraqqaq**, tarqīq).",
+      "when": "You keep on reading and the sound right before the lām is a **kasrah** or **any tanwīn**: يَهْدِ ٱللَّهُ، قَوْمًا ٱللَّهُ. The preposition لِ added to the word also gives a light lām: لِلَّهِ (p. 82). Never when you start at ٱللَّه.",
+      "sound": "Say a thin lām: man yahdi-llāhu, bismi-llāhi, lillāhi.",
+      "example": {
+        "item": "ch07-s012",
+        "quran": "7:178",
+        "ar": "مَن يَهْدِ ٱللَّهُ",
+        "word": "ٱللَّهُ",
+        "translit": "man yahdi-llāhu",
+        "note": "Kasrah on the د before it: light lām."
+      },
+      "mistake": "These rules apply only when you read on into ٱللَّه. If you start at ٱللَّه after a pause, the kasrah or tanwīn before it no longer counts and the lām is heavy (p. 82).",
+      "source": "pp. 81-82"
+    },
+    {
+      "id": "izhar",
+      "family": "nun-sakinah",
+      "chapter": 8,
+      "name": "Iẓhār",
+      "ar": "إِظْهَار",
+      "translit": "iẓhār",
+      "what": "**Manifestation**: the nūn sākinah or tanwīn is pronounced clearly as a normal /n/, without prolonging or shortening it.",
+      "when": "Nūn sākinah or tanwīn followed by one of the six throat letters ء ه ع ح غ خ, in the same word or the next. Also the four exception words دُنْيَا، صِنْوَان، قِنْوَان، بُنْيَان, where ي or و follows the nūn inside the word (p. 94).",
+      "sound": "A plain /n/ with no ghunnah, then the next letter: wa min ʾahli, muʾminun khayrun. Arabic Muṣḥaf cue: a sukūn on the nūn (نْ), tanwīn marks stacked.",
+      "example": {
+        "item": "ch08-s001",
+        "quran": "9:101",
+        "ar": "وَمِنْ أَهْلِ",
+        "word": "وَمِنْ",
+        "translit": "wa min ʾahli",
+        "note": "Nūn sākinah before أ, a throat letter."
+      },
+      "mistake": "Do not add ghunnah or merge the nūn: the throat letters are too far from the tongue tip (p. 89). In an Arabic Muṣḥaf, a bare ن or staggered tanwīn marks are never Iẓhār (p. 90); Urdu/Turkish Muṣḥafs do not show this difference.",
+      "source": "pp. 89-90"
+    },
+    {
+      "id": "idgham-ghunnah",
+      "family": "nun-sakinah",
+      "chapter": 8,
+      "name": "Idghām with ghunnah",
+      "ar": "إِدْغَامٌ بِغُنَّةٍ",
+      "translit": "idghām bighunnah",
+      "what": "The nūn sākinah or tanwīn **merges** into the next letter, which is said doubled; only the nasal sound of the nūn stays, held as a **ghunnah of 2 counts**.",
+      "when": "Nūn sākinah or tanwīn at the end of a word, followed by ي ن م و (mnemonic يَنْمُو) at the start of the next word, while you keep reading. A nūn with shaddah (نّ = نْ + نَ) is also read with Idghām with ghunnah (p. 93). Inside one word, ي or و after nūn sākinah is the Iẓhār exception (دُنْيَا، صِنْوَان، قِنْوَان، بُنْيَان).",
+      "sound": "Drop the nūn, double the next letter and hold the nasal sound for 2 counts: may-yaʿmal, khalqin-nuʿīduhū, shayʾiw-wakīl.",
+      "example": {
+        "item": "ch08-s004",
+        "quran": "4:123",
+        "ar": "مَن يَعْمَلْ",
+        "word": "مَن",
+        "translit": "may yaʿmal",
+        "note": "Nūn sākinah at the end of مَن before ي of the next word."
+      },
+      "mistake": "Merge only when you link the two words; if you stop on the first word there is nothing to merge (p. 92). Do not hold a ghunnah before ل or ر: that is Idghām without ghunnah.",
+      "source": "pp. 91-93"
+    },
+    {
+      "id": "idgham-no-ghunnah",
+      "family": "nun-sakinah",
+      "chapter": 8,
+      "name": "Idghām without ghunnah",
+      "ar": "إِدْغَامٌ بِغَيْرِ غُنَّةٍ",
+      "translit": "idghām bighayri ghunnah",
+      "what": "The nūn sākinah or tanwīn **merges fully** into ل or ر, with **no** nasal sound.",
+      "when": "Nūn sākinah or tanwīn followed by ل or ر (the other two letters of يَرْمَلُونَ) at the start of the next word, while you keep reading. Not across a saktah sign ۜ (مَنْ ۜ رَاقٍ, p. 15).",
+      "sound": "Skip the nūn and say a doubled lām or rāʾ straight away: mir-rabbika, mil-ladunka, la-ʾāyatal-lakum.",
+      "example": {
+        "item": "ch08-s007",
+        "quran": "22:54",
+        "ar": "مِن رَّبِّكَ",
+        "word": "مِن",
+        "translit": "mir rabbika",
+        "note": "Nūn sākinah before رَّ: merged, no ghunnah."
+      },
+      "mistake": "No ghunnah here: do not hold a nasal sound before the لّ or رّ as you would before ي ن م و.",
+      "source": "p. 93"
+    },
+    {
+      "id": "iqlab",
+      "family": "nun-sakinah",
+      "chapter": 8,
+      "name": "Iqlāb",
+      "ar": "إِقْلَاب",
+      "translit": "iqlāb",
+      "what": "**Conversion**: the nūn sākinah or tanwīn is turned into a **mīm**, said with a ghunnah of 2 counts.",
+      "when": "Nūn sākinah or tanwīn followed by ب, inside one word (ٱلْأَنۢبِيَآءَ) or across two words (مِنۢ بَعْدِ). The Muṣḥaf shows a small mīm on the nūn, or below the word for tanwīn kasrah.",
+      "sound": "Say a real mīm with the lips touching, not pressed too tightly, and hold the ghunnah for 2 counts: mim-baʿdi, raʾūfum-bil-ʿibād.",
+      "example": {
+        "item": "ch08-s009",
+        "quran": "10:3",
+        "ar": "مِنۢ بَعْدِ",
+        "word": "مِنۢ",
+        "translit": "mim baʿdi",
+        "note": "Nūn sākinah before ب, small mīm sign on the nūn."
+      },
+      "mistake": "Do not leave a gap between the lips, the common mistake (p. 95). Do not mix up the small Iqlāb mīm with the mandatory-stop sign مـ.",
+      "source": "pp. 94-95"
+    },
+    {
+      "id": "ikhfa",
+      "family": "nun-sakinah",
+      "chapter": 8,
+      "name": "Ikhfāʾ",
+      "ar": "إِخْفَاء",
+      "translit": "ikhfāʾ",
+      "what": "**Concealment**: the nūn sākinah or tanwīn is only partly articulated; the tongue-tip contact of the nūn is hidden and only its **ghunnah** (2 counts) is kept.",
+      "when": "Nūn sākinah or tanwīn followed by one of the 15 remaining letters ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك, in the same word or the next.",
+      "sound": "Hold the ghunnah for 2 counts while shaping the mouth for the next letter, with a small gap between the lips; then say that letter on its own (no shaddah). Before a heavy letter such as ص the ghunnah is heavy; before a light one such as س it is light.",
+      "example": {
+        "item": "ch08-s011",
+        "quran": "2:67",
+        "ar": "أَن تَذْبَحُوا۟",
+        "word": "أَن",
+        "translit": "an tadhbaḥū",
+        "note": "Nūn sākinah before ت, one of the 15 letters."
+      },
+      "mistake": "Before ك and ق, Ikhfāʾ is closer to Iẓhār: leave no gap between the back of the tongue and the soft palate (p. 98). Do not press the lips together or double the next letter (p. 97).",
+      "source": "pp. 96-98"
+    },
+    {
+      "id": "ghunnah-mushaddad",
+      "family": "ghunnah-shaddah",
+      "chapter": 9,
+      "name": "Ghunnah of nūn and mīm with shaddah",
+      "what": "A **nūn or mīm with shaddah** (نّ، مّ) always carries a full **ghunnah of 2 counts**; it is the heaviest and clearest ghunnah.",
+      "when": "Any نّ or مّ: نّ = نْ + نَ, read with Idghām with ghunnah (p. 93); مّ = مْ + مَ, read with Idghām of mīm (p. 107). It applies when you keep reading and also when you stop on the word.",
+      "sound": "Hold the nasal sound for 2 counts on the doubled letter: inna, ʾāmannā, fa-thamma. Stopping on جَآنٌّ or ٱلْيَمُّ, still hold it.",
+      "example": {
+        "item": "ch09-s014",
+        "quran": "55:39",
+        "ar": "إِنسٌ وَلَا جَآنٌّ",
+        "word": "جَآنٌّ",
+        "translit": "insuw wa lā jānn",
+        "note": "Stopping on جَآنٌّ: the ghunnah of the نّ is kept in full."
+      },
+      "mistake": "Do not cut the ghunnah short when you stop on a word ending in نّ or مّ: extend it to show the shaddah (p. 107).",
+      "source": "p. 107"
+    },
+    {
+      "id": "ikhfa-shafawi",
+      "family": "mim-sakinah",
+      "chapter": 9,
+      "name": "Ikhfāʾ Shafawī",
+      "ar": "إِخْفَاءٌ شَفَوِيٌّ",
+      "translit": "ikhfāʾ shafawī",
+      "what": "**Labial concealment**: a mīm sākinah before ب is concealed with the lips only, with a ghunnah of 2 counts.",
+      "when": "Mīm sākinah (written bare, with no sukūn sign) followed by ب. It occurs only between two words, never inside one word.",
+      "sound": "Start the mīm with the lips touching lightly, then open them into the ب, holding the ghunnah 2 counts: ātaynākum biquwwatin. The lips are as for the mīm of Iqlāb.",
+      "example": {
+        "item": "ch09-s001",
+        "quran": "2:93",
+        "ar": "ءَاتَيْنَٰكُم بِقُوَّةٍ",
+        "word": "ءَاتَيْنَٰكُم",
+        "translit": "ātaynākum biquwwatin",
+        "note": "Bare mīm at the end of the word, ب starts the next word."
+      },
+      "mistake": "No gap between the lips and no tight pressing (p. 106). Do not call it Iqlāb: Iqlāb belongs to nūn sākinah and tanwīn only.",
+      "source": "pp. 105-106"
+    },
+    {
+      "id": "idgham-shafawi",
+      "family": "mim-sakinah",
+      "chapter": 9,
+      "name": "Idghām of Mīm Sākinah",
+      "what": "A mīm sākinah **merges** into the mīm after it: the two are said as one doubled mīm with a **ghunnah of 2 counts**.",
+      "when": "Mīm sākinah (written bare) followed by م: across two words (لَهُم مَّشَوْا۟) or inside one word, where it is written as a mīm with shaddah (لَمَّا). Every مّ is mīm sākinah + mīm, so it is read the same way (p. 107).",
+      "sound": "Close the lips once for a doubled mīm and hold the nasal sound for 2 counts: fī qulūbihim-maraḍun, ʿammā.",
+      "example": {
+        "item": "ch09-s005",
+        "quran": "2:10",
+        "ar": "فِى قُلُوبِهِم مَّرَضٌ",
+        "word": "قُلُوبِهِم",
+        "translit": "fī qulūbihim maraḍun",
+        "note": "Bare mīm sākinah before the mīm of مَّرَضٌ."
+      },
+      "mistake": "Only م triggers Idghām of mīm sākinah. Before و, ي, ل or ر the mīm stays clear (Iẓhār), unlike nūn sākinah.",
+      "source": "pp. 106-107"
+    },
+    {
+      "id": "izhar-shafawi",
+      "family": "mim-sakinah",
+      "chapter": 9,
+      "name": "Iẓhār of Mīm Sākinah",
+      "what": "**Manifestation**: the mīm sākinah is said clearly, like English /m/, with no extended ghunnah.",
+      "when": "Mīm sākinah followed by any letter except ب and م. The Arabic Muṣḥaf writes the sukūn sign on it (مْ): ٱلْحَمْدُ، كُنتُمْ صَٰدِقِينَ.",
+      "sound": "Close the lips for a normal /m/ and move straight on, with no elongation: al-ḥamdu, kuntum ṣādiqīn.",
+      "example": {
+        "item": "ch09-s007",
+        "quran": "1:2",
+        "ar": "ٱلْحَمْدُ لِلَّهِ",
+        "word": "ٱلْحَمْدُ",
+        "translit": "al-ḥamdu lillāhi",
+        "note": "Mīm sākinah before د inside the word."
+      },
+      "mistake": "Do not hold a ghunnah or conceal the mīm because the nūn rules would: before و or ف the mīm stays clear. Only the letter right after the mīm counts: in يَمْشِى بِهِۦ it is ش, so Iẓhār.",
+      "source": "p. 108"
+    },
+    {
+      "id": "qalqalah-major",
+      "family": "qalqalah",
+      "chapter": 10,
+      "name": "Major Qalqalah",
+      "what": "The stronger degree of Qalqalah: the most air is released after the sound. It comes when you **stop** on a word that ends in a Qalqalah letter.",
+      "when": "One of ق ط ب ج د is the last letter of the word and you stop there, so it has sukūn: an original sukūn, or a temporary sukūn made by the stop. The letter may have shaddah or not (بِٱلْحَقِّ, ٱلْوَدُودُ).",
+      "sound": "Release the sound trapped at the letter's own makhraj, clearly and fully, without the jaw or lip movement of a vowel. Nothing follows it, so the release is fully heard.",
+      "mistake": "Major needs a stop. If you read on, a vowelled last letter gets no Qalqalah at all (bil-ḥaqqi), and a last letter with a written sukūn gets only Minor Qalqalah (laqad khalaqnā), pp. 117-118.",
+      "source": "p. 117",
+      "example": {
+        "item": "ch10-s005",
+        "quran": "50:19",
+        "ar": "بِٱلْحَقِّ",
+        "translit": "bil-ḥaqq",
+        "note": "ق with shaddah ends the word; stopping gives it sukūn"
+      }
+    },
+    {
+      "id": "qalqalah-minor",
+      "family": "qalqalah",
+      "chapter": 10,
+      "name": "Minor Qalqalah",
+      "what": "The lighter degree of Qalqalah: the released air is weaker because the sounds that follow overshadow it.",
+      "when": "One of ق ط ب ج د has a written (original) sukūn in the **middle** of a word (عَبْدِهِۦ, تَقْوِيمٍ), or at the **end** of a word that you link to the next word (لَقَدْ خَلَقْنَا).",
+      "sound": "Release the trapped sound at the letter's makhraj with no jaw or lip movement of a vowel; keep the letter sākin and go straight on to the next letter.",
+      "mistake": "Do not let the letter before or after colour it into a vowel: khalaqnā, not khalaqanā; ʿabdihī, not ʿabidihī (p. 118). A written sukūn always gets Qalqalah, whether you stop or continue.",
+      "source": "p. 117",
+      "example": {
+        "item": "ch10-s008",
+        "quran": "53:10",
+        "ar": "عَبْدِهِۦ",
+        "translit": "ʿabdihī",
+        "note": "بْ with original sukūn in the middle of the word"
+      }
+    },
+    {
+      "id": "qalqalah-none",
+      "family": "qalqalah",
+      "chapter": 10,
+      "name": "No Qalqalah",
+      "what": "No Qalqalah is applied: the letter is pronounced normally, without releasing a bounce.",
+      "when": "The letter is not one of ق ط ب ج د (e.g. ع ك ت with sukūn: نَعْبُدُ, وَٱسْتَكْبَرَ, ٱلْأَتْقَى); or a Qalqalah letter carries a vowel and you do not stop on it (لَخَٰطِـِٔينَ, أَبُوهُمْ, a last letter when you read on). Stopping on tanwīn fatḥah gives ā, so the letter keeps its fatḥah: حِسَابًا has none (answer key, p. 178).",
+      "sound": "Read a vowelled letter with its vowel, and a sākin letter outside ق ط ب ج د as a plain sukūn, with no release.",
+      "mistake": "Bouncing ع, ك or ت (naʿbudu, wastakbara, al-ʾatqā) is a mistake the book highlights: it does not change the meaning, but it adds a characteristic the letter does not have (p. 118).",
+      "source": "pp. 118-119",
+      "example": {
+        "item": "ch10-s014",
+        "quran": "2:34",
+        "ar": "وَٱسْتَكْبَرَ",
+        "translit": "wastakbara",
+        "note": "كْ has sukūn, but ك is not a Qalqalah letter"
+      }
+    },
+    {
+      "id": "assimilation-identical",
+      "family": "assimilation",
+      "chapter": 11,
+      "name": "Assimilation of identical letters",
+      "what": "Two identical letters meet and the first is sākin: the first is **fully assimilated** into the second, so you hear one letter with shaddah.",
+      "when": "The same letter twice in a row, between two words or inside one word: the first has no sign on it, the second has shaddah (يُسْرِف فِّى, وَقَد دَّخَلُوا۟, يُكْرِههُّنَّ, يُدْرِككُّمُ).",
+      "sound": "Do not pronounce the first letter on its own: say the second letter once, doubled with shaddah (yusrif fī, qad dakhalū, yudrikkumu).",
+      "mistake": "No assimilation when the first letter has a vowel (بِبَعْضٍ), when the two letters are a Madd و or ى followed by و or ى (فِى يُوسُفَ, ءَامَنُوا۟ وَعَمِلُوا۟), or when you stop on the first of the two words (pp. 125-126).",
+      "source": "p. 125",
+      "example": {
+        "item": "ch11-s003",
+        "quran": "17:33",
+        "ar": "يُسْرِف فِّى",
+        "translit": "yusrif fī",
+        "note": "ف with no sign, then فِّ with shaddah"
+      }
+    },
+    {
+      "id": "assimilation-similar-full",
+      "family": "assimilation",
+      "chapter": 11,
+      "name": "Full assimilation of similar letters",
+      "what": "Two similar letters (sharing a makhraj or a characteristic) meet and the first is sākin: it is fully assimilated into the second, which takes shaddah.",
+      "when": "The book's 8 cases (first letter with no sign, next letter with shaddah): ت -> ط (وَقَالَت طَّآئِفَةٌ), ذ -> ظ (إِذ ظَّلَمْتُمْ), ب -> م (ٱرْكَب مَّعَنَا), ق -> ك (نَخْلُقكُّم), د -> ت (قَد تَّبَيَّنَ, عَبَدتُّمْ), ت -> د (أَثْقَلَت دَّعَوَا), ل -> ر (بَل رَّفَعَهُ), ث -> ذ (يَلْهَث ۚ ذَّٰلِكَ). ذ -> ظ and ت -> د occur twice in the Qurʾān; ب -> م, ق -> ك and ث -> ذ only once.",
+      "sound": "Drop the first letter and pronounce the second with shaddah: qat tabayyana, ʾiẓ ẓalamtum, irkam maʿanā, nakhlukkum, bar rafaʿahu.",
+      "mistake": "Do not mistake it for identical letters (إِذ ذَّهَبَ is identical, not ذ + ظ), and do not call ل -> ر Sun Lām: بَل and قُل are not the article. If you have to stop on the first word (ٱرْكَب), pronounce its last letter fully (p. 130).",
+      "source": "pp. 127-129",
+      "example": {
+        "item": "ch11-s010",
+        "quran": "2:256",
+        "ar": "قَد تَّبَيَّنَ",
+        "translit": "qat tabayyana",
+        "note": "د with no sign before تَّ: د -> ت"
+      }
+    },
+    {
+      "id": "assimilation-similar-partial",
+      "family": "assimilation",
+      "chapter": 11,
+      "name": "Partial assimilation (ط + ت)",
+      "what": "The one case of partial assimilation: ط is too strong to vanish into ت, so both letters are still heard, each only partly.",
+      "when": "A sākin ط with no sign followed by ت, between two words or inside one word: بَسَطتَ, فَرَّطتُمْ, أَحَطتُ. The ت has no shaddah.",
+      "sound": "Start to pronounce ط (with no Qalqalah), then release the sound as you would for ت.",
+      "mistake": "Do not drop the ط completely as in full assimilation, and do not give the ط Qalqalah before the ت (p. 130).",
+      "source": "p. 130",
+      "example": {
+        "item": "ch11-s012",
+        "quran": "12:80",
+        "ar": "مَا فَرَّطتُمْ",
+        "word": "فَرَّطتُمْ",
+        "translit": "mā farraṭtum",
+        "note": "ط with no sign before ت inside the word"
+      }
+    },
+    {
+      "id": "assimilation-none",
+      "family": "assimilation",
+      "chapter": 11,
+      "name": "No assimilation (Iẓhār)",
+      "what": "The default: a sākin letter is pronounced fully and clearly (Iẓhār) and is not merged into the next letter.",
+      "when": "The letter shows a sukūn sign ْ; or it is a Natural Madd letter (no sign, yet pronounced fully); or the first of two identical letters has a vowel (بِبَعْضٍ); or the two letters are a Madd و/ى and و/ى (فِى يُوسُفَ); or you stop on the first of two words (ٱرْكَب, يَلْهَث).",
+      "sound": "Pronounce the first letter fully with its own sound, then the next letter.",
+      "mistake": "Do not merge letters only because they look alike: the Madd ى of فِى has a different makhraj from the consonant يُ (p. 126). Assimilation between two words happens only when you connect them (pp. 125, 130).",
+      "source": "pp. 124-126",
+      "example": {
+        "item": "ch11-s014",
+        "quran": "4:150",
+        "ar": "نُؤْمِنُ بِبَعْضٍ",
+        "word": "بِبَعْضٍ",
+        "translit": "nuʾminu bibaʿḍin",
+        "note": "the first ب has kasrah, not sukūn"
+      }
+    },
+    {
+      "id": "heavy-letters",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Heavy letters (Tafkhīm)",
+      "ar": "تَفْخِيم",
+      "translit": "tafkhīm",
+      "what": "Seven letters are **always heavy** (full-mouth): خ ص ض غ ط ق ظ, remembered as خُصَّ ضَغْطٍ قِظْ.",
+      "when": "Every خ ص ض غ ط ق ظ, with any vowel, sukūn or shaddah. Two main degrees: **least heavy** with kasrah (صِرَٰطَ, طِينًا), **heaviest** when followed by alif (ٱلْقَارِعَةُ, ٱلطَّآمَّةُ). Strictly there are five degrees; these two are the easiest to hear (p. 137).",
+      "sound": "Make the mouth hollow: raise the back of the tongue (a concave tongue) so the sound fills the mouth. The lips stay unrounded. With kasrah it is still heavy, but close to a light letter.",
+      "mistake": "Rounding the lips is the most common beginner mistake (book example خَيْرٌ): heaviness comes from the tongue, not the lips (p. 137). Do not let a heavy letter colour the light letters next to it (p. 142).",
+      "source": "pp. 136-137",
+      "example": {
+        "item": "ch12-s001",
+        "quran": "1:7",
+        "ar": "صِرَٰطَ",
+        "translit": "ṣirāṭa",
+        "note": "ص with kasrah: heavy, at the least heavy degree"
+      }
+    },
+    {
+      "id": "alif-heavy",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Heavy alif",
+      "what": "Alif has no weight of its own: it **follows the letter before it**. After a heavy letter it is heavy, like the 'a' in car.",
+      "when": "The letter right before the alif is heavy: one of خ ص ض غ ط ق ظ (يُخَٰدِعُونَ, قَالَ), or a heavy rāʾ (ٱلْأَبْرَارَ). A Madd on the alif or a shaddah on the letter before changes nothing (ٱلضَّآلِّينَ).",
+      "sound": "Keep the back of the tongue raised through the alif: a full, deep 'a' as in car, with unrounded lips.",
+      "mistake": "The rule is for alif only, never for hamzah: hamzah is always light (p. 138). Look only at the letter right before the alif, not at heavy letters elsewhere in the word.",
+      "source": "p. 138",
+      "example": {
+        "item": "ch12-s002",
+        "quran": "2:9",
+        "ar": "يُخَٰدِعُونَ",
+        "translit": "yukhādiʿūna",
+        "note": "small alif after the heavy خ"
+      }
+    },
+    {
+      "id": "alif-light",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Light alif",
+      "what": "After a light letter the alif is light, like the 'a' in cat.",
+      "when": "The letter right before the alif is a light letter (نَادَىٰ, إِيَّاكَ), including hamzah (ٱلْقُرْءَانُ) and the throat letters ح ع ه (ٱلْعَٰلَمِينَ).",
+      "sound": "Keep the tongue low and flat: a bright 'a' as in cat.",
+      "mistake": "Do not darken the alif because it carries a Madd, because a heavy letter comes later in the word (حَٰفِظُونَ), or because the letter before has shaddah (إِيَّاكَ), p. 138. The answer key (p. 178) marks the alif of ٱلْقُرْءَانُ heavy; p. 138 and the poster (p. 144) make it light, so follow them.",
+      "source": "p. 138",
+      "example": {
+        "item": "ch12-s003",
+        "quran": "19:3",
+        "ar": "نَادَىٰ",
+        "translit": "nādā",
+        "note": "alif after the light ن"
+      }
+    },
+    {
+      "id": "ra-heavy",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Heavy rāʾ",
+      "what": "Rāʾ is a heavy letter by default: it is heavy whenever none of the four light cases applies.",
+      "when": "(1) Rāʾ has fatḥah or ḍammah (تَرَكَ); (2) rāʾ sākinah after a fatḥah or ḍammah (مَرْيَمَ, ٱلْقُرْبَىٰ); (3) rāʾ sākinah followed by a heavy letter in the same word (مِرْصَادًا, قِرْطَاسٍ); (4) rāʾ sākinah after Hamzat al-Waṣl (ٱرْتَابُوٓا۟, ٱرْجِعُوٓا۟); (5) stopping: temporary sukūn on the rāʾ, a sākin letter before it and fatḥah or ḍammah before that (وَٱلْفَجْرِ, عَشْرٍ).",
+      "sound": "Raise the back of the tongue as for the heavy letters; the 'a' after a heavy rāʾ is full, as in car. The lips stay unrounded.",
+      "mistake": "The kasrah of Hamzat al-Waṣl is not an original kasrah, so ٱرْجِعُوٓا۟ keeps a heavy rāʾ. Reading on, خَبِيرٌ and بَصِيرٌ keep their ḍammah, so their rāʾ is heavy: the light case 4 needs a stop (p. 140).",
+      "source": "pp. 139-140",
+      "example": {
+        "item": "ch12-s008",
+        "quran": "2:180",
+        "ar": "تَرَكَ",
+        "translit": "taraka",
+        "note": "rāʾ with fatḥah"
+      }
+    },
+    {
+      "id": "ra-light",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Light rāʾ",
+      "what": "Rāʾ becomes light in only four cases; outside them it stays heavy.",
+      "when": "(1) Rāʾ has kasrah, in any context (رِجَالٌ, رِزْقًا); (2) rāʾ sākinah, an original kasrah on the letter before it in the same word, and no heavy letter after it in the same word (فِرْعَوْنَ, شِرْعَةً); (3) stopping on a rāʾ at the end of the word with a sākin letter before it and kasrah before that (حِجْرٍ, ٱلسِّحْرَ); (4) stopping on a rāʾ at the end of the word after an unvowelled yāʾ (خَبِيرٌ, بِخَيْرٍ).",
+      "sound": "Keep the back of the tongue down: a thin, light r.",
+      "mistake": "Cases 3 and 4 work only when you stop: reading on, ٱلسِّحْرَ has fatḥah and خَبِيرٌ has ḍammah, so the rāʾ is heavy. A heavy letter after the rāʾ sākinah in the same word cancels case 2 (مِرْصَادًا); for فِرْقٍ the answer key accepts heavy or light (p. 178).",
+      "source": "pp. 139-140",
+      "example": {
+        "item": "ch12-s004",
+        "quran": "7:46",
+        "ar": "رِجَالٌ",
+        "translit": "rijālun",
+        "note": "rāʾ with kasrah"
+      }
+    },
+    {
+      "id": "lam-light",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Light lām",
+      "what": "Lām is a light letter in the entire Qurʾān, pronounced like the English l in 'look'.",
+      "when": "Every lām, with any vowel, sukūn or shaddah, except the lām of the Honored Word ٱللَّه, which is heavy after fatḥah or ḍammah or when you start with the word (Chapter 7, pp. 80-81).",
+      "sound": "A thin, clear l with the back of the tongue down, even between heavy letters.",
+      "mistake": "Do not let neighbouring heavy letters make the lām heavy: خَلَقَ is heavy kha, light la, heavy qa (p. 142). Only the name Allāh can have a heavy lām.",
+      "source": "p. 141",
+      "example": {
+        "item": "ch12-s012",
+        "quran": "20:111",
+        "ar": "لِلْحَىِّ",
+        "translit": "lil-ḥayyi",
+        "note": "both lāms are light"
+      }
+    },
+    {
+      "id": "light-letters",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Light letters (Tarqīq)",
+      "ar": "تَرْقِيق",
+      "translit": "tarqīq",
+      "what": "Nineteen letters are **always light** (empty-mouth): every letter outside the 7 heavy letters and the 3 hybrid letters ا ل ر. Learn the 10 heavy and hybrid letters; every other letter is light (p. 141).",
+      "when": "Any letter that is not خ ص ض غ ط ق ظ and not ا ل ر, including hamzah ء and the throat letters ح ع ه.",
+      "sound": "Keep the back of the tongue low: a thin, bright sound; a fatḥah on it sounds like the 'a' in cat.",
+      "mistake": "Do not darken a light letter because a heavy letter stands next to it (نَصِيرٍ: light ن and ي around the heavy ص, p. 142). Hamzah can never be heavy (p. 138).",
+      "source": "p. 141",
+      "example": {
+        "item": "ch12-c047",
+        "quran": "2:107",
+        "ar": "نَصِيرٍ",
+        "translit": "naṣīrin",
+        "note": "ن and ي are light, around the heavy ص"
+      }
+    },
+    {
+      "id": "dad",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Ḍād from the side of the tongue",
+      "translit": "ḍād",
+      "what": "ض is made with one side (edge) of the tongue against the upper molars and the gum next to them. It is heavy and voiced.",
+      "when": "Every ض (ضَلَّ, ٱلضَّآلِّينَ, قَضَىٰٓ).",
+      "sound": "Press the left side, the right side or both sides of the tongue against the upper molars (the left is easier and more common); raise the back of the tongue for heaviness and let the voice sound through it.",
+      "mistake": "Using the tongue tip turns ض into د; the tip on the front teeth gives ظ or a buzzing z. Swapping ض and ظ can change the meaning (نَّاضِرَةٌ 'radiant', نَاظِرَةٌ 'looking').",
+      "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (makhārij); abouttajweed.com, \"The Side of the Tongue\"",
+      "example": {
+        "item": "ch17-q030",
+        "quran": "4:116",
+        "ar": "فَقَدْ ضَلَّ",
+        "word": "ضَلَّ",
+        "translit": "faqad ḍalla",
+        "note": "ض from the side of the tongue: not dalla, not ẓalla"
+      }
+    },
+    {
+      "id": "dad-zha",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Ḍād next to ẓāʾ: keep both clear",
+      "what": "When ض meets ظ, both letters are pronounced clearly, each from its own makhraj; they are never merged.",
+      "when": "ض directly followed by ظ: أَنقَضَ ظَهْرَكَ (94:3), يَعَضُّ ٱلظَّالِمُ (25:27), the examples al-Jazariyyah gives.",
+      "sound": "Finish ض from the side of the tongue at the molars (hold it when it has shaddah), then bring the tongue tip to the edges of the upper front teeth for ظ.",
+      "mistake": "Merging the ض into the ظ or dropping it. These two are not among the assimilation pairs of Chapter 11.",
+      "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah, ḍād and ẓāʾ section",
+      "example": {
+        "item": "ch17-q031",
+        "quran": "94:3",
+        "ar": "أَنقَضَ ظَهْرَكَ",
+        "translit": "ʾanqaḍa ẓahraka",
+        "note": "ض, then ظ: both clear"
+      }
+    },
+    {
+      "id": "sakinain-same-word",
+      "family": "two-sakins",
+      "chapter": 13,
+      "name": "Two sākins in one word",
+      "what": "When two consonants (sākin letters) meet **inside one word**, nothing changes: the word is read as it is.",
+      "when": "Two cases: a temporary sukūn after an original sukūn when you stop (وَٱلْعَصْرِ، قُرَيْشٍ، نَسْتَعِينُ), and a Madd letter followed by a shaddah (ٱلضَّآلِّينَ، جَآنٌّ, the Madd Lāzim of Ch 5). Even three in a row (ٱلْجَآنَّ at a stop) are read normally (p. 149).",
+      "sound": "Pronounce the word normally; a Madd letter before a shaddah keeps its 6 counts.",
+      "mistake": "Do not add a vowel or drop a letter inside a word: the fixes of this chapter are only for two words.",
+      "example": {
+        "item": "ch13-s001",
+        "quran": "103:1",
+        "ar": "وَٱلْعَصْرِ",
+        "translit": "wal-ʿaṣr",
+        "note": "stop: ṣād (original sukūn) + rāʾ (temporary sukūn), read normally"
+      },
+      "source": "p. 148"
+    },
+    {
+      "id": "sakinain-prevented",
+      "family": "two-sakins",
+      "chapter": 13,
+      "name": "Two sākins already fixed in the Muṣḥaf",
+      "what": "Most meetings of two consonants across two words are **prevented in advance** in the Muṣḥaf: the first word already has a vowel printed on its last letter.",
+      "when": "The next word starts with Hamzat al-Waṣl and the tashkīl already gives the last letter of the first word a vowel: مَّنِ ٱهْتَدَىٰ، لَكُمُ ٱلْيَوْمَ، أَمِ ٱرْتَابُوٓا۟; also يَٰصَٰحِبَىِ ٱلسِّجْنِ (answer key: no case to fix).",
+      "sound": "Read it exactly as written: manih-tadā, lakumul-yawma, amir-tābū.",
+      "mistake": "There is nothing to add or drop here. Do not confuse a printed kasrah (مَّنِ) with tanwīn, where you must add the kasrah yourself.",
+      "example": {
+        "item": "ch13-s005",
+        "quran": "17:15",
+        "ar": "مَّنِ ٱهْتَدَىٰ",
+        "translit": "manih-tadā",
+        "note": "the kasrah is already printed on the nūn"
+      },
+      "source": "p. 149"
+    },
+    {
+      "id": "sakinain-tanwin-kasrah",
+      "family": "two-sakins",
+      "chapter": 13,
+      "name": "Tanwīn before Hamzat al-Waṣl",
+      "what": "Tanwīn is a nūn sākinah. Before Hamzat al-Waṣl it meets a sākin letter, so you **add a kasrah** to that nūn.",
+      "when": "A word ends in tanwīn (ـٌ ـٍ ـً), the next word starts with Hamzat al-Waṣl ٱ, and you read on: نُوحٌ ٱبْنَهُۥ، يَوْمَئِذٍ ٱلْحَقُّ، قَوْمًا ۙ ٱللَّهُ. Urdu and Turkish Muṣḥafs mark it with a small nūn (Nūn Quṭnī, p. 150); the Arabic Muṣḥaf has no sign.",
+      "sound": "Say the tanwīn's nūn with kasrah and join it to the sākin letter after the dropped hamzah: nūḥunib-nahū, qawmanil-lāhu.",
+      "mistake": "Every tanwīn (ḍamm, fatḥ or kasr) takes kasrah. Do not drop the tanwīn as if it were a Madd letter, and do not pronounce the hamzah. If you stop on the first word, nothing meets.",
+      "example": {
+        "item": "ch13-s008",
+        "quran": "11:42",
+        "ar": "نُوحٌ ٱبْنَهُۥ",
+        "translit": "nūḥunib-nahū",
+        "note": "tanwīn ḍamm before ٱ: nūn with kasrah"
+      },
+      "source": "pp. 149-150"
+    },
+    {
+      "id": "sakinain-drop-madd",
+      "family": "two-sakins",
+      "chapter": 13,
+      "name": "Madd letter before Hamzat al-Waṣl",
+      "what": "A word ending in a Madd letter meets the sākin letter after Hamzat al-Waṣl. You **drop the Madd letter** completely.",
+      "when": "The first word ends in ا، و or ى with no vowel (Madd letters are always sākin), the next word starts with Hamzat al-Waṣl ٱ, and you read on: وَقَالَا ٱلْحَمْدُ، ذُو ٱلْفَضْلِ، يَفْتَرِى ٱلْكَذِبَ، وَلَا ٱلضَّآلِّينَ.",
+      "sound": "No Madd at the end of the first word: join its last voweled letter straight onto the sākin letter: wa qālal-ḥamdu, dhul-faḍli, yaftaril-kadhiba.",
+      "mistake": "Only when you link the words: if you stop on وَقَالَا, the alif comes back with its Natural Madd, 2 counts. Inside one word (the alif in ٱلضَّآلِّينَ) nothing is dropped.",
+      "example": {
+        "item": "ch13-s013",
+        "quran": "2:105",
+        "ar": "ذُو ٱلْفَضْلِ",
+        "translit": "dhul-faḍli",
+        "note": "the Madd wāw of dhū is dropped"
+      },
+      "source": "p. 150"
+    },
+    {
+      "id": "disjointed-two",
+      "family": "disjointed-letters",
+      "chapter": 14,
+      "name": "Disjointed letters of Natural Madd (ḥayyun ṭahura)",
+      "ar": "حَيٌّ طَهُرَ",
+      "translit": "ḥayyun ṭahura",
+      "what": "Five disjointed letters are said as short names ending in a long vowel and take **Natural Madd**.",
+      "when": "The letters of حَيٌّ طَهُرَ: ح ى ط ه ر, said ḥā, yā, ṭā, hā, rā (in حمٓ، يسٓ، الٓر). They carry no Madd symbol.",
+      "sound": "Stretch the long ā for **2 counts**. Say it without a hamzah at the end.",
+      "mistake": "Do not say them as in the alphabet with a final hamzah (ḥāʾ, yāʾ, ṭāʾ, hāʾ, rāʾ), and do not give them the 6 counts of the letters with the Madd symbol.",
+      "example": {
+        "item": "ch14-s001",
+        "quran": "41:1",
+        "ar": "حمٓ",
+        "translit": "ḥā mīm",
+        "note": "ḥā: 2 counts (the mīm takes 6)"
+      },
+      "source": "pp. 156-157"
+    },
+    {
+      "id": "disjointed-six",
+      "family": "disjointed-letters",
+      "chapter": 14,
+      "name": "Disjointed letters of Madd Lāzim (naqaṣa ʿasalukum)",
+      "ar": "نَقَصَ عَسَلُكُمْ",
+      "translit": "naqaṣa ʿasalukum",
+      "what": "Eight disjointed letters have names with a Madd letter followed by a sukūn, so they take **Madd Lāzim**.",
+      "when": "The letters of نَقَصَ عَسَلُكُمْ: ن ق ص ع س ل ك م, said nūn, qāf, ṣād, ʿayn, sīn, lām, kāf, mīm. They carry the Madd symbol ـٓ.",
+      "sound": "Stretch for **6 counts**, whether you stop or link: the sukūn is original. The book teaches ʿayn as 6 too, though 2 or 4 are also possible for it (margin, p. 157).",
+      "mistake": "One exception when linking: the mīm of الٓمٓ at the start of Āl ʿImrān takes fatḥah before Allāh and has only 2 counts (p. 159). Do not shorten the others when you link.",
+      "example": {
+        "item": "ch14-s005",
+        "quran": "10:1",
+        "ar": "الٓر",
+        "translit": "alif lām rā",
+        "note": "lām: 6 counts (alif 0, rā 2)"
+      },
+      "source": "p. 157"
+    },
+    {
+      "id": "disjointed-alif",
+      "family": "disjointed-letters",
+      "chapter": 14,
+      "name": "Alif: no elongation",
+      "ar": "أَلِفْ",
+      "translit": "alif",
+      "what": "Alif as a disjointed letter is said 'alif' with **no Madd** at all.",
+      "when": "Alif only opens a combination (الٓمٓ، الٓر، الٓمٓر); it never comes in the middle or at the end. Its name أ ل ف contains no Madd letter.",
+      "sound": "Say 'alif' without stretching (0 counts), then move on to the next letter name.",
+      "mistake": "Do not stretch it like the lām and mīm after it. Its name starts with a hamzah, because no word can start with alif (p. 158).",
+      "example": {
+        "item": "ch14-s007",
+        "quran": "2:1",
+        "ar": "الٓمٓ",
+        "translit": "alif lāmmīm",
+        "note": "alif: 0 counts; lām and mīm 6 each"
+      },
+      "source": "p. 158"
+    },
+    {
+      "id": "disjointed-alimran-mim",
+      "family": "disjointed-letters",
+      "chapter": 14,
+      "name": "Alif Lām Mīm linked to Allāh (Āl ʿImrān)",
+      "what": "If you link الٓمٓ at the start of Āl ʿImrān to the next āyah, the sākin mīm meets the sākin lām of Allāh (Iltiqāʾ As-Sākinain), so the mīm loses its sukūn and takes fatḥah.",
+      "when": "Only when you link the opener of Āl ʿImrān (3:1) to ٱللَّهُ (3:2) without stopping.",
+      "sound": "The mīm takes **fatḥah** and only **2 counts** (Natural Madd): alif lāmmīmallāh.",
+      "mistake": "Do not keep 6 counts on this mīm when you link. Stopping at the end of each āyah is better (the sunnah, and easier); then the mīm keeps its 6 counts.",
+      "example": {
+        "item": "ch14-s019",
+        "quran": "3:1",
+        "ar": "الٓمٓ",
+        "translit": "alif lāmmīmallāh",
+        "note": "linked to Allāh: the mīm takes fatḥah, 2 counts"
+      },
+      "source": "p. 159"
+    },
+    {
+      "id": "disjointed-nun-waw",
+      "family": "disjointed-letters",
+      "chapter": 14,
+      "name": "Nūn of Yā Sīn and Nūn before wāw",
+      "what": "يسٓ and نٓ end in a nūn sākinah. If you link them to the next word, which starts with و, two readings are allowed.",
+      "when": "Linking يسٓ وَٱلْقُرْءَانِ (36:1-2) or نٓ ۚ وَٱلْقَلَمِ (68:1).",
+      "sound": "**Iẓhār**: say the nūn fully (yā sīn wal-qurʾān), the more commonly used reading; or **Idghām** into the wāw (yā sīwwal-qurʾān).",
+      "mistake": "Which one is used depends on the Ṭarīq of the Riwāyah; the book does not go further. If you stop after the letter, there is nothing to decide.",
+      "example": {
+        "item": "ch14-s020",
+        "quran": "68:1",
+        "ar": "نٓ ۚ وَٱلْقَلَمِ",
+        "word": "نٓ",
+        "translit": "nūn wal-qalam",
+        "note": "nūn sākinah before و: Iẓhār (more common) or Idghām"
+      },
+      "source": "p. 160"
+    },
+    {
+      "id": "final-ha",
+      "family": "comparisons",
+      "chapter": 15,
+      "name": "Final hāʾ ـه: always /h/",
+      "what": "A final ـه with **no dots** is hāʾ: always **/h/**, whether you stop or keep reading.",
+      "when": "At the end of a word written ـه without dots (وَفَوَٰكِهَ, فِيهِ).",
+      "sound": "Reading on it keeps its vowel (fawākiha mimmā); on a stop it is /h/ with sukūn.",
+      "mistake": "Taking it for tāʾ marbūṭah and reading /t/: check for the two dots.",
+      "example": {
+        "item": "ch15-s002",
+        "quran": "77:42",
+        "ar": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
+        "word": "وَفَوَٰكِهَ",
+        "translit": "wa fawākiha mimmā yashtahūn",
+        "note": "ـه without dots: /h/, here with its fatḥah."
+      },
+      "source": "p. 165"
+    },
+    {
+      "id": "final-ta",
+      "family": "comparisons",
+      "chapter": 15,
+      "name": "Tāʾ ت: always /t/",
+      "what": "An open ت is pronounced **/t/** in every position and state, whether you stop or keep reading.",
+      "when": "Any ت, including a word the Muṣḥaf writes with ت where it elsewhere has ة (رَحْمَتَ ٱللَّهِ, 7:56), and a tāʾ marbūṭah that took a suffix (نِعْمَتَهُۥ).",
+      "sound": "On a stop it keeps /t/ and only its vowel becomes sukūn: لَيْسَتِ -> laysat.",
+      "mistake": "Reading /h/ on a stop because the same word is written with ة elsewhere: the spelling in front of you decides (p. 166).",
+      "example": {
+        "item": "ch15-s005",
+        "quran": "2:113",
+        "ar": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ",
+        "word": "لَيْسَتِ",
+        "translit": "wa qālatil-yahūdu laysati",
+        "note": "Open ت: /t/ even if you stop (laysat)."
+      },
+      "source": "pp. 165-166"
+    },
+    {
+      "id": "alif-maqsurah-dagger",
+      "family": "comparisons",
+      "chapter": 15,
+      "name": "Alif maqṣūrah with dagger alif (ىٰ)",
+      "ar": "أَلِفٌ مَقْصُورَةٌ",
+      "translit": "alif maqṣūrah",
+      "what": "A final ى with a **dagger alif** ـٰ on top is alif maqṣūrah, read as a long **ā**, whether you stop or keep reading.",
+      "when": "Final ىٰ, e.g. إِلَىٰ and سُكَٰرَىٰ.",
+      "sound": "Read ā: wadʿu ʾilā rabbika. It is a Madd letter: at least 2 counts, longer if a Secondary Madd applies (p. 168).",
+      "mistake": "Dropping it when reading on, as with a bare ى: only a ى with no symbol is dropped before a sākin.",
+      "example": {
+        "item": "ch15-s010",
+        "quran": "22:67",
+        "ar": "وَٱدْعُ إِلَىٰ رَبِّكَ",
+        "word": "إِلَىٰ",
+        "translit": "wadʿu ʾilā rabbika",
+        "note": "Dagger alif on the ى: always ā."
+      },
+      "source": "pp. 167-168"
+    },
+    {
+      "id": "ya-with-haraka",
+      "family": "comparisons",
+      "chapter": 15,
+      "name": "Final ى with a tashkīl sign: a normal yāʾ",
+      "what": "A final ى that carries any tashkīl sign (a vowel, shaddah or tanwīn) is a **normal yāʾ**, always pronounced.",
+      "when": "Final ى with a ḥarakah, shaddah or tanwīn, e.g. عَصَاىَ, لَقَوِىٌّ.",
+      "sound": "Pronounce the yāʾ whether you stop at the word or keep reading: qāla hiya ʿaṣāya.",
+      "mistake": "Dropping it before a sākin as if it were a bare ى: لِلْحَىِّ ٱلْقَيُّومِ keeps its yāʾ.",
+      "example": {
+        "item": "ch15-s007",
+        "quran": "20:18",
+        "ar": "قَالَ هِىَ عَصَاىَ",
+        "word": "عَصَاىَ",
+        "translit": "qāla hiya ʿaṣāya",
+        "note": "Fatḥah on the final ى: a normal yāʾ, always read."
+      },
+      "source": "pp. 167-168"
+    },
+    {
+      "id": "bare-final-ya",
+      "family": "comparisons",
+      "chapter": 15,
+      "name": "Final ى with no symbol",
+      "what": "A final ى with **no symbol** on or under it: when you stop, the vowel before it decides how it sounds; when you read on into a sākin, it is not pronounced.",
+      "when": "Final ى without any sign. The book ties the drop to Iltiqāʾ as-Sākinain (Ch 13): it happens when the next word begins with a sākin, as after ٱ (Hamzat al-Waṣl). Before a moving letter, a yāʾ after kasrah stays a Madd yāʾ (بِـَٔايَٰتِى ثَمَنًا, 2 counts).",
+      "sound": "Stopping: fatḥah before it -> alif maqṣūrah, ā (فَتَعَٰلَى -> fa-taʿālā); kasrah before it -> yāʾ, ī (نَجْزِى -> najzī). Reading on before a sākin: dropped (wa-tara n-nāsa, yahdi l-qawma).",
+      "mistake": "Reading ā or ī while joining to the next word: وَتَرَى ٱلنَّاسَ is wa-tara n-nāsa. The book says simply \"not pronounced if you keep reading\"; its own example biʾāyātī thamanan shows this holds before a sākin only.",
+      "example": {
+        "item": "ch15-s015",
+        "quran": "22:2",
+        "ar": "وَتَرَى ٱلنَّاسَ",
+        "word": "وَتَرَى",
+        "translit": "wa-tara n-nāsa",
+        "note": "Bare ى before the sākin of ٱلنَّاسَ: dropped when reading on; ā only on a stop."
+      },
+      "source": "pp. 167-168"
+    },
+    {
+      "id": "imalah",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "Imālah",
+      "ar": "إِمَالَة",
+      "translit": "imālah",
+      "what": "A special pronunciation that Ḥafṣ applies to one word only: مَجْر۪ىٰهَا (Hūd 41). The regular rules do not give its correct sound.",
+      "when": "The word مَجْر۪ىٰهَا in Hūd 41.",
+      "sound": "(1) The first alif sounds between alif and yāʾ. (2) The rāʾ is light, not heavy as the regular rule would make it. Imitate the audio.",
+      "mistake": "Reading it with the regular rules (a normal alif and a heavy rāʾ) gives the wrong sound. Following the audio example is essential (p. 170).",
+      "source": "p. 170",
+      "example": {
+        "item": "ch16-s001",
+        "quran": "11:41",
+        "ar": "مَجْر۪ىٰهَا",
+        "note": "first alif between alif and yāʾ; light rāʾ"
+      }
+    },
+    {
+      "id": "tashil",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "Tas-hīl",
+      "ar": "تَسْهِيل",
+      "translit": "tas-hīl",
+      "what": "Easing a hamzah: it loses its 'stopping' feature. Ḥafṣ applies it in the word ءَا۬عْجَمِىٌّ (Fuṣṣilat 44).",
+      "when": "The second hamzah of ءَا۬عْجَمِىٌّ, marked with a full (filled) circle above it. It eases three deep throat sounds in a row (hamzah, hamzah, ʿayn).",
+      "sound": "Say the first hamzah and the ʿayn normally; pronounce the second hamzah between alif and hamzah, with no stop.",
+      "mistake": "Ease only the second hamzah of this word. The first hamzah stays normal, and أَعْجَمِيًّا earlier in the same āyah has a normal hamzah (p. 171).",
+      "source": "p. 171",
+      "example": {
+        "item": "ch16-s002",
+        "quran": "41:44",
+        "ar": "ءَا۬عْجَمِىٌّ",
+        "translit": "ʾaʾaʿjamiyyun",
+        "note": "the second hamzah (full circle) is eased"
+      }
+    },
+    {
+      "id": "ishmam",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "Ishmām",
+      "ar": "إِشْمَام",
+      "translit": "ishmām",
+      "what": "Pursing the lips (an 'O' shape) during a sound. At this level it is applied to the doubled nūn of تَأْمَ۫نَّا (Yūsuf 11).",
+      "when": "The word تَأْمَ۫نَّا in Yūsuf 11.",
+      "sound": "(1) Mīm normally, with Iẓhār. (2) The doubled nūn with ghunnah of 2 counts. (3) Right before the ghunnah ends (before the alif), purse the lips.",
+      "mistake": "Do not purse the lips on the mīm or after the alif, and do not read it as a plain nūn with shaddah. A second way, Ikhtilās, belongs to the advanced level. Watch the video: Ishmām must be seen as well as heard (p. 171).",
+      "source": "p. 171",
+      "example": {
+        "item": "ch16-s003",
+        "quran": "12:11",
+        "ar": "تَأْمَ۫نَّا",
+        "translit": "taʾmannā",
+        "note": "lips pursed right before the ghunnah of نّ ends"
+      }
+    },
+    {
+      "id": "yastahyi",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "Rule of yastaḥyī (the second yāʾ)",
+      "translit": "yastaḥyī",
+      "what": "In يَسْتَحْىِۦ and the other words of its group, the small yāʾ after the yāʾ is a real letter: it is pronounced whether you stop or continue.",
+      "when": "يَسْتَحْىِۦ and every word from the root ح ي ي (e.g. فَيُحْىِۦ, يُحْىِ), plus four more words: وَلِىِّۦ (Yūsuf 101), وَلِـِّۧىَ (Al-Aʿrāf 196), تَلْوُۥٓا۟ (An-Nisāʾ 135) and فَأْوُۥٓا۟ (Al-Kahf 16); in the last two the small letter is a wāw.",
+      "sound": "Continuing: two yāʾs, the yāʾ of the word and the small yāʾ after it (yastaḥyī). Stopping: still two yāʾs, the second stretched 2 counts as a Natural Madd.",
+      "mistake": "Do not drop the second yāʾ on a stop. Even where it is not written because two sākin letters meet (يُحْىِ ٱللَّهُ, Iltiqāʾ As-Sākinain), you still pronounce it when you stop (p. 172).",
+      "source": "p. 172",
+      "example": {
+        "item": "ch16-s004",
+        "quran": "28:4",
+        "ar": "وَيَسْتَحْىِۦ",
+        "translit": "wa yastaḥyī",
+        "note": "the small yāʾ is pronounced, also on a stop"
+      }
+    },
+    {
+      "id": "ituni",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "Hamzat al-Waṣl before Hamzat al-Qaṭʿ (ītūnī)",
+      "what": "ٱئْتُونِى (Al-Aḥqāf 4) starts with Hamzat al-Waṣl followed by Hamzat al-Qaṭʿ. You pronounce only one of them, never both.",
+      "when": "The word ٱئْتُونِى, when you start at it or link it to the word before.",
+      "sound": "Starting: Hamzat al-Waṣl with kasrah and the second hamzah becomes a long ī: ītūnī (اِيتُونِي). Linked: Hamzat al-Waṣl drops and Hamzat al-Qaṭʿ is pronounced: fis-samāwāti ʾtūnī.",
+      "mistake": "Never pronounce both hamzahs (iʾtūnī), and do not drop both (p. 173).",
+      "source": "p. 173",
+      "example": {
+        "item": "ch16-s006",
+        "quran": "46:4",
+        "ar": "ٱئْتُونِى",
+        "translit": "ītūnī",
+        "note": "starting at the word"
+      }
+    },
+    {
+      "id": "final-hamzah-seat",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "Hamzah on wāw or yāʾ at the end (taftaʾu)",
+      "what": "When a word ends in a hamzah written on wāw (تَفْتَؤُا۟) or on yāʾ (ٱلْبَارِئُ), the wāw or yāʾ is only the seat and is never pronounced.",
+      "when": "Words ending in a hamzah on wāw or yāʾ: تَفْتَؤُا۟ (Yūsuf 85), يَبْدَؤُا۟, ٱلْبَارِئُ.",
+      "sound": "Continuing: the hamzah with its vowel (taftaʾu, al-bāriʾu). Stopping: the hamzah with sukūn (taftaʾ, al-bāriʾ). The seat letter is silent both ways.",
+      "mistake": "Do not read the wāw as a long ū (taftaʾū) or the yāʾ as a long ī, and do not drop the hamzah (p. 173).",
+      "source": "p. 173",
+      "example": {
+        "item": "ch16-s007",
+        "quran": "12:85",
+        "ar": "تَفْتَؤُا۟",
+        "translit": "taftaʾ",
+        "note": "stopping: hamzah with sukūn, the wāw is silent"
+      }
+    },
+    {
+      "id": "al-ism",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "Two Hamzat al-Waṣl in ٱلِٱسْمُ",
+      "what": "ٱسْمُ starts with Hamzat al-Waṣl and the article adds a second one: ٱلِٱسْمُ (Al-Ḥujurāt 11). This occurs only once in the Qurʾān.",
+      "when": "The word ٱلِٱسْمُ in Al-Ḥujurāt 11, when you read on to it or start at it.",
+      "sound": "Reading on: drop both Hamzat al-Waṣl and say only the lām with kasrah: biʾsa lismu. Starting at the word: pronounce only the first Hamzat al-Waṣl (the article's) and drop the second: alismu (اَلِسْمُ).",
+      "mistake": "Never pronounce both hamzahs. Starting mid-āyah is only for a necessary stop (e.g. breath) or a teacher's test; otherwise follow the stopping rules of Chapter 3 (p. 174).",
+      "source": "p. 174",
+      "example": {
+        "item": "ch16-s009",
+        "quran": "49:11",
+        "ar": "بِئْسَ ٱلِٱسْمُ",
+        "word": "ٱلِٱسْمُ",
+        "translit": "biʾsa lismu",
+        "note": "reading on: both Hamzat al-Waṣl drop"
+      }
+    }
+  ]
+}

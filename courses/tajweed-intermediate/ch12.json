@@ -312,6 +312,7 @@
   "cards": [
     {
       "id": "ch12-c001",
+      "rules": ["heavy-letters", "light-letters"],
       "step": 1,
       "front": {
         "ar": "",
@@ -344,6 +345,7 @@
     },
     {
       "id": "ch12-c003",
+      "rules": ["heavy-letters", "light-letters"],
       "step": 1,
       "front": {
         "ar": "",
@@ -360,6 +362,7 @@
     },
     {
       "id": "ch12-c004",
+      "rules": ["heavy-letters"],
       "step": 1,
       "front": {
         "ar": "",
@@ -409,6 +412,7 @@
     },
     {
       "id": "ch12-c044",
+      "rules": ["light-letters"],
       "step": 1,
       "front": {
         "ar": "",
@@ -425,6 +429,7 @@
     },
     {
       "id": "ch12-c045",
+      "rules": ["heavy-letters", "light-letters"],
       "step": 1,
       "front": {
         "ar": "",
@@ -441,6 +446,7 @@
     },
     {
       "id": "ch12-c007",
+      "rules": ["heavy-letters"],
       "step": 2,
       "front": {
         "ar": "",
@@ -457,6 +463,7 @@
     },
     {
       "id": "ch12-c013",
+      "rules": ["heavy-letters"],
       "step": 2,
       "front": {
         "ar": "",
@@ -473,6 +480,7 @@
     },
     {
       "id": "ch12-c015",
+      "rules": ["alif-heavy", "alif-light"],
       "step": 2,
       "front": {
         "ar": "",
@@ -489,6 +497,7 @@
     },
     {
       "id": "ch12-c023",
+      "rules": ["ra-heavy"],
       "step": 2,
       "front": {
         "ar": "",
@@ -505,6 +514,7 @@
     },
     {
       "id": "ch12-c024",
+      "rules": ["ra-light"],
       "step": 2,
       "front": {
         "ar": "رِجَالٌ",
@@ -524,6 +534,7 @@
     },
     {
       "id": "ch12-c025",
+      "rules": ["ra-light"],
       "step": 2,
       "front": {
         "ar": "",
@@ -541,6 +552,7 @@
     },
     {
       "id": "ch12-c031",
+      "rules": ["ra-heavy"],
       "step": 2,
       "front": {
         "ar": "",
@@ -558,6 +570,7 @@
     },
     {
       "id": "ch12-c038",
+      "rules": ["lam-light"],
       "step": 2,
       "front": {
         "ar": "",
@@ -574,6 +587,7 @@
     },
     {
       "id": "ch12-c039",
+      "rules": ["lam-allah-heavy", "lam-allah-light"],
       "step": 2,
       "front": {
         "ar": "",
@@ -591,6 +605,7 @@
     },
     {
       "id": "ch12-c049",
+      "rules": ["heavy-letters", "light-letters"],
       "step": 2,
       "front": {
         "ar": "",
@@ -607,6 +622,7 @@
     },
     {
       "id": "ch12-c005",
+      "rules": ["heavy-letters"],
       "step": 3,
       "front": {
         "ar": "وَٱلضُّحَىٰ",
@@ -625,6 +641,7 @@
     },
     {
       "id": "ch12-c006",
+      "rules": ["heavy-letters"],
       "step": 3,
       "front": {
         "ar": "غَيْرِ ٱلْمَغْضُوبِ",
@@ -643,6 +660,7 @@
     },
     {
       "id": "ch12-c008",
+      "rules": ["heavy-letters"],
       "step": 3,
       "front": {
         "ar": "صِرَٰطَ",
@@ -661,6 +679,7 @@
     },
     {
       "id": "ch12-c009",
+      "rules": ["heavy-letters"],
       "step": 3,
       "front": {
         "ar": "ٱلْقِيَٰمَةِ",
@@ -679,6 +698,7 @@
     },
     {
       "id": "ch12-c010",
+      "rules": ["heavy-letters"],
       "step": 3,
       "front": {
         "ar": "ٱلْقَارِعَةُ",
@@ -697,6 +717,7 @@
     },
     {
       "id": "ch12-c011",
+      "rules": ["heavy-letters"],
       "step": 3,
       "front": {
         "ar": "صَٰبِرُونَ",
@@ -715,6 +736,7 @@
     },
     {
       "id": "ch12-c017",
+      "rules": ["alif-heavy"],
       "step": 3,
       "front": {
         "ar": "يُخَٰدِعُونَ",
@@ -733,6 +755,7 @@
     },
     {
       "id": "ch12-c018",
+      "rules": ["alif-light"],
       "step": 3,
       "front": {
         "ar": "نَادَىٰ",
@@ -751,6 +774,7 @@
     },
     {
       "id": "ch12-c020",
+      "rules": ["alif-light"],
       "step": 3,
       "front": {
         "ar": "إِيَّاكَ",
@@ -769,6 +793,7 @@
     },
     {
       "id": "ch12-c026",
+      "rules": ["ra-light"],
       "step": 3,
       "front": {
         "ar": "فِرْعَوْنَ",
@@ -788,6 +813,7 @@
     },
     {
       "id": "ch12-c027",
+      "rules": ["ra-light"],
       "step": 3,
       "front": {
         "ar": "حِجْرٍ",
@@ -808,6 +834,7 @@
     },
     {
       "id": "ch12-c028",
+      "rules": ["ra-light"],
       "step": 3,
       "front": {
         "ar": "خَبِيرٌ",
@@ -828,6 +855,7 @@
     },
     {
       "id": "ch12-c032",
+      "rules": ["ra-heavy"],
       "step": 3,
       "front": {
         "ar": "تَرَكَ",
@@ -847,6 +875,7 @@
     },
     {
       "id": "ch12-c033",
+      "rules": ["ra-heavy"],
       "step": 3,
       "front": {
         "ar": "ٱلْقُرْبَىٰ",
@@ -866,6 +895,7 @@
     },
     {
       "id": "ch12-c036",
+      "rules": ["ra-heavy"],
       "step": 3,
       "front": {
         "ar": "وَٱلْفَجْرِ",
@@ -886,6 +916,7 @@
     },
     {
       "id": "ch12-c043",
+      "rules": ["lam-light"],
       "step": 3,
       "front": {
         "ar": "لِلْحَىِّ",
@@ -904,6 +935,7 @@
     },
     {
       "id": "ch12-c046",
+      "rules": ["lam-light", "heavy-letters"],
       "step": 3,
       "front": {
         "ar": "خَلَقَ",
@@ -922,6 +954,7 @@
     },
     {
       "id": "ch12-c047",
+      "rules": ["light-letters", "heavy-letters"],
       "step": 3,
       "front": {
         "ar": "نَصِيرٍ",
@@ -940,6 +973,7 @@
     },
     {
       "id": "ch12-c048",
+      "rules": ["heavy-letters", "light-letters"],
       "step": 3,
       "front": {
         "ar": "وَٱلْمُطَلَّقَٰتُ",
@@ -958,6 +992,7 @@
     },
     {
       "id": "ch12-c040",
+      "rules": ["lam-allah-light"],
       "step": 3,
       "front": {
         "ar": "قُلِ ٱللَّهُ",
@@ -977,6 +1012,7 @@
     },
     {
       "id": "ch12-c041",
+      "rules": ["lam-allah-light"],
       "step": 3,
       "front": {
         "ar": "قَوْمًا ۙ ٱللَّهُ",
@@ -996,6 +1032,7 @@
     },
     {
       "id": "ch12-c021",
+      "rules": ["alif-light"],
       "step": 3,
       "front": {
         "ar": "ٱلْقُرْءَانُ",
@@ -1014,6 +1051,7 @@
     },
     {
       "id": "ch12-c022",
+      "rules": ["alif-heavy"],
       "step": 3,
       "front": {
         "ar": "مَقَامَ",
@@ -1032,6 +1070,7 @@
     },
     {
       "id": "ch12-c042",
+      "rules": ["lam-allah-heavy"],
       "step": 3,
       "front": {
         "ar": "سُبْحَٰنَكَ ٱللَّهُمَّ",
@@ -1051,6 +1090,7 @@
     },
     {
       "id": "ch12-c012",
+      "rules": ["heavy-letters"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1068,6 +1108,7 @@
     },
     {
       "id": "ch12-c016",
+      "rules": ["light-letters"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1085,6 +1126,7 @@
     },
     {
       "id": "ch12-c019",
+      "rules": ["alif-heavy"],
       "step": 4,
       "front": {
         "ar": "ٱلضَّآلِّينَ",
@@ -1103,6 +1145,7 @@
     },
     {
       "id": "ch12-c030",
+      "rules": ["ra-light", "ra-heavy"],
       "step": 4,
       "front": {
         "ar": "ٱلسِّحْرَ",
@@ -1122,6 +1165,7 @@
     },
     {
       "id": "ch12-c029",
+      "rules": ["ra-heavy"],
       "step": 4,
       "front": {
         "ar": "بَصِيرٌ",
@@ -1141,6 +1185,7 @@
     },
     {
       "id": "ch12-c034",
+      "rules": ["ra-heavy"],
       "step": 4,
       "front": {
         "ar": "مِرْصَادًا",
@@ -1161,6 +1206,7 @@
     },
     {
       "id": "ch12-c035",
+      "rules": ["ra-heavy"],
       "step": 4,
       "front": {
         "ar": "ٱرْجِعُوٓا۟",
@@ -1181,6 +1227,7 @@
     },
     {
       "id": "ch12-c050",
+      "rules": ["ra-heavy"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1198,6 +1245,7 @@
     },
     {
       "id": "ch12-c051",
+      "rules": ["ra-heavy", "ra-light"],
       "step": 4,
       "front": {
         "ar": "فِرْقٍ",
@@ -1219,6 +1267,7 @@
   "quiz": [
     {
       "id": "ch12-q002",
+      "rules": ["heavy-letters"],
       "step": 1,
       "prompt": {
         "en": "How many letters are always heavy?",
@@ -1244,6 +1293,7 @@
     },
     {
       "id": "ch12-q003",
+      "rules": ["heavy-letters"],
       "step": 1,
       "prompt": {
         "en": "Which letter is NOT one of the seven heavy letters?",
@@ -1269,6 +1319,7 @@
     },
     {
       "id": "ch12-q001",
+      "rules": ["ra-heavy"],
       "step": 1,
       "prompt": {
         "en": "Which category does ر belong to?",
@@ -1291,6 +1342,7 @@
     },
     {
       "id": "ch12-q034",
+      "rules": ["light-letters"],
       "step": 1,
       "prompt": {
         "en": "Light letters are best learned by…",
@@ -1316,6 +1368,7 @@
     },
     {
       "id": "ch12-q004",
+      "rules": ["heavy-letters"],
       "step": 2,
       "prompt": {
         "en": "A heavy letter is at its LOWEST degree of heaviness when it…",
@@ -1341,6 +1394,7 @@
     },
     {
       "id": "ch12-q033",
+      "rules": ["heavy-letters", "light-letters"],
       "step": 2,
       "prompt": {
         "en": "Step 1 of the book's drill for separating heavy and light letters?",
@@ -1366,6 +1420,7 @@
     },
     {
       "id": "ch12-q005",
+      "rules": ["heavy-letters"],
       "step": 3,
       "prompt": {
         "en": "Degree of heaviness of the ط?",
@@ -1392,6 +1447,7 @@
     },
     {
       "id": "ch12-q006",
+      "rules": ["heavy-letters"],
       "step": 3,
       "prompt": {
         "en": "Degree of heaviness of the ط?",
@@ -1418,6 +1474,7 @@
     },
     {
       "id": "ch12-q015",
+      "rules": ["heavy-letters"],
       "step": 3,
       "prompt": {
         "en": "The خ here is…",
@@ -1444,6 +1501,7 @@
     },
     {
       "id": "ch12-q009",
+      "rules": ["alif-heavy"],
       "step": 3,
       "prompt": {
         "en": "The alif here is…",
@@ -1467,6 +1525,7 @@
     },
     {
       "id": "ch12-q010",
+      "rules": ["alif-light"],
       "step": 3,
       "prompt": {
         "en": "The alif here is…",
@@ -1490,6 +1549,7 @@
     },
     {
       "id": "ch12-q016",
+      "rules": ["ra-light"],
       "step": 3,
       "prompt": {
         "en": "The rā here is…",
@@ -1516,6 +1576,7 @@
     },
     {
       "id": "ch12-q017",
+      "rules": ["ra-light"],
       "step": 3,
       "prompt": {
         "en": "The rā sākinah here is…",
@@ -1542,6 +1603,7 @@
     },
     {
       "id": "ch12-q023",
+      "rules": ["ra-light"],
       "step": 3,
       "prompt": {
         "en": "Stopping on this word, the rā is…",
@@ -1568,6 +1630,7 @@
     },
     {
       "id": "ch12-q026",
+      "rules": ["ra-light"],
       "step": 3,
       "prompt": {
         "en": "Stopping on this word, the rā is…",
@@ -1594,6 +1657,7 @@
     },
     {
       "id": "ch12-q022",
+      "rules": ["ra-heavy"],
       "step": 3,
       "prompt": {
         "en": "The rā sākinah here is…",
@@ -1620,6 +1684,7 @@
     },
     {
       "id": "ch12-q021",
+      "rules": ["ra-heavy"],
       "step": 3,
       "prompt": {
         "en": "The rā sākinah here is…",
@@ -1646,6 +1711,7 @@
     },
     {
       "id": "ch12-q018",
+      "rules": ["ra-heavy"],
       "step": 3,
       "prompt": {
         "en": "The rā sākinah here is…",
@@ -1672,6 +1738,7 @@
     },
     {
       "id": "ch12-q019",
+      "rules": ["ra-heavy"],
       "step": 3,
       "prompt": {
         "en": "The rā sākinah here is…",
@@ -1698,6 +1765,7 @@
     },
     {
       "id": "ch12-q020",
+      "rules": ["ra-heavy"],
       "step": 3,
       "prompt": {
         "en": "Starting at this word, the rā sākinah is…",
@@ -1724,6 +1792,7 @@
     },
     {
       "id": "ch12-q024",
+      "rules": ["ra-heavy"],
       "step": 3,
       "prompt": {
         "en": "Stopping on this word, the rā is…",
@@ -1750,6 +1819,7 @@
     },
     {
       "id": "ch12-q025",
+      "rules": ["ra-heavy"],
       "step": 3,
       "prompt": {
         "en": "Stopping on this word, the rā is…",
@@ -1776,6 +1846,7 @@
     },
     {
       "id": "ch12-q030",
+      "rules": ["lam-light"],
       "step": 3,
       "prompt": {
         "en": "The lām in this word is…",
@@ -1802,6 +1873,7 @@
     },
     {
       "id": "ch12-q032",
+      "rules": ["heavy-letters", "light-letters"],
       "step": 3,
       "prompt": {
         "en": "What is the pronunciation challenge in this word?",
@@ -1828,6 +1900,7 @@
     },
     {
       "id": "ch12-q028",
+      "rules": ["lam-allah-light"],
       "step": 3,
       "prompt": {
         "en": "The lām of the name Allāh here is…",
@@ -1854,6 +1927,7 @@
     },
     {
       "id": "ch12-q029",
+      "rules": ["lam-allah-heavy"],
       "step": 3,
       "prompt": {
         "en": "The lām of the Honored Word here is…",
@@ -1880,6 +1954,7 @@
     },
     {
       "id": "ch12-q013",
+      "rules": ["alif-light"],
       "step": 3,
       "prompt": {
         "en": "The alif after the hamzah is…",
@@ -1903,6 +1978,7 @@
     },
     {
       "id": "ch12-q014",
+      "rules": ["alif-light"],
       "step": 3,
       "prompt": {
         "en": "The alif (after ʿayn) is…",
@@ -1926,6 +2002,7 @@
     },
     {
       "id": "ch12-q007",
+      "rules": ["heavy-letters"],
       "step": 4,
       "prompt": {
         "en": "Which is a MISTAKE when applying tafkhīm?",
@@ -1951,6 +2028,7 @@
     },
     {
       "id": "ch12-q011",
+      "rules": ["alif-heavy"],
       "step": 4,
       "prompt": {
         "en": "The alif (with Madd) here is…",
@@ -1977,6 +2055,7 @@
     },
     {
       "id": "ch12-q012",
+      "rules": ["light-letters"],
       "step": 4,
       "prompt": {
         "en": "Can hamzah (ء) ever be heavy?",
@@ -2002,6 +2081,7 @@
     },
     {
       "id": "ch12-q027",
+      "rules": ["ra-heavy"],
       "step": 4,
       "prompt": {
         "en": "Reading on WITHOUT stopping, the rā is…",
@@ -2028,6 +2108,7 @@
     },
     {
       "id": "ch12-q031",
+      "rules": ["ra-heavy", "heavy-letters"],
       "step": 4,
       "prompt": {
         "en": "Task 1: according to the book, the letters of tafkhīm are…",
@@ -2053,6 +2134,7 @@
     },
     {
       "id": "ch12-q008",
+      "rules": ["heavy-letters"],
       "step": 4,
       "prompt": {
         "en": "To pronounce this word, which mouth shape is correct?",
@@ -2081,6 +2163,7 @@
   "spot": [
     {
       "id": "ch12-s001",
+      "rules": ["heavy-letters"],
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "صِرَٰطَ",
@@ -2106,6 +2189,7 @@
     },
     {
       "id": "ch12-s002",
+      "rules": ["alif-heavy"],
       "quran": "2:9",
       "ar": "يُخَٰدِعُونَ ٱللَّهَ وَٱلَّذِينَ ءَامَنُوا۟ وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
       "word": "يُخَٰدِعُونَ",
@@ -2131,6 +2215,7 @@
     },
     {
       "id": "ch12-s003",
+      "rules": ["alif-light"],
       "quran": "19:3",
       "ar": "إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا",
       "word": "نَادَىٰ",
@@ -2156,6 +2241,7 @@
     },
     {
       "id": "ch12-s004",
+      "rules": ["ra-light"],
       "quran": "7:46",
       "ar": "وَبَيْنَهُمَا حِجَابٌ ۚ وَعَلَى ٱلْأَعْرَافِ رِجَالٌ يَعْرِفُونَ كُلًّۢا بِسِيمَىٰهُمْ ۚ وَنَادَوْا۟ أَصْحَٰبَ ٱلْجَنَّةِ أَن سَلَٰمٌ عَلَيْكُمْ ۚ لَمْ يَدْخُلُوهَا وَهُمْ يَطْمَعُونَ",
       "word": "رِجَالٌ",
@@ -2181,6 +2267,7 @@
     },
     {
       "id": "ch12-s005",
+      "rules": ["ra-light"],
       "quran": "2:49",
       "ar": "وَإِذْ نَجَّيْنَٰكُم مِّنْ ءَالِ فِرْعَوْنَ يَسُومُونَكُمْ سُوٓءَ ٱلْعَذَابِ يُذَبِّحُونَ أَبْنَآءَكُمْ وَيَسْتَحْيُونَ نِسَآءَكُمْ ۚ وَفِى ذَٰلِكُم بَلَآءٌ مِّن رَّبِّكُمْ عَظِيمٌ",
       "word": "فِرْعَوْنَ",
@@ -2206,6 +2293,7 @@
     },
     {
       "id": "ch12-s006",
+      "rules": ["ra-light"],
       "quran": "89:5",
       "ar": "هَلْ فِى ذَٰلِكَ قَسَمٌ لِّذِى حِجْرٍ",
       "word": "حِجْرٍ",
@@ -2231,6 +2319,7 @@
     },
     {
       "id": "ch12-s007",
+      "rules": ["ra-light"],
       "quran": "2:234",
       "ar": "وَٱلَّذِينَ يُتَوَفَّوْنَ مِنكُمْ وَيَذَرُونَ أَزْوَٰجًا يَتَرَبَّصْنَ بِأَنفُسِهِنَّ أَرْبَعَةَ أَشْهُرٍ وَعَشْرًا ۖ فَإِذَا بَلَغْنَ أَجَلَهُنَّ فَلَا جُنَاحَ عَلَيْكُمْ فِيمَا فَعَلْنَ فِىٓ أَنفُسِهِنَّ بِٱلْمَعْرُوفِ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ",
       "word": "خَبِيرٌ",
@@ -2256,6 +2345,7 @@
     },
     {
       "id": "ch12-s008",
+      "rules": ["ra-heavy"],
       "quran": "2:180",
       "ar": "كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ إِن تَرَكَ خَيْرًا ٱلْوَصِيَّةُ لِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ بِٱلْمَعْرُوفِ ۖ حَقًّا عَلَى ٱلْمُتَّقِينَ",
       "word": "تَرَكَ",
@@ -2281,6 +2371,7 @@
     },
     {
       "id": "ch12-s009",
+      "rules": ["ra-heavy"],
       "quran": "19:16",
       "ar": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ مَرْيَمَ إِذِ ٱنتَبَذَتْ مِنْ أَهْلِهَا مَكَانًا شَرْقِيًّا",
       "word": "مَرْيَمَ",
@@ -2306,6 +2397,7 @@
     },
     {
       "id": "ch12-s010",
+      "rules": ["ra-heavy"],
       "quran": "6:7",
       "ar": "وَلَوْ نَزَّلْنَا عَلَيْكَ كِتَٰبًا فِى قِرْطَاسٍ فَلَمَسُوهُ بِأَيْدِيهِمْ لَقَالَ ٱلَّذِينَ كَفَرُوٓا۟ إِنْ هَٰذَآ إِلَّا سِحْرٌ مُّبِينٌ",
       "word": "قِرْطَاسٍ",
@@ -2331,6 +2423,7 @@
     },
     {
       "id": "ch12-s011",
+      "rules": ["ra-heavy"],
       "quran": "89:2",
       "ar": "وَلَيَالٍ عَشْرٍ",
       "word": "عَشْرٍ",
@@ -2356,6 +2449,7 @@
     },
     {
       "id": "ch12-s012",
+      "rules": ["lam-light"],
       "quran": "20:111",
       "ar": "۞ وَعَنَتِ ٱلْوُجُوهُ لِلْحَىِّ ٱلْقَيُّومِ ۖ وَقَدْ خَابَ مَنْ حَمَلَ ظُلْمًا",
       "word": "لِلْحَىِّ",
@@ -2381,6 +2475,7 @@
     },
     {
       "id": "ch12-s013",
+      "rules": ["lam-allah-heavy"],
       "quran": "10:10",
       "ar": "دَعْوَىٰهُمْ فِيهَا سُبْحَٰنَكَ ٱللَّهُمَّ وَتَحِيَّتُهُمْ فِيهَا سَلَٰمٌ ۚ وَءَاخِرُ دَعْوَىٰهُمْ أَنِ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
       "word": "ٱللَّهُمَّ",
@@ -2406,6 +2501,7 @@
     },
     {
       "id": "ch12-s014",
+      "rules": ["alif-heavy"],
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "ٱلضَّآلِّينَ",
@@ -2431,6 +2527,7 @@
     },
     {
       "id": "ch12-s015",
+      "rules": ["alif-light"],
       "quran": "2:185",
       "ar": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًى لِّلنَّاسِ وَبَيِّنَٰتٍ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ",
       "word": "ٱلْقُرْءَانُ",
@@ -2456,6 +2553,7 @@
     },
     {
       "id": "ch12-s016",
+      "rules": ["ra-light"],
       "quran": "2:22",
       "ar": "ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ فِرَٰشًا وَٱلسَّمَآءَ بِنَآءً وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءً فَأَخْرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزْقًا لَّكُمْ ۖ فَلَا تَجْعَلُوا۟ لِلَّهِ أَندَادًا وَأَنتُمْ تَعْلَمُونَ",
       "word": "رِزْقًا",
@@ -2481,6 +2579,7 @@
     },
     {
       "id": "ch12-s017",
+      "rules": ["ra-heavy"],
       "quran": "78:21",
       "ar": "إِنَّ جَهَنَّمَ كَانَتْ مِرْصَادًا",
       "word": "مِرْصَادًا",
@@ -2506,6 +2605,7 @@
     },
     {
       "id": "ch12-s018",
+      "rules": ["ra-heavy"],
       "quran": "12:81",
       "ar": "ٱرْجِعُوٓا۟ إِلَىٰٓ أَبِيكُمْ فَقُولُوا۟ يَٰٓأَبَانَآ إِنَّ ٱبْنَكَ سَرَقَ وَمَا شَهِدْنَآ إِلَّا بِمَا عَلِمْنَا وَمَا كُنَّا لِلْغَيْبِ حَٰفِظِينَ",
       "word": "ٱرْجِعُوٓا۟",
@@ -2531,6 +2631,7 @@
     },
     {
       "id": "ch12-s019",
+      "rules": ["ra-heavy"],
       "quran": "2:96",
       "ar": "وَلَتَجِدَنَّهُمْ أَحْرَصَ ٱلنَّاسِ عَلَىٰ حَيَوٰةٍ وَمِنَ ٱلَّذِينَ أَشْرَكُوا۟ ۚ يَوَدُّ أَحَدُهُمْ لَوْ يُعَمَّرُ أَلْفَ سَنَةٍ وَمَا هُوَ بِمُزَحْزِحِهِۦ مِنَ ٱلْعَذَابِ أَن يُعَمَّرَ ۗ وَٱللَّهُ بَصِيرٌۢ بِمَا يَعْمَلُونَ",
       "word": "بَصِيرٌۢ",
@@ -2556,6 +2657,7 @@
     },
     {
       "id": "ch12-s020",
+      "rules": ["lam-allah-light"],
       "quran": "7:164",
       "ar": "وَإِذْ قَالَتْ أُمَّةٌ مِّنْهُمْ لِمَ تَعِظُونَ قَوْمًا ۙ ٱللَّهُ مُهْلِكُهُمْ أَوْ مُعَذِّبُهُمْ عَذَابًا شَدِيدًا ۖ قَالُوا۟ مَعْذِرَةً إِلَىٰ رَبِّكُمْ وَلَعَلَّهُمْ يَتَّقُونَ",
       "word": "ٱللَّهُ",
@@ -2583,6 +2685,7 @@
   "exercises": [
     {
       "id": "ch12-e001",
+      "rules": ["ra-heavy", "heavy-letters"],
       "task": "Task 1",
       "kind": "choice",
       "prompt": {
@@ -2616,6 +2719,7 @@
     },
     {
       "id": "ch12-e002",
+      "rules": ["alif-light"],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2644,6 +2748,7 @@
     },
     {
       "id": "ch12-e003",
+      "rules": ["heavy-letters"],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2672,6 +2777,7 @@
     },
     {
       "id": "ch12-e004",
+      "rules": ["lam-allah-heavy"],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2701,6 +2807,7 @@
     },
     {
       "id": "ch12-e005",
+      "rules": ["lam-allah-light"],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2730,6 +2837,7 @@
     },
     {
       "id": "ch12-e006",
+      "rules": ["ra-light"],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2758,6 +2866,7 @@
     },
     {
       "id": "ch12-e007",
+      "rules": ["ra-heavy"],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2786,6 +2895,7 @@
     },
     {
       "id": "ch12-e008",
+      "rules": ["ra-heavy"],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2814,6 +2924,7 @@
     },
     {
       "id": "ch12-e009",
+      "rules": ["ra-heavy"],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2842,6 +2953,7 @@
     },
     {
       "id": "ch12-e010",
+      "rules": ["ra-heavy", "ra-light"],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
@@ -2870,6 +2982,7 @@
     },
     {
       "id": "ch12-e011",
+      "rules": ["alif-light"],
       "task": "Task 2",
       "kind": "self",
       "prompt": {
@@ -2886,6 +2999,7 @@
     },
     {
       "id": "ch12-e012",
+      "rules": ["heavy-letters"],
       "task": "Task 3",
       "kind": "choice",
       "prompt": {

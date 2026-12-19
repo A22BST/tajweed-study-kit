@@ -419,6 +419,7 @@
     },
     {
       "id": "ch15-c035",
+      "rules": ["final-ha"],
       "front": {
         "ar": "ـه",
         "en": "Final letter with no dots on top"
@@ -436,6 +437,7 @@
     },
     {
       "id": "ch15-c010",
+      "rules": ["ta-marbutah"],
       "front": {
         "ar": "",
         "en": "What is tāʾ marbūṭah (ة / ـة) and where does it occur?"
@@ -452,6 +454,7 @@
     },
     {
       "id": "ch15-c036",
+      "rules": ["ta-marbutah"],
       "front": {
         "ar": "ـة",
         "en": "Final letter with two dots on top"
@@ -469,6 +472,7 @@
     },
     {
       "id": "ch15-c023",
+      "rules": ["alif-maqsurah-dagger"],
       "front": {
         "ar": "",
         "en": "What is alif maqṣūrah (ىٰ)?"
@@ -486,6 +490,7 @@
     },
     {
       "id": "ch15-c037",
+      "rules": ["ya-with-haraka"],
       "front": {
         "ar": "ىَ",
         "en": "Final ى carrying a tashkīl symbol (e.g. a fatḥah)"
@@ -503,6 +508,7 @@
     },
     {
       "id": "ch15-c038",
+      "rules": ["bare-final-ya"],
       "front": {
         "ar": "ـى",
         "en": "Final ى with no symbol on or under it"
@@ -538,6 +544,7 @@
     },
     {
       "id": "ch15-c034",
+      "rules": ["final-ta"],
       "front": {
         "ar": "رَحْمَتِهِۦٓ",
         "en": "What happens to tāʾ marbūṭah when a suffix is added?"
@@ -557,6 +564,7 @@
     },
     {
       "id": "ch15-c027",
+      "rules": ["bare-final-ya"],
       "front": {
         "ar": "",
         "en": "A final bare ى is followed by a sākin when linking. What happens when continuing and stopping?"
@@ -575,6 +583,7 @@
     },
     {
       "id": "ch15-c033",
+      "rules": ["madd-natural"],
       "front": {
         "ar": "",
         "en": "How long is a pronounced alif maqṣūrah or Madd yāʾ?"
@@ -591,6 +600,7 @@
     },
     {
       "id": "ch15-c009",
+      "rules": ["final-ha"],
       "front": {
         "ar": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
         "en": "How is the last letter of the first word read?"
@@ -609,6 +619,7 @@
     },
     {
       "id": "ch15-c011",
+      "rules": ["ta-marbutah"],
       "front": {
         "ar": "وَيُقِيمُونَ ٱلصَّلَوٰةَ",
         "en": "How does ٱلصَّلَوٰةَ end on a stop, and when continuing?"
@@ -627,6 +638,7 @@
     },
     {
       "id": "ch15-c013",
+      "rules": ["ta-marbutah"],
       "front": {
         "ar": "ٱشْتَرَوُا۟ ٱلضَّلَٰلَةَ بِٱلْهُدَىٰ",
         "en": "Which letter ends ٱلضَّلَٰلَةَ, and how is it read here?"
@@ -645,6 +657,7 @@
     },
     {
       "id": "ch15-c012",
+      "rules": ["final-ta"],
       "front": {
         "ar": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ",
         "en": "How is ت read here?"
@@ -663,6 +676,7 @@
     },
     {
       "id": "ch15-c015",
+      "rules": ["ta-marbutah"],
       "front": {
         "ar": "وَإِنِ ٱمْرَأَةٌ خَافَتْ",
         "en": "If you stop on ٱمْرَأَةٌ, how does it end?"
@@ -682,6 +696,7 @@
     },
     {
       "id": "ch15-c021",
+      "rules": ["final-ta"],
       "front": {
         "ar": "وَيُتِمُّ نِعْمَتَهُۥ عَلَيْكَ",
         "en": "Why is نِعْمَتَهُۥ written and read with ت?"
@@ -701,6 +716,7 @@
     },
     {
       "id": "ch15-c022",
+      "rules": ["final-ta"],
       "front": {
         "ar": "وَكَانَتِ ٱمْرَأَتِى عَاقِرًا",
         "en": "What happened to the tāʾ marbūṭah of ٱمْرَأَة here?"
@@ -720,6 +736,7 @@
     },
     {
       "id": "ch15-c026",
+      "rules": ["ya-with-haraka"],
       "front": {
         "ar": "قَالَ هِىَ عَصَاىَ",
         "en": "How is the ى read in هِىَ and عَصَاىَ?"
@@ -738,6 +755,7 @@
     },
     {
       "id": "ch15-c028",
+      "rules": ["bare-final-ya"],
       "front": {
         "ar": "فَتَعَٰلَى ٱللَّهُ",
         "en": "Bare ى after fatḥah: read it continuing, then stopping."
@@ -757,6 +775,7 @@
     },
     {
       "id": "ch15-c029",
+      "rules": ["bare-final-ya"],
       "front": {
         "ar": "وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
         "en": "Bare ى after kasrah: read it continuing, then stopping."
@@ -776,6 +795,7 @@
     },
     {
       "id": "ch15-c025",
+      "rules": ["alif-maqsurah-dagger"],
       "front": {
         "ar": "وَٱدْعُ إِلَىٰ رَبِّكَ",
         "en": "Is the alif maqṣūrah of إِلَىٰ pronounced when you continue?"
@@ -794,6 +814,7 @@
     },
     {
       "id": "ch15-c030",
+      "rules": ["ya-with-haraka"],
       "front": {
         "ar": "إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
         "en": "Is the yāʾ of لَقَوِىٌّ ever dropped?"
@@ -812,6 +833,7 @@
     },
     {
       "id": "ch15-c031",
+      "rules": ["bare-final-ya"],
       "front": {
         "ar": "إِنَّ ٱللَّهَ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّٰلِمِينَ",
         "en": "What happens to the ى of يَهْدِى when you continue?"
@@ -847,6 +869,7 @@
     },
     {
       "id": "ch15-c014",
+      "rules": ["final-ha", "ta-marbutah"],
       "front": {
         "ar": "بَعُوضَةً فَمَا فَوْقَهَا",
         "en": "Compare the ending of بَعُوضَةً with the ـه in فَوْقَهَا."
@@ -865,6 +888,7 @@
     },
     {
       "id": "ch15-c016",
+      "rules": ["final-ta"],
       "front": {
         "ar": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ",
         "en": "If you stop on ٱمْرَأَتُ, how does it end?"
@@ -884,6 +908,7 @@
     },
     {
       "id": "ch15-c017",
+      "rules": ["ta-marbutah", "final-ta"],
       "front": {
         "ar": "ٱمْرَأَةٌ",
         "en": "Compare imraʾatun (4:128) with imraʾatu (3:35): when do they end with the same sound?"
@@ -902,6 +927,7 @@
     },
     {
       "id": "ch15-c018",
+      "rules": ["final-ta"],
       "front": {
         "ar": "ٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ",
         "en": "Here نِعْمَتَ is written with ت (5:11). How does it end on a stop?"
@@ -921,6 +947,7 @@
     },
     {
       "id": "ch15-c019",
+      "rules": ["final-ta"],
       "front": {
         "ar": "إِنَّ رَحْمَتَ ٱللَّهِ قَرِيبٌ",
         "en": "How does رَحْمَتَ end on a stop?"
@@ -957,6 +984,7 @@
     },
     {
       "id": "ch15-c024",
+      "rules": ["alif-maqsurah-dagger", "bare-final-ya"],
       "front": {
         "ar": "وَتَرَى ٱلنَّاسَ سُكَٰرَىٰ",
         "en": "Compare the two final ى here."
@@ -975,6 +1003,7 @@
     },
     {
       "id": "ch15-c032",
+      "rules": ["bare-final-ya"],
       "front": {
         "ar": "وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًا قَلِيلًا",
         "en": "The ى of بِـَٔايَٰتِى is bare. Is it dropped?"
@@ -1096,6 +1125,7 @@
     },
     {
       "id": "ch15-q010",
+      "rules": ["ta-marbutah", "final-ha"],
       "prompt": {
         "en": "How do you tell tāʾ marbūṭah from a final hāʾ in writing?"
       },
@@ -1120,6 +1150,7 @@
     },
     {
       "id": "ch15-q016",
+      "rules": ["alif-maqsurah-dagger"],
       "prompt": {
         "en": "What does the dagger alif on top of a final ى tell you?"
       },
@@ -1147,6 +1178,7 @@
     },
     {
       "id": "ch15-q006",
+      "rules": ["final-ha"],
       "prompt": {
         "en": "How is the last letter of وَفَوَٰكِهَ read?",
         "ar": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ"
@@ -1173,6 +1205,7 @@
     },
     {
       "id": "ch15-q007",
+      "rules": ["ta-marbutah"],
       "prompt": {
         "en": "You stop on ٱلصَّلَوٰةَ. How does it end?",
         "ar": "وَيُقِيمُونَ ٱلصَّلَوٰةَ"
@@ -1199,6 +1232,7 @@
     },
     {
       "id": "ch15-q008",
+      "rules": ["ta-marbutah"],
       "prompt": {
         "en": "Continuing from ٱلضَّلَٰلَةَ into the next word, its last letter sounds...",
         "ar": "ٱشْتَرَوُا۟ ٱلضَّلَٰلَةَ بِٱلْهُدَىٰ"
@@ -1222,6 +1256,7 @@
     },
     {
       "id": "ch15-q009",
+      "rules": ["final-ta"],
       "prompt": {
         "en": "If you stopped on لَيْسَتِ, it would end in...",
         "ar": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ"
@@ -1245,6 +1280,7 @@
     },
     {
       "id": "ch15-q011",
+      "rules": ["ta-marbutah"],
       "prompt": {
         "en": "You stop on ٱمْرَأَةٌ. How does it end?",
         "ar": "وَإِنِ ٱمْرَأَةٌ خَافَتْ"
@@ -1268,6 +1304,7 @@
     },
     {
       "id": "ch15-q014",
+      "rules": ["final-ta"],
       "prompt": {
         "en": "Why does نِعْمَتَهُۥ have ت instead of ة?",
         "ar": "وَيُتِمُّ نِعْمَتَهُۥ عَلَيْكَ"
@@ -1294,6 +1331,7 @@
     },
     {
       "id": "ch15-q015",
+      "rules": ["final-ta"],
       "prompt": {
         "en": "How do you read the ت in رَحْمَتِهِۦٓ?",
         "ar": "سَيُدْخِلُهُمُ ٱللَّهُ فِى رَحْمَتِهِۦٓ"
@@ -1317,6 +1355,7 @@
     },
     {
       "id": "ch15-q019",
+      "rules": ["ya-with-haraka"],
       "prompt": {
         "en": "Is the ى of عَصَاىَ ever dropped?",
         "ar": "قَالَ هِىَ عَصَاىَ"
@@ -1343,6 +1382,7 @@
     },
     {
       "id": "ch15-q022",
+      "rules": ["bare-final-ya"],
       "prompt": {
         "en": "You stop on فَتَعَٰلَى. How does it end?",
         "ar": "فَتَعَٰلَى ٱللَّهُ"
@@ -1366,6 +1406,7 @@
     },
     {
       "id": "ch15-q021",
+      "rules": ["bare-final-ya"],
       "prompt": {
         "en": "You stop on نَجْزِى. How does it end?",
         "ar": "وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ"
@@ -1389,6 +1430,7 @@
     },
     {
       "id": "ch15-q017",
+      "rules": ["bare-final-ya"],
       "prompt": {
         "en": "Reading on without stopping, what happens to the ى of تَرَى?",
         "ar": "وَتَرَى ٱلنَّاسَ"
@@ -1415,6 +1457,7 @@
     },
     {
       "id": "ch15-q018",
+      "rules": ["alif-maqsurah-dagger"],
       "prompt": {
         "en": "How is the last letter of سُكَٰرَىٰ read when you continue?",
         "ar": "وَمَا هُم بِسُكَٰرَىٰ"
@@ -1438,6 +1481,7 @@
     },
     {
       "id": "ch15-q020",
+      "rules": ["bare-final-ya"],
       "prompt": {
         "en": "Continuing, how is يَهْدِى ٱلْقَوْمَ read?",
         "ar": "لَا يَهْدِى ٱلْقَوْمَ"
@@ -1488,6 +1532,7 @@
     },
     {
       "id": "ch15-q012",
+      "rules": ["final-ta"],
       "prompt": {
         "en": "You stop on ٱمْرَأَتُ. How does it end?",
         "ar": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ"
@@ -1511,6 +1556,7 @@
     },
     {
       "id": "ch15-q013",
+      "rules": ["ta-marbutah", "final-ta"],
       "prompt": {
         "en": "Compare imraʾatun (4:128) with imraʾatu (3:35): when do they end with the same sound?",
         "ar": "ٱمْرَأَةٌ"
@@ -1537,6 +1583,7 @@
     },
     {
       "id": "ch15-q023",
+      "rules": ["bare-final-ya", "madd-natural"],
       "prompt": {
         "en": "The ى of بِـَٔايَٰتِى has no symbol. How is it read here?",
         "ar": "بِـَٔايَٰتِى ثَمَنًا قَلِيلًا"
@@ -1565,6 +1612,7 @@
   "spot": [
     {
       "id": "ch15-s001",
+      "rules": ["hamzat-qat"],
       "quran": "89:7",
       "ar": "إِرَمَ ذَاتِ ٱلْعِمَادِ",
       "word": "إِرَمَ",
@@ -1590,6 +1638,7 @@
     },
     {
       "id": "ch15-s002",
+      "rules": ["final-ha"],
       "quran": "77:42",
       "ar": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
       "word": "وَفَوَٰكِهَ",
@@ -1615,6 +1664,7 @@
     },
     {
       "id": "ch15-s003",
+      "rules": ["ta-marbutah"],
       "quran": "2:3",
       "ar": "ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
       "word": "ٱلصَّلَوٰةَ",
@@ -1640,6 +1690,7 @@
     },
     {
       "id": "ch15-s004",
+      "rules": ["ta-marbutah"],
       "quran": "2:16",
       "ar": "أُو۟لَٰٓئِكَ ٱلَّذِينَ ٱشْتَرَوُا۟ ٱلضَّلَٰلَةَ بِٱلْهُدَىٰ فَمَا رَبِحَت تِّجَٰرَتُهُمْ وَمَا كَانُوا۟ مُهْتَدِينَ",
       "word": "ٱلضَّلَٰلَةَ",
@@ -1665,6 +1716,7 @@
     },
     {
       "id": "ch15-s005",
+      "rules": ["final-ta"],
       "quran": "2:113",
       "ar": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ ٱلنَّصَٰرَىٰ عَلَىٰ شَىْءٍ وَقَالَتِ ٱلنَّصَٰرَىٰ لَيْسَتِ ٱلْيَهُودُ عَلَىٰ شَىْءٍ",
       "word": "لَيْسَتِ",
@@ -1690,6 +1742,7 @@
     },
     {
       "id": "ch15-s006",
+      "rules": ["ta-marbutah"],
       "quran": "4:128",
       "ar": "وَإِنِ ٱمْرَأَةٌ خَافَتْ مِنۢ بَعْلِهَا نُشُوزًا أَوْ إِعْرَاضًا فَلَا جُنَاحَ عَلَيْهِمَآ أَن يُصْلِحَا بَيْنَهُمَا صُلْحًا ۚ وَٱلصُّلْحُ خَيْرٌ ۗ وَأُحْضِرَتِ ٱلْأَنفُسُ ٱلشُّحَّ ۚ وَإِن تُحْسِنُوا۟ وَتَتَّقُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا",
       "word": "ٱمْرَأَةٌ",
@@ -1715,6 +1768,7 @@
     },
     {
       "id": "ch15-s007",
+      "rules": ["ya-with-haraka"],
       "quran": "20:18",
       "ar": "قَالَ هِىَ عَصَاىَ أَتَوَكَّؤُا۟ عَلَيْهَا وَأَهُشُّ بِهَا عَلَىٰ غَنَمِى وَلِىَ فِيهَا مَـَٔارِبُ أُخْرَىٰ",
       "word": "عَصَاىَ",
@@ -1740,6 +1794,7 @@
     },
     {
       "id": "ch15-s008",
+      "rules": ["bare-final-ya"],
       "quran": "20:114",
       "ar": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
       "word": "فَتَعَٰلَى",
@@ -1765,6 +1820,7 @@
     },
     {
       "id": "ch15-s009",
+      "rules": ["bare-final-ya"],
       "quran": "20:124",
       "ar": "وَمَنْ أَعْرَضَ عَن ذِكْرِى فَإِنَّ لَهُۥ مَعِيشَةً ضَنكًا وَنَحْشُرُهُۥ يَوْمَ ٱلْقِيَٰمَةِ أَعْمَىٰ",
       "word": "ذِكْرِى",
@@ -1790,6 +1846,7 @@
     },
     {
       "id": "ch15-s010",
+      "rules": ["alif-maqsurah-dagger"],
       "quran": "22:67",
       "ar": "لِّكُلِّ أُمَّةٍ جَعَلْنَا مَنسَكًا هُمْ نَاسِكُوهُ ۖ فَلَا يُنَٰزِعُنَّكَ فِى ٱلْأَمْرِ ۚ وَٱدْعُ إِلَىٰ رَبِّكَ ۖ إِنَّكَ لَعَلَىٰ هُدًى مُّسْتَقِيمٍ",
       "word": "إِلَىٰ",
@@ -1815,6 +1872,7 @@
     },
     {
       "id": "ch15-s011",
+      "rules": ["bare-final-ya"],
       "quran": "6:144",
       "ar": "لِّيُضِلَّ ٱلنَّاسَ بِغَيْرِ عِلْمٍ ۗ إِنَّ ٱللَّهَ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّٰلِمِينَ",
       "word": "يَهْدِى",
@@ -1840,6 +1898,7 @@
     },
     {
       "id": "ch15-s012",
+      "rules": ["final-ta"],
       "quran": "3:35",
       "ar": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
       "word": "ٱمْرَأَتُ",
@@ -1865,6 +1924,7 @@
     },
     {
       "id": "ch15-s013",
+      "rules": ["final-ta"],
       "quran": "12:6",
       "ar": "وَكَذَٰلِكَ يَجْتَبِيكَ رَبُّكَ وَيُعَلِّمُكَ مِن تَأْوِيلِ ٱلْأَحَادِيثِ وَيُتِمُّ نِعْمَتَهُۥ عَلَيْكَ وَعَلَىٰٓ ءَالِ يَعْقُوبَ كَمَآ أَتَمَّهَا عَلَىٰٓ أَبَوَيْكَ مِن قَبْلُ إِبْرَٰهِيمَ وَإِسْحَٰقَ ۚ إِنَّ رَبَّكَ عَلِيمٌ حَكِيمٌ",
       "word": "نِعْمَتَهُۥ",
@@ -1890,6 +1950,7 @@
     },
     {
       "id": "ch15-s014",
+      "rules": ["ya-with-haraka"],
       "quran": "20:111",
       "ar": "۞ وَعَنَتِ ٱلْوُجُوهُ لِلْحَىِّ ٱلْقَيُّومِ ۖ وَقَدْ خَابَ مَنْ حَمَلَ ظُلْمًا",
       "word": "لِلْحَىِّ",
@@ -1915,6 +1976,7 @@
     },
     {
       "id": "ch15-s015",
+      "rules": ["bare-final-ya"],
       "quran": "22:2",
       "ar": "يَوْمَ تَرَوْنَهَا تَذْهَلُ كُلُّ مُرْضِعَةٍ عَمَّآ أَرْضَعَتْ وَتَضَعُ كُلُّ ذَاتِ حَمْلٍ حَمْلَهَا وَتَرَى ٱلنَّاسَ سُكَٰرَىٰ وَمَا هُم بِسُكَٰرَىٰ وَلَٰكِنَّ عَذَابَ ٱللَّهِ شَدِيدٌ",
       "word": "وَتَرَى",
@@ -1940,6 +2002,7 @@
     },
     {
       "id": "ch15-s016",
+      "rules": ["bare-final-ya", "madd-natural"],
       "quran": "2:41",
       "ar": "وَءَامِنُوا۟ بِمَآ أَنزَلْتُ مُصَدِّقًا لِّمَا مَعَكُمْ وَلَا تَكُونُوٓا۟ أَوَّلَ كَافِرٍۭ بِهِۦ ۖ وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًا قَلِيلًا وَإِيَّٰىَ فَٱتَّقُونِ",
       "word": "بِـَٔايَٰتِى",

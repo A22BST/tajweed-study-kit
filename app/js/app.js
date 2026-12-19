@@ -1,3 +1,4 @@
+import { createReference } from './reference.js';
 import { emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES } from './logic.js';
 import { parseRef, validClip, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
@@ -7,7 +8,7 @@ const root = new URL(new URLSearchParams(location.search).get('root') || '../cou
 root.pathname = root.pathname.replace(/\/?$/, '/');
 if (root.origin !== location.origin) throw new Error('Content root must be on this site.');
 const outRoot = new URL('../out/', root);
-let sheetChapter;
+let sheetChapter, reference, ruleFilter = null;
 let course, chapters = [], progress = emptyProgress(), mode = 'cards', queue = [], pos = 0, flipped = false, answered = false, score = 0, missed = [], results = [], voice;
 let noTts = false; // items with a verse use the recitation button, never the device voice
 let prefs = read('tsk:selection') || {}, loadGeneration = 0;
@@ -17,13 +18,16 @@ const key = () => `tsk:v1:${course.id}`;
 const selection = () => ({ mode: $('scope').value, from: Number($('from').value), to: Number($('chapter').value) });
 const scope = () => inScope(chapters, selection());
 const pool = type => scope().flatMap(c => c[type]);
+const cardPool = () => ruleFilter ? chapters.flatMap(c => c.cards).filter(c => Array.isArray(c.rules) && c.rules.includes(ruleFilter.id)) : pool('cards');
 function el(tag, text, cls) { const e = document.createElement(tag); if (text !== undefined) e.textContent = text; if (cls) e.className = cls; return e; }
 function button(text, action, cls) { const b = el('button', text, cls); b.type = 'button'; b.onclick = action; return b; }
 // Content is always inserted as text nodes. Only the documented inline markup is parsed.
-export function rich(target, value = '') {
+export function rich(target, value = '', options = {}) {
+  const linked = new Set();
   String(value).replaceAll('->', '→').split(/(\*\*.*?\*\*)/g).forEach(part => {
     const parent = part.startsWith('**') && part.endsWith('**') ? target.appendChild(el('strong')) : target;
     const text = parent === target ? part : part.slice(2,-2);
+    if (options.terms && reference) { reference.linkText(parent, text, (node, part) => rich(node, part), linked); return; }
     text.split(/([\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]+(?:[ \t]+[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]+)*)/g).forEach(run => {
       if (/[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]/.test(run)) {
         const span = el('span', displayArabic(run)); span.lang = 'ar'; span.dir = 'rtl';
@@ -79,11 +83,11 @@ function recite(item) {
 }
 function refreshRecite() { document.querySelectorAll('.recite').forEach(reciteVisible); }
 for (const event of ['online', 'offline']) window.addEventListener(event, () => { refreshRecite(); if (course) renderAudioPanel(); });
-function textBlock(parent, text, cls) { if (!text) return; const p = el('p', undefined, cls); rich(p, text); const audio = noTts ? null : speaker(text); if (audio) p.append(audio); parent.append(p); }
-function bilingual(parent, value) {
-  if (value.en) textBlock(parent, value.en);
+function textBlock(parent, text, cls, options) { if (!text) return; const p = el('p', undefined, cls); rich(p, text, options); const audio = noTts ? null : speaker(text); if (audio) p.append(audio); parent.append(p); }
+function bilingual(parent, value, options) {
+  if (value.en) textBlock(parent, value.en, undefined, options);
   if (value.ar) {
-    textBlock(parent, value.ar);
+    textBlock(parent, value.ar, undefined, options);
   }
 }
 function updateVoices() { const previous = voice; voice = window.speechSynthesis?.getVoices().find(v => /^ar(?:-|$)/i.test(v.lang)); if (!!previous !== !!voice && course && !answered) render(); }
@@ -106,7 +110,7 @@ function updateScope(changed) {
 function start() {
   if (!course) return;
   sheetChapter = Number($('scope').value === 'range' ? $('from').value : $('chapter').value);
-  queue = mode === 'cards' ? orderFlashcards(pool('cards'), progress) : [];
+  queue = mode === 'cards' ? orderFlashcards(cardPool(), progress) : [];
   if (mode === 'mistakes') queue = orderCards(['cards', 'quiz', 'spot', 'exercises'].flatMap(pool).filter(x => x.id in progress.mistakes), progress);
   pos = 0; flipped = false; answered = false; score = 0; missed = []; results = []; render(); renderAudioPanel();
 }
@@ -114,6 +118,8 @@ function advance() { pos++; flipped = false; answered = false; render(); }
 function render() {
   const area = $('study'); area.replaceChildren(); stats(); noTts = false;
   document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
+  if (mode === 'rules') { reference.render(area); return; }
+  if (mode === 'cards' && ruleFilter) { const banner = el('div', undefined, 'rule-banner'); textBlock(banner, `Rule: ${ruleFilter.name} · ${cardPool().length} cards from all chapters`); banner.append(button('Back to my chapters', () => { ruleFilter = null; start(); })); area.append(banner); }
   if (mode === 'sheet') { renderSheet(area); return; }
   if (mode === 'progress') { renderProgress(area); return; }
   if (DRILLS[mode] && !queue.length) { startScreen(area); return; }
@@ -129,12 +135,13 @@ function render() {
   const type = typeOf(item);
   if (type === 'q' || type === 's') { renderQuiz(area, item.optionsShuffled ? item : prepareQuizInPlace(item)); return; }
   if (type === 'e') { renderExercise(area, item); return; }
-  const counts = [`New: ${pool('cards').filter(c => isNew(c, progress)).length}`, ...[1,2,3,4,5].map(n => `Box ${n}: ${pool('cards').filter(c => (progress.boxes[c.id]?.box || 1) === n).length}`)].join(' · ');
+  const counts = [`New: ${cardPool().filter(c => isNew(c, progress)).length}`, ...[1,2,3,4,5].map(n => `Box ${n}: ${cardPool().filter(c => (progress.boxes[c.id]?.box || 1) === n).length}`)].join(' · ');
   textBlock(area, counts, 'boxes');
   const face = el('div', undefined, 'card-face'); face.id = 'card'; face.tabIndex = 0; face.setAttribute('role', 'button'); face.setAttribute('aria-label', flipped ? 'Card back. Tap to show front' : 'Card front. Tap to reveal answer');
   face.onclick = e => { if (!e.target.closest('button')) { flipped = !flipped; render(); } };
   face.onkeydown = e => { if ((e.key === ' ' || e.key === 'Enter') && e.target === face) { e.preventDefault(); flipped = !flipped; render(); $('card')?.focus(); } };
-  bilingual(face, flipped ? item.back : item.front);
+  bilingual(face, flipped ? item.back : item.front, { terms: flipped });
+  if (flipped) reference.ruleLinks(face, item);
   if (flipped) textBlock(face, item.translit, 'translit');
   area.append(face); const r = recite(item); if (r) area.append(r);
   textBlock(area, flipped ? item.source : 'Tap the card or press Space to reveal.', 'meta');
@@ -228,7 +235,7 @@ function renderQuiz(area,item) {
     const b = button('', () => {
       if (answered) return; tally(item, option.correct);
       [...options.querySelectorAll('.option')].forEach((node,i) => { node.disabled = true; if (item.optionsShuffled[i].correct) node.classList.add('correct'); else if (i === index) node.classList.add('incorrect'); });
-      const feedback = el('div',undefined,option.correct ? 'feedback ok' : 'feedback wrong'); feedback.setAttribute('role','status'); textBlock(feedback,option.correct ? 'Correct' : 'Incorrect'); textBlock(feedback,item.explanation); textBlock(feedback,spot ? `Book ${item.source}` : item.source,'meta'); area.append(feedback,button('Next',advance,'primary'));
+      const feedback = el('div',undefined,option.correct ? 'feedback ok' : 'feedback wrong'); feedback.setAttribute('role','status'); textBlock(feedback,option.correct ? 'Correct' : 'Incorrect'); textBlock(feedback,item.explanation, undefined, { terms: true }); reference.ruleLinks(feedback, item); textBlock(feedback,spot ? `Book ${item.source}` : item.source,'meta'); area.append(feedback,button('Next',advance,'primary'));
     },'option');
     // Options contain text spans only, avoiding nested interactive controls.
     if (option.value.en) rich(b,option.value.en);
@@ -263,18 +270,20 @@ function ayah(parent, text, word, occ = 1) {
   }
   parent.append(p);
 }
-function answerKey(parent, item) { textBlock(parent, 'Answer key:'); bilingual(parent, item.answer); textBlock(parent, item.source, 'meta'); }
+function answerKey(parent, item) { textBlock(parent, 'Answer key:'); bilingual(parent, item.answer, { terms: true }); textBlock(parent, item.source, 'meta'); reference.ruleLinks(parent, item); }
 function missedEntry(li, item) {
   const type = typeOf(item);
+  if (type !== 'e') reference.ruleLinks(li, item);
+  if (type === 'c') { bilingual(li, item.front); bilingual(li, item.back, { terms: true }); textBlock(li, item.source, 'meta'); return; }
   if (type === 's') {
     textBlock(li, item.prompt); ayah(li, item.ar, item.word, item.occurrence);
-    textBlock(li, 'Correct answer:'); textBlock(li, item.options[item.correct].en); textBlock(li, item.explanation); textBlock(li, `Book ${item.source}`, 'meta');
+    textBlock(li, 'Correct answer:'); textBlock(li, item.options[item.correct].en); textBlock(li, item.explanation, undefined, { terms: true }); textBlock(li, `Book ${item.source}`, 'meta');
   } else if (type === 'e') {
     textBlock(li, `Chapter ${chapterOf(item)} · ${item.task}`, 'meta'); bilingual(li, { en: item.prompt.en });
     if (item.prompt.ar) ayah(li, item.prompt.ar, item.highlight, item.occurrence);
     answerKey(li, item);
   } else {
-    bilingual(li, item.prompt); textBlock(li, 'Correct answer:'); bilingual(li, item.options[item.correct]); textBlock(li, item.explanation); textBlock(li, item.source, 'meta');
+    bilingual(li, item.prompt); textBlock(li, 'Correct answer:'); bilingual(li, item.options[item.correct], { terms: true }); textBlock(li, item.explanation, undefined, { terms: true }); textBlock(li, item.source, 'meta');
   }
 }
 const DRILL_TEXT = {
@@ -380,7 +389,9 @@ async function loadCourse(id) {
   try {
     const metadata = await json(new URL(`${id}/course.json`,root));
     if (generation !== loadGeneration) return;
-    course = metadata;
+    course = metadata; ruleFilter = null;
+    const optionalReference = await Promise.all(['rules', 'glossary', 'trees'].map(name => json(new URL(`${id}/${name}.json`, root)).catch(() => null)));
+    if (generation !== loadGeneration) return;
     // Optional: word timings for fragment playback. Without them every item plays the whole āyah.
     try { const t = await json(new URL(`${id}/audio.json`,root)); clips = t && typeof t.items === 'object' && t.items ? t.items : {}; } catch { clips = {}; }
     if (generation !== loadGeneration) return;
@@ -392,6 +403,9 @@ async function loadCourse(id) {
     }));
     if (generation !== loadGeneration) return;
     chapters = results.filter(Boolean);
+    const hasReference = reference.set(optionalReference, course, chapters.flatMap(c => ['cards','quiz','spot','exercises'].flatMap(k => c[k] || [])));
+    document.querySelector('[data-mode=rules]').hidden = !hasReference;
+    if (!hasReference && mode === 'rules') mode = 'cards';
     for (const id of ['from', 'chapter']) {
       $(id).replaceChildren();
       for (const c of course.chapters) { const o = el('option',`${c.n}. ${c.title}`); o.value = c.n; $(id).append(o); }
@@ -424,7 +438,12 @@ function validChapter(data,n) {
   if (ok) { data.spot = (Array.isArray(data.spot) ? data.spot : []).filter(spot); data.exercises = (Array.isArray(data.exercises) ? data.exercises : []).filter(exercise); }
   return ok;
 }
-for (const id of ['scope', 'from', 'chapter']) $(id).onchange = () => { updateScope(id); remember(); start(); };
+reference = createReference({ el, button, textBlock, rich, ayah, recite, render,
+  allCards: () => chapters.flatMap(c => c.cards), scopedSpots: () => pool('spot'),
+  showRules: () => { mode = 'rules'; render(); },
+  practiseCards: r => { document.querySelectorAll('dialog[open]').forEach(d => d.close()); ruleFilter = r; mode = 'cards'; start(); }
+});
+for (const id of ['scope', 'from', 'chapter']) $(id).onchange = () => { ruleFilter = null; updateScope(id); remember(); start(); };
 $('course').onchange = () => loadCourse($('course').value);
 document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { mode = b.dataset.mode; start(); });
 function theme(value) { if (value) document.documentElement.dataset.theme = value; const dark = value ? value === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches; $('theme').textContent = dark ? 'Light mode' : 'Dark mode'; $('theme').setAttribute('aria-pressed',String(dark)); }

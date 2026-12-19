@@ -248,6 +248,7 @@
     },
     {
       "id": "ch07-c003",
+      "rules": ["hamzat-wasl"],
       "step": 1,
       "front": {
         "ar": "",
@@ -265,6 +266,7 @@
     },
     {
       "id": "ch07-c005",
+      "rules": ["lam-qamariyyah"],
       "step": 1,
       "front": {
         "ar": "",
@@ -281,6 +283,7 @@
     },
     {
       "id": "ch07-c006",
+      "rules": ["lam-shamsiyyah"],
       "step": 1,
       "front": {
         "ar": "",
@@ -297,6 +300,7 @@
     },
     {
       "id": "ch07-c007",
+      "rules": ["lam-qamariyyah"],
       "step": 1,
       "front": {
         "ar": "",
@@ -314,6 +318,7 @@
     },
     {
       "id": "ch07-c008",
+      "rules": ["lam-qamariyyah"],
       "step": 1,
       "front": {
         "ar": "",
@@ -331,6 +336,7 @@
     },
     {
       "id": "ch07-c011",
+      "rules": ["lam-qamariyyah"],
       "step": 1,
       "front": {
         "ar": "",
@@ -347,6 +353,7 @@
     },
     {
       "id": "ch07-c009",
+      "rules": ["lam-shamsiyyah"],
       "step": 1,
       "front": {
         "ar": "",
@@ -364,6 +371,7 @@
     },
     {
       "id": "ch07-c012",
+      "rules": ["lam-shamsiyyah"],
       "step": 1,
       "front": {
         "ar": "",
@@ -380,6 +388,7 @@
     },
     {
       "id": "ch07-c013",
+      "rules": ["lam-qamariyyah"],
       "step": 1,
       "front": {
         "ar": "",
@@ -398,6 +407,7 @@
     },
     {
       "id": "ch07-c014",
+      "rules": ["lam-shamsiyyah"],
       "step": 1,
       "front": {
         "ar": "",
@@ -416,6 +426,7 @@
     },
     {
       "id": "ch07-c051",
+      "rules": ["lam-qamariyyah"],
       "step": 1,
       "front": {
         "ar": "ٱلْـ",
@@ -434,6 +445,7 @@
     },
     {
       "id": "ch07-c052",
+      "rules": ["lam-shamsiyyah"],
       "step": 1,
       "front": {
         "ar": "ٱلصَّـ",
@@ -452,6 +464,7 @@
     },
     {
       "id": "ch07-c010",
+      "rules": ["lam-shamsiyyah"],
       "step": 1,
       "front": {
         "ar": "",
@@ -501,6 +514,7 @@
     },
     {
       "id": "ch07-c015",
+      "rules": ["lam-qamariyyah"],
       "step": 2,
       "front": {
         "ar": "",
@@ -519,6 +533,7 @@
     },
     {
       "id": "ch07-c016",
+      "rules": ["lam-shamsiyyah"],
       "step": 2,
       "front": {
         "ar": "",
@@ -553,6 +568,7 @@
     },
     {
       "id": "ch07-c036",
+      "rules": ["lam-shamsiyyah"],
       "step": 2,
       "front": {
         "ar": "",
@@ -570,6 +586,7 @@
     },
     {
       "id": "ch07-c038",
+      "rules": ["lam-allah-heavy", "lam-allah-light"],
       "step": 2,
       "front": {
         "ar": "",
@@ -586,6 +603,7 @@
     },
     {
       "id": "ch07-c039",
+      "rules": ["lam-allah-heavy", "lam-allah-light"],
       "step": 2,
       "front": {
         "ar": "",
@@ -602,6 +620,7 @@
     },
     {
       "id": "ch07-c040",
+      "rules": ["lam-allah-heavy", "lam-allah-light"],
       "step": 2,
       "front": {
         "ar": "",
@@ -618,6 +637,7 @@
     },
     {
       "id": "ch07-c041",
+      "rules": ["lam-allah-heavy"],
       "step": 2,
       "front": {
         "ar": "",
@@ -635,6 +655,7 @@
     },
     {
       "id": "ch07-c004",
+      "rules": ["wasl-start-fathah"],
       "step": 2,
       "front": {
         "ar": "",
@@ -651,6 +672,7 @@
     },
     {
       "id": "ch07-c042",
+      "rules": ["lam-allah-light"],
       "step": 2,
       "front": {
         "ar": "",
@@ -668,6 +690,7 @@
     },
     {
       "id": "ch07-c017",
+      "rules": ["lam-qamariyyah"],
       "step": 3,
       "front": {
         "ar": "ٱلْكِتَٰبُ",
@@ -686,6 +709,7 @@
     },
     {
       "id": "ch07-c018",
+      "rules": ["lam-qamariyyah"],
       "step": 3,
       "front": {
         "ar": "ٱلْحَمْدُ",
@@ -704,6 +728,7 @@
     },
     {
       "id": "ch07-c019",
+      "rules": ["lam-qamariyyah"],
       "step": 3,
       "front": {
         "ar": "ٱلْمَلَٰٓئِكَةِ",
@@ -722,6 +747,7 @@
     },
     {
       "id": "ch07-c020",
+      "rules": ["lam-qamariyyah"],
       "step": 3,
       "front": {
         "ar": "ٱلْأَرْضِ",
@@ -740,6 +766,7 @@
     },
     {
       "id": "ch07-c021",
+      "rules": ["lam-shamsiyyah"],
       "step": 3,
       "front": {
         "ar": "ٱلصَّلَوٰةَ",
@@ -758,6 +785,7 @@
     },
     {
       "id": "ch07-c022",
+      "rules": ["lam-shamsiyyah"],
       "step": 3,
       "front": {
         "ar": "ٱلدِّينِ",
@@ -776,6 +804,7 @@
     },
     {
       "id": "ch07-c023",
+      "rules": ["lam-shamsiyyah"],
       "step": 3,
       "front": {
         "ar": "ٱلضَّآلِّينَ",
@@ -794,6 +823,7 @@
     },
     {
       "id": "ch07-c024",
+      "rules": ["lam-shamsiyyah"],
       "step": 3,
       "front": {
         "ar": "ٱلرَّحِيمِ",
@@ -812,6 +842,7 @@
     },
     {
       "id": "ch07-c027",
+      "rules": ["lam-shamsiyyah", "hamzat-wasl"],
       "step": 3,
       "front": {
         "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
@@ -831,6 +862,7 @@
     },
     {
       "id": "ch07-c028",
+      "rules": ["lam-shamsiyyah", "hamzat-wasl"],
       "step": 3,
       "front": {
         "ar": "وَٱلشَّمْسِ وَضُحَىٰهَا",
@@ -850,6 +882,7 @@
     },
     {
       "id": "ch07-c029",
+      "rules": ["lam-qamariyyah", "lam-shamsiyyah"],
       "step": 3,
       "front": {
         "ar": "ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ",
@@ -869,6 +902,7 @@
     },
     {
       "id": "ch07-c043",
+      "rules": ["lam-allah-heavy"],
       "step": 3,
       "front": {
         "ar": "خَلَقَ ٱللَّهُ",
@@ -888,6 +922,7 @@
     },
     {
       "id": "ch07-c044",
+      "rules": ["lam-allah-heavy"],
       "step": 3,
       "front": {
         "ar": "كَذَٰلِكَ يُضِلُّ ٱللَّهُ مَن يَشَآءُ",
@@ -907,6 +942,7 @@
     },
     {
       "id": "ch07-c045",
+      "rules": ["lam-allah-heavy"],
       "step": 3,
       "front": {
         "ar": "ٱللَّهُ ٱلصَّمَدُ",
@@ -926,6 +962,7 @@
     },
     {
       "id": "ch07-c046",
+      "rules": ["lam-allah-light"],
       "step": 3,
       "front": {
         "ar": "مَن يَهْدِ ٱللَّهُ",
@@ -945,6 +982,7 @@
     },
     {
       "id": "ch07-c047",
+      "rules": ["lam-allah-light"],
       "step": 3,
       "front": {
         "ar": "لِمَ تَعِظُونَ قَوْمًا ٱللَّهُ",
@@ -964,6 +1002,7 @@
     },
     {
       "id": "ch07-c048",
+      "rules": ["lam-allah-light"],
       "step": 3,
       "front": {
         "ar": "لِّلَّهِ مَا فِى",
@@ -983,6 +1022,7 @@
     },
     {
       "id": "ch07-c025",
+      "rules": ["lam-shamsiyyah"],
       "step": 3,
       "front": {
         "ar": "ٱلصِّرَٰطَ",
@@ -1001,6 +1041,7 @@
     },
     {
       "id": "ch07-c026",
+      "rules": ["lam-qamariyyah"],
       "step": 3,
       "front": {
         "ar": "أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
@@ -1019,6 +1060,7 @@
     },
     {
       "id": "ch07-c031",
+      "rules": ["lam-shamsiyyah"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1036,6 +1078,7 @@
     },
     {
       "id": "ch07-c032",
+      "rules": ["lam-shamsiyyah"],
       "step": 4,
       "front": {
         "ar": "ٱلَّذِى",
@@ -1054,6 +1097,7 @@
     },
     {
       "id": "ch07-c033",
+      "rules": ["lam-shamsiyyah"],
       "step": 4,
       "front": {
         "ar": "ٱلَّتِى",
@@ -1072,6 +1116,7 @@
     },
     {
       "id": "ch07-c034",
+      "rules": ["lam-shamsiyyah"],
       "step": 4,
       "front": {
         "ar": "ٱلَّٰٓـِٔى",
@@ -1106,6 +1151,7 @@
     },
     {
       "id": "ch07-c049",
+      "rules": ["lam-allah-heavy"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1123,6 +1169,7 @@
     },
     {
       "id": "ch07-c050",
+      "rules": ["lam-shamsiyyah", "lam-allah-light"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1142,6 +1189,7 @@
   "quiz": [
     {
       "id": "ch07-q012",
+      "rules": ["lam-qamariyyah"],
       "step": 1,
       "prompt": {
         "en": "Which group contains only moon letters?"
@@ -1166,6 +1214,7 @@
     },
     {
       "id": "ch07-q013",
+      "rules": ["lam-shamsiyyah"],
       "step": 1,
       "prompt": {
         "en": "Which of these is a sun letter?"
@@ -1190,6 +1239,7 @@
     },
     {
       "id": "ch07-q014",
+      "rules": ["lam-qamariyyah"],
       "step": 1,
       "prompt": {
         "en": "Which of these is a moon letter?"
@@ -1214,6 +1264,7 @@
     },
     {
       "id": "ch07-q016",
+      "rules": ["lam-qamariyyah"],
       "step": 1,
       "prompt": {
         "en": "The lām of ٱلْ has a sukūn on it. What does that tell you?"
@@ -1241,6 +1292,7 @@
     },
     {
       "id": "ch07-q035",
+      "rules": ["lam-allah-heavy"],
       "step": 1,
       "prompt": {
         "en": "The heavy (dark) lām is called ..."
@@ -1286,6 +1338,7 @@
     },
     {
       "id": "ch07-q015",
+      "rules": ["lam-shamsiyyah"],
       "step": 2,
       "prompt": {
         "en": "How is a Sun Lām written in the Muṣḥaf?"
@@ -1310,6 +1363,7 @@
     },
     {
       "id": "ch07-q021",
+      "rules": ["lam-shamsiyyah"],
       "step": 2,
       "prompt": {
         "en": "True or false: in certain cases a Sun Lām is not followed by a letter with shaddah."
@@ -1331,6 +1385,7 @@
     },
     {
       "id": "ch07-q022",
+      "rules": ["lam-shamsiyyah"],
       "step": 2,
       "prompt": {
         "en": "True or false: in certain cases the definite article is completely dropped and not pronounced."
@@ -1352,6 +1407,7 @@
     },
     {
       "id": "ch07-q024",
+      "rules": ["lam-shamsiyyah"],
       "step": 2,
       "prompt": {
         "en": "In ٱللَّه, which lām is a Sun Lām?"
@@ -1376,6 +1432,7 @@
     },
     {
       "id": "ch07-q001",
+      "rules": ["lam-qamariyyah"],
       "step": 3,
       "prompt": {
         "en": "Which lām is this?",
@@ -1399,6 +1456,7 @@
     },
     {
       "id": "ch07-q002",
+      "rules": ["lam-shamsiyyah"],
       "step": 3,
       "prompt": {
         "en": "Which lām is this?",
@@ -1422,6 +1480,7 @@
     },
     {
       "id": "ch07-q003",
+      "rules": ["lam-qamariyyah"],
       "step": 3,
       "prompt": {
         "en": "Which lām is this?",
@@ -1445,6 +1504,7 @@
     },
     {
       "id": "ch07-q004",
+      "rules": ["lam-shamsiyyah"],
       "step": 3,
       "prompt": {
         "en": "Which lām is this?",
@@ -1468,6 +1528,7 @@
     },
     {
       "id": "ch07-q017",
+      "rules": ["lam-shamsiyyah", "hamzat-wasl"],
       "step": 3,
       "prompt": {
         "en": "Join these words, then stop at the end of the āyah. How do you read them?",
@@ -1494,6 +1555,7 @@
     },
     {
       "id": "ch07-q018",
+      "rules": ["lam-qamariyyah", "lam-shamsiyyah"],
       "step": 3,
       "prompt": {
         "en": "Reading on, which lām is pronounced?",
@@ -1520,6 +1582,7 @@
     },
     {
       "id": "ch07-q033",
+      "rules": ["lam-allah-heavy"],
       "step": 3,
       "prompt": {
         "en": "Heavy or light lām in ٱللَّه?",
@@ -1543,6 +1606,7 @@
     },
     {
       "id": "ch07-q025",
+      "rules": ["lam-allah-heavy"],
       "step": 3,
       "prompt": {
         "en": "Heavy or light lām in ٱللَّه?",
@@ -1566,6 +1630,7 @@
     },
     {
       "id": "ch07-q026",
+      "rules": ["lam-allah-heavy"],
       "step": 3,
       "prompt": {
         "en": "Heavy or light lām in ٱللَّه?",
@@ -1589,6 +1654,7 @@
     },
     {
       "id": "ch07-q030",
+      "rules": ["lam-allah-heavy"],
       "step": 3,
       "prompt": {
         "en": "You START reciting at this word. Heavy or light lām?",
@@ -1612,6 +1678,7 @@
     },
     {
       "id": "ch07-q027",
+      "rules": ["lam-allah-light"],
       "step": 3,
       "prompt": {
         "en": "Heavy or light lām in ٱللَّه?",
@@ -1635,6 +1702,7 @@
     },
     {
       "id": "ch07-q028",
+      "rules": ["lam-allah-light"],
       "step": 3,
       "prompt": {
         "en": "Reading on: heavy or light lām in ٱللَّه?",
@@ -1658,6 +1726,7 @@
     },
     {
       "id": "ch07-q034",
+      "rules": ["lam-allah-light"],
       "step": 3,
       "prompt": {
         "en": "Heavy or light lām in ٱللَّه?",
@@ -1681,6 +1750,7 @@
     },
     {
       "id": "ch07-q029",
+      "rules": ["lam-allah-light"],
       "step": 3,
       "prompt": {
         "en": "Heavy or light lām?",
@@ -1704,6 +1774,7 @@
     },
     {
       "id": "ch07-q031",
+      "rules": ["lam-allah-light"],
       "step": 3,
       "prompt": {
         "en": "Reading on without stopping, how is the second ٱللَّه pronounced?",
@@ -1727,6 +1798,7 @@
     },
     {
       "id": "ch07-q005",
+      "rules": ["lam-qamariyyah"],
       "step": 3,
       "prompt": {
         "en": "Sun or Moon Lām?",
@@ -1750,6 +1822,7 @@
     },
     {
       "id": "ch07-q006",
+      "rules": ["lam-shamsiyyah"],
       "step": 3,
       "prompt": {
         "en": "Sun or Moon Lām?",
@@ -1773,6 +1846,7 @@
     },
     {
       "id": "ch07-q007",
+      "rules": ["lam-qamariyyah"],
       "step": 3,
       "prompt": {
         "en": "Sun or Moon Lām?",
@@ -1796,6 +1870,7 @@
     },
     {
       "id": "ch07-q008",
+      "rules": ["lam-shamsiyyah"],
       "step": 3,
       "prompt": {
         "en": "Sun or Moon Lām?",
@@ -1819,6 +1894,7 @@
     },
     {
       "id": "ch07-q009",
+      "rules": ["lam-qamariyyah"],
       "step": 3,
       "prompt": {
         "en": "Sun or Moon Lām?",
@@ -1842,6 +1918,7 @@
     },
     {
       "id": "ch07-q010",
+      "rules": ["lam-qamariyyah"],
       "step": 3,
       "prompt": {
         "en": "Sun or Moon Lām?",
@@ -1865,6 +1942,7 @@
     },
     {
       "id": "ch07-q011",
+      "rules": ["lam-shamsiyyah"],
       "step": 3,
       "prompt": {
         "en": "Sun or Moon Lām?",
@@ -1888,6 +1966,7 @@
     },
     {
       "id": "ch07-q019",
+      "rules": ["lam-shamsiyyah"],
       "step": 4,
       "prompt": {
         "en": "In which word is the Sun Lām an integral part that cannot be removed?"
@@ -1912,6 +1991,7 @@
     },
     {
       "id": "ch07-q020",
+      "rules": ["lam-shamsiyyah"],
       "step": 4,
       "prompt": {
         "en": "True or false: the definite article ٱلْ is always an extra addition to the noun."
@@ -1933,6 +2013,7 @@
     },
     {
       "id": "ch07-q032",
+      "rules": ["lam-shamsiyyah", "lam-qamariyyah"],
       "step": 4,
       "prompt": {
         "en": "Why does the lām in ٱلسَّمِيعُ have no symbol while ٱلْعَلِيمُ has a sukūn?",
@@ -1962,6 +2043,7 @@
     },
     {
       "id": "ch07-q036",
+      "rules": ["lam-shamsiyyah", "lam-allah-light"],
       "step": 4,
       "prompt": {
         "en": "لِ + ٱللَّه = لِلَّهِ. Why does a letter seem to be lost?"
@@ -1988,6 +2070,7 @@
   "spot": [
     {
       "id": "ch07-s001",
+      "rules": ["lam-qamariyyah"],
       "quran": "2:2",
       "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
       "word": "ٱلْكِتَٰبُ",
@@ -2013,6 +2096,7 @@
     },
     {
       "id": "ch07-s002",
+      "rules": ["lam-qamariyyah"],
       "quran": "2:31",
       "ar": "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمْ صَٰدِقِينَ",
       "word": "ٱلْمَلَٰٓئِكَةِ",
@@ -2038,6 +2122,7 @@
     },
     {
       "id": "ch07-s003",
+      "rules": ["lam-qamariyyah"],
       "quran": "108:1",
       "ar": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
       "word": "ٱلْكَوْثَرَ",
@@ -2063,6 +2148,7 @@
     },
     {
       "id": "ch07-s004",
+      "rules": ["lam-shamsiyyah"],
       "quran": "2:3",
       "ar": "ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
       "word": "ٱلصَّلَوٰةَ",
@@ -2088,6 +2174,7 @@
     },
     {
       "id": "ch07-s005",
+      "rules": ["lam-shamsiyyah"],
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "ٱلضَّآلِّينَ",
@@ -2113,6 +2200,7 @@
     },
     {
       "id": "ch07-s006",
+      "rules": ["lam-shamsiyyah"],
       "quran": "1:6",
       "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
       "word": "ٱلصِّرَٰطَ",
@@ -2138,6 +2226,7 @@
     },
     {
       "id": "ch07-s007",
+      "rules": ["lam-shamsiyyah"],
       "quran": "91:1",
       "ar": "وَٱلشَّمْسِ وَضُحَىٰهَا",
       "word": "وَٱلشَّمْسِ",
@@ -2163,6 +2252,7 @@
     },
     {
       "id": "ch07-s008",
+      "rules": ["lam-allah-heavy"],
       "quran": "71:15",
       "ar": "أَلَمْ تَرَوْا۟ كَيْفَ خَلَقَ ٱللَّهُ سَبْعَ سَمَٰوَٰتٍ طِبَاقًا",
       "word": "ٱللَّهُ",
@@ -2188,6 +2278,7 @@
     },
     {
       "id": "ch07-s009",
+      "rules": ["lam-allah-heavy"],
       "quran": "48:29",
       "ar": "مُّحَمَّدٌ رَّسُولُ ٱللَّهِ ۚ وَٱلَّذِينَ مَعَهُۥٓ أَشِدَّآءُ عَلَى ٱلْكُفَّارِ رُحَمَآءُ بَيْنَهُمْ ۖ",
       "word": "ٱللَّهِ ۚ",
@@ -2213,6 +2304,7 @@
     },
     {
       "id": "ch07-s010",
+      "rules": ["lam-allah-heavy"],
       "quran": "74:31",
       "ar": "كَذَٰلِكَ يُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ ۚ وَمَا يَعْلَمُ جُنُودَ رَبِّكَ إِلَّا هُوَ",
       "word": "ٱللَّهُ",
@@ -2238,6 +2330,7 @@
     },
     {
       "id": "ch07-s011",
+      "rules": ["lam-allah-light"],
       "quran": "1:1",
       "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
       "word": "ٱللَّهِ",
@@ -2263,6 +2356,7 @@
     },
     {
       "id": "ch07-s012",
+      "rules": ["lam-allah-light"],
       "quran": "7:178",
       "ar": "مَن يَهْدِ ٱللَّهُ فَهُوَ ٱلْمُهْتَدِى ۖ وَمَن يُضْلِلْ فَأُو۟لَٰٓئِكَ هُمُ ٱلْخَٰسِرُونَ",
       "word": "ٱللَّهُ",
@@ -2288,6 +2382,7 @@
     },
     {
       "id": "ch07-s013",
+      "rules": ["lam-allah-heavy"],
       "quran": "112:2",
       "ar": "ٱللَّهُ ٱلصَّمَدُ",
       "word": "ٱللَّهُ",
@@ -2313,6 +2408,7 @@
     },
     {
       "id": "ch07-s014",
+      "rules": ["lam-allah-light"],
       "quran": "7:164",
       "ar": "وَإِذْ قَالَتْ أُمَّةٌ مِّنْهُمْ لِمَ تَعِظُونَ قَوْمًا ۙ ٱللَّهُ مُهْلِكُهُمْ أَوْ مُعَذِّبُهُمْ عَذَابًا شَدِيدًا ۖ قَالُوا۟ مَعْذِرَةً إِلَىٰ رَبِّكُمْ وَلَعَلَّهُمْ يَتَّقُونَ",
       "word": "ٱللَّهُ",
@@ -2338,6 +2434,7 @@
     },
     {
       "id": "ch07-s015",
+      "rules": ["lam-allah-light"],
       "quran": "1:2",
       "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
       "word": "لِلَّهِ",
@@ -2363,6 +2460,7 @@
     },
     {
       "id": "ch07-s016",
+      "rules": ["lam-qamariyyah"],
       "quran": "3:104",
       "ar": "وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى ٱلْخَيْرِ وَيَأْمُرُونَ بِٱلْمَعْرُوفِ وَيَنْهَوْنَ عَنِ ٱلْمُنكَرِ ۚ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
       "word": "بِٱلْمَعْرُوفِ",
@@ -2388,6 +2486,7 @@
     },
     {
       "id": "ch07-s017",
+      "rules": ["lam-shamsiyyah"],
       "quran": "92:1",
       "ar": "وَٱلَّيْلِ إِذَا يَغْشَىٰ",
       "word": "وَٱلَّيْلِ",
@@ -2413,6 +2512,7 @@
     },
     {
       "id": "ch07-s018",
+      "rules": ["lam-shamsiyyah"],
       "quran": "67:1",
       "ar": "تَبَٰرَكَ ٱلَّذِى بِيَدِهِ ٱلْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
       "word": "ٱلَّذِى",
@@ -2511,6 +2611,7 @@
     },
     {
       "id": "ch07-e003",
+      "rules": ["lam-allah-heavy", "lam-allah-light"],
       "task": "Task 1.3",
       "kind": "choice",
       "prompt": {
@@ -2534,6 +2635,7 @@
     },
     {
       "id": "ch07-e004",
+      "rules": ["lam-shamsiyyah"],
       "task": "Task 1.4",
       "kind": "choice",
       "prompt": {
@@ -2557,6 +2659,7 @@
     },
     {
       "id": "ch07-e005",
+      "rules": ["lam-shamsiyyah"],
       "task": "Task 1.5",
       "kind": "choice",
       "prompt": {
@@ -2580,6 +2683,7 @@
     },
     {
       "id": "ch07-e006",
+      "rules": ["lam-shamsiyyah"],
       "task": "Task 1.6",
       "kind": "choice",
       "prompt": {
@@ -2603,6 +2707,7 @@
     },
     {
       "id": "ch07-e007",
+      "rules": ["lam-allah-heavy", "lam-allah-light"],
       "task": "Task 2.1",
       "kind": "self",
       "prompt": {
@@ -2620,6 +2725,7 @@
     },
     {
       "id": "ch07-e008",
+      "rules": ["lam-allah-heavy", "lam-allah-light"],
       "task": "Task 2.2",
       "kind": "self",
       "prompt": {
@@ -2637,6 +2743,7 @@
     },
     {
       "id": "ch07-e009",
+      "rules": ["lam-shamsiyyah", "lam-qamariyyah"],
       "task": "Task 3.1",
       "kind": "self",
       "prompt": {
@@ -2652,6 +2759,7 @@
     },
     {
       "id": "ch07-e010",
+      "rules": ["lam-shamsiyyah", "lam-qamariyyah"],
       "task": "Task 3.2",
       "kind": "choice",
       "prompt": {
@@ -2676,6 +2784,7 @@
     },
     {
       "id": "ch07-e011",
+      "rules": ["lam-shamsiyyah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -2700,6 +2809,7 @@
     },
     {
       "id": "ch07-e012",
+      "rules": ["lam-qamariyyah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -2724,6 +2834,7 @@
     },
     {
       "id": "ch07-e013",
+      "rules": ["lam-qamariyyah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -2748,6 +2859,7 @@
     },
     {
       "id": "ch07-e014",
+      "rules": ["lam-qamariyyah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -2772,6 +2884,7 @@
     },
     {
       "id": "ch07-e015",
+      "rules": ["lam-shamsiyyah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -2796,6 +2909,7 @@
     },
     {
       "id": "ch07-e016",
+      "rules": ["lam-qamariyyah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -2820,6 +2934,7 @@
     },
     {
       "id": "ch07-e017",
+      "rules": ["lam-shamsiyyah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -2844,6 +2959,7 @@
     },
     {
       "id": "ch07-e018",
+      "rules": ["lam-shamsiyyah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -2868,6 +2984,7 @@
     },
     {
       "id": "ch07-e019",
+      "rules": ["lam-qamariyyah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -2892,6 +3009,7 @@
     },
     {
       "id": "ch07-e020",
+      "rules": ["lam-qamariyyah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -2916,6 +3034,7 @@
     },
     {
       "id": "ch07-e021",
+      "rules": ["lam-shamsiyyah", "lam-allah-light"],
       "task": "Challenge",
       "kind": "self",
       "prompt": {

@@ -1,8 +1,8 @@
-const CACHE = 'tsk-v7-20261213-1';
+const CACHE = 'tsk-v9-20261219-1';
 // Recitation lives in 'tsk-audio-*' caches written by the page (js/audio.js). Never delete those here,
 // and never touch caches without our 'tsk-' prefix: the Arabic kit shares this origin with 'ask-' caches.
 const KEEP = k => k.startsWith('tsk-audio-');
-const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/audio.js','manifest.webmanifest','fonts/AmiriQuran.ttf','fonts/AmiriQuran-OFL.txt','fonts/NotoNaskhArabic.ttf','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
+const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/audio.js','js/reference.js','manifest.webmanifest','fonts/AmiriQuran.ttf','fonts/AmiriQuran-OFL.txt','fonts/NotoNaskhArabic.ttf','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 const base = new URL('./',self.location);
 async function cacheContent(root) {
   const cache = await caches.open(CACHE), errors = [];
@@ -18,6 +18,7 @@ async function cacheContent(root) {
   await Promise.all((index?.courses || []).map(async id => {
     if (!/^[a-z0-9-]+$/.test(id)) return;
     const course = await get(`${id}/course.json`);
+    await Promise.all(['rules', 'glossary', 'trees'].map(name => get(`${id}/${name}.json`, true, true)));
     await get(`${id}/audio.json`, true, true); // optional fragment timings
     await Promise.all((course?.chapters || []).flatMap(ch => {
       const name = `ch${String(ch.n).padStart(2,'0')}`;

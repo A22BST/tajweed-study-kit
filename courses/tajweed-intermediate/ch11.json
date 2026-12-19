@@ -333,6 +333,7 @@
     },
     {
       "id": "ch11-c004",
+      "rules": ["assimilation-none"],
       "step": 1,
       "front": {
         "ar": "",
@@ -383,6 +384,7 @@
     },
     {
       "id": "ch11-c011",
+      "rules": ["assimilation-identical"],
       "step": 1,
       "front": {
         "ar": "",
@@ -399,6 +401,7 @@
     },
     {
       "id": "ch11-c012",
+      "rules": ["assimilation-similar-full", "assimilation-similar-partial"],
       "step": 1,
       "front": {
         "ar": "",
@@ -415,6 +418,7 @@
     },
     {
       "id": "ch11-c052",
+      "rules": ["assimilation-identical", "assimilation-similar-full"],
       "step": 1,
       "front": {
         "ar": "د دّ",
@@ -448,6 +452,7 @@
     },
     {
       "id": "ch11-c007",
+      "rules": ["lam-shamsiyyah"],
       "step": 2,
       "front": {
         "ar": "",
@@ -481,6 +486,7 @@
     },
     {
       "id": "ch11-c013",
+      "rules": ["assimilation-identical"],
       "step": 2,
       "front": {
         "ar": "",
@@ -497,6 +503,7 @@
     },
     {
       "id": "ch11-c018",
+      "rules": ["assimilation-identical"],
       "step": 2,
       "front": {
         "ar": "",
@@ -513,6 +520,7 @@
     },
     {
       "id": "ch11-c026",
+      "rules": ["assimilation-similar-full", "assimilation-similar-partial"],
       "step": 2,
       "front": {
         "ar": "",
@@ -529,6 +537,7 @@
     },
     {
       "id": "ch11-c027",
+      "rules": ["assimilation-similar-full", "assimilation-similar-partial"],
       "step": 2,
       "front": {
         "ar": "",
@@ -545,6 +554,7 @@
     },
     {
       "id": "ch11-c039",
+      "rules": ["assimilation-similar-full"],
       "step": 2,
       "front": {
         "ar": "",
@@ -562,6 +572,7 @@
     },
     {
       "id": "ch11-c040",
+      "rules": ["assimilation-similar-partial"],
       "step": 2,
       "front": {
         "ar": "",
@@ -579,6 +590,7 @@
     },
     {
       "id": "ch11-c041",
+      "rules": ["assimilation-similar-partial"],
       "step": 2,
       "front": {
         "ar": "",
@@ -596,6 +608,7 @@
     },
     {
       "id": "ch11-c042",
+      "rules": ["assimilation-similar-partial"],
       "step": 2,
       "front": {
         "ar": "",
@@ -613,6 +626,7 @@
     },
     {
       "id": "ch11-c038",
+      "rules": ["assimilation-similar-full", "assimilation-similar-partial"],
       "step": 2,
       "front": {
         "ar": "",
@@ -629,6 +643,7 @@
     },
     {
       "id": "ch11-c047",
+      "rules": ["assimilation-identical", "assimilation-similar-full"],
       "step": 2,
       "front": {
         "ar": "",
@@ -645,6 +660,7 @@
     },
     {
       "id": "ch11-c014",
+      "rules": ["assimilation-identical"],
       "step": 3,
       "front": {
         "ar": "فَلَا يُسْرِف فِّى ٱلْقَتْلِ",
@@ -663,6 +679,7 @@
     },
     {
       "id": "ch11-c015",
+      "rules": ["assimilation-identical"],
       "step": 3,
       "front": {
         "ar": "وَقَد دَّخَلُوا۟",
@@ -681,6 +698,7 @@
     },
     {
       "id": "ch11-c016",
+      "rules": ["assimilation-identical"],
       "step": 3,
       "front": {
         "ar": "وَمَن يُكْرِههُّنَّ",
@@ -699,6 +717,7 @@
     },
     {
       "id": "ch11-c017",
+      "rules": ["assimilation-identical"],
       "step": 3,
       "front": {
         "ar": "يُدْرِككُّمُ ٱلْمَوْتُ",
@@ -717,6 +736,7 @@
     },
     {
       "id": "ch11-c028",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "front": {
         "ar": "وَقَالَت طَّآئِفَةٌ",
@@ -736,6 +756,7 @@
     },
     {
       "id": "ch11-c029",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "front": {
         "ar": "إِذ ظَّلَمْتُمْ",
@@ -755,6 +776,7 @@
     },
     {
       "id": "ch11-c030",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "front": {
         "ar": "يَٰبُنَىَّ ٱرْكَب مَّعَنَا",
@@ -774,6 +796,7 @@
     },
     {
       "id": "ch11-c032",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "front": {
         "ar": "أَلَمْ نَخْلُقكُّم",
@@ -793,6 +816,7 @@
     },
     {
       "id": "ch11-c033",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "front": {
         "ar": "قَد تَّبَيَّنَ",
@@ -812,6 +836,7 @@
     },
     {
       "id": "ch11-c034",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "front": {
         "ar": "مَّا عَبَدتُّمْ",
@@ -831,6 +856,7 @@
     },
     {
       "id": "ch11-c035",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "front": {
         "ar": "أَثْقَلَت دَّعَوَا",
@@ -850,6 +876,7 @@
     },
     {
       "id": "ch11-c036",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "front": {
         "ar": "بَل رَّفَعَهُ",
@@ -869,6 +896,7 @@
     },
     {
       "id": "ch11-c037",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "front": {
         "ar": "يَلْهَث ۚ ذَّٰلِكَ",
@@ -888,6 +916,7 @@
     },
     {
       "id": "ch11-c043",
+      "rules": ["assimilation-similar-partial"],
       "step": 3,
       "front": {
         "ar": "لَئِنۢ بَسَطتَ",
@@ -907,6 +936,7 @@
     },
     {
       "id": "ch11-c044",
+      "rules": ["assimilation-similar-partial"],
       "step": 3,
       "front": {
         "ar": "مَا فَرَّطتُمْ",
@@ -926,6 +956,7 @@
     },
     {
       "id": "ch11-c045",
+      "rules": ["assimilation-similar-partial"],
       "step": 3,
       "front": {
         "ar": "أَحَطتُ",
@@ -945,6 +976,7 @@
     },
     {
       "id": "ch11-c048",
+      "rules": ["assimilation-identical", "idgham-ghunnah"],
       "step": 3,
       "front": {
         "ar": "لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَٰحِدٍ",
@@ -964,6 +996,7 @@
     },
     {
       "id": "ch11-c049",
+      "rules": ["assimilation-identical"],
       "step": 3,
       "front": {
         "ar": "فَمَا رَبِحَت تِّجَٰرَتُهُمْ",
@@ -983,6 +1016,7 @@
     },
     {
       "id": "ch11-c051",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "front": {
         "ar": "وَقُل رَّبِّ زِدْنِى عِلْمًا",
@@ -1002,6 +1036,7 @@
     },
     {
       "id": "ch11-c009",
+      "rules": ["assimilation-none"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1036,6 +1071,7 @@
     },
     {
       "id": "ch11-c019",
+      "rules": ["assimilation-none"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1053,6 +1089,7 @@
     },
     {
       "id": "ch11-c020",
+      "rules": ["assimilation-none"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1070,6 +1107,7 @@
     },
     {
       "id": "ch11-c021",
+      "rules": ["assimilation-none"],
       "step": 4,
       "front": {
         "ar": "نُؤْمِنُ بِبَعْضٍ",
@@ -1089,6 +1127,7 @@
     },
     {
       "id": "ch11-c022",
+      "rules": ["assimilation-none"],
       "step": 4,
       "front": {
         "ar": "مِنۢ بَعْدِ إِكْرَٰهِهِنَّ",
@@ -1108,6 +1147,7 @@
     },
     {
       "id": "ch11-c023",
+      "rules": ["assimilation-none"],
       "step": 4,
       "front": {
         "ar": "فِى يُوسُفَ",
@@ -1127,6 +1167,7 @@
     },
     {
       "id": "ch11-c024",
+      "rules": ["assimilation-none"],
       "step": 4,
       "front": {
         "ar": "ءَامَنُوا۟ وَعَمِلُوا۟",
@@ -1146,6 +1187,7 @@
     },
     {
       "id": "ch11-c025",
+      "rules": ["assimilation-none"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1163,6 +1205,7 @@
     },
     {
       "id": "ch11-c031",
+      "rules": ["ikhfa-shafawi"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1180,6 +1223,7 @@
     },
     {
       "id": "ch11-c046",
+      "rules": ["assimilation-none"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1197,6 +1241,7 @@
     },
     {
       "id": "ch11-c050",
+      "rules": ["assimilation-none"],
       "step": 4,
       "front": {
         "ar": "وَظِلَٰلُهُم بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ",
@@ -1218,6 +1263,7 @@
   "quiz": [
     {
       "id": "ch11-q016",
+      "rules": ["assimilation-none"],
       "step": 1,
       "prompt": {
         "en": "A letter shows the sukūn symbol. What does it indicate?",
@@ -1274,6 +1320,7 @@
     },
     {
       "id": "ch11-q019",
+      "rules": ["assimilation-identical"],
       "step": 1,
       "prompt": {
         "en": "Which pair are identical letters?",
@@ -1299,6 +1346,7 @@
     },
     {
       "id": "ch11-q020",
+      "rules": ["assimilation-similar-full", "assimilation-similar-partial"],
       "step": 1,
       "prompt": {
         "en": "Why are ت and ط called similar letters?",
@@ -1324,6 +1372,7 @@
     },
     {
       "id": "ch11-q034",
+      "rules": ["assimilation-identical"],
       "step": 2,
       "prompt": {
         "en": "Where can identical-letter assimilation occur?",
@@ -1349,6 +1398,7 @@
     },
     {
       "id": "ch11-q037",
+      "rules": ["assimilation-similar-full", "assimilation-similar-partial"],
       "step": 2,
       "prompt": {
         "en": "Two similar letters, the first sākin: what decides full vs partial assimilation?",
@@ -1374,6 +1424,7 @@
     },
     {
       "id": "ch11-q015",
+      "rules": ["assimilation-similar-full", "assimilation-similar-partial"],
       "step": 2,
       "prompt": {
         "en": "How many cases of similar-letter assimilation does the book list?",
@@ -1399,6 +1450,7 @@
     },
     {
       "id": "ch11-q014",
+      "rules": ["assimilation-similar-full"],
       "step": 2,
       "prompt": {
         "en": "How many cases of ذ + ظ assimilation are in the Qurʾān (per the book)?",
@@ -1424,6 +1476,7 @@
     },
     {
       "id": "ch11-q022",
+      "rules": ["assimilation-similar-partial"],
       "step": 2,
       "prompt": {
         "en": "Why is ط + ت only a partial assimilation?",
@@ -1449,6 +1502,7 @@
     },
     {
       "id": "ch11-q021",
+      "rules": ["assimilation-similar-partial"],
       "step": 2,
       "prompt": {
         "en": "How is partial assimilation of ط + ت performed?",
@@ -1474,6 +1528,7 @@
     },
     {
       "id": "ch11-q033",
+      "rules": ["assimilation-identical", "assimilation-similar-full"],
       "step": 2,
       "prompt": {
         "en": "Which two signs identify full assimilation easily?",
@@ -1499,6 +1554,7 @@
     },
     {
       "id": "ch11-q001",
+      "rules": ["assimilation-identical"],
       "step": 3,
       "prompt": {
         "en": "What happens to the first ف here?",
@@ -1525,6 +1581,7 @@
     },
     {
       "id": "ch11-q035",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "prompt": {
         "en": "What do you hear in the case ت + ط?",
@@ -1551,6 +1608,7 @@
     },
     {
       "id": "ch11-q013",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "prompt": {
         "en": "What happens to the ذ of إِذ?",
@@ -1577,6 +1635,7 @@
     },
     {
       "id": "ch11-q007",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "prompt": {
         "en": "How is this read when you keep reading?",
@@ -1603,6 +1662,7 @@
     },
     {
       "id": "ch11-q009",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "prompt": {
         "en": "Which letter is assimilated into which?",
@@ -1629,6 +1689,7 @@
     },
     {
       "id": "ch11-q002",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the د of قَد?",
@@ -1655,6 +1716,7 @@
     },
     {
       "id": "ch11-q023",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "prompt": {
         "en": "Where is the assimilation, and what kind?",
@@ -1681,6 +1743,7 @@
     },
     {
       "id": "ch11-q010",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "prompt": {
         "en": "Which similar-letter case is this?",
@@ -1707,6 +1770,7 @@
     },
     {
       "id": "ch11-q011",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to the lām of بَل?",
@@ -1733,6 +1797,7 @@
     },
     {
       "id": "ch11-q012",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "prompt": {
         "en": "When you keep reading, which case applies?",
@@ -1759,6 +1824,7 @@
     },
     {
       "id": "ch11-q003",
+      "rules": ["assimilation-similar-partial"],
       "step": 3,
       "prompt": {
         "en": "Which rule applies to ط + ت here?",
@@ -1785,6 +1851,7 @@
     },
     {
       "id": "ch11-q036",
+      "rules": ["assimilation-identical"],
       "step": 3,
       "prompt": {
         "en": "Which kind of assimilation affects the ذ of إِذ?",
@@ -1811,6 +1878,7 @@
     },
     {
       "id": "ch11-q025",
+      "rules": ["assimilation-identical", "idgham-ghunnah"],
       "step": 3,
       "prompt": {
         "en": "Which conditions apply (Task 1)?",
@@ -1837,6 +1905,7 @@
     },
     {
       "id": "ch11-q026",
+      "rules": ["assimilation-identical", "idgham-shafawi"],
       "step": 3,
       "prompt": {
         "en": "Which conditions apply (Task 1)?",
@@ -1863,6 +1932,7 @@
     },
     {
       "id": "ch11-q024",
+      "rules": ["assimilation-similar-full", "lam-shamsiyyah"],
       "step": 3,
       "prompt": {
         "en": "Which conditions apply (Task 1)?",
@@ -1889,6 +1959,7 @@
     },
     {
       "id": "ch11-q029",
+      "rules": ["assimilation-identical"],
       "step": 3,
       "prompt": {
         "en": "Which kind of assimilation?",
@@ -1915,6 +1986,7 @@
     },
     {
       "id": "ch11-q028",
+      "rules": ["assimilation-identical"],
       "step": 3,
       "prompt": {
         "en": "Which kind of assimilation?",
@@ -1941,6 +2013,7 @@
     },
     {
       "id": "ch11-q031",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "prompt": {
         "en": "Which kind of assimilation?",
@@ -1967,6 +2040,7 @@
     },
     {
       "id": "ch11-q030",
+      "rules": ["assimilation-similar-full"],
       "step": 3,
       "prompt": {
         "en": "Which kind of assimilation?",
@@ -1993,6 +2067,7 @@
     },
     {
       "id": "ch11-q032",
+      "rules": ["assimilation-similar-partial", "iqlab"],
       "step": 3,
       "prompt": {
         "en": "Which rules apply here (Task 2)?",
@@ -2019,6 +2094,7 @@
     },
     {
       "id": "ch11-q018",
+      "rules": ["assimilation-none"],
       "step": 4,
       "prompt": {
         "en": "Exception: which letters have sukūn without the symbol yet are pronounced fully?",
@@ -2044,6 +2120,7 @@
     },
     {
       "id": "ch11-q004",
+      "rules": ["assimilation-none"],
       "step": 4,
       "prompt": {
         "en": "Two ب follow each other. What happens?",
@@ -2070,6 +2147,7 @@
     },
     {
       "id": "ch11-q005",
+      "rules": ["assimilation-none"],
       "step": 4,
       "prompt": {
         "en": "Is the ى of فِى assimilated into يُ?",
@@ -2096,6 +2174,7 @@
     },
     {
       "id": "ch11-q006",
+      "rules": ["assimilation-none"],
       "step": 4,
       "prompt": {
         "en": "Is the و of ءَامَنُوا۟ assimilated into وَ?",
@@ -2122,6 +2201,7 @@
     },
     {
       "id": "ch11-q008",
+      "rules": ["assimilation-none"],
       "step": 4,
       "prompt": {
         "en": "You make an emergency stop at irkab (11:42). How is the ب read?",
@@ -2147,6 +2227,7 @@
     },
     {
       "id": "ch11-q027",
+      "rules": ["assimilation-none"],
       "step": 4,
       "prompt": {
         "en": "Is there assimilation between the two و?",
@@ -2175,6 +2256,7 @@
   "spot": [
     {
       "id": "ch11-s001",
+      "rules": ["lam-shamsiyyah"],
       "quran": "23:4",
       "ar": "وَٱلَّذِينَ هُمْ لِلزَّكَوٰةِ فَٰعِلُونَ",
       "word": "لِلزَّكَوٰةِ",
@@ -2200,6 +2282,7 @@
     },
     {
       "id": "ch11-s002",
+      "rules": ["idgham-ghunnah"],
       "quran": "2:61",
       "ar": "وَإِذْ قُلْتُمْ يَٰمُوسَىٰ لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَٰحِدٍ فَٱدْعُ لَنَا رَبَّكَ",
       "word": "طَعَامٍ وَٰحِدٍ",
@@ -2225,6 +2308,7 @@
     },
     {
       "id": "ch11-s003",
+      "rules": ["assimilation-identical"],
       "quran": "17:33",
       "ar": "وَلَا تَقْتُلُوا۟ ٱلنَّفْسَ ٱلَّتِى حَرَّمَ ٱللَّهُ إِلَّا بِٱلْحَقِّ ۗ وَمَن قُتِلَ مَظْلُومًا فَقَدْ جَعَلْنَا لِوَلِيِّهِۦ سُلْطَٰنًا فَلَا يُسْرِف فِّى ٱلْقَتْلِ ۖ إِنَّهُۥ كَانَ مَنصُورًا",
       "word": "يُسْرِف فِّى",
@@ -2250,6 +2334,7 @@
     },
     {
       "id": "ch11-s004",
+      "rules": ["assimilation-identical"],
       "quran": "5:61",
       "ar": "وَإِذَا جَآءُوكُمْ قَالُوٓا۟ ءَامَنَّا وَقَد دَّخَلُوا۟ بِٱلْكُفْرِ وَهُمْ قَدْ خَرَجُوا۟ بِهِۦ ۚ وَٱللَّهُ أَعْلَمُ بِمَا كَانُوا۟ يَكْتُمُونَ",
       "word": "وَقَد دَّخَلُوا۟",
@@ -2275,6 +2360,7 @@
     },
     {
       "id": "ch11-s005",
+      "rules": ["assimilation-identical"],
       "quran": "4:78",
       "ar": "أَيْنَمَا تَكُونُوا۟ يُدْرِككُّمُ ٱلْمَوْتُ وَلَوْ كُنتُمْ فِى بُرُوجٍ مُّشَيَّدَةٍ",
       "word": "يُدْرِككُّمُ",
@@ -2300,6 +2386,7 @@
     },
     {
       "id": "ch11-s006",
+      "rules": ["assimilation-similar-full"],
       "quran": "3:72",
       "ar": "وَقَالَت طَّآئِفَةٌ مِّنْ أَهْلِ ٱلْكِتَٰبِ ءَامِنُوا۟ بِٱلَّذِىٓ أُنزِلَ عَلَى ٱلَّذِينَ ءَامَنُوا۟ وَجْهَ ٱلنَّهَارِ وَٱكْفُرُوٓا۟ ءَاخِرَهُۥ لَعَلَّهُمْ يَرْجِعُونَ",
       "word": "وَقَالَت طَّآئِفَةٌ",
@@ -2325,6 +2412,7 @@
     },
     {
       "id": "ch11-s007",
+      "rules": ["assimilation-similar-full"],
       "quran": "4:64",
       "ar": "وَمَآ أَرْسَلْنَا مِن رَّسُولٍ إِلَّا لِيُطَاعَ بِإِذْنِ ٱللَّهِ ۚ وَلَوْ أَنَّهُمْ إِذ ظَّلَمُوٓا۟ أَنفُسَهُمْ جَآءُوكَ فَٱسْتَغْفَرُوا۟ ٱللَّهَ وَٱسْتَغْفَرَ لَهُمُ ٱلرَّسُولُ لَوَجَدُوا۟ ٱللَّهَ تَوَّابًا رَّحِيمًا",
       "word": "إِذ ظَّلَمُوٓا۟",
@@ -2350,6 +2438,7 @@
     },
     {
       "id": "ch11-s008",
+      "rules": ["assimilation-similar-full"],
       "quran": "11:42",
       "ar": "وَهِىَ تَجْرِى بِهِمْ فِى مَوْجٍ كَٱلْجِبَالِ وَنَادَىٰ نُوحٌ ٱبْنَهُۥ وَكَانَ فِى مَعْزِلٍ يَٰبُنَىَّ ٱرْكَب مَّعَنَا وَلَا تَكُن مَّعَ ٱلْكَٰفِرِينَ",
       "word": "ٱرْكَب مَّعَنَا",
@@ -2375,6 +2464,7 @@
     },
     {
       "id": "ch11-s009",
+      "rules": ["assimilation-similar-full"],
       "quran": "77:20",
       "ar": "أَلَمْ نَخْلُقكُّم مِّن مَّآءٍ مَّهِينٍ",
       "word": "نَخْلُقكُّم",
@@ -2400,6 +2490,7 @@
     },
     {
       "id": "ch11-s010",
+      "rules": ["assimilation-similar-full"],
       "quran": "2:256",
       "ar": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
       "word": "قَد تَّبَيَّنَ",
@@ -2425,6 +2516,7 @@
     },
     {
       "id": "ch11-s011",
+      "rules": ["assimilation-similar-full"],
       "quran": "7:189",
       "ar": "۞ هُوَ ٱلَّذِى خَلَقَكُم مِّن نَّفْسٍ وَٰحِدَةٍ وَجَعَلَ مِنْهَا زَوْجَهَا لِيَسْكُنَ إِلَيْهَا ۖ فَلَمَّا تَغَشَّىٰهَا حَمَلَتْ حَمْلًا خَفِيفًا فَمَرَّتْ بِهِۦ ۖ فَلَمَّآ أَثْقَلَت دَّعَوَا ٱللَّهَ رَبَّهُمَا لَئِنْ ءَاتَيْتَنَا صَٰلِحًا لَّنَكُونَنَّ مِنَ ٱلشَّٰكِرِينَ",
       "word": "أَثْقَلَت دَّعَوَا",
@@ -2450,6 +2542,7 @@
     },
     {
       "id": "ch11-s012",
+      "rules": ["assimilation-similar-partial"],
       "quran": "12:80",
       "ar": "قَدْ أَخَذَ عَلَيْكُم مَّوْثِقًا مِّنَ ٱللَّهِ وَمِن قَبْلُ مَا فَرَّطتُمْ فِى يُوسُفَ",
       "word": "فَرَّطتُمْ",
@@ -2475,6 +2568,7 @@
     },
     {
       "id": "ch11-s013",
+      "rules": ["assimilation-identical"],
       "quran": "21:87",
       "ar": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ",
       "word": "إِذ ذَّهَبَ",
@@ -2500,6 +2594,7 @@
     },
     {
       "id": "ch11-s014",
+      "rules": ["assimilation-none"],
       "quran": "4:150",
       "ar": "إِنَّ ٱلَّذِينَ يَكْفُرُونَ بِٱللَّهِ وَرُسُلِهِۦ وَيُرِيدُونَ أَن يُفَرِّقُوا۟ بَيْنَ ٱللَّهِ وَرُسُلِهِۦ وَيَقُولُونَ نُؤْمِنُ بِبَعْضٍ وَنَكْفُرُ بِبَعْضٍ وَيُرِيدُونَ أَن يَتَّخِذُوا۟ بَيْنَ ذَٰلِكَ سَبِيلًا",
       "word": "بِبَعْضٍ",
@@ -2525,6 +2620,7 @@
     },
     {
       "id": "ch11-s015",
+      "rules": ["assimilation-none"],
       "quran": "12:7",
       "ar": "۞ لَّقَدْ كَانَ فِى يُوسُفَ وَإِخْوَتِهِۦٓ ءَايَٰتٌ لِّلسَّآئِلِينَ",
       "word": "فِى يُوسُفَ",
@@ -2550,6 +2646,7 @@
     },
     {
       "id": "ch11-s016",
+      "rules": ["assimilation-none"],
       "quran": "13:15",
       "ar": "وَلِلَّهِ يَسْجُدُ مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ طَوْعًا وَكَرْهًا وَظِلَٰلُهُم بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ ۩",
       "word": "بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ",
@@ -2575,6 +2672,7 @@
     },
     {
       "id": "ch11-s017",
+      "rules": ["assimilation-similar-full"],
       "quran": "109:4",
       "ar": "وَلَآ أَنَا۠ عَابِدٌ مَّا عَبَدتُّمْ",
       "word": "عَبَدتُّمْ",
@@ -2600,6 +2698,7 @@
     },
     {
       "id": "ch11-s018",
+      "rules": ["assimilation-similar-full"],
       "quran": "4:158",
       "ar": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًا",
       "word": "بَل رَّفَعَهُ",
@@ -2625,6 +2724,7 @@
     },
     {
       "id": "ch11-s019",
+      "rules": ["assimilation-similar-partial"],
       "quran": "5:28",
       "ar": "لَئِنۢ بَسَطتَ إِلَىَّ يَدَكَ لِتَقْتُلَنِى مَآ أَنَا۠ بِبَاسِطٍ يَدِىَ إِلَيْكَ لِأَقْتُلَكَ ۖ إِنِّىٓ أَخَافُ ٱللَّهَ رَبَّ ٱلْعَٰلَمِينَ",
       "word": "بَسَطتَ",
@@ -2650,6 +2750,7 @@
     },
     {
       "id": "ch11-s020",
+      "rules": ["assimilation-none"],
       "quran": "7:176",
       "ar": "وَلَوْ شِئْنَا لَرَفَعْنَٰهُ بِهَا وَلَٰكِنَّهُۥٓ أَخْلَدَ إِلَى ٱلْأَرْضِ وَٱتَّبَعَ هَوَىٰهُ ۚ فَمَثَلُهُۥ كَمَثَلِ ٱلْكَلْبِ إِن تَحْمِلْ عَلَيْهِ يَلْهَثْ أَوْ تَتْرُكْهُ يَلْهَث ۚ ذَّٰلِكَ مَثَلُ ٱلْقَوْمِ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَٰتِنَا ۚ فَٱقْصُصِ ٱلْقَصَصَ لَعَلَّهُمْ يَتَفَكَّرُونَ",
       "word": "يَلْهَث",
@@ -2677,6 +2778,7 @@
   "exercises": [
     {
       "id": "ch11-e001",
+      "rules": ["lam-shamsiyyah"],
       "task": "Task 1.1",
       "kind": "multi",
       "prompt": {
@@ -2712,6 +2814,7 @@
     },
     {
       "id": "ch11-e002",
+      "rules": ["assimilation-identical", "lam-shamsiyyah"],
       "task": "Task 1.2",
       "kind": "self",
       "prompt": {
@@ -2727,6 +2830,7 @@
     },
     {
       "id": "ch11-e003",
+      "rules": ["assimilation-none"],
       "task": "Task 1.3",
       "kind": "self",
       "prompt": {
@@ -2742,6 +2846,7 @@
     },
     {
       "id": "ch11-e004",
+      "rules": ["assimilation-none"],
       "task": "Task 1.4",
       "kind": "multi",
       "prompt": {
@@ -2777,6 +2882,7 @@
     },
     {
       "id": "ch11-e005",
+      "rules": ["assimilation-identical", "idgham-ghunnah"],
       "task": "Task 1.5",
       "kind": "multi",
       "prompt": {
@@ -2813,6 +2919,7 @@
     },
     {
       "id": "ch11-e006",
+      "rules": ["assimilation-identical", "idgham-shafawi"],
       "task": "Task 1.6",
       "kind": "multi",
       "prompt": {
@@ -2849,6 +2956,7 @@
     },
     {
       "id": "ch11-e007",
+      "rules": ["assimilation-similar-full", "lam-shamsiyyah"],
       "task": "Task 1.7",
       "kind": "multi",
       "prompt": {
@@ -2885,6 +2993,7 @@
     },
     {
       "id": "ch11-e008",
+      "rules": ["assimilation-similar-partial"],
       "task": "Task 1.8",
       "kind": "self",
       "prompt": {
@@ -2900,6 +3009,7 @@
     },
     {
       "id": "ch11-e009",
+      "rules": ["assimilation-identical"],
       "task": "Task 2.1",
       "kind": "multi",
       "prompt": {
@@ -2936,6 +3046,7 @@
     },
     {
       "id": "ch11-e010",
+      "rules": ["assimilation-identical"],
       "task": "Task 2.2",
       "kind": "multi",
       "prompt": {
@@ -2972,6 +3083,7 @@
     },
     {
       "id": "ch11-e011",
+      "rules": ["assimilation-none"],
       "task": "Task 2.3",
       "kind": "multi",
       "prompt": {
@@ -3008,6 +3120,7 @@
     },
     {
       "id": "ch11-e012",
+      "rules": ["assimilation-identical"],
       "task": "Task 2.4",
       "kind": "multi",
       "prompt": {
@@ -3044,6 +3157,7 @@
     },
     {
       "id": "ch11-e013",
+      "rules": ["assimilation-similar-full"],
       "task": "Task 2.5",
       "kind": "multi",
       "prompt": {
@@ -3080,6 +3194,7 @@
     },
     {
       "id": "ch11-e014",
+      "rules": ["assimilation-similar-full"],
       "task": "Task 2.6",
       "kind": "multi",
       "prompt": {
@@ -3116,6 +3231,7 @@
     },
     {
       "id": "ch11-e015",
+      "rules": ["assimilation-similar-full"],
       "task": "Task 2.7",
       "kind": "multi",
       "prompt": {
@@ -3152,6 +3268,7 @@
     },
     {
       "id": "ch11-e016",
+      "rules": ["assimilation-similar-partial", "iqlab"],
       "task": "Task 2.8",
       "kind": "multi",
       "prompt": {
@@ -3189,6 +3306,7 @@
     },
     {
       "id": "ch11-e017",
+      "rules": ["assimilation-identical", "assimilation-similar-full"],
       "task": "Task 3",
       "kind": "multi",
       "prompt": {

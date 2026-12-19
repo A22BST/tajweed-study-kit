@@ -349,6 +349,7 @@
     },
     {
       "id": "ch16-c003",
+      "rules": ["imalah"],
       "step": 1,
       "front": {
         "ar": "مَجْر۪ىٰهَا",
@@ -366,6 +367,7 @@
     },
     {
       "id": "ch16-c006",
+      "rules": ["tashil"],
       "step": 1,
       "front": {
         "ar": "ءَا۬عْجَمِىٌّ",
@@ -383,6 +385,7 @@
     },
     {
       "id": "ch16-c007",
+      "rules": ["tashil"],
       "step": 1,
       "front": {
         "ar": "",
@@ -400,6 +403,7 @@
     },
     {
       "id": "ch16-c034",
+      "rules": ["tashil"],
       "step": 1,
       "front": {
         "ar": "ـ۬",
@@ -417,6 +421,7 @@
     },
     {
       "id": "ch16-c010",
+      "rules": ["ishmam"],
       "step": 1,
       "front": {
         "ar": "تَأْمَ۫نَّا",
@@ -434,6 +439,7 @@
     },
     {
       "id": "ch16-c011",
+      "rules": ["ishmam"],
       "step": 1,
       "front": {
         "ar": "",
@@ -451,6 +457,7 @@
     },
     {
       "id": "ch16-c032",
+      "rules": ["al-ism"],
       "step": 1,
       "front": {
         "ar": "ٱلِٱسْمُ",
@@ -468,6 +475,7 @@
     },
     {
       "id": "ch16-c004",
+      "rules": ["imalah"],
       "step": 2,
       "front": {
         "ar": "مَجْر۪ىٰهَا",
@@ -485,6 +493,7 @@
     },
     {
       "id": "ch16-c008",
+      "rules": ["tashil"],
       "step": 2,
       "front": {
         "ar": "ءَا۬عْجَمِىٌّ",
@@ -502,6 +511,7 @@
     },
     {
       "id": "ch16-c009",
+      "rules": ["tashil"],
       "step": 2,
       "front": {
         "ar": "ءَا۬عْجَمِىٌّ",
@@ -519,6 +529,7 @@
     },
     {
       "id": "ch16-c012",
+      "rules": ["ishmam"],
       "step": 2,
       "front": {
         "ar": "تَأْمَ۫نَّا",
@@ -536,6 +547,7 @@
     },
     {
       "id": "ch16-c014",
+      "rules": ["yastahyi"],
       "step": 2,
       "front": {
         "ar": "يَسْتَحْىِۦ",
@@ -554,6 +566,7 @@
     },
     {
       "id": "ch16-c015",
+      "rules": ["yastahyi"],
       "step": 2,
       "front": {
         "ar": "يَسْتَحْىِۦ",
@@ -573,6 +586,7 @@
     },
     {
       "id": "ch16-c016",
+      "rules": ["yastahyi"],
       "step": 2,
       "front": {
         "ar": "يَسْتَحْىِۦ",
@@ -590,6 +604,7 @@
     },
     {
       "id": "ch16-c024",
+      "rules": ["ituni"],
       "step": 2,
       "front": {
         "ar": "ٱئْتُونِى",
@@ -607,6 +622,7 @@
     },
     {
       "id": "ch16-c025",
+      "rules": ["ituni"],
       "step": 2,
       "front": {
         "ar": "ٱئْتُونِى",
@@ -626,6 +642,7 @@
     },
     {
       "id": "ch16-c026",
+      "rules": ["ituni"],
       "step": 2,
       "front": {
         "ar": "فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى",
@@ -644,6 +661,7 @@
     },
     {
       "id": "ch16-c027",
+      "rules": ["final-hamzah-seat"],
       "step": 2,
       "front": {
         "ar": "تَفْتَؤُا۟",
@@ -663,6 +681,7 @@
     },
     {
       "id": "ch16-c030",
+      "rules": ["al-ism"],
       "step": 2,
       "front": {
         "ar": "بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ",
@@ -682,6 +701,7 @@
     },
     {
       "id": "ch16-c031",
+      "rules": ["al-ism"],
       "step": 2,
       "front": {
         "ar": "ٱلِٱسْمُ ٱلْفُسُوقُ",
@@ -701,6 +721,7 @@
     },
     {
       "id": "ch16-c017",
+      "rules": ["yastahyi"],
       "step": 3,
       "front": {
         "ar": "فَيُحْىِۦ بِهِ ٱلْأَرْضَ",
@@ -720,6 +741,7 @@
     },
     {
       "id": "ch16-c020",
+      "rules": ["yastahyi"],
       "step": 3,
       "front": {
         "ar": "أَنتَ وَلِىِّۦ",
@@ -737,6 +759,7 @@
     },
     {
       "id": "ch16-c021",
+      "rules": ["yastahyi"],
       "step": 3,
       "front": {
         "ar": "إِنَّ وَلِـِّۧىَ ٱللَّهُ",
@@ -754,6 +777,7 @@
     },
     {
       "id": "ch16-c022",
+      "rules": ["yastahyi"],
       "step": 3,
       "front": {
         "ar": "وَإِن تَلْوُۥٓا۟",
@@ -772,6 +796,7 @@
     },
     {
       "id": "ch16-c023",
+      "rules": ["yastahyi"],
       "step": 3,
       "front": {
         "ar": "فَأْوُۥٓا۟ إِلَى ٱلْكَهْفِ",
@@ -790,6 +815,7 @@
     },
     {
       "id": "ch16-c028",
+      "rules": ["final-hamzah-seat"],
       "step": 3,
       "front": {
         "ar": "يَبْدَؤُا۟ ٱلْخَلْقَ",
@@ -808,6 +834,7 @@
     },
     {
       "id": "ch16-c029",
+      "rules": ["final-hamzah-seat"],
       "step": 3,
       "front": {
         "ar": "ٱلْبَارِئُ ٱلْمُصَوِّرُ",
@@ -827,6 +854,7 @@
     },
     {
       "id": "ch16-c005",
+      "rules": ["imalah"],
       "step": 4,
       "front": {
         "ar": "",
@@ -844,6 +872,7 @@
     },
     {
       "id": "ch16-c013",
+      "rules": ["ishmam"],
       "step": 4,
       "front": {
         "ar": "تَأْمَ۫نَّا",
@@ -862,6 +891,7 @@
     },
     {
       "id": "ch16-c018",
+      "rules": ["yastahyi"],
       "step": 4,
       "front": {
         "ar": "كَذَٰلِكَ يُحْىِ ٱللَّهُ ٱلْمَوْتَىٰ",
@@ -880,6 +910,7 @@
     },
     {
       "id": "ch16-c019",
+      "rules": ["yastahyi"],
       "step": 4,
       "front": {
         "ar": "كَيْفَ تُحْىِ ٱلْمَوْتَىٰ",
@@ -939,6 +970,7 @@
     },
     {
       "id": "ch16-q001",
+      "rules": ["imalah"],
       "step": 1,
       "prompt": {
         "en": "Which special rule applies to this word in Ḥafṣ?",
@@ -965,6 +997,7 @@
     },
     {
       "id": "ch16-q004",
+      "rules": ["tashil"],
       "step": 1,
       "prompt": {
         "en": "Which special rule applies to this word?",
@@ -991,6 +1024,7 @@
     },
     {
       "id": "ch16-q007",
+      "rules": ["tashil"],
       "step": 1,
       "prompt": {
         "en": "What does Tas-hīl (تَسْهِيل) literally mean?",
@@ -1016,6 +1050,7 @@
     },
     {
       "id": "ch16-q008",
+      "rules": ["ishmam"],
       "step": 1,
       "prompt": {
         "en": "Which special rule applies to this word?",
@@ -1042,6 +1077,7 @@
     },
     {
       "id": "ch16-q011",
+      "rules": ["ishmam"],
       "step": 1,
       "prompt": {
         "en": "What does Ishmām (إِشْمَام) mean?",
@@ -1067,6 +1103,7 @@
     },
     {
       "id": "ch16-q024",
+      "rules": ["al-ism"],
       "step": 1,
       "prompt": {
         "en": "How often does the case of this word occur in the Qurʾān?",
@@ -1093,6 +1130,7 @@
     },
     {
       "id": "ch16-q003",
+      "rules": ["imalah"],
       "step": 2,
       "prompt": {
         "en": "With Imālah in this word, how does the first alif sound?",
@@ -1119,6 +1157,7 @@
     },
     {
       "id": "ch16-q002",
+      "rules": ["imalah"],
       "step": 2,
       "prompt": {
         "en": "With Imālah in this word, how is the rā pronounced?",
@@ -1142,6 +1181,7 @@
     },
     {
       "id": "ch16-q005",
+      "rules": ["tashil"],
       "step": 2,
       "prompt": {
         "en": "In this word, which sound is eased?",
@@ -1168,6 +1208,7 @@
     },
     {
       "id": "ch16-q006",
+      "rules": ["tashil"],
       "step": 2,
       "prompt": {
         "en": "Why is Tas-hīl applied in this word?",
@@ -1194,6 +1235,7 @@
     },
     {
       "id": "ch16-q009",
+      "rules": ["ishmam"],
       "step": 2,
       "prompt": {
         "en": "In this word, when exactly do you purse the lips?",
@@ -1220,6 +1262,7 @@
     },
     {
       "id": "ch16-q010",
+      "rules": ["ishmam", "ghunnah-mushaddad"],
       "step": 2,
       "prompt": {
         "en": "How long is the ghunnah of the doubled nūn here?",
@@ -1246,6 +1289,7 @@
     },
     {
       "id": "ch16-q012",
+      "rules": ["yastahyi"],
       "step": 2,
       "prompt": {
         "en": "Stopping at this word: what do you pronounce?",
@@ -1272,6 +1316,7 @@
     },
     {
       "id": "ch16-q016",
+      "rules": ["yastahyi"],
       "step": 2,
       "prompt": {
         "en": "Which of these follows the same rule as this word?",
@@ -1298,6 +1343,7 @@
     },
     {
       "id": "ch16-q017",
+      "rules": ["ituni"],
       "step": 2,
       "prompt": {
         "en": "Starting at this word, how do you read it?",
@@ -1324,6 +1370,7 @@
     },
     {
       "id": "ch16-q018",
+      "rules": ["ituni"],
       "step": 2,
       "prompt": {
         "en": "Linked to the word before, how is the last word read?",
@@ -1347,6 +1394,7 @@
     },
     {
       "id": "ch16-q019",
+      "rules": ["final-hamzah-seat"],
       "step": 2,
       "prompt": {
         "en": "Stopping at this word, how is its end read?",
@@ -1373,6 +1421,7 @@
     },
     {
       "id": "ch16-q022",
+      "rules": ["al-ism"],
       "step": 2,
       "prompt": {
         "en": "Continuing, how is the 2nd word pronounced?",
@@ -1396,6 +1445,7 @@
     },
     {
       "id": "ch16-q023",
+      "rules": ["al-ism"],
       "step": 2,
       "prompt": {
         "en": "Starting at this word, how is it pronounced?",
@@ -1422,6 +1472,7 @@
     },
     {
       "id": "ch16-q015",
+      "rules": ["yastahyi"],
       "step": 3,
       "prompt": {
         "en": "Stopping at the 2nd word: what happens to the small wāw?",
@@ -1445,6 +1496,7 @@
     },
     {
       "id": "ch16-q020",
+      "rules": ["final-hamzah-seat"],
       "step": 3,
       "prompt": {
         "en": "Continuing, what happens to the wāw at the end of the 1st word?",
@@ -1468,6 +1520,7 @@
     },
     {
       "id": "ch16-q021",
+      "rules": ["final-hamzah-seat"],
       "step": 3,
       "prompt": {
         "en": "Stopping at the 1st word, how is it read?",
@@ -1494,6 +1547,7 @@
     },
     {
       "id": "ch16-q013",
+      "rules": ["yastahyi"],
       "step": 4,
       "prompt": {
         "en": "The small yāʾ is not written on the 2nd word. If you stop there, you:",
@@ -1520,6 +1574,7 @@
     },
     {
       "id": "ch16-q014",
+      "rules": ["yastahyi", "sakinain-drop-madd"],
       "step": 4,
       "prompt": {
         "en": "Why is the small yāʾ missing in writing on the 1st word?",
@@ -1573,6 +1628,7 @@
   "spot": [
     {
       "id": "ch16-s001",
+      "rules": ["imalah"],
       "quran": "11:41",
       "ar": "۞ وَقَالَ ٱرْكَبُوا۟ فِيهَا بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌ رَّحِيمٌ",
       "word": "مَجْر۪ىٰهَا",
@@ -1598,6 +1654,7 @@
     },
     {
       "id": "ch16-s002",
+      "rules": ["tashil"],
       "quran": "41:44",
       "ar": "وَلَوْ جَعَلْنَٰهُ قُرْءَانًا أَعْجَمِيًّا لَّقَالُوا۟ لَوْلَا فُصِّلَتْ ءَايَٰتُهُۥٓ ۖ ءَا۬عْجَمِىٌّ وَعَرَبِىٌّ ۗ قُلْ هُوَ لِلَّذِينَ ءَامَنُوا۟ هُدًى وَشِفَآءٌ ۖ وَٱلَّذِينَ لَا يُؤْمِنُونَ فِىٓ ءَاذَانِهِمْ وَقْرٌ وَهُوَ عَلَيْهِمْ عَمًى ۚ أُو۟لَٰٓئِكَ يُنَادَوْنَ مِن مَّكَانٍۭ بَعِيدٍ",
       "word": "ءَا۬عْجَمِىٌّ",
@@ -1623,6 +1680,7 @@
     },
     {
       "id": "ch16-s003",
+      "rules": ["ishmam"],
       "quran": "12:11",
       "ar": "قَالُوا۟ يَٰٓأَبَانَا مَا لَكَ لَا تَأْمَ۫نَّا عَلَىٰ يُوسُفَ وَإِنَّا لَهُۥ لَنَٰصِحُونَ",
       "word": "تَأْمَ۫نَّا",
@@ -1648,6 +1706,7 @@
     },
     {
       "id": "ch16-s004",
+      "rules": ["yastahyi"],
       "quran": "28:4",
       "ar": "إِنَّ فِرْعَوْنَ عَلَا فِى ٱلْأَرْضِ وَجَعَلَ أَهْلَهَا شِيَعًا يَسْتَضْعِفُ طَآئِفَةً مِّنْهُمْ يُذَبِّحُ أَبْنَآءَهُمْ وَيَسْتَحْىِۦ نِسَآءَهُمْ ۚ إِنَّهُۥ كَانَ مِنَ ٱلْمُفْسِدِينَ",
       "word": "وَيَسْتَحْىِۦ",
@@ -1673,6 +1732,7 @@
     },
     {
       "id": "ch16-s005",
+      "rules": ["yastahyi"],
       "quran": "4:135",
       "ar": "وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا",
       "word": "تَلْوُۥٓا۟",
@@ -1698,6 +1758,7 @@
     },
     {
       "id": "ch16-s006",
+      "rules": ["ituni"],
       "quran": "46:4",
       "ar": "قُلْ أَرَءَيْتُم مَّا تَدْعُونَ مِن دُونِ ٱللَّهِ أَرُونِى مَاذَا خَلَقُوا۟ مِنَ ٱلْأَرْضِ أَمْ لَهُمْ شِرْكٌ فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى بِكِتَٰبٍ مِّن قَبْلِ هَٰذَآ أَوْ أَثَٰرَةٍ مِّنْ عِلْمٍ إِن كُنتُمْ صَٰدِقِينَ",
       "word": "ٱئْتُونِى",
@@ -1723,6 +1784,7 @@
     },
     {
       "id": "ch16-s007",
+      "rules": ["final-hamzah-seat"],
       "quran": "12:85",
       "ar": "قَالُوا۟ تَٱللَّهِ تَفْتَؤُا۟ تَذْكُرُ يُوسُفَ حَتَّىٰ تَكُونَ حَرَضًا أَوْ تَكُونَ مِنَ ٱلْهَٰلِكِينَ",
       "word": "تَفْتَؤُا۟",
@@ -1748,6 +1810,7 @@
     },
     {
       "id": "ch16-s008",
+      "rules": ["final-hamzah-seat"],
       "quran": "59:24",
       "ar": "هُوَ ٱللَّهُ ٱلْخَٰلِقُ ٱلْبَارِئُ ٱلْمُصَوِّرُ ۖ لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ ۚ يُسَبِّحُ لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
       "word": "ٱلْبَارِئُ",
@@ -1773,6 +1836,7 @@
     },
     {
       "id": "ch16-s009",
+      "rules": ["al-ism"],
       "quran": "49:11",
       "ar": "وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَٰبِ ۖ بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ بَعْدَ ٱلْإِيمَٰنِ ۚ",
       "word": "ٱلِٱسْمُ",
@@ -1798,6 +1862,7 @@
     },
     {
       "id": "ch16-s010",
+      "rules": ["tashil"],
       "quran": "41:44",
       "ar": "وَلَوْ جَعَلْنَٰهُ قُرْءَانًا أَعْجَمِيًّا لَّقَالُوا۟ لَوْلَا فُصِّلَتْ ءَايَٰتُهُۥٓ ۖ ءَا۬عْجَمِىٌّ وَعَرَبِىٌّ ۗ قُلْ هُوَ لِلَّذِينَ ءَامَنُوا۟ هُدًى وَشِفَآءٌ ۖ وَٱلَّذِينَ لَا يُؤْمِنُونَ فِىٓ ءَاذَانِهِمْ وَقْرٌ وَهُوَ عَلَيْهِمْ عَمًى ۚ أُو۟لَٰٓئِكَ يُنَادَوْنَ مِن مَّكَانٍۭ بَعِيدٍ",
       "word": "أَعْجَمِيًّا",
@@ -1823,6 +1888,7 @@
     },
     {
       "id": "ch16-s011",
+      "rules": ["yastahyi"],
       "quran": "2:73",
       "ar": "فَقُلْنَا ٱضْرِبُوهُ بِبَعْضِهَا ۚ كَذَٰلِكَ يُحْىِ ٱللَّهُ ٱلْمَوْتَىٰ وَيُرِيكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَعْقِلُونَ",
       "word": "يُحْىِ",
@@ -1848,6 +1914,7 @@
     },
     {
       "id": "ch16-s012",
+      "rules": ["yastahyi"],
       "quran": "18:16",
       "ar": "وَإِذِ ٱعْتَزَلْتُمُوهُمْ وَمَا يَعْبُدُونَ إِلَّا ٱللَّهَ فَأْوُۥٓا۟ إِلَى ٱلْكَهْفِ يَنشُرْ لَكُمْ رَبُّكُم مِّن رَّحْمَتِهِۦ وَيُهَيِّئْ لَكُم مِّنْ أَمْرِكُم مِّرْفَقًا",
       "word": "فَأْوُۥٓا۟",
@@ -1873,6 +1940,7 @@
     },
     {
       "id": "ch16-s013",
+      "rules": ["ituni"],
       "quran": "46:4",
       "ar": "قُلْ أَرَءَيْتُم مَّا تَدْعُونَ مِن دُونِ ٱللَّهِ أَرُونِى مَاذَا خَلَقُوا۟ مِنَ ٱلْأَرْضِ أَمْ لَهُمْ شِرْكٌ فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى بِكِتَٰبٍ مِّن قَبْلِ هَٰذَآ أَوْ أَثَٰرَةٍ مِّنْ عِلْمٍ إِن كُنتُمْ صَٰدِقِينَ",
       "word": "ٱئْتُونِى",
@@ -1898,6 +1966,7 @@
     },
     {
       "id": "ch16-s014",
+      "rules": ["al-ism"],
       "quran": "49:11",
       "ar": "وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَٰبِ ۖ بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ بَعْدَ ٱلْإِيمَٰنِ ۚ",
       "word": "ٱلِٱسْمُ",

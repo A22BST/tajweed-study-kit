@@ -1,0 +1,2123 @@
+{
+  "trees": [
+    {
+      "id": "stopping-signs",
+      "title": "Stop here? Read the sign",
+      "family": "stop-signs",
+      "intro": "You want to pause, or end your recitation, at a word. Look at what is printed at the end of that word.",
+      "source": "pp. 11-15",
+      "start": "sign",
+      "nodes": {
+        "sign": {
+          "question": "Which sign stands at the end of the word where you want to stop?",
+          "answers": [
+            {
+              "label": "۝ an āyah-end circle (if a small sīn stands there too, choose ـۜ)",
+              "next": "ayah-la"
+            },
+            {
+              "label": "ـۘ a small mīm (م)",
+              "rule": "waqf-lazim",
+              "note": "You must stop here, then go on with the next word."
+            },
+            {
+              "label": "ـۛ three dots, one of a pair",
+              "next": "muanaqah"
+            },
+            {
+              "label": "ـۙ a small لا inside the āyah",
+              "rule": "la-no-end",
+              "note": "You may pause for a breath and go on, but never end here."
+            },
+            {
+              "label": "ـۖ ـۗ ـۚ (صلى, قلى or ج)",
+              "next": "preference"
+            },
+            {
+              "label": "ـۜ a small sīn (س), also when it stands at an āyah end (Al-Kahf 1)",
+              "rule": "saktah",
+              "note": "Pause briefly without a breath (or stop fully and breathe), then go on."
+            },
+            {
+              "label": "No sign at all",
+              "next": "no-sign"
+            }
+          ],
+          "source": "pp. 11-15"
+        },
+        "ayah-la": {
+          "question": "Is there a small لا above the āyah-end circle?",
+          "answers": [
+            {
+              "label": "Yes: لا above ۝",
+              "rule": "la-no-end",
+              "note": "Pausing here is fine (stopping at the āyah end is the sunnah), but do not end here: resume with the next āyah."
+            },
+            {
+              "label": "No",
+              "next": "ayah-goal"
+            }
+          ],
+          "source": "p. 13"
+        },
+        "ayah-goal": {
+          "question": "Do you want to pause here and go on, or end your recitation here?",
+          "answers": [
+            {
+              "label": "Pause, then go on",
+              "rule": "ayah-end-stop",
+              "note": "Stop here: it is the sunnah. Resume at the beginning of the next āyah."
+            },
+            {
+              "label": "End my recitation here",
+              "rule": "discontinue",
+              "note": "No لا here: you may end at this āyah end, as long as the sentence is complete."
+            }
+          ],
+          "source": "p. 37"
+        },
+        "muanaqah": {
+          "question": "Have you already stopped at the other three-dot sign of this pair?",
+          "answers": [
+            {
+              "label": "No, and this is the first sign of the pair",
+              "rule": "waqf-muanaqah",
+              "note": "Stop here, or read on and stop at the second one."
+            },
+            {
+              "label": "No, and this is the second sign",
+              "rule": "waqf-muanaqah",
+              "note": "Stop here: you must stop at one of the two."
+            },
+            {
+              "label": "Yes, I already stopped at the first",
+              "rule": "waqf-muanaqah",
+              "note": "Read through this one: stop at either sign, not both."
+            }
+          ],
+          "source": "p. 12"
+        },
+        "preference": {
+          "question": "Which of the three signs is it?",
+          "answers": [
+            {
+              "label": "ـۖ صلى (Ṣila)",
+              "rule": "sila",
+              "note": "Better to continue; if you need a breath, go on from after the sign without repeating."
+            },
+            {
+              "label": "ـۗ قلى (Qila)",
+              "rule": "qila",
+              "note": "Better to stop, then continue."
+            },
+            {
+              "label": "ـۚ ج (Jīm)",
+              "rule": "waqf-jaiz",
+              "note": "Stop or continue: equally good."
+            }
+          ],
+          "source": "pp. 13-14"
+        },
+        "no-sign": {
+          "question": "No sign and no āyah end. Do you want to pause and go on, or end your recitation here?",
+          "answers": [
+            {
+              "label": "Pause, then go on",
+              "next": "understand"
+            },
+            {
+              "label": "End my recitation here",
+              "rule": "discontinue",
+              "note": "Never end in the middle of a sentence. If you are not sure where the sentence ends, read on to an āyah end."
+            }
+          ],
+          "source": "p. 37"
+        },
+        "understand": {
+          "question": "Do you understand Arabic, and is the sentence complete at this word?",
+          "answers": [
+            {
+              "label": "Yes: the sentence ends here",
+              "rule": "stop-and-continue",
+              "note": "Continue from the very next word, without repeating."
+            },
+            {
+              "label": "No, or I am not sure",
+              "rule": "stop-and-repeat",
+              "note": "When you resume, go back 2-3 words. Never begin right after qālū (they said)."
+            }
+          ],
+          "source": "pp. 34-35"
+        }
+      },
+      "practice": [
+        {
+          "item": "ch02-s001",
+          "rule": "waqf-lazim"
+        },
+        {
+          "item": "ch02-s002",
+          "rule": "waqf-lazim"
+        },
+        {
+          "item": "ch02-s003",
+          "rule": "waqf-muanaqah"
+        },
+        {
+          "item": "ch02-s004",
+          "rule": "waqf-muanaqah"
+        },
+        {
+          "item": "ch02-s018",
+          "rule": "waqf-muanaqah"
+        },
+        {
+          "item": "ch02-s005",
+          "rule": "la-no-end"
+        },
+        {
+          "item": "ch03-s005",
+          "rule": "la-no-end"
+        },
+        {
+          "item": "ch02-s006",
+          "rule": "sila"
+        },
+        {
+          "item": "ch02-s007",
+          "rule": "sila"
+        },
+        {
+          "item": "ch02-s008",
+          "rule": "qila"
+        },
+        {
+          "item": "ch02-s009",
+          "rule": "waqf-jaiz"
+        },
+        {
+          "item": "ch02-s011",
+          "rule": "saktah"
+        },
+        {
+          "item": "ch02-s012",
+          "rule": "saktah"
+        },
+        {
+          "item": "ch03-s014",
+          "rule": "stop-and-continue"
+        },
+        {
+          "item": "ch03-s004",
+          "rule": "stop-and-repeat"
+        }
+      ]
+    },
+    {
+      "id": "start-resume",
+      "title": "Can I start or resume here?",
+      "family": "stopping-resuming",
+      "intro": "Look at the word where you want to begin reading: the start of your recitation, or the word after a pause.",
+      "source": "pp. 32-34",
+      "start": "mode",
+      "nodes": {
+        "mode": {
+          "question": "Are you starting your recitation, or resuming after a pause?",
+          "answers": [
+            {
+              "label": "Starting",
+              "next": "start-ayah"
+            },
+            {
+              "label": "Resuming after a pause",
+              "next": "resume-where"
+            }
+          ],
+          "source": "p. 32"
+        },
+        "start-ayah": {
+          "question": "Is the word the first word of an āyah?",
+          "answers": [
+            {
+              "label": "No",
+              "rule": "start",
+              "note": "If you do not understand Arabic yet, always start at the beginning of an āyah."
+            },
+            {
+              "label": "Yes",
+              "next": "start-la"
+            }
+          ],
+          "source": "p. 32"
+        },
+        "start-la": {
+          "question": "Does the āyah before it end with a small لا?",
+          "answers": [
+            {
+              "label": "Yes: لا on the āyah before",
+              "rule": "start",
+              "note": "Do not start here: the meaning continues from the āyah before."
+            },
+            {
+              "label": "No",
+              "next": "start-kasrah"
+            }
+          ],
+          "source": "p. 32"
+        },
+        "start-kasrah": {
+          "question": "Does this word end in a kasrah case ending (kasrah or tanwīn kasr on its last letter)?",
+          "answers": [
+            {
+              "label": "Yes: ـِ or ـٍ",
+              "rule": "start",
+              "note": "Do not start here: a word with a kasrah case ending is tied to what came before."
+            },
+            {
+              "label": "No",
+              "rule": "start",
+              "note": "A sound place to start."
+            }
+          ],
+          "source": "p. 33"
+        },
+        "resume-where": {
+          "question": "Where did you pause?",
+          "answers": [
+            {
+              "label": "At the end of an āyah ۝",
+              "rule": "resume",
+              "note": "Resume at the beginning of the next āyah: this always works, even after لا."
+            },
+            {
+              "label": "At a stopping sign (ـۘ ـۗ ـۚ ـۖ ...)",
+              "rule": "resume",
+              "note": "Resume right after the sign."
+            },
+            {
+              "label": "Somewhere else: no sign, no āyah end",
+              "next": "resume-kasrah"
+            }
+          ],
+          "source": "p. 34"
+        },
+        "resume-kasrah": {
+          "question": "Does the word where you want to resume end in a kasrah case ending (ـِ or ـٍ)?",
+          "answers": [
+            {
+              "label": "Yes",
+              "rule": "start",
+              "note": "Do not begin at it: it is tied to what came before (Task 1, key p. 176). Go back 2-3 words, or read on without a pause."
+            },
+            {
+              "label": "No",
+              "next": "after-qala"
+            }
+          ],
+          "source": "p. 33"
+        },
+        "resume-method": {
+          "question": "Do you understand Arabic, and did a sentence end where you paused?",
+          "answers": [
+            {
+              "label": "Yes: the sentence ended there",
+              "rule": "stop-and-continue",
+              "note": "Continue from the very next word, without repeating."
+            },
+            {
+              "label": "No, or I am not sure",
+              "rule": "stop-and-repeat",
+              "note": "Go back 2-3 words. Never begin right after qālū (they said)."
+            }
+          ],
+          "source": "pp. 34-36"
+        },
+        "after-qala": {
+          "question": "Does the word where you want to resume come right after قَالَ / قَالُوا (said / they said)?",
+          "source": "p. 36",
+          "answers": [
+            {
+              "label": "Yes",
+              "rule": "stop-and-repeat",
+              "note": "Do not begin here: go back to قَالَ / قَالُوا so the quote is not cut off from it."
+            },
+            {
+              "label": "No",
+              "next": "resume-method"
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch03-s001",
+          "rule": "start"
+        },
+        {
+          "item": "ch03-s002",
+          "rule": "start"
+        },
+        {
+          "item": "ch03-s012",
+          "rule": "start"
+        },
+        {
+          "item": "ch03-s013",
+          "rule": "resume"
+        },
+        {
+          "item": "ch03-s014",
+          "rule": "stop-and-continue"
+        },
+        {
+          "item": "ch03-s004",
+          "rule": "stop-and-repeat"
+        }
+      ]
+    },
+    {
+      "id": "stop-form",
+      "title": "Stopping on a word: how does it end?",
+      "family": "stop-forms",
+      "intro": "You stop at a word. Look at its last letter to know how it sounds.",
+      "source": "pp. 37-38",
+      "start": "last",
+      "nodes": {
+        "last": {
+          "question": "What is the last letter of the word you stop at?",
+          "answers": [
+            {
+              "label": "ة / ـة (round tāʾ marbūṭah, two dots)",
+              "rule": "ta-marbutah",
+              "note": "Read /h/, even with tanwīn fatḥ (no alif is added)."
+            },
+            {
+              "label": "ى (final yāʾ shape)",
+              "next": "ya-sign"
+            },
+            {
+              "label": "An alif with an oval zero ـا۠",
+              "rule": "oval-zero",
+              "note": "Pronounce the alif on a stop (ʾanā)."
+            },
+            {
+              "label": "A hāʾ followed by a small wāw or yāʾ (ـهُۥ / ـهِۦ)",
+              "next": "small-letter"
+            },
+            {
+              "label": "Any other letter",
+              "next": "vowel"
+            }
+          ],
+          "source": "pp. 37-38"
+        },
+        "small-letter": {
+          "question": "Which small letter follows the hāʾ?",
+          "answers": [
+            {
+              "label": "ـۥ a small wāw",
+              "rule": "small-waw",
+              "note": "Not pronounced on a stop; the hāʾ takes sukūn."
+            },
+            {
+              "label": "ـۦ a small yāʾ",
+              "rule": "small-ya",
+              "note": "Not pronounced on a stop; the hāʾ takes sukūn."
+            }
+          ],
+          "source": "p. 17"
+        },
+        "vowel": {
+          "question": "What is on the last letter? (For ـًا look at the tanwīn before the alif.)",
+          "answers": [
+            {
+              "label": "Tanwīn fatḥ: ـًا, or ءً with no alif written",
+              "rule": "stop-tanwin-fath",
+              "note": "Drop the n-sound and read a long ā (qarārā, bināʾā)."
+            },
+            {
+              "label": "Fatḥah, ḍammah or kasrah, or tanwīn ḍamm / kasr",
+              "rule": "stop-sukun",
+              "note": "Drop it: the last letter takes sukūn. A ت stays /t/ (laysat) and a ـه stays /h/."
+            },
+            {
+              "label": "A sukūn already",
+              "rule": "stop-sukun",
+              "note": "Nothing changes: the letter is already sākin."
+            },
+            {
+              "label": "A Madd letter with no vowel of its own (a plain final ا, or و / ى with no sign after ḍammah / kasrah: عِوَجَا، قَالُوا۟)",
+              "rule": "madd-natural",
+              "note": "Nothing to drop: read the long vowel, 2 counts."
+            }
+          ],
+          "source": "p. 37"
+        },
+        "ya-sign": {
+          "question": "Is there a sign on or under the final ى, or a tanwīn fatḥ on the letter before it?",
+          "answers": [
+            {
+              "label": "Tanwīn fatḥ ـً on the letter before the ى (هُدًى، مُسَمًّى)",
+              "rule": "stop-tanwin-fath",
+              "note": "Reading on: the tanwīn is pronounced as the next letter needs and the ى is silent (هُدًى لِّلْمُتَّقِينَ is hudal-lil-muttaqīn). On a stop: long ā (hudā)."
+            },
+            {
+              "label": "A dagger alif on top (ىٰ)",
+              "rule": "alif-maqsurah-dagger",
+              "note": "Read ā."
+            },
+            {
+              "label": "A vowel, shaddah or tanwīn",
+              "rule": "ya-with-haraka",
+              "note": "A normal yāʾ: it is pronounced."
+            },
+            {
+              "label": "A madd sign ـٓ on the ى (ٱلَّذِىٓ، فِىٓ أَنفُسِكُمْ)",
+              "rule": "madd-disconnected",
+              "note": "Madd letter followed by a hamzah in the next word: extend as the madd sign says (Disconnected Madd, Ch 5). If you stop here, 2 counts only."
+            },
+            {
+              "label": "No sign at all",
+              "rule": "bare-final-ya",
+              "note": "Look at the letter before: fatḥah -> ā (alif maqṣūrah); kasrah -> ī (yāʾ)."
+            }
+          ],
+          "source": "p. 167"
+        }
+      },
+      "practice": [
+        {
+          "item": "ch03-s006",
+          "rule": "stop-sukun"
+        },
+        {
+          "item": "ch03-s007",
+          "rule": "stop-sukun"
+        },
+        {
+          "item": "ch03-s008",
+          "rule": "stop-sukun"
+        },
+        {
+          "item": "ch03-s009",
+          "rule": "stop-sukun"
+        },
+        {
+          "item": "ch03-s016",
+          "rule": "stop-sukun"
+        },
+        {
+          "item": "ch03-s010",
+          "rule": "stop-tanwin-fath"
+        },
+        {
+          "item": "ch03-s017",
+          "rule": "stop-tanwin-fath"
+        },
+        {
+          "item": "ch03-s018",
+          "rule": "ta-marbutah"
+        },
+        {
+          "item": "ch15-s003",
+          "rule": "ta-marbutah"
+        },
+        {
+          "item": "ch15-s006",
+          "rule": "ta-marbutah"
+        },
+        {
+          "item": "ch15-s008",
+          "rule": "bare-final-ya"
+        },
+        {
+          "item": "ch15-s009",
+          "rule": "bare-final-ya"
+        },
+        {
+          "item": "ch02-s019",
+          "rule": "small-waw"
+        }
+      ]
+    },
+    {
+      "id": "madd-types",
+      "title": "Madd: which type, how many counts?",
+      "family": "madd",
+      "intro": "Find an alif, wāw or yāʾ (or a small ـٰ ـۥ ـۦ) and answer the questions in order. Counts are as the book teaches them (Chapters 4 and 5).",
+      "source": "pp. 44-60",
+      "start": "small-at-end",
+      "nodes": {
+        "small-at-end": {
+          "question": "Is it a small wāw ـۥ or small yāʾ ـۦ written at the very end of a word?",
+          "source": "p. 58",
+          "answers": [
+            {
+              "label": "Yes, it ends the word (لَهُۥ، رَبُّهُۥٓ)",
+              "next": "small-sign"
+            },
+            {
+              "label": "No: a full-size ا و ى, a small alif ـٰ, or a small letter inside a word (إِبْرَٰهِـۧمَ)",
+              "next": "own-vowel"
+            }
+          ]
+        },
+        "small-sign": {
+          "question": "Does the small letter also carry the Madd symbol ـٓ (ـۥٓ ـۦٓ)?",
+          "source": "p. 58",
+          "answers": [
+            {
+              "label": "Yes, ـٓ on it: the next word starts with a hamzah (رَبُّهُۥٓ أَسْلِمْ)",
+              "next": "small-hamzah-stop"
+            },
+            {
+              "label": "No Madd symbol on it (لَهُۥ رَبُّهُۥٓ)",
+              "next": "small-plain-stop"
+            }
+          ]
+        },
+        "small-hamzah-stop": {
+          "question": "Are you stopping on this word?",
+          "source": "p. 58",
+          "answers": [
+            {
+              "label": "No, I read on into the next word",
+              "rule": "madd-symbol-hamzah",
+              "note": "2 or 4 counts."
+            },
+            {
+              "label": "Yes, I stop on it",
+              "rule": "madd-symbol-hamzah",
+              "note": "Stopping: the small letter is not pronounced, no Madd."
+            }
+          ]
+        },
+        "small-plain-stop": {
+          "question": "Are you stopping on this word?",
+          "source": "p. 58",
+          "answers": [
+            {
+              "label": "No, I read on into the next word",
+              "rule": "madd-symbol-between",
+              "note": "2 counts."
+            },
+            {
+              "label": "Yes, I stop on it",
+              "rule": "madd-symbol-between",
+              "note": "Stopping: the small letter is not pronounced, no Madd."
+            }
+          ]
+        },
+        "own-vowel": {
+          "question": "Does the letter itself carry a vowel (ـَ ـُ ـِ) or a shaddah (ـّ)?",
+          "source": "p. 48",
+          "answers": [
+            {
+              "label": "No vowel and no shaddah on it",
+              "next": "vowel-before"
+            },
+            {
+              "label": "A fatḥah on a final wāw after ḍammah or a final yāʾ after kasrah (هُوَ، مَعِىَ، لِيَجْزِىَ)",
+              "next": "final-stop"
+            },
+            {
+              "label": "Any other vowel or shaddah on it: a vowel on a letter inside the word, a ḍammah or kasrah, or a shaddah (فَعَمِيَتْ، قُوَّةٍ)",
+              "rule": "not-madd-letter",
+              "note": "A consonant with its own vowel: no Madd."
+            },
+            {
+              "label": "It carries the small circle ۟ (قَالُوا۟، أُو۟لَٰٓئِكَ): a silent letter, not pronounced",
+              "rule": "silent-letter",
+              "note": "Silent letter: no Madd; judge the wāw before it instead."
+            }
+          ]
+        },
+        "final-stop": {
+          "question": "Are you stopping on this word?",
+          "source": "p. 48",
+          "answers": [
+            {
+              "label": "Yes: the fatḥah turns into sukūn (hū, maʿī)",
+              "rule": "madd-natural",
+              "note": "2 counts, only because you stop."
+            },
+            {
+              "label": "No, I read on (huwa, maʿiya)",
+              "rule": "not-madd-letter"
+            }
+          ]
+        },
+        "vowel-before": {
+          "question": "Which vowel is on the letter before it?",
+          "source": "p. 44",
+          "answers": [
+            {
+              "label": "The matching vowel: ـَا ـُو ـِى (always so for alif and the small letters)",
+              "next": "after"
+            },
+            {
+              "label": "A fatḥah before وْ or يْ (ـَوْ ـَيْ)",
+              "next": "lin-stop"
+            }
+          ]
+        },
+        "lin-stop": {
+          "question": "It is a līn letter. Are you stopping on this word?",
+          "source": "p. 60",
+          "answers": [
+            {
+              "label": "No, I read on",
+              "rule": "lin-no-madd"
+            },
+            {
+              "label": "Yes, I stop on it",
+              "next": "lin-position"
+            }
+          ]
+        },
+        "lin-position": {
+          "question": "Is the līn letter the letter before last (only one letter after it)?",
+          "source": "p. 60",
+          "answers": [
+            {
+              "label": "Yes (قُرَيْشٍ، خَيْرٍ)",
+              "rule": "madd-lin",
+              "note": "2, 4 or 6 counts."
+            },
+            {
+              "label": "No, more letters follow (يَوْمًا, read yawmā at a stop)",
+              "rule": "lin-no-madd"
+            }
+          ]
+        },
+        "after": {
+          "question": "It is a Madd letter. What comes right after it?",
+          "source": "p. 52",
+          "answers": [
+            {
+              "label": "A hamzah (ء أ إ ؤ ئ) in the same written word",
+              "next": "one-or-two"
+            },
+            {
+              "label": "A hamzah (أ إ ء, not ٱ) at the start of the next word, and you read on (بِمَآ أُنزِلَ)",
+              "rule": "madd-disconnected",
+              "note": "4 counts, or 2 if you do not apply it; keep your choice."
+            },
+            {
+              "label": "A sukūn ـْ or a shaddah ـّ in the same word (ٱلضَّآلِّينَ)",
+              "rule": "madd-lazim",
+              "note": "6 counts."
+            },
+            {
+              "label": "Only the last letter of the word, and you stop on it (ٱلْعَٰلَمِينَ)",
+              "rule": "madd-temporary",
+              "note": "2, 4 or 6 counts; keep your choice."
+            },
+            {
+              "label": "The next word starts with Hamzat al-Waṣl ٱ and you read on (ذُو ٱلْفَضْلِ)",
+              "rule": "sakinain-drop-madd",
+              "note": "The Madd letter is dropped (Ch 13)."
+            },
+            {
+              "label": "Anything else: a letter with a vowel; or the Madd letter is the last letter and you stop on it (بِمَآ)",
+              "rule": "madd-natural",
+              "note": "2 counts. A hamzah before the Madd letter (ءَامَنُكُمْ) does not count."
+            }
+          ]
+        },
+        "one-or-two": {
+          "question": "Is the word يَا or هَا joined in writing to a word that starts with hamzah (يَٰٓأَيُّهَا، يَٰٓأَهْلَ، يَٰٓـَٔادَمُ، يَٰٓأَبَتِ، هَٰٓأَنتُمْ, the first Madd of هَٰٓؤُلَآءِ)?",
+          "source": "p. 55",
+          "answers": [
+            {
+              "label": "Yes: yā or hā joined to a word that starts with hamzah",
+              "rule": "madd-disconnected",
+              "note": "Two words written as one: 4 counts (optional)."
+            },
+            {
+              "label": "No, it is one real word (عِشَآءً، إِسْرَٰٓءِيلَ)",
+              "rule": "madd-connected",
+              "note": "5 counts, always."
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch04-s008",
+          "rule": "madd-natural"
+        },
+        {
+          "item": "ch04-s017",
+          "rule": "madd-natural"
+        },
+        {
+          "item": "ch04-s016",
+          "rule": "not-madd-letter"
+        },
+        {
+          "item": "ch04-s012",
+          "rule": "not-madd-letter"
+        },
+        {
+          "item": "ch04-s009",
+          "rule": "lin-no-madd"
+        },
+        {
+          "item": "ch05-s018",
+          "rule": "lin-no-madd"
+        },
+        {
+          "item": "ch05-s010",
+          "rule": "madd-lin"
+        },
+        {
+          "item": "ch05-s002",
+          "rule": "madd-connected"
+        },
+        {
+          "item": "ch05-s001",
+          "rule": "madd-disconnected"
+        },
+        {
+          "item": "ch05-s013",
+          "rule": "madd-disconnected"
+        },
+        {
+          "item": "ch05-s004",
+          "rule": "madd-lazim"
+        },
+        {
+          "item": "ch05-s007",
+          "rule": "madd-temporary"
+        },
+        {
+          "item": "ch05-s008",
+          "rule": "madd-symbol-between"
+        },
+        {
+          "item": "ch05-s009",
+          "rule": "madd-symbol-hamzah"
+        },
+        {
+          "item": "ch05-s019",
+          "rule": "madd-natural"
+        }
+      ]
+    },
+    {
+      "id": "hamzah-start",
+      "title": "Hamzah: say it, drop it, or which start vowel?",
+      "family": "hamzah",
+      "intro": "Look at the hamzah at the start of the word (or anywhere in it, for Hamzat al-Qaṭʿ), then decide whether you start at the word or read on.",
+      "source": "pp. 66-70",
+      "start": "which-hamzah",
+      "nodes": {
+        "which-hamzah": {
+          "question": "How is the hamzah written?",
+          "source": "pp. 66-67",
+          "answers": [
+            {
+              "label": "A hamzah sign with its own vowel or sukūn: ء أ إ ؤ ئ",
+              "rule": "hamzat-qat",
+              "note": "Always pronounced, starting or reading on."
+            },
+            {
+              "label": "ٱ: an alif with a small ص and no vowel",
+              "next": "start-or-on"
+            }
+          ]
+        },
+        "start-or-on": {
+          "question": "Is the ٱ the first sound you say: you start your recitation at this word, with no prefix (وَ، فَ، بِ، لِ، كَ) written before the ٱ?",
+          "source": "p. 67",
+          "answers": [
+            {
+              "label": "No: reading on from the word before, or a prefix is joined to it (وَٱذْكُرُوا۟، بِٱلْمَعْرُوفِ)",
+              "rule": "hamzat-wasl",
+              "note": "Dropped: join what comes before straight to the next letter (وَٱلشَّمْسِ is wa-sh-shamsi, p. 79)."
+            },
+            {
+              "label": "Yes: starting here, nothing before the ٱ",
+              "next": "word-kind"
+            }
+          ]
+        },
+        "word-kind": {
+          "question": "What kind of word is it?",
+          "source": "pp. 68-69",
+          "answers": [
+            {
+              "label": "It begins with the article ٱل (ٱلْ with sukūn, or a bare ل before a shaddah: ٱلْبَيْتَ، ٱلصَّلَوٰةَ، ٱلَّذِينَ، ٱللَّه)",
+              "rule": "wasl-start-fathah"
+            },
+            {
+              "label": "One of the four nouns ٱسْم، ٱبْن، ٱمْرَأَة، ٱثْنَان",
+              "rule": "wasl-start-kasrah"
+            },
+            {
+              "label": "A verbal noun, like ٱسْتِغْفَار، ٱسْتِكْبَار",
+              "rule": "wasl-start-kasrah"
+            },
+            {
+              "label": "A verb",
+              "next": "third-letter"
+            }
+          ]
+        },
+        "third-letter": {
+          "question": "Count ٱ as letter 1. Which vowel is on letter 3?",
+          "source": "p. 69",
+          "answers": [
+            {
+              "label": "Fatḥah ـَ or kasrah ـِ",
+              "rule": "wasl-start-kasrah"
+            },
+            {
+              "label": "Ḍammah ـُ",
+              "next": "exception"
+            }
+          ]
+        },
+        "exception": {
+          "question": "Is the verb one of the five exceptions ٱبْنُوا۟، ٱقْضُوٓا۟، ٱمْشُوا۟، ٱئْتُونِى، ٱئْتُوا۟?",
+          "source": "p. 70",
+          "answers": [
+            {
+              "label": "Yes, one of the five",
+              "rule": "wasl-start-kasrah",
+              "note": "Exception: kasrah although letter 3 has ḍammah."
+            },
+            {
+              "label": "No",
+              "rule": "wasl-start-dammah"
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch06-s001",
+          "rule": "hamzat-qat"
+        },
+        {
+          "item": "ch06-s002",
+          "rule": "hamzat-qat"
+        },
+        {
+          "item": "ch06-s003",
+          "rule": "hamzat-qat"
+        },
+        {
+          "item": "ch06-s018",
+          "rule": "hamzat-qat"
+        },
+        {
+          "item": "ch06-s017",
+          "rule": "hamzat-wasl"
+        },
+        {
+          "item": "ch06-s007",
+          "rule": "wasl-start-fathah"
+        },
+        {
+          "item": "ch06-s008",
+          "rule": "wasl-start-kasrah"
+        },
+        {
+          "item": "ch06-s009",
+          "rule": "wasl-start-kasrah"
+        },
+        {
+          "item": "ch06-s013",
+          "rule": "wasl-start-kasrah"
+        },
+        {
+          "item": "ch06-s006",
+          "rule": "wasl-start-kasrah"
+        },
+        {
+          "item": "ch06-s012",
+          "rule": "wasl-start-kasrah"
+        },
+        {
+          "item": "ch06-s010",
+          "rule": "wasl-start-dammah"
+        },
+        {
+          "item": "ch06-s011",
+          "rule": "wasl-start-dammah"
+        },
+        {
+          "item": "ch06-s014",
+          "rule": "wasl-start-kasrah"
+        },
+        {
+          "item": "ch06-s016",
+          "rule": "wasl-start-kasrah"
+        }
+      ]
+    },
+    {
+      "id": "lam-sakinah",
+      "title": "Lām of ٱلْ: Moon or Sun? And the lām of ٱللَّه",
+      "family": "lam-sakinah",
+      "intro": "Find the lām of the definite article ٱلْ (also after a prefix such as وَ or بِ), or the Honored Word ٱللَّه. Any other lām sākinah (قُلْ، جَعَلْنَا) is a plain light /l/ and needs no rule (p. 76).",
+      "source": "pp. 76-82",
+      "start": "honored-word",
+      "nodes": {
+        "honored-word": {
+          "question": "Is the word the Honored Word ٱللَّه (also لِلَّهِ)?",
+          "source": "p. 80",
+          "answers": [
+            {
+              "label": "No: another word with ٱلْ",
+              "next": "letter-after"
+            },
+            {
+              "label": "Yes: ٱللَّه",
+              "next": "start-at-allah"
+            }
+          ]
+        },
+        "letter-after": {
+          "question": "Which letter comes right after the lām?",
+          "source": "pp. 77-78",
+          "answers": [
+            {
+              "label": "A moon letter, in إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ: أ ب غ ح ج ك و خ ف ع ق ي م ه",
+              "rule": "lam-qamariyyah",
+              "note": "Check: sukūn on the lām, no shaddah on the next letter."
+            },
+            {
+              "label": "Any other letter (a sun letter): ت ث د ذ ر ز س ش ص ض ط ظ ل ن",
+              "rule": "lam-shamsiyyah",
+              "note": "Check: bare lām, shaddah on the next letter. Also ٱلَّذِى، ٱلَّتِى، ٱلَّذِينَ، ٱلَّٰٓـِٔى."
+            }
+          ]
+        },
+        "start-at-allah": {
+          "question": "Do you start your recitation at ٱللَّه itself, so that its ٱ is said?",
+          "source": "p. 81",
+          "answers": [
+            {
+              "label": "Yes: starting at ٱللَّه",
+              "rule": "lam-allah-heavy",
+              "note": "Hamzat al-Waṣl takes fatḥah, so the lām is heavy."
+            },
+            {
+              "label": "No: reading on, or a prefix such as لِ is joined to it",
+              "next": "vowel-before"
+            }
+          ]
+        },
+        "vowel-before": {
+          "question": "Which vowel do you say right before the lām?",
+          "source": "pp. 80-82",
+          "answers": [
+            {
+              "label": "Fatḥah ـَ or ḍammah ـُ",
+              "rule": "lam-allah-heavy"
+            },
+            {
+              "label": "Kasrah ـِ (also the لِ of لِلَّهِ)",
+              "rule": "lam-allah-light"
+            },
+            {
+              "label": "Tanwīn ـً ـٌ ـٍ, kept because you read on",
+              "rule": "lam-allah-light"
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch07-s001",
+          "rule": "lam-qamariyyah"
+        },
+        {
+          "item": "ch07-s002",
+          "rule": "lam-qamariyyah"
+        },
+        {
+          "item": "ch07-s016",
+          "rule": "lam-qamariyyah"
+        },
+        {
+          "item": "ch07-s004",
+          "rule": "lam-shamsiyyah"
+        },
+        {
+          "item": "ch07-s005",
+          "rule": "lam-shamsiyyah"
+        },
+        {
+          "item": "ch07-s007",
+          "rule": "lam-shamsiyyah"
+        },
+        {
+          "item": "ch07-s017",
+          "rule": "lam-shamsiyyah"
+        },
+        {
+          "item": "ch07-s018",
+          "rule": "lam-shamsiyyah"
+        },
+        {
+          "item": "ch07-s008",
+          "rule": "lam-allah-heavy"
+        },
+        {
+          "item": "ch07-s009",
+          "rule": "lam-allah-heavy"
+        },
+        {
+          "item": "ch07-s013",
+          "rule": "lam-allah-heavy"
+        },
+        {
+          "item": "ch07-s011",
+          "rule": "lam-allah-light"
+        },
+        {
+          "item": "ch07-s012",
+          "rule": "lam-allah-light"
+        },
+        {
+          "item": "ch07-s014",
+          "rule": "lam-allah-light"
+        },
+        {
+          "item": "ch07-s015",
+          "rule": "lam-allah-light"
+        }
+      ]
+    },
+    {
+      "id": "nun-sakinah",
+      "title": "Nūn Sākinah or tanwīn: which rule?",
+      "family": "nun-sakinah",
+      "intro": "Find a nūn with no vowel (نْ, a bare ن, a nūn with a small mīm) or a tanwīn, and read on to the next letter without stopping.",
+      "source": "pp. 88-98",
+      "start": "nun-sign",
+      "nodes": {
+        "nun-sign": {
+          "question": "What is on the nūn?",
+          "source": "p. 88",
+          "answers": [
+            {
+              "label": "A sukūn (نْ), no mark (ن), a small mīm (نۢ), or it is a tanwīn",
+              "next": "next-letter"
+            },
+            {
+              "label": "A shaddah (نّ)",
+              "rule": "idgham-ghunnah",
+              "note": "نّ = nūn sākinah + nūn: ghunnah 2 counts, kept even when you stop (p. 107)."
+            }
+          ]
+        },
+        "next-letter": {
+          "question": "What letter comes right after it (in the same word or the next)?",
+          "source": "p. 89",
+          "answers": [
+            {
+              "label": "A throat letter: ء ه ع ح غ خ",
+              "rule": "izhar"
+            },
+            {
+              "label": "ن or م",
+              "rule": "idgham-ghunnah"
+            },
+            {
+              "label": "ي or و",
+              "next": "same-word"
+            },
+            {
+              "label": "ل or ر",
+              "rule": "idgham-no-ghunnah",
+              "note": "Exception: مَنْ ۜ رَاقٍ (75:27) has a saktah sign ۜ: pause briefly without a breath, no merging (pp. 15, 73)."
+            },
+            {
+              "label": "ب",
+              "rule": "iqlab",
+              "note": "Look for the small mīm sign; within one word or across two."
+            },
+            {
+              "label": "One of the other 15: ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك",
+              "rule": "ikhfa",
+              "note": "Heavy letter, heavy ghunnah. Before ك and ق: closer to Iẓhār, no gap."
+            }
+          ]
+        },
+        "same-word": {
+          "question": "Is that ي or و in the same word as the nūn?",
+          "source": "p. 94",
+          "answers": [
+            {
+              "label": "Yes: دُنْيَا، صِنْوَان، قِنْوَان، بُنْيَان",
+              "rule": "izhar",
+              "note": "The book's four exception words; the nūn shows a sukūn (نْ)."
+            },
+            {
+              "label": "No: it starts the next word",
+              "rule": "idgham-ghunnah"
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch08-s001",
+          "rule": "izhar"
+        },
+        {
+          "item": "ch08-s002",
+          "rule": "izhar"
+        },
+        {
+          "item": "ch08-s004",
+          "rule": "idgham-ghunnah"
+        },
+        {
+          "item": "ch08-s005",
+          "rule": "idgham-ghunnah"
+        },
+        {
+          "item": "ch08-s006",
+          "rule": "idgham-ghunnah"
+        },
+        {
+          "item": "ch08-s007",
+          "rule": "idgham-no-ghunnah"
+        },
+        {
+          "item": "ch08-s008",
+          "rule": "idgham-no-ghunnah"
+        },
+        {
+          "item": "ch08-s009",
+          "rule": "iqlab"
+        },
+        {
+          "item": "ch08-s011",
+          "rule": "ikhfa"
+        },
+        {
+          "item": "ch08-s013",
+          "rule": "idgham-ghunnah"
+        },
+        {
+          "item": "ch08-s014",
+          "rule": "izhar"
+        },
+        {
+          "item": "ch08-s016",
+          "rule": "idgham-ghunnah"
+        },
+        {
+          "item": "ch08-s017",
+          "rule": "izhar"
+        },
+        {
+          "item": "ch08-s018",
+          "rule": "iqlab"
+        },
+        {
+          "item": "ch08-s019",
+          "rule": "ikhfa"
+        }
+      ]
+    },
+    {
+      "id": "mim-sakinah",
+      "title": "Mīm Sākinah: which rule?",
+      "family": "mim-sakinah",
+      "intro": "Find a mīm with no vowel (مْ or a bare م) or a mīm with shaddah (مّ).",
+      "source": "pp. 104-108",
+      "start": "mim-sign",
+      "nodes": {
+        "mim-sign": {
+          "question": "What is on the mīm?",
+          "source": "p. 104",
+          "answers": [
+            {
+              "label": "A sukūn (مْ) or no mark (م)",
+              "next": "next-letter"
+            },
+            {
+              "label": "A shaddah (مّ)",
+              "rule": "idgham-shafawi",
+              "note": "مّ = mīm sākinah + mīm: doubled mīm, ghunnah 2 counts, kept even when you stop (p. 107)."
+            }
+          ]
+        },
+        "next-letter": {
+          "question": "What letter comes right after the mīm sākinah?",
+          "source": "pp. 105-108",
+          "answers": [
+            {
+              "label": "ب",
+              "rule": "ikhfa-shafawi",
+              "note": "Always across two words; the mīm is written bare."
+            },
+            {
+              "label": "م",
+              "rule": "idgham-shafawi",
+              "note": "The next mīm carries a shaddah."
+            },
+            {
+              "label": "Any other letter",
+              "rule": "izhar-shafawi",
+              "note": "The sukūn sign (مْ) is shown. Also before و and ف."
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch09-s001",
+          "rule": "ikhfa-shafawi"
+        },
+        {
+          "item": "ch09-s002",
+          "rule": "ikhfa-shafawi"
+        },
+        {
+          "item": "ch09-s009",
+          "rule": "ikhfa-shafawi"
+        },
+        {
+          "item": "ch09-s011",
+          "rule": "ikhfa-shafawi"
+        },
+        {
+          "item": "ch09-s004",
+          "rule": "idgham-shafawi"
+        },
+        {
+          "item": "ch09-s005",
+          "rule": "idgham-shafawi"
+        },
+        {
+          "item": "ch09-s012",
+          "rule": "idgham-shafawi"
+        },
+        {
+          "item": "ch09-s013",
+          "rule": "idgham-shafawi"
+        },
+        {
+          "item": "ch09-s007",
+          "rule": "izhar-shafawi"
+        },
+        {
+          "item": "ch09-s008",
+          "rule": "izhar-shafawi"
+        },
+        {
+          "item": "ch09-s010",
+          "rule": "izhar-shafawi"
+        },
+        {
+          "item": "ch09-s015",
+          "rule": "izhar-shafawi"
+        },
+        {
+          "item": "ch09-s016",
+          "rule": "izhar-shafawi"
+        },
+        {
+          "item": "ch09-s017",
+          "rule": "izhar-shafawi"
+        },
+        {
+          "item": "ch09-s018",
+          "rule": "izhar-shafawi"
+        }
+      ]
+    },
+    {
+      "id": "qalqalah",
+      "title": "Qalqalah: Major, Minor or none?",
+      "family": "qalqalah",
+      "intro": "Look at one letter in the word (the spot prompt names it). Check the letter, then its sign, then where it is and whether you stop.",
+      "source": "pp. 114-118",
+      "start": "letter",
+      "nodes": {
+        "letter": {
+          "question": "Which letter is it?",
+          "source": "p. 114",
+          "answers": [
+            {
+              "label": "ق ط ب ج د (a Qalqalah letter, قُطْبُ جَدّ)",
+              "next": "sign"
+            },
+            {
+              "label": "Any other letter (e.g. عْ كْ تْ)",
+              "rule": "qalqalah-none",
+              "note": "Bouncing a letter outside ق ط ب ج د is a mistake, even with sukūn."
+            }
+          ]
+        },
+        "sign": {
+          "question": "What is written on the letter?",
+          "source": "p. 116",
+          "answers": [
+            {
+              "label": "A sukūn sign ـْ (original sukūn)",
+              "next": "position"
+            },
+            {
+              "label": "A vowel (ـَ ـُ ـِ, tanwīn or shaddah with a vowel), and it is the last letter of the word",
+              "next": "stop-vowelled"
+            },
+            {
+              "label": "A vowel, and it is not the last letter of the word",
+              "rule": "qalqalah-none",
+              "note": "A vowelled Qalqalah letter gets no Qalqalah (لَخَٰطِـِٔينَ, أَبُوهُمْ)."
+            },
+            {
+              "label": "No sign at all: the letter merges into the next one (قَد تَّبَيَّنَ, ٱرْكَب مَّعَنَا, بَسَطتَ; Chapter 11)",
+              "rule": "qalqalah-none",
+              "note": "Reading on, the letter is assimilated, so there is no Qalqalah (ط + ت: start ط with no Qalqalah, p. 130). If you stop on the word (ٱرْكَب), its last letter is pronounced fully."
+            }
+          ]
+        },
+        "position": {
+          "question": "Where is the letter in the word?",
+          "source": "p. 117",
+          "answers": [
+            {
+              "label": "In the middle of the word",
+              "rule": "qalqalah-minor",
+              "note": "Original sukūn mid-word: always Minor, even if you stop later on the word (تَقْوِيمٍ)."
+            },
+            {
+              "label": "It is the last letter of the word",
+              "next": "stop-original"
+            }
+          ]
+        },
+        "stop-original": {
+          "question": "Are you stopping on this word?",
+          "source": "pp. 117-118",
+          "answers": [
+            {
+              "label": "Yes, I stop here",
+              "rule": "qalqalah-major"
+            },
+            {
+              "label": "No, I read on to the next word",
+              "rule": "qalqalah-minor",
+              "note": "End of the word but linked: Minor (لَقَدْ خَلَقْنَا)."
+            }
+          ]
+        },
+        "stop-vowelled": {
+          "question": "Are you stopping on this word?",
+          "source": "pp. 116-118",
+          "answers": [
+            {
+              "label": "Yes, and its vowel is anything but tanwīn fatḥah (ـَ ـُ ـِ ـٌ ـٍ, with or without shaddah): the stop gives it a temporary sukūn",
+              "rule": "qalqalah-major",
+              "note": "With or without shaddah: بِٱلْحَقِّ, ٱلْوَدُودُ."
+            },
+            {
+              "label": "Yes, but it ends in tanwīn fatḥah ـًا (read as ā on a stop)",
+              "rule": "qalqalah-none",
+              "note": "The letter keeps its fatḥah: حِسَابًا has no Qalqalah (answer key, p. 178)."
+            },
+            {
+              "label": "No, I read on",
+              "rule": "qalqalah-none",
+              "note": "No stop, no temporary sukūn, no Qalqalah of any degree."
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch10-s005",
+          "rule": "qalqalah-major"
+        },
+        {
+          "item": "ch10-s006",
+          "rule": "qalqalah-major"
+        },
+        {
+          "item": "ch10-s007",
+          "rule": "qalqalah-major"
+        },
+        {
+          "item": "ch10-s008",
+          "rule": "qalqalah-minor"
+        },
+        {
+          "item": "ch10-s009",
+          "rule": "qalqalah-minor"
+        },
+        {
+          "item": "ch10-s010",
+          "rule": "qalqalah-minor"
+        },
+        {
+          "item": "ch10-s012",
+          "rule": "qalqalah-minor"
+        },
+        {
+          "item": "ch10-s013",
+          "rule": "qalqalah-none"
+        },
+        {
+          "item": "ch10-s014",
+          "rule": "qalqalah-none"
+        },
+        {
+          "item": "ch10-s015",
+          "rule": "qalqalah-none"
+        },
+        {
+          "item": "ch10-s016",
+          "rule": "qalqalah-none"
+        },
+        {
+          "item": "ch10-s017",
+          "rule": "qalqalah-none"
+        },
+        {
+          "item": "ch10-s018",
+          "rule": "qalqalah-none"
+        }
+      ]
+    },
+    {
+      "id": "assimilation",
+      "title": "Assimilation: which kind, or none?",
+      "family": "assimilation",
+      "intro": "Look at the first of two letters that meet (the spot prompt names it). For nūn sākinah, tanwīn and mīm sākinah before a different letter, use the Nūn Sākinah and Mīm Sākinah trees (Chapters 8-9).",
+      "source": "pp. 124-130",
+      "start": "first-sign",
+      "nodes": {
+        "first-sign": {
+          "question": "What is written on the first letter?",
+          "source": "p. 124",
+          "answers": [
+            {
+              "label": "A vowel ـَ ـُ ـِ (or shaddah with a vowel)",
+              "rule": "assimilation-none",
+              "note": "Only a sākin letter can be assimilated (بِبَعْضٍ)."
+            },
+            {
+              "label": "A sukūn sign ـْ",
+              "rule": "assimilation-none",
+              "note": "The sukūn sign is a sign of Iẓhār: pronounce the letter fully."
+            },
+            {
+              "label": "No sign, but it is a Madd letter (ا, و after ḍammah, ى after kasrah)",
+              "rule": "assimilation-none",
+              "note": "Natural Madd letters are pronounced fully (فِى يُوسُفَ)."
+            },
+            {
+              "label": "No sign at all",
+              "next": "stop"
+            }
+          ]
+        },
+        "stop": {
+          "question": "Is the next letter in the next word, and are you stopping on this word?",
+          "source": "pp. 125-130",
+          "answers": [
+            {
+              "label": "Yes, I stop on this word",
+              "rule": "assimilation-none",
+              "note": "Pronounce its last letter fully (ٱرْكَب, يَلْهَث)."
+            },
+            {
+              "label": "No: same word, or I read on",
+              "next": "which"
+            }
+          ]
+        },
+        "which": {
+          "question": "Which letter is it, and which letter comes after it?",
+          "source": "pp. 124-130",
+          "answers": [
+            {
+              "label": "ل of the article ٱلْ before a Sun letter with shaddah",
+              "rule": "lam-shamsiyyah"
+            },
+            {
+              "label": "The same letter again, with shaddah (فِّ after ف, دَّ after د)",
+              "rule": "assimilation-identical",
+              "note": "A nūn or mīm with no sign before نّ / مّ is also Nūn/Mīm Sākinah Idghām (Ch 8-9)."
+            },
+            {
+              "label": "ط then ت",
+              "rule": "assimilation-similar-partial",
+              "note": "The ت has no shaddah."
+            },
+            {
+              "label": "One of the 8 similar pairs: ت -> ط, ذ -> ظ, ب -> م, ق -> ك, د -> ت, ت -> د, ل -> ر, ث -> ذ",
+              "rule": "assimilation-similar-full",
+              "note": "The ل of بَل and قُل is not the article."
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch11-s001",
+          "rule": "lam-shamsiyyah"
+        },
+        {
+          "item": "ch11-s003",
+          "rule": "assimilation-identical"
+        },
+        {
+          "item": "ch11-s005",
+          "rule": "assimilation-identical"
+        },
+        {
+          "item": "ch11-s013",
+          "rule": "assimilation-identical"
+        },
+        {
+          "item": "ch11-s006",
+          "rule": "assimilation-similar-full"
+        },
+        {
+          "item": "ch11-s007",
+          "rule": "assimilation-similar-full"
+        },
+        {
+          "item": "ch11-s008",
+          "rule": "assimilation-similar-full"
+        },
+        {
+          "item": "ch11-s009",
+          "rule": "assimilation-similar-full"
+        },
+        {
+          "item": "ch11-s018",
+          "rule": "assimilation-similar-full"
+        },
+        {
+          "item": "ch11-s012",
+          "rule": "assimilation-similar-partial"
+        },
+        {
+          "item": "ch11-s019",
+          "rule": "assimilation-similar-partial"
+        },
+        {
+          "item": "ch11-s014",
+          "rule": "assimilation-none"
+        },
+        {
+          "item": "ch11-s015",
+          "rule": "assimilation-none"
+        },
+        {
+          "item": "ch11-s016",
+          "rule": "assimilation-none"
+        },
+        {
+          "item": "ch11-s020",
+          "rule": "assimilation-none"
+        }
+      ]
+    },
+    {
+      "id": "heavy-light",
+      "title": "Heavy or light?",
+      "family": "heavy-light",
+      "intro": "Pick the letter you are judging (the spot prompt names it) and follow the questions. Heavy = Tafkhīm, light = Tarqīq.",
+      "source": "pp. 136-141",
+      "start": "letter",
+      "nodes": {
+        "letter": {
+          "question": "Which letter is it?",
+          "source": "p. 136",
+          "answers": [
+            {
+              "label": "خ ص ض غ ط ق ظ (one of the 7 heavy letters)",
+              "next": "degree"
+            },
+            {
+              "label": "ر (rāʾ)",
+              "next": "ra-stop"
+            },
+            {
+              "label": "ل in the name Allāh ٱللَّه",
+              "next": "allah-before"
+            },
+            {
+              "label": "ل anywhere else",
+              "rule": "lam-light"
+            },
+            {
+              "label": "ا (alif, not hamzah)",
+              "next": "alif-before"
+            },
+            {
+              "label": "Any other letter, including hamzah ء and ح ع ه",
+              "rule": "light-letters"
+            }
+          ]
+        },
+        "degree": {
+          "question": "What comes with the heavy letter?",
+          "source": "p. 137",
+          "answers": [
+            {
+              "label": "A kasrah ـِ",
+              "rule": "heavy-letters",
+              "note": "Least heavy degree: still heavy, close to a light letter."
+            },
+            {
+              "label": "An alif right after it (ـَا or small alif ـٰ)",
+              "rule": "heavy-letters",
+              "note": "Heaviest degree."
+            },
+            {
+              "label": "Anything else (fatḥah without alif, ḍammah, sukūn)",
+              "rule": "heavy-letters",
+              "note": "Heavy, between the two degrees the book names."
+            }
+          ]
+        },
+        "ra-stop": {
+          "question": "Is the rāʾ the last letter of the word, and are you stopping on that word?",
+          "source": "pp. 139-140",
+          "answers": [
+            {
+              "label": "Yes: I stop, so the rāʾ gets sukūn",
+              "next": "ra-stop-before"
+            },
+            {
+              "label": "No: the rāʾ is inside the word, or I read on",
+              "next": "ra-sign"
+            }
+          ]
+        },
+        "ra-sign": {
+          "question": "What is on the rāʾ?",
+          "source": "pp. 139-140",
+          "answers": [
+            {
+              "label": "Kasrah ـِ (or tanwīn kasrah), with or without shaddah",
+              "rule": "ra-light",
+              "note": "Light case 1, whatever comes around it (رِزْقًا)."
+            },
+            {
+              "label": "Fatḥah or ḍammah ـَ ـُ (or their tanwīn), with or without shaddah",
+              "rule": "ra-heavy",
+              "note": "Heavy case 1 (تَرَكَ; reading on, خَبِيرٌ)."
+            },
+            {
+              "label": "Sukūn ـْ",
+              "next": "ra-before"
+            }
+          ]
+        },
+        "ra-stop-before": {
+          "question": "What comes right before the rāʾ?",
+          "source": "pp. 139-140",
+          "answers": [
+            {
+              "label": "An unvowelled yāʾ (ـِي or ـَيْ)",
+              "rule": "ra-light",
+              "note": "Light case 4 (خَبِيرٌ, بِخَيْرٍ)."
+            },
+            {
+              "label": "Another letter with sukūn (also a Madd ا or و, e.g. ٱلنَّارِ, غَفُورٌ)",
+              "next": "ra-two-before"
+            },
+            {
+              "label": "A letter with a vowel",
+              "next": "ra-before"
+            }
+          ]
+        },
+        "ra-two-before": {
+          "question": "What vowel is on the letter before that sākin letter?",
+          "source": "pp. 139-140",
+          "answers": [
+            {
+              "label": "Kasrah ـِ",
+              "rule": "ra-light",
+              "note": "Light case 3 (حِجْرٍ, ٱلسِّحْرَ)."
+            },
+            {
+              "label": "Fatḥah or ḍammah ـَ ـُ",
+              "rule": "ra-heavy",
+              "note": "Heavy case 5 (وَٱلْفَجْرِ, عَشْرٍ)."
+            }
+          ]
+        },
+        "ra-before": {
+          "question": "The rāʾ is sākin. What comes right before it?",
+          "source": "pp. 139-140",
+          "answers": [
+            {
+              "label": "Fatḥah or ḍammah ـَ ـُ",
+              "rule": "ra-heavy",
+              "note": "Heavy case 2 (مَرْيَمَ, ٱلْقُرْبَىٰ)."
+            },
+            {
+              "label": "Hamzat al-Waṣl ٱ (you start with its kasrah), or a kasrah from another word",
+              "rule": "ra-heavy",
+              "note": "Heavy case 4: not an original kasrah of the word (ٱرْجِعُوٓا۟)."
+            },
+            {
+              "label": "An original kasrah on a letter of the same word",
+              "next": "ra-after"
+            }
+          ]
+        },
+        "ra-after": {
+          "question": "Is there a heavy letter (خ ص ض غ ط ق ظ) right after the rāʾ in the same word?",
+          "source": "pp. 139-140",
+          "answers": [
+            {
+              "label": "Yes, a heavy letter follows it",
+              "rule": "ra-heavy",
+              "note": "Heavy case 3 (مِرْصَادًا, قِرْطَاسٍ). For فِرْقٍ the answer key accepts both."
+            },
+            {
+              "label": "No heavy letter after it in the word",
+              "rule": "ra-light",
+              "note": "Light case 2 (فِرْعَوْنَ, شِرْعَةً)."
+            }
+          ]
+        },
+        "allah-before": {
+          "question": "What comes right before the lām of the name Allāh?",
+          "source": "p. 141",
+          "answers": [
+            {
+              "label": "A fatḥah or ḍammah ـَ ـُ",
+              "rule": "lam-allah-heavy"
+            },
+            {
+              "label": "Nothing: I start my recitation with ٱللَّه",
+              "rule": "lam-allah-heavy",
+              "note": "You start with Hamzat al-Waṣl with fatḥah."
+            },
+            {
+              "label": "A kasrah ـِ (also one added to join, قُلِ ٱللَّهُ)",
+              "rule": "lam-allah-light"
+            },
+            {
+              "label": "A tanwīn, and I read on (قَوْمًا ٱللَّهُ)",
+              "rule": "lam-allah-light"
+            }
+          ]
+        },
+        "alif-before": {
+          "question": "Which letter comes right before the alif?",
+          "source": "p. 138",
+          "answers": [
+            {
+              "label": "One of the 7 heavy letters خ ص ض غ ط ق ظ",
+              "rule": "alif-heavy",
+              "note": "A Madd on the alif or a shaddah before it changes nothing (ٱلضَّآلِّينَ)."
+            },
+            {
+              "label": "A heavy rāʾ or the heavy lām of the name Allāh",
+              "rule": "alif-heavy",
+              "note": "The alif copies the heavy letter before it (ٱلْأَبْرَارَ)."
+            },
+            {
+              "label": "Any light letter, including hamzah ء",
+              "rule": "alif-light",
+              "note": "ٱلْقُرْءَانُ: hamzah is always light."
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch12-s001",
+          "rule": "heavy-letters"
+        },
+        {
+          "item": "ch12-s002",
+          "rule": "alif-heavy"
+        },
+        {
+          "item": "ch12-s003",
+          "rule": "alif-light"
+        },
+        {
+          "item": "ch12-s015",
+          "rule": "alif-light"
+        },
+        {
+          "item": "ch12-s004",
+          "rule": "ra-light"
+        },
+        {
+          "item": "ch12-s005",
+          "rule": "ra-light"
+        },
+        {
+          "item": "ch12-s006",
+          "rule": "ra-light"
+        },
+        {
+          "item": "ch12-s007",
+          "rule": "ra-light"
+        },
+        {
+          "item": "ch12-s008",
+          "rule": "ra-heavy"
+        },
+        {
+          "item": "ch12-s010",
+          "rule": "ra-heavy"
+        },
+        {
+          "item": "ch12-s011",
+          "rule": "ra-heavy"
+        },
+        {
+          "item": "ch12-s018",
+          "rule": "ra-heavy"
+        },
+        {
+          "item": "ch12-s012",
+          "rule": "lam-light"
+        },
+        {
+          "item": "ch12-s013",
+          "rule": "lam-allah-heavy"
+        },
+        {
+          "item": "ch12-s020",
+          "rule": "lam-allah-light"
+        }
+      ]
+    },
+    {
+      "id": "two-sakins",
+      "title": "Two sākins meet: what do you do?",
+      "family": "two-sakins",
+      "intro": "Use it where two sākin letters meet: inside one word, or where the next word starts with Hamzat al-Waṣl ٱ (a sākin letter follows once the hamzah drops). Madd letters are always sākin.",
+      "source": "pp. 148-150",
+      "start": "where",
+      "nodes": {
+        "where": {
+          "question": "Are the two sākins inside one word, or where two words meet?",
+          "source": "p. 148",
+          "answers": [
+            {
+              "label": "Inside one word: a Madd letter before a shaddah (ٱلضَّآلِّينَ), or the last two letters when you stop (وَٱلْعَصْرِ)",
+              "rule": "sakinain-same-word",
+              "note": "Read normally, no change."
+            },
+            {
+              "label": "Where two words meet: the next word starts with Hamzat al-Waṣl ٱ",
+              "next": "first-end"
+            }
+          ]
+        },
+        "first-end": {
+          "question": "Look at the last letter of the first word. What is on it?",
+          "source": "p. 149",
+          "answers": [
+            {
+              "label": "A printed vowel ـَ ـُ ـِ (مَّنِ ٱهْتَدَىٰ، لَكُمُ ٱلْيَوْمَ)",
+              "rule": "sakinain-prevented",
+              "note": "Already fixed: read as written."
+            },
+            {
+              "label": "Tanwīn ـٌ ـٍ ـً (نُوحٌ ٱبْنَهُۥ)",
+              "rule": "sakinain-tanwin-kasrah",
+              "note": "When you read on: give the nūn a kasrah. If you stop on the first word, nothing meets."
+            },
+            {
+              "label": "It is a Madd letter ا و ى with no vowel (وَقَالَا ٱلْحَمْدُ، ذُو ٱلْفَضْلِ) (ignore a silent alif ۟ after it: قَالُوا۟ ٱللَّهُمَّ is qālul-lāhumma)",
+              "next": "madd-stop"
+            }
+          ]
+        },
+        "madd-stop": {
+          "question": "Do you read on into the next word, or stop on the first word?",
+          "source": "p. 150",
+          "answers": [
+            {
+              "label": "I read on",
+              "rule": "sakinain-drop-madd",
+              "note": "Drop the Madd letter: no Madd."
+            },
+            {
+              "label": "I stop on the first word",
+              "rule": "madd-natural",
+              "note": "Nothing meets: the Madd letter keeps its 2 counts (wa qālā)."
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch13-s001",
+          "rule": "sakinain-same-word"
+        },
+        {
+          "item": "ch13-s003",
+          "rule": "sakinain-same-word"
+        },
+        {
+          "item": "ch13-s015",
+          "rule": "sakinain-same-word"
+        },
+        {
+          "item": "ch13-s005",
+          "rule": "sakinain-prevented"
+        },
+        {
+          "item": "ch13-s007",
+          "rule": "sakinain-prevented"
+        },
+        {
+          "item": "ch13-s018",
+          "rule": "sakinain-prevented"
+        },
+        {
+          "item": "ch13-s008",
+          "rule": "sakinain-tanwin-kasrah"
+        },
+        {
+          "item": "ch13-s011",
+          "rule": "sakinain-tanwin-kasrah"
+        },
+        {
+          "item": "ch13-s020",
+          "rule": "sakinain-tanwin-kasrah"
+        },
+        {
+          "item": "ch13-s012",
+          "rule": "sakinain-drop-madd"
+        },
+        {
+          "item": "ch13-s013",
+          "rule": "sakinain-drop-madd"
+        },
+        {
+          "item": "ch13-s016",
+          "rule": "sakinain-drop-madd"
+        },
+        {
+          "item": "ch13-s017",
+          "rule": "madd-natural"
+        }
+      ]
+    },
+    {
+      "id": "final-ya",
+      "title": "A word ends in ى: how do I read it?",
+      "family": "comparisons",
+      "intro": "A word ends in ى. Look at the ى itself first, then at what you do next.",
+      "source": "pp. 167-168",
+      "start": "sign",
+      "nodes": {
+        "sign": {
+          "question": "Is there a sign on or under the final ى, or a tanwīn fatḥ on the letter before it?",
+          "answers": [
+            {
+              "label": "Tanwīn fatḥ ـً on the letter before the ى (هُدًى، مُسَمًّى)",
+              "rule": "stop-tanwin-fath",
+              "note": "Reading on: the tanwīn is pronounced as the next letter needs and the ى is silent (هُدًى لِّلْمُتَّقِينَ is hudal-lil-muttaqīn). On a stop: long ā (hudā)."
+            },
+            {
+              "label": "A dagger alif on top (ىٰ)",
+              "rule": "alif-maqsurah-dagger",
+              "note": "Always ā, whether you stop or keep reading."
+            },
+            {
+              "label": "A vowel, shaddah or tanwīn",
+              "rule": "ya-with-haraka",
+              "note": "A normal yāʾ: always pronounced, stop or continue."
+            },
+            {
+              "label": "A madd sign ـٓ on the ى (ٱلَّذِىٓ، فِىٓ أَنفُسِكُمْ)",
+              "rule": "madd-disconnected",
+              "note": "Madd letter followed by a hamzah in the next word: extend as the madd sign says (Disconnected Madd, Ch 5). If you stop here, 2 counts only."
+            },
+            {
+              "label": "No sign at all",
+              "next": "stopping"
+            }
+          ],
+          "source": "p. 167"
+        },
+        "stopping": {
+          "question": "Are you stopping on this word?",
+          "answers": [
+            {
+              "label": "Yes",
+              "rule": "bare-final-ya",
+              "note": "Look at the letter before: fatḥah -> ā (alif maqṣūrah); kasrah -> ī (yāʾ)."
+            },
+            {
+              "label": "No, I keep reading",
+              "next": "next-word"
+            }
+          ],
+          "source": "p. 167"
+        },
+        "next-word": {
+          "question": "Does the next word begin with ٱ (Hamzat al-Waṣl), so that a sākin follows?",
+          "answers": [
+            {
+              "label": "Yes: ٱ",
+              "rule": "bare-final-ya",
+              "note": "Not pronounced: Iltiqāʾ as-Sākinain (Ch 13)."
+            },
+            {
+              "label": "No: the next word begins with a voweled letter",
+              "rule": "madd-natural",
+              "note": "Nothing drops it: it is a Madd letter, 2 counts (ī after kasrah, ā after fatḥah)."
+            }
+          ],
+          "source": "p. 168"
+        }
+      },
+      "practice": [
+        {
+          "item": "ch15-s007",
+          "rule": "ya-with-haraka"
+        },
+        {
+          "item": "ch15-s014",
+          "rule": "ya-with-haraka"
+        },
+        {
+          "item": "ch15-s010",
+          "rule": "alif-maqsurah-dagger"
+        },
+        {
+          "item": "ch15-s008",
+          "rule": "bare-final-ya"
+        },
+        {
+          "item": "ch15-s009",
+          "rule": "bare-final-ya"
+        },
+        {
+          "item": "ch15-s011",
+          "rule": "bare-final-ya"
+        },
+        {
+          "item": "ch15-s015",
+          "rule": "bare-final-ya"
+        },
+        {
+          "item": "ch15-s016",
+          "rule": "madd-natural"
+        }
+      ]
+    }
+  ]
+}

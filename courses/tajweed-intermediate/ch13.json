@@ -345,6 +345,7 @@
     },
     {
       "id": "ch13-c025",
+      "rules": ["sakinain-tanwin-kasrah"],
       "front": {
         "ar": "",
         "en": "What is the Nūn Quṭnī?"
@@ -361,6 +362,7 @@
     },
     {
       "id": "ch13-c043",
+      "rules": ["sakinain-tanwin-kasrah"],
       "front": {
         "ar": "بًۨ",
         "en": "Small nūn on top of a tanwīn (Urdu/Turkish Muṣḥaf)"
@@ -394,6 +396,7 @@
     },
     {
       "id": "ch13-c005",
+      "rules": ["sakinain-same-word"],
       "front": {
         "ar": "",
         "en": "Two consonants inside the same word: what do you do?"
@@ -410,6 +413,7 @@
     },
     {
       "id": "ch13-c006",
+      "rules": ["sakinain-same-word"],
       "front": {
         "ar": "",
         "en": "Name the two same-word cases."
@@ -426,6 +430,7 @@
     },
     {
       "id": "ch13-c012",
+      "rules": ["sakinain-same-word"],
       "front": {
         "ar": "",
         "en": "Why does a shaddah after a Madd letter make two consonants?"
@@ -442,6 +447,7 @@
     },
     {
       "id": "ch13-c014",
+      "rules": ["sakinain-prevented"],
       "front": {
         "ar": "",
         "en": "Two words where a consonant ends the first and starts the second: what usually happens?"
@@ -458,6 +464,7 @@
     },
     {
       "id": "ch13-c018",
+      "rules": ["sakinain-tanwin-kasrah", "sakinain-drop-madd"],
       "front": {
         "ar": "",
         "en": "Which two cases across words cannot be prevented by tashkīl?"
@@ -474,6 +481,7 @@
     },
     {
       "id": "ch13-c019",
+      "rules": ["sakinain-tanwin-kasrah"],
       "front": {
         "ar": "",
         "en": "Why does tanwīn before Hamzat al-Waṣl give two consonants?"
@@ -490,6 +498,7 @@
     },
     {
       "id": "ch13-c020",
+      "rules": ["sakinain-tanwin-kasrah"],
       "front": {
         "ar": "",
         "en": "Case 1 (tanwīn + Hamzat al-Waṣl): how is it prevented?"
@@ -506,6 +515,7 @@
     },
     {
       "id": "ch13-c027",
+      "rules": ["sakinain-drop-madd"],
       "front": {
         "ar": "",
         "en": "Case 2 (Madd letter + Hamzat al-Waṣl): how is it prevented?"
@@ -522,6 +532,7 @@
     },
     {
       "id": "ch13-c034",
+      "rules": ["sakinain-tanwin-kasrah", "sakinain-drop-madd"],
       "front": {
         "ar": "",
         "en": "In both two-word cases, what happens to Hamzat al-Waṣl itself?"
@@ -538,6 +549,7 @@
     },
     {
       "id": "ch13-c007",
+      "rules": ["sakinain-same-word"],
       "front": {
         "ar": "وَٱلْعَصْرِ",
         "en": "Stopping here: which case, and what changes?"
@@ -557,6 +569,7 @@
     },
     {
       "id": "ch13-c008",
+      "rules": ["sakinain-same-word"],
       "front": {
         "ar": "لِإِيلَٰفِ قُرَيْشٍ",
         "en": "Stopping on the last word: is anything changed?"
@@ -576,6 +589,7 @@
     },
     {
       "id": "ch13-c009",
+      "rules": ["sakinain-same-word"],
       "front": {
         "ar": "وَإِيَّاكَ نَسْتَعِينُ",
         "en": "Stopping on the last word: which case?"
@@ -595,6 +609,7 @@
     },
     {
       "id": "ch13-c010",
+      "rules": ["sakinain-same-word", "madd-lazim"],
       "front": {
         "ar": "ٱلضَّآلِّينَ",
         "en": "Which same-word case, and how is it read?"
@@ -614,6 +629,7 @@
     },
     {
       "id": "ch13-c011",
+      "rules": ["sakinain-same-word"],
       "front": {
         "ar": "وَلَا جَآنٌّ",
         "en": "Why are there two consonants in a row in the last word?"
@@ -633,6 +649,7 @@
     },
     {
       "id": "ch13-c015",
+      "rules": ["sakinain-prevented"],
       "front": {
         "ar": "مَّنِ ٱهْتَدَىٰ",
         "en": "Why the kasrah on the nūn?"
@@ -652,6 +669,7 @@
     },
     {
       "id": "ch13-c016",
+      "rules": ["sakinain-prevented"],
       "front": {
         "ar": "لَكُمُ ٱلْيَوْمَ",
         "en": "Is there anything for you to fix?"
@@ -671,6 +689,7 @@
     },
     {
       "id": "ch13-c017",
+      "rules": ["sakinain-prevented"],
       "front": {
         "ar": "أَمِ ٱرْتَابُوٓا۟",
         "en": "How do you read the mīm?"
@@ -690,6 +709,7 @@
     },
     {
       "id": "ch13-c021",
+      "rules": ["sakinain-tanwin-kasrah"],
       "front": {
         "ar": "نُوحٌ ٱبْنَهُۥ",
         "en": "How is this read when connected?"
@@ -708,6 +728,7 @@
     },
     {
       "id": "ch13-c022",
+      "rules": ["sakinain-tanwin-kasrah"],
       "front": {
         "ar": "وَأَمْوَٰلٌ ٱقْتَرَفْتُمُوهَا",
         "en": "How is this read when connected?"
@@ -726,6 +747,7 @@
     },
     {
       "id": "ch13-c023",
+      "rules": ["sakinain-tanwin-kasrah"],
       "front": {
         "ar": "يَوْمَئِذٍ ٱلْحَقُّ",
         "en": "How is this read when connected?"
@@ -744,6 +766,7 @@
     },
     {
       "id": "ch13-c024",
+      "rules": ["sakinain-tanwin-kasrah"],
       "front": {
         "ar": "قَوْمًا ۙ ٱللَّهُ",
         "en": "How is this read when connected?"
@@ -762,6 +785,7 @@
     },
     {
       "id": "ch13-c028",
+      "rules": ["sakinain-drop-madd"],
       "front": {
         "ar": "وَقَالَا ٱلْحَمْدُ",
         "en": "How is this read when connected?"
@@ -780,6 +804,7 @@
     },
     {
       "id": "ch13-c030",
+      "rules": ["sakinain-drop-madd", "sakinain-same-word"],
       "front": {
         "ar": "وَلَا ٱلضَّآلِّينَ",
         "en": "How is this read when connected?"
@@ -798,6 +823,7 @@
     },
     {
       "id": "ch13-c031",
+      "rules": ["sakinain-drop-madd"],
       "front": {
         "ar": "ذُو ٱلْفَضْلِ",
         "en": "How is this read when connected?"
@@ -816,6 +842,7 @@
     },
     {
       "id": "ch13-c032",
+      "rules": ["sakinain-drop-madd"],
       "front": {
         "ar": "يَفْتَرِى ٱلْكَذِبَ",
         "en": "How is this read when connected?"
@@ -834,6 +861,7 @@
     },
     {
       "id": "ch13-c033",
+      "rules": ["sakinain-drop-madd"],
       "front": {
         "ar": "يَهْدِى ٱلْقَوْمَ",
         "en": "How is this read when connected?"
@@ -852,6 +880,7 @@
     },
     {
       "id": "ch13-c036",
+      "rules": ["sakinain-drop-madd"],
       "front": {
         "ar": "وَإِذْ قَالُوا۟ ٱللَّهُمَّ",
         "en": "Recite it avoiding Iltiqāʾ As-Sākinain."
@@ -871,6 +900,7 @@
     },
     {
       "id": "ch13-c037",
+      "rules": ["sakinain-drop-madd"],
       "front": {
         "ar": "أَفِى ٱللَّهِ شَكٌّ",
         "en": "Recite it avoiding Iltiqāʾ As-Sākinain."
@@ -890,6 +920,7 @@
     },
     {
       "id": "ch13-c039",
+      "rules": ["sakinain-drop-madd"],
       "front": {
         "ar": "وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ",
         "en": "Recite it avoiding Iltiqāʾ As-Sākinain."
@@ -909,6 +940,7 @@
     },
     {
       "id": "ch13-c040",
+      "rules": ["sakinain-drop-madd"],
       "front": {
         "ar": "فِى ٱلْحُطَمَةِ",
         "en": "Recite it avoiding Iltiqāʾ As-Sākinain."
@@ -928,6 +960,7 @@
     },
     {
       "id": "ch13-c041",
+      "rules": ["sakinain-tanwin-kasrah"],
       "front": {
         "ar": "طُوًى ٱذْهَبْ",
         "en": "End of āyah 16 joined to āyah 17: how is it read?"
@@ -947,6 +980,7 @@
     },
     {
       "id": "ch13-c042",
+      "rules": ["sakinain-tanwin-kasrah"],
       "front": {
         "ar": "جَنَّٰتِ عَدْنٍ ٱلَّتِى",
         "en": "How is this read when connected?"
@@ -966,6 +1000,7 @@
     },
     {
       "id": "ch13-c013",
+      "rules": ["sakinain-same-word"],
       "front": {
         "ar": "ٱلْجَآنَّ",
         "en": "Stopping here: how many consonants follow one another?"
@@ -985,6 +1020,7 @@
     },
     {
       "id": "ch13-c026",
+      "rules": ["sakinain-tanwin-kasrah"],
       "front": {
         "ar": "",
         "en": "Does the Arabic Muṣḥaf print the Nūn Quṭnī?"
@@ -1001,6 +1037,7 @@
     },
     {
       "id": "ch13-c029",
+      "rules": ["madd-natural"],
       "front": {
         "ar": "وَقَالَا",
         "en": "You stop on this word. What happens to the final alif?"
@@ -1020,6 +1057,7 @@
     },
     {
       "id": "ch13-c035",
+      "rules": ["sakinain-same-word", "sakinain-tanwin-kasrah", "sakinain-drop-madd"],
       "front": {
         "ar": "",
         "en": "Poster summary: same word vs two words?"
@@ -1036,6 +1074,7 @@
     },
     {
       "id": "ch13-c038",
+      "rules": ["sakinain-prevented"],
       "front": {
         "ar": "يَٰصَٰحِبَىِ ٱلسِّجْنِ",
         "en": "Is there an Iltiqāʾ As-Sākinain to fix?"
@@ -1107,6 +1146,7 @@
     },
     {
       "id": "ch13-q016",
+      "rules": ["sakinain-tanwin-kasrah"],
       "prompt": {
         "en": "What is the Nūn Quṭnī?",
         "ar": ""
@@ -1132,6 +1172,7 @@
     },
     {
       "id": "ch13-q003",
+      "rules": ["sakinain-same-word"],
       "prompt": {
         "en": "Two consonants meet inside the same word. What do you do?",
         "ar": ""
@@ -1157,6 +1198,7 @@
     },
     {
       "id": "ch13-q010",
+      "rules": ["sakinain-tanwin-kasrah", "sakinain-drop-madd"],
       "prompt": {
         "en": "How many two-word cases cannot be prevented by adding tashkīl?",
         "ar": ""
@@ -1182,6 +1224,7 @@
     },
     {
       "id": "ch13-q012",
+      "rules": ["sakinain-tanwin-kasrah"],
       "prompt": {
         "en": "Why does tanwīn before Hamzat al-Waṣl produce two consonants?",
         "ar": ""
@@ -1207,6 +1250,7 @@
     },
     {
       "id": "ch13-q022",
+      "rules": ["hamzat-wasl"],
       "prompt": {
         "en": "When you keep reading into a word that starts with Hamzat al-Waṣl, the hamzah is...",
         "ar": ""
@@ -1232,6 +1276,7 @@
     },
     {
       "id": "ch13-q031",
+      "rules": ["sakinain-tanwin-kasrah", "sakinain-drop-madd"],
       "prompt": {
         "en": "Which fix matches each two-word case?",
         "ar": ""
@@ -1257,6 +1302,7 @@
     },
     {
       "id": "ch13-q024",
+      "rules": ["sakinain-drop-madd"],
       "prompt": {
         "en": "True or false: a long vowel followed by Hamzat al-Waṣl always triggers Iltiqāʾ As-Sākinain.",
         "ar": ""
@@ -1279,6 +1325,7 @@
     },
     {
       "id": "ch13-q004",
+      "rules": ["sakinain-same-word"],
       "prompt": {
         "en": "You stop on this word. Which case of Iltiqāʾ As-Sākinain is it?",
         "ar": "وَٱلْعَصْرِ"
@@ -1305,6 +1352,7 @@
     },
     {
       "id": "ch13-q005",
+      "rules": ["sakinain-same-word"],
       "prompt": {
         "en": "Which same-word case is in this word?",
         "ar": "ٱلضَّآلِّينَ"
@@ -1331,6 +1379,7 @@
     },
     {
       "id": "ch13-q006",
+      "rules": ["sakinain-same-word", "madd-lazim"],
       "prompt": {
         "en": "How long is the alif in this word?",
         "ar": "ٱلضَّآلِّينَ"
@@ -1357,6 +1406,7 @@
     },
     {
       "id": "ch13-q008",
+      "rules": ["sakinain-prevented"],
       "prompt": {
         "en": "Why does the nūn carry a kasrah here?",
         "ar": "مَّنِ ٱهْتَدَىٰ"
@@ -1383,6 +1433,7 @@
     },
     {
       "id": "ch13-q015",
+      "rules": ["sakinain-tanwin-kasrah"],
       "prompt": {
         "en": "Which case of Iltiqāʾ As-Sākinain is here?",
         "ar": "وَأَمْوَٰلٌ ٱقْتَرَفْتُمُوهَا"
@@ -1409,6 +1460,7 @@
     },
     {
       "id": "ch13-q011",
+      "rules": ["sakinain-tanwin-kasrah"],
       "prompt": {
         "en": "How is this read when the words are connected?",
         "ar": "نُوحٌ ٱبْنَهُۥ"
@@ -1435,6 +1487,7 @@
     },
     {
       "id": "ch13-q013",
+      "rules": ["sakinain-tanwin-kasrah"],
       "prompt": {
         "en": "Connected reading: which vowel does the tanwīn's nūn take?",
         "ar": "قَوْمًا ۙ ٱللَّهُ"
@@ -1461,6 +1514,7 @@
     },
     {
       "id": "ch13-q014",
+      "rules": ["sakinain-tanwin-kasrah"],
       "prompt": {
         "en": "How is this read when connected?",
         "ar": "يَوْمَئِذٍ ٱلْحَقُّ"
@@ -1487,6 +1541,7 @@
     },
     {
       "id": "ch13-q017",
+      "rules": ["sakinain-drop-madd"],
       "prompt": {
         "en": "How is this read when connected?",
         "ar": "وَقَالَا ٱلْحَمْدُ"
@@ -1513,6 +1568,7 @@
     },
     {
       "id": "ch13-q019",
+      "rules": ["sakinain-drop-madd"],
       "prompt": {
         "en": "How is the Iltiqāʾ As-Sākinain prevented here?",
         "ar": "ذُو ٱلْفَضْلِ"
@@ -1539,6 +1595,7 @@
     },
     {
       "id": "ch13-q020",
+      "rules": ["sakinain-drop-madd"],
       "prompt": {
         "en": "How is this read when connected?",
         "ar": "يَفْتَرِى ٱلْكَذِبَ"
@@ -1562,6 +1619,7 @@
     },
     {
       "id": "ch13-q025",
+      "rules": ["sakinain-drop-madd"],
       "prompt": {
         "en": "Recite avoiding Iltiqāʾ As-Sākinain:",
         "ar": "وَإِذْ قَالُوا۟ ٱللَّهُمَّ"
@@ -1588,6 +1646,7 @@
     },
     {
       "id": "ch13-q027",
+      "rules": ["sakinain-drop-madd"],
       "prompt": {
         "en": "Recite avoiding Iltiqāʾ As-Sākinain:",
         "ar": "فِى ٱلْحُطَمَةِ"
@@ -1614,6 +1673,7 @@
     },
     {
       "id": "ch13-q028",
+      "rules": ["sakinain-drop-madd"],
       "prompt": {
         "en": "Which word loses its Madd letter in connected reading?",
         "ar": "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ"
@@ -1640,6 +1700,7 @@
     },
     {
       "id": "ch13-q029",
+      "rules": ["sakinain-tanwin-kasrah"],
       "prompt": {
         "en": "Joining the end of āyah 16 to āyah 17, how is it read?",
         "ar": "طُوًى ٱذْهَبْ"
@@ -1666,6 +1727,7 @@
     },
     {
       "id": "ch13-q030",
+      "rules": ["sakinain-tanwin-kasrah"],
       "prompt": {
         "en": "How is this read when connected?",
         "ar": "عَدْنٍ ٱلَّتِى"
@@ -1692,6 +1754,7 @@
     },
     {
       "id": "ch13-q007",
+      "rules": ["sakinain-same-word"],
       "prompt": {
         "en": "Stopping on this word, how many consonants follow one another at the end?",
         "ar": "ٱلْجَآنَّ"
@@ -1718,6 +1781,7 @@
     },
     {
       "id": "ch13-q009",
+      "rules": ["sakinain-tanwin-kasrah"],
       "prompt": {
         "en": "Which of these needs YOU to apply a fix (it is not already printed)?",
         "ar": ""
@@ -1743,6 +1807,7 @@
     },
     {
       "id": "ch13-q018",
+      "rules": ["madd-natural"],
       "prompt": {
         "en": "You stop on this word. How is its final alif read?",
         "ar": "وَقَالَا"
@@ -1769,6 +1834,7 @@
     },
     {
       "id": "ch13-q021",
+      "rules": ["sakinain-drop-madd", "sakinain-same-word"],
       "prompt": {
         "en": "Connected reading: which alif is dropped?",
         "ar": "وَلَا ٱلضَّآلِّينَ"
@@ -1795,6 +1861,7 @@
     },
     {
       "id": "ch13-q023",
+      "rules": ["sakinain-same-word"],
       "prompt": {
         "en": "True or false: Iltiqāʾ As-Sākinain must always be avoided.",
         "ar": ""
@@ -1817,6 +1884,7 @@
     },
     {
       "id": "ch13-q026",
+      "rules": ["sakinain-prevented"],
       "prompt": {
         "en": "Is there a case of Iltiqāʾ As-Sākinain to fix here?",
         "ar": "يَٰصَٰحِبَىِ ٱلسِّجْنِ"
@@ -1842,6 +1910,7 @@
   "spot": [
     {
       "id": "ch13-s001",
+      "rules": ["sakinain-same-word"],
       "quran": "103:1",
       "ar": "وَٱلْعَصْرِ",
       "word": "وَٱلْعَصْرِ",
@@ -1867,6 +1936,7 @@
     },
     {
       "id": "ch13-s002",
+      "rules": ["sakinain-same-word"],
       "quran": "106:1",
       "ar": "لِإِيلَٰفِ قُرَيْشٍ",
       "word": "قُرَيْشٍ",
@@ -1892,6 +1962,7 @@
     },
     {
       "id": "ch13-s003",
+      "rules": ["sakinain-same-word"],
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "ٱلضَّآلِّينَ",
@@ -1917,6 +1988,7 @@
     },
     {
       "id": "ch13-s004",
+      "rules": ["sakinain-same-word"],
       "quran": "55:39",
       "ar": "فَيَوْمَئِذٍ لَّا يُسْـَٔلُ عَن ذَنۢبِهِۦٓ إِنسٌ وَلَا جَآنٌّ",
       "word": "جَآنٌّ",
@@ -1942,6 +2014,7 @@
     },
     {
       "id": "ch13-s005",
+      "rules": ["sakinain-prevented"],
       "quran": "17:15",
       "ar": "مَّنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ ۖ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ ۗ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا",
       "word": "مَّنِ ٱهْتَدَىٰ",
@@ -1967,6 +2040,7 @@
     },
     {
       "id": "ch13-s006",
+      "rules": ["sakinain-prevented"],
       "quran": "8:48",
       "ar": "وَقَالَ لَا غَالِبَ لَكُمُ ٱلْيَوْمَ مِنَ ٱلنَّاسِ وَإِنِّى جَارٌ لَّكُمْ ۖ فَلَمَّا",
       "word": "لَكُمُ ٱلْيَوْمَ",
@@ -1992,6 +2066,7 @@
     },
     {
       "id": "ch13-s007",
+      "rules": ["sakinain-prevented"],
       "quran": "24:50",
       "ar": "أَفِى قُلُوبِهِم مَّرَضٌ أَمِ ٱرْتَابُوٓا۟ أَمْ يَخَافُونَ أَن يَحِيفَ ٱللَّهُ عَلَيْهِمْ وَرَسُولُهُۥ ۚ بَلْ أُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
       "word": "أَمِ ٱرْتَابُوٓا۟",
@@ -2017,6 +2092,7 @@
     },
     {
       "id": "ch13-s008",
+      "rules": ["sakinain-tanwin-kasrah"],
       "quran": "11:42",
       "ar": "وَهِىَ تَجْرِى بِهِمْ فِى مَوْجٍ كَٱلْجِبَالِ وَنَادَىٰ نُوحٌ ٱبْنَهُۥ وَكَانَ فِى مَعْزِلٍ يَٰبُنَىَّ ٱرْكَب مَّعَنَا وَلَا تَكُن مَّعَ ٱلْكَٰفِرِينَ",
       "word": "نُوحٌ ٱبْنَهُۥ",
@@ -2042,6 +2118,7 @@
     },
     {
       "id": "ch13-s009",
+      "rules": ["sakinain-tanwin-kasrah"],
       "quran": "9:24",
       "ar": "وَأَمْوَٰلٌ ٱقْتَرَفْتُمُوهَا وَتِجَٰرَةٌ تَخْشَوْنَ كَسَادَهَا وَمَسَٰكِنُ تَرْضَوْنَهَآ أَحَبَّ إِلَيْكُم مِّنَ",
       "word": "وَأَمْوَٰلٌ ٱقْتَرَفْتُمُوهَا",
@@ -2067,6 +2144,7 @@
     },
     {
       "id": "ch13-s010",
+      "rules": ["sakinain-tanwin-kasrah"],
       "quran": "25:26",
       "ar": "ٱلْمُلْكُ يَوْمَئِذٍ ٱلْحَقُّ لِلرَّحْمَٰنِ ۚ وَكَانَ يَوْمًا عَلَى ٱلْكَٰفِرِينَ عَسِيرًا",
       "word": "يَوْمَئِذٍ ٱلْحَقُّ",
@@ -2092,6 +2170,7 @@
     },
     {
       "id": "ch13-s011",
+      "rules": ["sakinain-tanwin-kasrah"],
       "quran": "7:164",
       "ar": "وَإِذْ قَالَتْ أُمَّةٌ مِّنْهُمْ لِمَ تَعِظُونَ قَوْمًا ۙ ٱللَّهُ مُهْلِكُهُمْ أَوْ مُعَذِّبُهُمْ عَذَابًا شَدِيدًا ۖ قَالُوا۟ مَعْذِرَةً إِلَىٰ رَبِّكُمْ وَلَعَلَّهُمْ يَتَّقُونَ",
       "word": "قَوْمًا ۙ ٱللَّهُ",
@@ -2117,6 +2196,7 @@
     },
     {
       "id": "ch13-s012",
+      "rules": ["sakinain-drop-madd"],
       "quran": "27:15",
       "ar": "وَلَقَدْ ءَاتَيْنَا دَاوُۥدَ وَسُلَيْمَٰنَ عِلْمًا ۖ وَقَالَا ٱلْحَمْدُ لِلَّهِ ٱلَّذِى فَضَّلَنَا عَلَىٰ كَثِيرٍ مِّنْ عِبَادِهِ ٱلْمُؤْمِنِينَ",
       "word": "وَقَالَا ٱلْحَمْدُ",
@@ -2142,6 +2222,7 @@
     },
     {
       "id": "ch13-s013",
+      "rules": ["sakinain-drop-madd"],
       "quran": "2:105",
       "ar": "مَّا يَوَدُّ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَٰبِ وَلَا ٱلْمُشْرِكِينَ أَن يُنَزَّلَ عَلَيْكُم مِّنْ خَيْرٍ مِّن رَّبِّكُمْ ۗ وَٱللَّهُ يَخْتَصُّ بِرَحْمَتِهِۦ مَن يَشَآءُ ۚ وَٱللَّهُ ذُو ٱلْفَضْلِ ٱلْعَظِيمِ",
       "word": "ذُو ٱلْفَضْلِ",
@@ -2167,6 +2248,7 @@
     },
     {
       "id": "ch13-s014",
+      "rules": ["sakinain-drop-madd"],
       "quran": "16:105",
       "ar": "إِنَّمَا يَفْتَرِى ٱلْكَذِبَ ٱلَّذِينَ لَا يُؤْمِنُونَ بِـَٔايَٰتِ ٱللَّهِ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْكَٰذِبُونَ",
       "word": "يَفْتَرِى ٱلْكَذِبَ",
@@ -2192,6 +2274,7 @@
     },
     {
       "id": "ch13-s015",
+      "rules": ["sakinain-same-word"],
       "quran": "55:15",
       "ar": "وَخَلَقَ ٱلْجَآنَّ مِن مَّارِجٍ مِّن نَّارٍ",
       "word": "ٱلْجَآنَّ",
@@ -2217,6 +2300,7 @@
     },
     {
       "id": "ch13-s016",
+      "rules": ["sakinain-drop-madd"],
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "وَلَا",
@@ -2242,6 +2326,7 @@
     },
     {
       "id": "ch13-s017",
+      "rules": ["madd-natural"],
       "quran": "27:15",
       "ar": "وَلَقَدْ ءَاتَيْنَا دَاوُۥدَ وَسُلَيْمَٰنَ عِلْمًا ۖ وَقَالَا ٱلْحَمْدُ لِلَّهِ ٱلَّذِى فَضَّلَنَا عَلَىٰ كَثِيرٍ مِّنْ عِبَادِهِ ٱلْمُؤْمِنِينَ",
       "word": "وَقَالَا",
@@ -2267,6 +2352,7 @@
     },
     {
       "id": "ch13-s018",
+      "rules": ["sakinain-prevented"],
       "quran": "12:39",
       "ar": "يَٰصَٰحِبَىِ ٱلسِّجْنِ ءَأَرْبَابٌ مُّتَفَرِّقُونَ خَيْرٌ أَمِ ٱللَّهُ ٱلْوَٰحِدُ ٱلْقَهَّارُ",
       "word": "يَٰصَٰحِبَىِ ٱلسِّجْنِ",
@@ -2292,6 +2378,7 @@
     },
     {
       "id": "ch13-s019",
+      "rules": ["madd-natural"],
       "quran": "2:25",
       "ar": "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ جَنَّٰتٍ",
       "word": "ءَامَنُوا۟",
@@ -2317,6 +2404,7 @@
     },
     {
       "id": "ch13-s020",
+      "rules": ["sakinain-tanwin-kasrah"],
       "quran": "79:16",
       "ar": "إِذْ نَادَىٰهُ رَبُّهُۥ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى",
       "word": "طُوًى",
@@ -2344,6 +2432,7 @@
   "exercises": [
     {
       "id": "ch13-e001",
+      "rules": ["sakinain-same-word"],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -2367,6 +2456,7 @@
     },
     {
       "id": "ch13-e002",
+      "rules": ["sakinain-tanwin-kasrah", "sakinain-drop-madd"],
       "task": "Task 1.2",
       "kind": "self",
       "prompt": {
@@ -2381,6 +2471,7 @@
     },
     {
       "id": "ch13-e003",
+      "rules": ["sakinain-drop-madd"],
       "task": "Task 1.3",
       "kind": "choice",
       "prompt": {
@@ -2404,6 +2495,7 @@
     },
     {
       "id": "ch13-e004",
+      "rules": ["sakinain-drop-madd"],
       "task": "Task 2.1",
       "kind": "self",
       "quran": "8:32",
@@ -2419,6 +2511,7 @@
     },
     {
       "id": "ch13-e005",
+      "rules": ["sakinain-drop-madd"],
       "task": "Task 2.2",
       "kind": "self",
       "quran": "14:10",
@@ -2434,6 +2527,7 @@
     },
     {
       "id": "ch13-e006",
+      "rules": ["sakinain-prevented"],
       "task": "Task 2.3",
       "kind": "self",
       "quran": "12:39",
@@ -2449,6 +2543,7 @@
     },
     {
       "id": "ch13-e007",
+      "rules": ["sakinain-drop-madd"],
       "task": "Task 2.4",
       "kind": "self",
       "quran": "2:25",
@@ -2464,6 +2559,7 @@
     },
     {
       "id": "ch13-e008",
+      "rules": ["sakinain-drop-madd"],
       "task": "Task 2.5",
       "kind": "self",
       "quran": "104:4",

@@ -353,6 +353,7 @@
     },
     {
       "id": "ch06-c002",
+      "rules": ["hamzat-wasl", "hamzat-qat"],
       "step": 1,
       "front": {
         "ar": "",
@@ -369,6 +370,7 @@
     },
     {
       "id": "ch06-c003",
+      "rules": ["hamzat-qat"],
       "step": 1,
       "front": {
         "ar": "هَمْزَةُ الْقَطْعِ",
@@ -387,6 +389,7 @@
     },
     {
       "id": "ch06-c052",
+      "rules": ["hamzat-qat"],
       "step": 1,
       "front": {
         "ar": "ء",
@@ -404,6 +407,7 @@
     },
     {
       "id": "ch06-c008",
+      "rules": ["hamzat-qat"],
       "step": 1,
       "front": {
         "ar": "شَأْنٍ",
@@ -423,6 +427,7 @@
     },
     {
       "id": "ch06-c009",
+      "rules": ["hamzat-qat"],
       "step": 1,
       "front": {
         "ar": "إِبْرَٰهِيمَ",
@@ -442,6 +447,7 @@
     },
     {
       "id": "ch06-c010",
+      "rules": ["hamzat-qat"],
       "step": 1,
       "front": {
         "ar": "يُؤْمِنُونَ",
@@ -462,6 +468,7 @@
     },
     {
       "id": "ch06-c011",
+      "rules": ["hamzat-qat"],
       "step": 1,
       "front": {
         "ar": "يُبْدِئُ",
@@ -482,6 +489,7 @@
     },
     {
       "id": "ch06-c012",
+      "rules": ["hamzat-qat"],
       "step": 1,
       "front": {
         "ar": "وَبِئْرٍ",
@@ -502,6 +510,7 @@
     },
     {
       "id": "ch06-c004",
+      "rules": ["hamzat-wasl"],
       "step": 1,
       "front": {
         "ar": "هَمْزَةُ الْوَصْلِ",
@@ -520,6 +529,7 @@
     },
     {
       "id": "ch06-c013",
+      "rules": ["hamzat-wasl"],
       "step": 1,
       "front": {
         "ar": "",
@@ -537,6 +547,7 @@
     },
     {
       "id": "ch06-c051",
+      "rules": ["hamzat-wasl"],
       "step": 1,
       "front": {
         "ar": "ٱ",
@@ -554,6 +565,7 @@
     },
     {
       "id": "ch06-c015",
+      "rules": ["hamzat-wasl"],
       "step": 1,
       "front": {
         "ar": "",
@@ -570,6 +582,7 @@
     },
     {
       "id": "ch06-c005",
+      "rules": ["hamzat-qat"],
       "step": 2,
       "front": {
         "ar": "",
@@ -586,6 +599,7 @@
     },
     {
       "id": "ch06-c016",
+      "rules": ["hamzat-wasl"],
       "step": 2,
       "front": {
         "ar": "",
@@ -602,6 +616,7 @@
     },
     {
       "id": "ch06-c020",
+      "rules": ["hamzat-wasl"],
       "step": 2,
       "front": {
         "ar": "",
@@ -619,6 +634,7 @@
     },
     {
       "id": "ch06-c021",
+      "rules": ["wasl-start-kasrah"],
       "step": 2,
       "front": {
         "ar": "",
@@ -636,6 +652,7 @@
     },
     {
       "id": "ch06-c022",
+      "rules": ["wasl-start-fathah"],
       "step": 2,
       "front": {
         "ar": "",
@@ -653,6 +670,7 @@
     },
     {
       "id": "ch06-c027",
+      "rules": ["wasl-start-dammah", "wasl-start-kasrah"],
       "step": 2,
       "front": {
         "ar": "",
@@ -670,6 +688,7 @@
     },
     {
       "id": "ch06-c028",
+      "rules": ["wasl-start-dammah"],
       "step": 2,
       "front": {
         "ar": "",
@@ -687,6 +706,7 @@
     },
     {
       "id": "ch06-c029",
+      "rules": ["wasl-start-kasrah"],
       "step": 2,
       "front": {
         "ar": "",
@@ -704,6 +724,7 @@
     },
     {
       "id": "ch06-c030",
+      "rules": ["wasl-start-dammah", "wasl-start-kasrah"],
       "step": 2,
       "front": {
         "ar": "",
@@ -721,6 +742,7 @@
     },
     {
       "id": "ch06-c038",
+      "rules": ["wasl-start-kasrah"],
       "step": 2,
       "front": {
         "ar": "ٱسْتِغْفَارُ",
@@ -740,6 +762,7 @@
     },
     {
       "id": "ch06-c014",
+      "rules": ["hamzat-wasl"],
       "step": 2,
       "front": {
         "ar": "",
@@ -756,6 +779,7 @@
     },
     {
       "id": "ch06-c006",
+      "rules": ["hamzat-qat"],
       "step": 3,
       "front": {
         "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ",
@@ -774,6 +798,7 @@
     },
     {
       "id": "ch06-c007",
+      "rules": ["hamzat-qat", "hamzat-wasl"],
       "step": 3,
       "front": {
         "ar": "وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُهْتَدُونَ",
@@ -792,6 +817,7 @@
     },
     {
       "id": "ch06-c017",
+      "rules": ["wasl-start-fathah"],
       "step": 3,
       "front": {
         "ar": "ٱلْبَيْتَ",
@@ -811,6 +837,7 @@
     },
     {
       "id": "ch06-c018",
+      "rules": ["hamzat-wasl"],
       "step": 3,
       "front": {
         "ar": "فَمَنْ حَجَّ ٱلْبَيْتَ",
@@ -829,6 +856,7 @@
     },
     {
       "id": "ch06-c019",
+      "rules": ["hamzat-wasl", "wasl-start-kasrah"],
       "step": 3,
       "front": {
         "ar": "أَوِ ٱعْتَمَرَ",
@@ -848,6 +876,7 @@
     },
     {
       "id": "ch06-c023",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "front": {
         "ar": "ٱسْمُهُۥٓ",
@@ -867,6 +896,7 @@
     },
     {
       "id": "ch06-c024",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "front": {
         "ar": "ٱبْنَ",
@@ -886,6 +916,7 @@
     },
     {
       "id": "ch06-c025",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "front": {
         "ar": "ٱمْرَأَتُ",
@@ -905,6 +936,7 @@
     },
     {
       "id": "ch06-c026",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "front": {
         "ar": "ٱثْنَانِ",
@@ -924,6 +956,7 @@
     },
     {
       "id": "ch06-c031",
+      "rules": ["wasl-start-dammah"],
       "step": 3,
       "front": {
         "ar": "ٱدْعُ",
@@ -943,6 +976,7 @@
     },
     {
       "id": "ch06-c032",
+      "rules": ["wasl-start-dammah"],
       "step": 3,
       "front": {
         "ar": "ٱنظُرْ",
@@ -962,6 +996,7 @@
     },
     {
       "id": "ch06-c033",
+      "rules": ["wasl-start-dammah"],
       "step": 3,
       "front": {
         "ar": "ٱضْطُرَّ",
@@ -981,6 +1016,7 @@
     },
     {
       "id": "ch06-c034",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "front": {
         "ar": "ٱقْتَرَبَتِ",
@@ -1000,6 +1036,7 @@
     },
     {
       "id": "ch06-c035",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "front": {
         "ar": "ٱذْهَبُوا۟",
@@ -1019,6 +1056,7 @@
     },
     {
       "id": "ch06-c036",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "front": {
         "ar": "ٱرْجِعُوٓا۟",
@@ -1038,6 +1076,7 @@
     },
     {
       "id": "ch06-c037",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "front": {
         "ar": "ٱهْدِنَا",
@@ -1057,6 +1096,7 @@
     },
     {
       "id": "ch06-c039",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "front": {
         "ar": "ٱسْتِكْبَارًا",
@@ -1076,6 +1116,7 @@
     },
     {
       "id": "ch06-c049",
+      "rules": ["hamzat-qat", "hamzat-wasl"],
       "step": 3,
       "front": {
         "ar": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
@@ -1095,6 +1136,7 @@
     },
     {
       "id": "ch06-c050",
+      "rules": ["hamzat-qat", "hamzat-wasl"],
       "step": 3,
       "front": {
         "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
@@ -1114,6 +1156,7 @@
     },
     {
       "id": "ch06-c048",
+      "rules": ["hamzat-wasl"],
       "step": 3,
       "front": {
         "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟",
@@ -1132,6 +1175,7 @@
     },
     {
       "id": "ch06-c040",
+      "rules": ["wasl-start-kasrah"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1149,6 +1193,7 @@
     },
     {
       "id": "ch06-c041",
+      "rules": ["wasl-start-kasrah"],
       "step": 4,
       "front": {
         "ar": "ٱبْنُوا۟",
@@ -1168,6 +1213,7 @@
     },
     {
       "id": "ch06-c042",
+      "rules": ["wasl-start-kasrah"],
       "step": 4,
       "front": {
         "ar": "ٱقْضُوٓا۟",
@@ -1187,6 +1233,7 @@
     },
     {
       "id": "ch06-c043",
+      "rules": ["wasl-start-kasrah"],
       "step": 4,
       "front": {
         "ar": "ٱمْشُوا۟",
@@ -1206,6 +1253,7 @@
     },
     {
       "id": "ch06-c044",
+      "rules": ["wasl-start-kasrah"],
       "step": 4,
       "front": {
         "ar": "ٱئْتُونِى",
@@ -1224,6 +1272,7 @@
     },
     {
       "id": "ch06-c045",
+      "rules": ["wasl-start-kasrah"],
       "step": 4,
       "front": {
         "ar": "ٱئْتُوا۟",
@@ -1258,6 +1307,7 @@
     },
     {
       "id": "ch06-c047",
+      "rules": ["hamzat-wasl"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1277,6 +1327,7 @@
   "quiz": [
     {
       "id": "ch06-q027",
+      "rules": ["hamzat-wasl"],
       "step": 1,
       "prompt": {
         "en": "What is the small sign on top of Hamzat al-Waṣl (ٱ)?",
@@ -1305,6 +1356,7 @@
     },
     {
       "id": "ch06-q033",
+      "rules": ["hamzat-wasl"],
       "step": 1,
       "prompt": {
         "en": "Where can Hamzat al-Waṣl occur in a word?",
@@ -1330,6 +1382,7 @@
     },
     {
       "id": "ch06-q030",
+      "rules": ["hamzat-qat"],
       "step": 2,
       "prompt": {
         "en": "Which shape does Hamzat al-Qaṭʿ take when it has kasrah?",
@@ -1359,6 +1412,7 @@
     },
     {
       "id": "ch06-q025",
+      "rules": ["wasl-start-kasrah"],
       "step": 2,
       "prompt": {
         "en": "How many indefinite nouns in the Qurʾān start with kasrah on Hamzat al-Waṣl (per the book)?",
@@ -1384,6 +1438,7 @@
     },
     {
       "id": "ch06-q024",
+      "rules": ["wasl-start-dammah", "wasl-start-kasrah"],
       "step": 2,
       "prompt": {
         "en": "Starting at a verb that begins with ٱ, which letter's vowel do you check?",
@@ -1409,6 +1464,7 @@
     },
     {
       "id": "ch06-q028",
+      "rules": ["hamzat-wasl"],
       "step": 3,
       "prompt": {
         "en": "Reading straight through, what is the first sound of ٱلْبَيْتَ?",
@@ -1435,6 +1491,7 @@
     },
     {
       "id": "ch06-q029",
+      "rules": ["hamzat-wasl"],
       "step": 3,
       "prompt": {
         "en": "How is this read when continuing from أَوِ?",
@@ -1461,6 +1518,7 @@
     },
     {
       "id": "ch06-q021",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "prompt": {
         "en": "Starting at this noun, Hamzat al-Waṣl takes:",
@@ -1484,6 +1542,7 @@
     },
     {
       "id": "ch06-q022",
+      "rules": ["wasl-start-fathah"],
       "step": 3,
       "prompt": {
         "en": "Starting at ٱلَّذِينَ, Hamzat al-Waṣl takes:",
@@ -1507,6 +1566,7 @@
     },
     {
       "id": "ch06-q023",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "prompt": {
         "en": "After pausing at the end of the previous āyah, you start here with:",
@@ -1533,6 +1593,7 @@
     },
     {
       "id": "ch06-q032",
+      "rules": ["hamzat-qat"],
       "step": 3,
       "prompt": {
         "en": "Is the hamzah of أَحَدٌ pronounced when you read the āyah without stopping?",
@@ -1556,6 +1617,7 @@
     },
     {
       "id": "ch06-q031",
+      "rules": ["hamzat-wasl"],
       "step": 3,
       "prompt": {
         "en": "Reading on from يَٰبَنِىٓ إِسْرَٰٓءِيلَ, the ٱ of ٱذْكُرُوا is:",
@@ -1579,6 +1641,7 @@
     },
     {
       "id": "ch06-q001",
+      "rules": ["hamzat-wasl"],
       "step": 3,
       "prompt": {
         "en": "Which type of hamzah is at the start of ٱلْفِرَاقُ?",
@@ -1605,6 +1668,7 @@
     },
     {
       "id": "ch06-q002",
+      "rules": ["hamzat-qat"],
       "step": 3,
       "prompt": {
         "en": "Which hamzah is in أَنَّهُ?",
@@ -1631,6 +1695,7 @@
     },
     {
       "id": "ch06-q004",
+      "rules": ["hamzat-wasl"],
       "step": 3,
       "prompt": {
         "en": "How many hamzahs in this āyah are Hamzat al-Waṣl?",
@@ -1657,6 +1722,7 @@
     },
     {
       "id": "ch06-q003",
+      "rules": ["hamzat-qat"],
       "step": 3,
       "prompt": {
         "en": "What is the hamzah in يَوْمَئِذٍ?",
@@ -1683,6 +1749,7 @@
     },
     {
       "id": "ch06-q005",
+      "rules": ["saktah"],
       "step": 3,
       "prompt": {
         "en": "What is the best way to recite this āyah?",
@@ -1709,6 +1776,7 @@
     },
     {
       "id": "ch06-q006",
+      "rules": ["madd-natural"],
       "step": 3,
       "prompt": {
         "en": "How does ٱلتَّرَاقِىَ end if you stop on it?",
@@ -1735,6 +1803,7 @@
     },
     {
       "id": "ch06-q007",
+      "rules": ["hamzat-wasl"],
       "step": 3,
       "prompt": {
         "en": "Which word contains ONLY Hamzat al-Waṣl?",
@@ -1760,6 +1829,7 @@
     },
     {
       "id": "ch06-q008",
+      "rules": ["hamzat-qat", "hamzat-wasl"],
       "step": 3,
       "prompt": {
         "en": "What does this word contain?",
@@ -1786,6 +1856,7 @@
     },
     {
       "id": "ch06-q009",
+      "rules": ["hamzat-qat"],
       "step": 3,
       "prompt": {
         "en": "What does this word contain?",
@@ -1812,6 +1883,7 @@
     },
     {
       "id": "ch06-q010",
+      "rules": ["hamzat-qat", "hamzat-wasl"],
       "step": 3,
       "prompt": {
         "en": "What does this word contain?",
@@ -1838,6 +1910,7 @@
     },
     {
       "id": "ch06-q011",
+      "rules": ["hamzat-qat"],
       "step": 3,
       "prompt": {
         "en": "Which hamzah is in يُؤْفَكُونَ?",
@@ -1861,6 +1934,7 @@
     },
     {
       "id": "ch06-q012",
+      "rules": ["wasl-start-dammah"],
       "step": 3,
       "prompt": {
         "en": "You start reciting at ٱرْكُضْ. Which vowel does the hamzah take?",
@@ -1887,6 +1961,7 @@
     },
     {
       "id": "ch06-q013",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "prompt": {
         "en": "Starting at this verb, Hamzat al-Waṣl takes:",
@@ -1910,6 +1985,7 @@
     },
     {
       "id": "ch06-q014",
+      "rules": ["wasl-start-dammah"],
       "step": 3,
       "prompt": {
         "en": "Starting at this verb, Hamzat al-Waṣl takes:",
@@ -1933,6 +2009,7 @@
     },
     {
       "id": "ch06-q015",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "prompt": {
         "en": "Starting at this verb, Hamzat al-Waṣl takes:",
@@ -1956,6 +2033,7 @@
     },
     {
       "id": "ch06-q016",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "prompt": {
         "en": "Starting at this verb, Hamzat al-Waṣl takes:",
@@ -1979,6 +2057,7 @@
     },
     {
       "id": "ch06-q017",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "prompt": {
         "en": "Starting at this verb, Hamzat al-Waṣl takes:",
@@ -2002,6 +2081,7 @@
     },
     {
       "id": "ch06-q018",
+      "rules": ["wasl-start-kasrah"],
       "step": 3,
       "prompt": {
         "en": "Starting at this verb, Hamzat al-Waṣl takes:",
@@ -2025,6 +2105,7 @@
     },
     {
       "id": "ch06-q026",
+      "rules": ["wasl-start-kasrah"],
       "step": 4,
       "prompt": {
         "en": "How many verbs are exceptions to the 3rd-letter rule?",
@@ -2050,6 +2131,7 @@
     },
     {
       "id": "ch06-q019",
+      "rules": ["wasl-start-kasrah"],
       "step": 4,
       "prompt": {
         "en": "Starting at this verb, Hamzat al-Waṣl takes:",
@@ -2073,6 +2155,7 @@
     },
     {
       "id": "ch06-q020",
+      "rules": ["wasl-start-kasrah"],
       "step": 4,
       "prompt": {
         "en": "Starting at ٱئْتُونِى, Hamzat al-Waṣl takes:",
@@ -2120,6 +2203,7 @@
   "spot": [
     {
       "id": "ch06-s001",
+      "rules": ["hamzat-qat"],
       "quran": "9:114",
       "ar": "وَمَا كَانَ ٱسْتِغْفَارُ إِبْرَٰهِيمَ لِأَبِيهِ إِلَّا عَن مَّوْعِدَةٍ وَعَدَهَآ إِيَّاهُ فَلَمَّا تَبَيَّنَ لَهُۥٓ أَنَّهُۥ عَدُوٌّ لِّلَّهِ تَبَرَّأَ مِنْهُ ۚ إِنَّ إِبْرَٰهِيمَ لَأَوَّٰهٌ حَلِيمٌ",
       "word": "إِبْرَٰهِيمَ",
@@ -2145,6 +2229,7 @@
     },
     {
       "id": "ch06-s002",
+      "rules": ["hamzat-qat"],
       "quran": "2:156",
       "ar": "ٱلَّذِينَ إِذَآ أَصَٰبَتْهُم مُّصِيبَةٌ قَالُوٓا۟ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
       "word": "أَصَٰبَتْهُم",
@@ -2170,6 +2255,7 @@
     },
     {
       "id": "ch06-s003",
+      "rules": ["hamzat-qat"],
       "quran": "2:157",
       "ar": "أُو۟لَٰٓئِكَ عَلَيْهِمْ صَلَوَٰتٌ مِّن رَّبِّهِمْ وَرَحْمَةٌ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُهْتَدُونَ",
       "word": "أُو۟لَٰٓئِكَ",
@@ -2195,6 +2281,7 @@
     },
     {
       "id": "ch06-s004",
+      "rules": ["hamzat-wasl"],
       "quran": "108:1",
       "ar": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
       "word": "ٱلْكَوْثَرَ",
@@ -2220,6 +2307,7 @@
     },
     {
       "id": "ch06-s005",
+      "rules": ["hamzat-wasl"],
       "quran": "2:158",
       "ar": "۞ إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ ۖ فَمَنْ حَجَّ ٱلْبَيْتَ أَوِ ٱعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ۚ وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ ٱللَّهَ شَاكِرٌ عَلِيمٌ",
       "word": "ٱلْبَيْتَ",
@@ -2245,6 +2333,7 @@
     },
     {
       "id": "ch06-s006",
+      "rules": ["wasl-start-kasrah"],
       "quran": "2:158",
       "ar": "۞ إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ ۖ فَمَنْ حَجَّ ٱلْبَيْتَ أَوِ ٱعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ۚ وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ ٱللَّهَ شَاكِرٌ عَلِيمٌ",
       "word": "ٱعْتَمَرَ",
@@ -2270,6 +2359,7 @@
     },
     {
       "id": "ch06-s007",
+      "rules": ["wasl-start-fathah"],
       "quran": "3:134",
       "ar": "ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ ۗ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
       "word": "ٱلَّذِينَ",
@@ -2295,6 +2385,7 @@
     },
     {
       "id": "ch06-s008",
+      "rules": ["wasl-start-kasrah"],
       "quran": "4:157",
       "ar": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ",
       "word": "ٱبْنَ",
@@ -2320,6 +2411,7 @@
     },
     {
       "id": "ch06-s009",
+      "rules": ["wasl-start-kasrah"],
       "quran": "5:106",
       "ar": "إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ حِينَ ٱلْوَصِيَّةِ ٱثْنَانِ ذَوَا عَدْلٍ مِّنكُمْ",
       "word": "ٱثْنَانِ",
@@ -2345,6 +2437,7 @@
     },
     {
       "id": "ch06-s010",
+      "rules": ["wasl-start-dammah"],
       "quran": "16:125",
       "ar": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
       "word": "ٱدْعُ",
@@ -2370,6 +2463,7 @@
     },
     {
       "id": "ch06-s011",
+      "rules": ["wasl-start-dammah"],
       "quran": "2:173",
       "ar": "إِنَّمَا حَرَّمَ عَلَيْكُمُ ٱلْمَيْتَةَ وَٱلدَّمَ وَلَحْمَ ٱلْخِنزِيرِ وَمَآ أُهِلَّ بِهِۦ لِغَيْرِ ٱللَّهِ ۖ فَمَنِ ٱضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَلَآ إِثْمَ عَلَيْهِ ۚ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
       "word": "ٱضْطُرَّ",
@@ -2395,6 +2489,7 @@
     },
     {
       "id": "ch06-s012",
+      "rules": ["wasl-start-kasrah"],
       "quran": "1:6",
       "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
       "word": "ٱهْدِنَا",
@@ -2420,6 +2515,7 @@
     },
     {
       "id": "ch06-s013",
+      "rules": ["wasl-start-kasrah"],
       "quran": "35:43",
       "ar": "ٱسْتِكْبَارًا فِى ٱلْأَرْضِ وَمَكْرَ ٱلسَّيِّئِ ۚ وَلَا يَحِيقُ ٱلْمَكْرُ ٱلسَّيِّئُ إِلَّا بِأَهْلِهِۦ ۚ فَهَلْ يَنظُرُونَ إِلَّا سُنَّتَ ٱلْأَوَّلِينَ ۚ فَلَن تَجِدَ لِسُنَّتِ ٱللَّهِ تَبْدِيلًا ۖ وَلَن تَجِدَ لِسُنَّتِ ٱللَّهِ تَحْوِيلًا",
       "word": "ٱسْتِكْبَارًا",
@@ -2445,6 +2541,7 @@
     },
     {
       "id": "ch06-s014",
+      "rules": ["wasl-start-kasrah"],
       "quran": "18:21",
       "ar": "إِذْ يَتَنَٰزَعُونَ بَيْنَهُمْ أَمْرَهُمْ ۖ فَقَالُوا۟ ٱبْنُوا۟ عَلَيْهِم بُنْيَٰنًا ۖ رَّبُّهُمْ أَعْلَمُ بِهِمْ",
       "word": "ٱبْنُوا۟",
@@ -2470,6 +2567,7 @@
     },
     {
       "id": "ch06-s015",
+      "rules": ["wasl-start-kasrah"],
       "quran": "10:71",
       "ar": "ثُمَّ لَا يَكُنْ أَمْرُكُمْ عَلَيْكُمْ غُمَّةً ثُمَّ ٱقْضُوٓا۟ إِلَىَّ وَلَا تُنظِرُونِ",
       "word": "ٱقْضُوٓا۟",
@@ -2495,6 +2593,7 @@
     },
     {
       "id": "ch06-s016",
+      "rules": ["wasl-start-kasrah"],
       "quran": "46:4",
       "ar": "قُلْ أَرَءَيْتُم مَّا تَدْعُونَ مِن دُونِ ٱللَّهِ أَرُونِى مَاذَا خَلَقُوا۟ مِنَ ٱلْأَرْضِ أَمْ لَهُمْ شِرْكٌ فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى بِكِتَٰبٍ مِّن قَبْلِ هَٰذَآ أَوْ أَثَٰرَةٍ مِّنْ عِلْمٍ إِن كُنتُمْ صَٰدِقِينَ",
       "word": "ٱئْتُونِى",
@@ -2520,6 +2619,7 @@
     },
     {
       "id": "ch06-s017",
+      "rules": ["hamzat-wasl"],
       "quran": "2:40",
       "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟ نِعْمَتِىَ ٱلَّتِىٓ أَنْعَمْتُ عَلَيْكُمْ وَأَوْفُوا۟ بِعَهْدِىٓ أُوفِ بِعَهْدِكُمْ وَإِيَّٰىَ فَٱرْهَبُونِ",
       "word": "ٱذْكُرُوا۟",
@@ -2545,6 +2645,7 @@
     },
     {
       "id": "ch06-s018",
+      "rules": ["hamzat-qat"],
       "quran": "112:1",
       "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
       "word": "أَحَدٌ",
@@ -2572,6 +2673,7 @@
   "exercises": [
     {
       "id": "ch06-e001",
+      "rules": ["hamzat-qat"],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -2601,6 +2703,7 @@
     },
     {
       "id": "ch06-e002",
+      "rules": ["hamzat-wasl"],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -2630,6 +2733,7 @@
     },
     {
       "id": "ch06-e003",
+      "rules": ["hamzat-qat"],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -2659,6 +2763,7 @@
     },
     {
       "id": "ch06-e004",
+      "rules": ["hamzat-wasl"],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -2688,6 +2793,7 @@
     },
     {
       "id": "ch06-e005",
+      "rules": ["hamzat-wasl"],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -2717,6 +2823,7 @@
     },
     {
       "id": "ch06-e006",
+      "rules": ["hamzat-wasl"],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -2746,6 +2853,7 @@
     },
     {
       "id": "ch06-e007",
+      "rules": ["hamzat-wasl"],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -2775,6 +2883,7 @@
     },
     {
       "id": "ch06-e008",
+      "rules": ["hamzat-qat"],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -2804,6 +2913,7 @@
     },
     {
       "id": "ch06-e009",
+      "rules": ["hamzat-qat"],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -2833,6 +2943,7 @@
     },
     {
       "id": "ch06-e010",
+      "rules": ["hamzat-wasl"],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -2862,6 +2973,7 @@
     },
     {
       "id": "ch06-e011",
+      "rules": ["saktah"],
       "task": "Task 1.2",
       "kind": "self",
       "prompt": {
@@ -2877,6 +2989,7 @@
     },
     {
       "id": "ch06-e012",
+      "rules": ["madd-natural"],
       "task": "Task 1.3",
       "kind": "self",
       "prompt": {
@@ -2893,6 +3006,7 @@
     },
     {
       "id": "ch06-e013",
+      "rules": ["hamzat-qat"],
       "task": "Task 2",
       "kind": "multi",
       "prompt": {
@@ -2960,6 +3074,7 @@
     },
     {
       "id": "ch06-e014",
+      "rules": ["hamzat-wasl"],
       "task": "Task 2",
       "kind": "multi",
       "prompt": {
@@ -3022,6 +3137,7 @@
     },
     {
       "id": "ch06-e015",
+      "rules": ["wasl-start-dammah"],
       "task": "Task 3",
       "kind": "choice",
       "prompt": {
@@ -3050,6 +3166,7 @@
     },
     {
       "id": "ch06-e016",
+      "rules": ["wasl-start-kasrah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3077,6 +3194,7 @@
     },
     {
       "id": "ch06-e017",
+      "rules": ["wasl-start-dammah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3104,6 +3222,7 @@
     },
     {
       "id": "ch06-e018",
+      "rules": ["wasl-start-kasrah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3131,6 +3250,7 @@
     },
     {
       "id": "ch06-e019",
+      "rules": ["wasl-start-kasrah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3158,6 +3278,7 @@
     },
     {
       "id": "ch06-e020",
+      "rules": ["wasl-start-kasrah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3185,6 +3306,7 @@
     },
     {
       "id": "ch06-e021",
+      "rules": ["wasl-start-kasrah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3212,6 +3334,7 @@
     },
     {
       "id": "ch06-e022",
+      "rules": ["wasl-start-dammah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3239,6 +3362,7 @@
     },
     {
       "id": "ch06-e023",
+      "rules": ["wasl-start-kasrah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3266,6 +3390,7 @@
     },
     {
       "id": "ch06-e024",
+      "rules": ["wasl-start-kasrah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {
@@ -3293,6 +3418,7 @@
     },
     {
       "id": "ch06-e025",
+      "rules": ["wasl-start-kasrah"],
       "task": "Task 4",
       "kind": "choice",
       "prompt": {

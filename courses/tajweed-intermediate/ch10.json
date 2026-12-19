@@ -384,6 +384,7 @@
     },
     {
       "id": "ch10-c043",
+      "rules": ["qalqalah-minor", "qalqalah-major"],
       "step": 1,
       "front": {
         "ar": "قْ طْ بْ جْ دْ",
@@ -402,6 +403,7 @@
     },
     {
       "id": "ch10-c019",
+      "rules": ["qalqalah-minor", "qalqalah-major"],
       "step": 1,
       "front": {
         "ar": "",
@@ -548,6 +550,7 @@
     },
     {
       "id": "ch10-c020",
+      "rules": ["qalqalah-major"],
       "step": 2,
       "front": {
         "ar": "",
@@ -565,6 +568,7 @@
     },
     {
       "id": "ch10-c021",
+      "rules": ["qalqalah-minor"],
       "step": 2,
       "front": {
         "ar": "",
@@ -582,6 +586,7 @@
     },
     {
       "id": "ch10-c022",
+      "rules": ["qalqalah-minor"],
       "step": 2,
       "front": {
         "ar": "",
@@ -598,6 +603,7 @@
     },
     {
       "id": "ch10-c042",
+      "rules": ["qalqalah-minor", "qalqalah-major"],
       "step": 2,
       "front": {
         "ar": "",
@@ -614,6 +620,7 @@
     },
     {
       "id": "ch10-c014",
+      "rules": ["qalqalah-minor", "qalqalah-major"],
       "step": 3,
       "front": {
         "ar": "قَالَ فَٱهْبِطْ مِنْهَا",
@@ -633,6 +640,7 @@
     },
     {
       "id": "ch10-c015",
+      "rules": ["qalqalah-major"],
       "step": 3,
       "front": {
         "ar": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
@@ -652,6 +660,7 @@
     },
     {
       "id": "ch10-c016",
+      "rules": ["qalqalah-minor", "qalqalah-major"],
       "step": 3,
       "front": {
         "ar": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ",
@@ -670,6 +679,7 @@
     },
     {
       "id": "ch10-c017",
+      "rules": ["qalqalah-minor", "qalqalah-major"],
       "step": 3,
       "front": {
         "ar": "كَذَٰلِكَ نَطْبَعُ عَلَىٰ قُلُوبِ ٱلْمُعْتَدِينَ",
@@ -688,6 +698,7 @@
     },
     {
       "id": "ch10-c023",
+      "rules": ["qalqalah-major"],
       "step": 3,
       "front": {
         "ar": "بِٱلْحَقِّ",
@@ -706,6 +717,7 @@
     },
     {
       "id": "ch10-c024",
+      "rules": ["qalqalah-major"],
       "step": 3,
       "front": {
         "ar": "قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ",
@@ -724,6 +736,7 @@
     },
     {
       "id": "ch10-c025",
+      "rules": ["qalqalah-major"],
       "step": 3,
       "front": {
         "ar": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ",
@@ -742,6 +755,7 @@
     },
     {
       "id": "ch10-c026",
+      "rules": ["qalqalah-major"],
       "step": 3,
       "front": {
         "ar": "بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى تَكْذِيبٍ",
@@ -761,6 +775,7 @@
     },
     {
       "id": "ch10-c027",
+      "rules": ["qalqalah-minor"],
       "step": 3,
       "front": {
         "ar": "لَقَدْ خَلَقْنَا",
@@ -779,6 +794,7 @@
     },
     {
       "id": "ch10-c028",
+      "rules": ["qalqalah-minor"],
       "step": 3,
       "front": {
         "ar": "فِىٓ أَحْسَنِ تَقْوِيمٍ",
@@ -797,6 +813,7 @@
     },
     {
       "id": "ch10-c029",
+      "rules": ["qalqalah-minor"],
       "step": 3,
       "front": {
         "ar": "فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ",
@@ -815,6 +832,7 @@
     },
     {
       "id": "ch10-c037",
+      "rules": ["qalqalah-none"],
       "step": 3,
       "front": {
         "ar": "لَخَٰطِـِٔينَ",
@@ -833,6 +851,7 @@
     },
     {
       "id": "ch10-c038",
+      "rules": ["qalqalah-none"],
       "step": 3,
       "front": {
         "ar": "قَالَ أَبُوهُمْ",
@@ -851,6 +870,7 @@
     },
     {
       "id": "ch10-c039",
+      "rules": ["qalqalah-minor"],
       "step": 3,
       "front": {
         "ar": "وَتَصَدَّقْ عَلَيْنَآ",
@@ -869,6 +889,7 @@
     },
     {
       "id": "ch10-c040",
+      "rules": ["qalqalah-minor"],
       "step": 3,
       "front": {
         "ar": "أَفَتَطْمَعُونَ",
@@ -888,6 +909,7 @@
     },
     {
       "id": "ch10-c041",
+      "rules": ["qalqalah-major"],
       "step": 3,
       "front": {
         "ar": "قَالَ لَا تَثْرِيبَ",
@@ -906,6 +928,7 @@
     },
     {
       "id": "ch10-c030",
+      "rules": ["qalqalah-none"],
       "step": 4,
       "front": {
         "ar": "",
@@ -923,6 +946,7 @@
     },
     {
       "id": "ch10-c031",
+      "rules": ["qalqalah-minor"],
       "step": 4,
       "front": {
         "ar": "خَلَقْنَا",
@@ -942,6 +966,7 @@
     },
     {
       "id": "ch10-c032",
+      "rules": ["qalqalah-minor"],
       "step": 4,
       "front": {
         "ar": "عَبْدِهِۦ",
@@ -961,6 +986,7 @@
     },
     {
       "id": "ch10-c033",
+      "rules": ["qalqalah-none"],
       "step": 4,
       "front": {
         "ar": "",
@@ -977,6 +1003,7 @@
     },
     {
       "id": "ch10-c034",
+      "rules": ["qalqalah-none"],
       "step": 4,
       "front": {
         "ar": "إِيَّاكَ نَعْبُدُ",
@@ -995,6 +1022,7 @@
     },
     {
       "id": "ch10-c035",
+      "rules": ["qalqalah-none"],
       "step": 4,
       "front": {
         "ar": "إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ",
@@ -1013,6 +1041,7 @@
     },
     {
       "id": "ch10-c036",
+      "rules": ["qalqalah-none"],
       "step": 4,
       "front": {
         "ar": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى",
@@ -1108,6 +1137,7 @@
     },
     {
       "id": "ch10-q011",
+      "rules": ["qalqalah-minor", "qalqalah-major"],
       "step": 1,
       "prompt": {
         "en": "How many degrees of Qalqalah does the book teach?",
@@ -1233,6 +1263,7 @@
     },
     {
       "id": "ch10-q007",
+      "rules": ["qalqalah-minor", "qalqalah-major"],
       "step": 3,
       "prompt": {
         "en": "When does the ط get Qalqalah?",
@@ -1259,6 +1290,7 @@
     },
     {
       "id": "ch10-q008",
+      "rules": ["qalqalah-major"],
       "step": 3,
       "prompt": {
         "en": "When does the final ق get Qalqalah?",
@@ -1285,6 +1317,7 @@
     },
     {
       "id": "ch10-q009",
+      "rules": ["qalqalah-minor"],
       "step": 3,
       "prompt": {
         "en": "Which letter gets Qalqalah even when you continue reading?",
@@ -1311,6 +1344,7 @@
     },
     {
       "id": "ch10-q026",
+      "rules": ["qalqalah-major"],
       "step": 3,
       "prompt": {
         "en": "Which Qalqalah case can be dropped, and when?",
@@ -1337,6 +1371,7 @@
     },
     {
       "id": "ch10-q029",
+      "rules": ["qalqalah-none"],
       "step": 3,
       "prompt": {
         "en": "Read the two words together, stopping only at the end of the fragment. Is there Qalqalah?",
@@ -1360,6 +1395,7 @@
     },
     {
       "id": "ch10-q012",
+      "rules": ["qalqalah-major"],
       "step": 3,
       "prompt": {
         "en": "You stop here. Which degree on the ق?",
@@ -1386,6 +1422,7 @@
     },
     {
       "id": "ch10-q013",
+      "rules": ["qalqalah-major"],
       "step": 3,
       "prompt": {
         "en": "Stopping at the end of the āyah: degree on the final د?",
@@ -1409,6 +1446,7 @@
     },
     {
       "id": "ch10-q014",
+      "rules": ["qalqalah-minor"],
       "step": 3,
       "prompt": {
         "en": "Which degree on the ق?",
@@ -1435,6 +1473,7 @@
     },
     {
       "id": "ch10-q015",
+      "rules": ["qalqalah-minor"],
       "step": 3,
       "prompt": {
         "en": "You read on without stopping. Degree on the د of لَقَدْ?",
@@ -1458,6 +1497,7 @@
     },
     {
       "id": "ch10-q016",
+      "rules": ["qalqalah-minor"],
       "step": 3,
       "prompt": {
         "en": "Which degree on the ب?",
@@ -1484,6 +1524,7 @@
     },
     {
       "id": "ch10-q023",
+      "rules": ["qalqalah-none"],
       "step": 3,
       "prompt": {
         "en": "Qalqalah on the ط?",
@@ -1507,6 +1548,7 @@
     },
     {
       "id": "ch10-q024",
+      "rules": ["qalqalah-minor"],
       "step": 3,
       "prompt": {
         "en": "Qalqalah on the ط?",
@@ -1533,6 +1575,7 @@
     },
     {
       "id": "ch10-q027",
+      "rules": ["qalqalah-none"],
       "step": 3,
       "prompt": {
         "en": "Does this āyah contain Qalqalah?",
@@ -1559,6 +1602,7 @@
     },
     {
       "id": "ch10-q028",
+      "rules": ["qalqalah-minor"],
       "step": 3,
       "prompt": {
         "en": "Where is the Qalqalah?",
@@ -1585,6 +1629,7 @@
     },
     {
       "id": "ch10-q030",
+      "rules": ["qalqalah-major"],
       "step": 3,
       "prompt": {
         "en": "When do the ج letters get Qalqalah?",
@@ -1611,6 +1656,7 @@
     },
     {
       "id": "ch10-q031",
+      "rules": ["qalqalah-major"],
       "step": 3,
       "prompt": {
         "en": "You stop at عَمِيقٍ. Which degree on the ق?",
@@ -1634,6 +1680,7 @@
     },
     {
       "id": "ch10-q032",
+      "rules": ["qalqalah-major"],
       "step": 3,
       "prompt": {
         "en": "Qalqalah in this āyah?",
@@ -1660,6 +1707,7 @@
     },
     {
       "id": "ch10-q017",
+      "rules": ["qalqalah-none"],
       "step": 4,
       "prompt": {
         "en": "You do NOT stop at وَٱلْحَجِّ. Qalqalah on the ج?",
@@ -1683,6 +1731,7 @@
     },
     {
       "id": "ch10-q018",
+      "rules": ["qalqalah-minor"],
       "step": 4,
       "prompt": {
         "en": "Which vowel-colouring mistake does the book warn against on the قْ here?",
@@ -1709,6 +1758,7 @@
     },
     {
       "id": "ch10-q019",
+      "rules": ["qalqalah-none"],
       "step": 4,
       "prompt": {
         "en": "Should the عْ get Qalqalah?",
@@ -1732,6 +1782,7 @@
     },
     {
       "id": "ch10-q020",
+      "rules": ["qalqalah-none"],
       "step": 4,
       "prompt": {
         "en": "The سْ and كْ have sukūn. Qalqalah on them?",
@@ -1758,6 +1809,7 @@
     },
     {
       "id": "ch10-q021",
+      "rules": ["qalqalah-none"],
       "step": 4,
       "prompt": {
         "en": "Should the تْ get Qalqalah?",
@@ -1781,6 +1833,7 @@
     },
     {
       "id": "ch10-q022",
+      "rules": ["qalqalah-none"],
       "step": 4,
       "prompt": {
         "en": "Applying Qalqalah to a non-Qalqalah letter is...",
@@ -1806,6 +1859,7 @@
     },
     {
       "id": "ch10-q025",
+      "rules": ["qalqalah-none"],
       "step": 4,
       "prompt": {
         "en": "Statement: 'Qalqalah is always applied on letters with sukūn.'",
@@ -1830,6 +1884,7 @@
   "spot": [
     {
       "id": "ch10-s001",
+      "rules": ["qalqalah-minor", "qalqalah-major"],
       "quran": "7:13",
       "ar": "قَالَ فَٱهْبِطْ مِنْهَا فَمَا يَكُونُ لَكَ أَن تَتَكَبَّرَ فِيهَا فَٱخْرُجْ إِنَّكَ مِنَ ٱلصَّٰغِرِينَ",
       "word": "فَٱهْبِطْ",
@@ -1855,6 +1910,7 @@
     },
     {
       "id": "ch10-s002",
+      "rules": ["qalqalah-major"],
       "quran": "113:1",
       "ar": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
       "word": "ٱلْفَلَقِ",
@@ -1880,6 +1936,7 @@
     },
     {
       "id": "ch10-s003",
+      "rules": ["qalqalah-minor"],
       "quran": "90:1",
       "ar": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ",
       "word": "أُقْسِمُ",
@@ -1905,6 +1962,7 @@
     },
     {
       "id": "ch10-s004",
+      "rules": ["qalqalah-major"],
       "quran": "10:74",
       "ar": "ثُمَّ بَعَثْنَا مِنۢ بَعْدِهِۦ رُسُلًا إِلَىٰ قَوْمِهِمْ فَجَآءُوهُم بِٱلْبَيِّنَٰتِ فَمَا كَانُوا۟ لِيُؤْمِنُوا۟ بِمَا كَذَّبُوا۟ بِهِۦ مِن قَبْلُ ۚ كَذَٰلِكَ نَطْبَعُ عَلَىٰ قُلُوبِ ٱلْمُعْتَدِينَ",
       "word": "قُلُوبِ",
@@ -1930,6 +1988,7 @@
     },
     {
       "id": "ch10-s005",
+      "rules": ["qalqalah-major"],
       "quran": "50:19",
       "ar": "وَجَآءَتْ سَكْرَةُ ٱلْمَوْتِ بِٱلْحَقِّ ۖ ذَٰلِكَ مَا كُنتَ مِنْهُ تَحِيدُ",
       "word": "بِٱلْحَقِّ",
@@ -1955,6 +2014,7 @@
     },
     {
       "id": "ch10-s006",
+      "rules": ["qalqalah-major"],
       "quran": "2:189",
       "ar": "۞ يَسْـَٔلُونَكَ عَنِ ٱلْأَهِلَّةِ ۖ قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ ۗ وَلَيْسَ ٱلْبِرُّ بِأَن تَأْتُوا۟ ٱلْبُيُوتَ مِن ظُهُورِهَا وَلَٰكِنَّ ٱلْبِرَّ مَنِ ٱتَّقَىٰ ۗ وَأْتُوا۟ ٱلْبُيُوتَ مِنْ أَبْوَٰبِهَا ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ",
       "word": "وَٱلْحَجِّ",
@@ -1980,6 +2040,7 @@
     },
     {
       "id": "ch10-s007",
+      "rules": ["qalqalah-major"],
       "quran": "85:14",
       "ar": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ",
       "word": "ٱلْوَدُودُ",
@@ -2005,6 +2066,7 @@
     },
     {
       "id": "ch10-s008",
+      "rules": ["qalqalah-minor"],
       "quran": "53:10",
       "ar": "فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ مَآ أَوْحَىٰ",
       "word": "عَبْدِهِۦ",
@@ -2030,6 +2092,7 @@
     },
     {
       "id": "ch10-s009",
+      "rules": ["qalqalah-minor"],
       "quran": "12:88",
       "ar": "فَلَمَّا دَخَلُوا۟ عَلَيْهِ قَالُوا۟ يَٰٓأَيُّهَا ٱلْعَزِيزُ مَسَّنَا وَأَهْلَنَا ٱلضُّرُّ وَجِئْنَا بِبِضَٰعَةٍ مُّزْجَىٰةٍ فَأَوْفِ لَنَا ٱلْكَيْلَ وَتَصَدَّقْ عَلَيْنَآ ۖ إِنَّ ٱللَّهَ يَجْزِى ٱلْمُتَصَدِّقِينَ",
       "word": "وَتَصَدَّقْ",
@@ -2055,6 +2118,7 @@
     },
     {
       "id": "ch10-s010",
+      "rules": ["qalqalah-minor"],
       "quran": "95:4",
       "ar": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ",
       "word": "لَقَدْ",
@@ -2080,6 +2144,7 @@
     },
     {
       "id": "ch10-s011",
+      "rules": ["qalqalah-minor"],
       "quran": "2:75",
       "ar": "۞ أَفَتَطْمَعُونَ أَن يُؤْمِنُوا۟ لَكُمْ وَقَدْ كَانَ فَرِيقٌ مِّنْهُمْ يَسْمَعُونَ كَلَٰمَ ٱللَّهِ ثُمَّ يُحَرِّفُونَهُۥ مِنۢ بَعْدِ مَا عَقَلُوهُ وَهُمْ يَعْلَمُونَ",
       "word": "أَفَتَطْمَعُونَ",
@@ -2105,6 +2170,7 @@
     },
     {
       "id": "ch10-s012",
+      "rules": ["qalqalah-minor"],
       "quran": "95:4",
       "ar": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ",
       "word": "تَقْوِيمٍ",
@@ -2130,6 +2196,7 @@
     },
     {
       "id": "ch10-s013",
+      "rules": ["qalqalah-none"],
       "quran": "85:19",
       "ar": "بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى تَكْذِيبٍ",
       "word": "تَكْذِيبٍ",
@@ -2155,6 +2222,7 @@
     },
     {
       "id": "ch10-s014",
+      "rules": ["qalqalah-none"],
       "quran": "2:34",
       "ar": "وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ وَكَانَ مِنَ ٱلْكَٰفِرِينَ",
       "word": "وَٱسْتَكْبَرَ",
@@ -2180,6 +2248,7 @@
     },
     {
       "id": "ch10-s015",
+      "rules": ["qalqalah-none"],
       "quran": "92:17",
       "ar": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى",
       "word": "ٱلْأَتْقَى",
@@ -2205,6 +2274,7 @@
     },
     {
       "id": "ch10-s016",
+      "rules": ["qalqalah-none"],
       "quran": "12:91",
       "ar": "قَالُوا۟ تَٱللَّهِ لَقَدْ ءَاثَرَكَ ٱللَّهُ عَلَيْنَا وَإِن كُنَّا لَخَٰطِـِٔينَ",
       "word": "لَخَٰطِـِٔينَ",
@@ -2230,6 +2300,7 @@
     },
     {
       "id": "ch10-s017",
+      "rules": ["qalqalah-none"],
       "quran": "12:94",
       "ar": "وَلَمَّا فَصَلَتِ ٱلْعِيرُ قَالَ أَبُوهُمْ إِنِّى لَأَجِدُ رِيحَ يُوسُفَ ۖ لَوْلَآ أَن تُفَنِّدُونِ",
       "word": "أَبُوهُمْ",
@@ -2255,6 +2326,7 @@
     },
     {
       "id": "ch10-s018",
+      "rules": ["qalqalah-none"],
       "quran": "12:92",
       "ar": "قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ ۖ يَغْفِرُ ٱللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
       "word": "تَثْرِيبَ",
@@ -2306,6 +2378,7 @@
     },
     {
       "id": "ch10-e002",
+      "rules": ["qalqalah-none"],
       "task": "Task 1.2",
       "kind": "choice",
       "prompt": {
@@ -2330,6 +2403,7 @@
     },
     {
       "id": "ch10-e003",
+      "rules": ["qalqalah-minor", "qalqalah-major"],
       "task": "Task 1.3",
       "kind": "choice",
       "prompt": {
@@ -2378,6 +2452,7 @@
     },
     {
       "id": "ch10-e005",
+      "rules": ["qalqalah-none"],
       "task": "Task 1.5",
       "kind": "choice",
       "prompt": {
@@ -2402,6 +2477,7 @@
     },
     {
       "id": "ch10-e006",
+      "rules": ["qalqalah-none"],
       "task": "Task 3.1",
       "kind": "choice",
       "quran": "78:36",
@@ -2427,6 +2503,7 @@
     },
     {
       "id": "ch10-e007",
+      "rules": ["qalqalah-none"],
       "task": "Task 4.1",
       "kind": "choice",
       "quran": "78:31-32",
@@ -2452,6 +2529,7 @@
     },
     {
       "id": "ch10-e008",
+      "rules": ["qalqalah-minor"],
       "task": "Task 4.2",
       "kind": "multi",
       "quran": "40:34",
@@ -2503,6 +2581,7 @@
     },
     {
       "id": "ch10-e009",
+      "rules": ["qalqalah-major"],
       "task": "Task 4.3",
       "kind": "multi",
       "quran": "48:17",
@@ -2543,6 +2622,7 @@
     },
     {
       "id": "ch10-e010",
+      "rules": ["qalqalah-major"],
       "task": "Task 4.4",
       "kind": "multi",
       "quran": "40:75",
@@ -2588,6 +2668,7 @@
     },
     {
       "id": "ch10-e011",
+      "rules": ["qalqalah-major"],
       "task": "Task 4.5",
       "kind": "multi",
       "quran": "22:27",

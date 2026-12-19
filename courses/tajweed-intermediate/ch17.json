@@ -388,6 +388,7 @@
   "cards": [
     {
       "id": "ch17-c002",
+      "rules": ["heavy-letters"],
       "step": 1,
       "front": {
         "ar": "",
@@ -405,6 +406,7 @@
     },
     {
       "id": "ch17-c013",
+      "rules": ["light-letters", "heavy-letters"],
       "step": 1,
       "front": {
         "ar": "",
@@ -422,6 +424,7 @@
     },
     {
       "id": "ch17-c001",
+      "rules": ["heavy-letters", "light-letters"],
       "step": 2,
       "front": {
         "ar": "",
@@ -439,6 +442,7 @@
     },
     {
       "id": "ch17-c003",
+      "rules": ["heavy-letters"],
       "step": 2,
       "front": {
         "ar": "",
@@ -455,6 +459,7 @@
     },
     {
       "id": "ch17-c005",
+      "rules": ["heavy-letters"],
       "step": 2,
       "front": {
         "ar": "",
@@ -471,6 +476,7 @@
     },
     {
       "id": "ch17-c008",
+      "rules": ["alif-heavy", "alif-light"],
       "step": 2,
       "front": {
         "ar": "",
@@ -487,6 +493,7 @@
     },
     {
       "id": "ch17-c033",
+      "rules": ["heavy-letters", "light-letters"],
       "step": 2,
       "front": {
         "ar": "خَلَقَ",
@@ -505,6 +512,7 @@
     },
     {
       "id": "ch17-c035",
+      "rules": ["dad"],
       "step": 2,
       "front": {
         "ar": "",
@@ -522,6 +530,7 @@
     },
     {
       "id": "ch17-c036",
+      "rules": ["dad"],
       "step": 2,
       "front": {
         "ar": "وَالضَّادُ مِنْ حَافَتِهِ إِذْ وَلِيَا الْأَضْرَاسَ مِنْ أَيْسَرَ أَوْ يُمْنَاهَا",
@@ -539,6 +548,7 @@
     },
     {
       "id": "ch17-c037",
+      "rules": ["dad"],
       "step": 2,
       "front": {
         "ar": "",
@@ -556,6 +566,7 @@
     },
     {
       "id": "ch17-c038",
+      "rules": ["dad", "heavy-letters"],
       "step": 2,
       "front": {
         "ar": "",
@@ -573,6 +584,7 @@
     },
     {
       "id": "ch17-c031",
+      "rules": ["lam-allah-heavy"],
       "step": 3,
       "front": {
         "ar": "سُبْحَٰنَكَ ٱللَّهُمَّ",
@@ -591,6 +603,7 @@
     },
     {
       "id": "ch17-c032",
+      "rules": ["lam-allah-light"],
       "step": 3,
       "front": {
         "ar": "قُلِ ٱللَّهُ",
@@ -609,6 +622,7 @@
     },
     {
       "id": "ch17-c014",
+      "rules": ["alif-light"],
       "step": 3,
       "front": {
         "ar": "ٱلْعَٰلَمِينَ",
@@ -628,6 +642,7 @@
     },
     {
       "id": "ch17-c018",
+      "rules": ["light-letters"],
       "step": 3,
       "front": {
         "ar": "وَأَسَرُّوا۟",
@@ -646,6 +661,7 @@
     },
     {
       "id": "ch17-c019",
+      "rules": ["heavy-letters"],
       "step": 3,
       "front": {
         "ar": "وَأَصَرُّوا۟",
@@ -664,6 +680,7 @@
     },
     {
       "id": "ch17-c027",
+      "rules": ["alif-light"],
       "step": 3,
       "front": {
         "ar": "حَٰفِظُونَ",
@@ -683,6 +700,7 @@
     },
     {
       "id": "ch17-c028",
+      "rules": ["alif-heavy"],
       "step": 3,
       "front": {
         "ar": "خَٰلِدِينَ",
@@ -702,6 +720,7 @@
     },
     {
       "id": "ch17-c029",
+      "rules": ["light-letters"],
       "step": 3,
       "front": {
         "ar": "دَلَّهُمْ",
@@ -720,6 +739,7 @@
     },
     {
       "id": "ch17-c006",
+      "rules": ["heavy-letters"],
       "step": 3,
       "front": {
         "ar": "ٱلطَّآمَّةُ",
@@ -738,6 +758,7 @@
     },
     {
       "id": "ch17-c007",
+      "rules": ["heavy-letters"],
       "step": 3,
       "front": {
         "ar": "صِرَٰطَ",
@@ -756,6 +777,7 @@
     },
     {
       "id": "ch17-c017",
+      "rules": ["heavy-letters", "alif-heavy"],
       "step": 3,
       "front": {
         "ar": "طَابَ",
@@ -774,6 +796,7 @@
     },
     {
       "id": "ch17-c021",
+      "rules": ["alif-heavy"],
       "step": 3,
       "front": {
         "ar": "صَاحِبُكُمْ",
@@ -793,6 +816,7 @@
     },
     {
       "id": "ch17-c023",
+      "rules": ["alif-heavy"],
       "step": 3,
       "front": {
         "ar": "ظَٰلِمُونَ",
@@ -812,6 +836,7 @@
     },
     {
       "id": "ch17-c026",
+      "rules": ["alif-heavy"],
       "step": 3,
       "front": {
         "ar": "قَٰدِرِينَ",
@@ -831,6 +856,7 @@
     },
     {
       "id": "ch17-c009",
+      "rules": ["alif-heavy"],
       "step": 3,
       "front": {
         "ar": "قَالَ",
@@ -850,6 +876,7 @@
     },
     {
       "id": "ch17-c010",
+      "rules": ["alif-light"],
       "step": 3,
       "front": {
         "ar": "كَانَ",
@@ -869,6 +896,7 @@
     },
     {
       "id": "ch17-c016",
+      "rules": ["alif-light"],
       "step": 3,
       "front": {
         "ar": "تَابَ",
@@ -887,6 +915,7 @@
     },
     {
       "id": "ch17-c020",
+      "rules": ["alif-light"],
       "step": 3,
       "front": {
         "ar": "سَادَتَنَا",
@@ -906,6 +935,7 @@
     },
     {
       "id": "ch17-c022",
+      "rules": ["alif-light"],
       "step": 3,
       "front": {
         "ar": "ذَٰلِكَ",
@@ -925,6 +955,7 @@
     },
     {
       "id": "ch17-c025",
+      "rules": ["alif-light"],
       "step": 3,
       "front": {
         "ar": "كَادُوا۟",
@@ -944,6 +975,7 @@
     },
     {
       "id": "ch17-c030",
+      "rules": ["alif-heavy", "ra-heavy"],
       "step": 3,
       "front": {
         "ar": "ٱلْأَبْرَارَ",
@@ -963,6 +995,7 @@
     },
     {
       "id": "ch17-c045",
+      "rules": ["dad"],
       "step": 3,
       "front": {
         "ar": "فَقَدْ ضَلَّ",
@@ -983,6 +1016,7 @@
     },
     {
       "id": "ch17-c015",
+      "rules": ["light-letters", "heavy-letters"],
       "step": 4,
       "front": {
         "ar": "حَيْثُ خَرَجْتَ",
@@ -1002,6 +1036,7 @@
     },
     {
       "id": "ch17-c024",
+      "rules": ["heavy-letters"],
       "step": 4,
       "front": {
         "ar": "مَحْظُورًا",
@@ -1020,6 +1055,7 @@
     },
     {
       "id": "ch17-c004",
+      "rules": ["heavy-letters"],
       "step": 4,
       "front": {
         "ar": "خَيْرٌ",
@@ -1039,6 +1075,7 @@
     },
     {
       "id": "ch17-c011",
+      "rules": ["light-letters"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1056,6 +1093,7 @@
     },
     {
       "id": "ch17-c012",
+      "rules": ["alif-heavy"],
       "step": 4,
       "front": {
         "ar": "ٱلضَّآلِّينَ",
@@ -1074,6 +1112,7 @@
     },
     {
       "id": "ch17-c034",
+      "rules": ["alif-light"],
       "step": 4,
       "front": {
         "ar": "وَحَاذِرَنْ تَفْخِيمَ لَفْظِ الْأَلِفِ",
@@ -1091,6 +1130,7 @@
     },
     {
       "id": "ch17-c039",
+      "rules": ["dad"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1109,6 +1149,7 @@
     },
     {
       "id": "ch17-c040",
+      "rules": ["dad"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1127,6 +1168,7 @@
     },
     {
       "id": "ch17-c041",
+      "rules": ["dad"],
       "step": 4,
       "front": {
         "ar": "",
@@ -1145,6 +1187,7 @@
     },
     {
       "id": "ch17-c042",
+      "rules": ["dad"],
       "step": 4,
       "front": {
         "ar": "ٱلضَّآلِّينَ",
@@ -1165,6 +1208,7 @@
     },
     {
       "id": "ch17-c043",
+      "rules": ["dad"],
       "step": 4,
       "front": {
         "ar": "يَوْمَئِذٍ نَّاضِرَةٌ",
@@ -1185,6 +1229,7 @@
     },
     {
       "id": "ch17-c044",
+      "rules": ["heavy-letters"],
       "step": 4,
       "front": {
         "ar": "ظَلَّ",
@@ -1204,6 +1249,7 @@
     },
     {
       "id": "ch17-c046",
+      "rules": ["dad-zha"],
       "step": 4,
       "front": {
         "ar": "أَنقَضَ ظَهْرَكَ",
@@ -1224,6 +1270,7 @@
     },
     {
       "id": "ch17-c047",
+      "rules": ["dad-zha"],
       "step": 4,
       "front": {
         "ar": "يَعَضُّ ٱلظَّالِمُ",
@@ -1244,6 +1291,7 @@
     },
     {
       "id": "ch17-c048",
+      "rules": ["dad"],
       "step": 4,
       "front": {
         "ar": "وَالضَّادَ بِاسْتِطَالَةٍ وَمَخْرَجِ مَيِّزْ مِنَ الظَّاءِ",
@@ -1262,6 +1310,7 @@
     },
     {
       "id": "ch17-c049",
+      "rules": ["dad"],
       "step": 4,
       "front": {
         "ar": "قَضَىٰٓ",
@@ -1284,6 +1333,7 @@
   "quiz": [
     {
       "id": "ch17-q010",
+      "rules": ["heavy-letters"],
       "step": 1,
       "prompt": {
         "en": "Which of these letters is NOT heavy?",
@@ -1309,6 +1359,7 @@
     },
     {
       "id": "ch17-q011",
+      "rules": ["heavy-letters"],
       "step": 2,
       "prompt": {
         "en": "How do you make a letter heavy?",
@@ -1334,6 +1385,7 @@
     },
     {
       "id": "ch17-q012",
+      "rules": ["alif-light"],
       "step": 2,
       "prompt": {
         "en": "An alif after a light letter sounds like the \"a\" in…",
@@ -1356,6 +1408,7 @@
     },
     {
       "id": "ch17-q022",
+      "rules": ["dad"],
       "step": 2,
       "prompt": {
         "en": "Where is ض made?",
@@ -1381,6 +1434,7 @@
     },
     {
       "id": "ch17-q023",
+      "rules": ["dad"],
       "step": 2,
       "prompt": {
         "en": "Which side(s) of the tongue may be used for ض?",
@@ -1406,6 +1460,7 @@
     },
     {
       "id": "ch17-q026",
+      "rules": ["dad", "heavy-letters"],
       "step": 2,
       "prompt": {
         "en": "ض is…",
@@ -1431,6 +1486,7 @@
     },
     {
       "id": "ch17-q016",
+      "rules": ["lam-allah-heavy"],
       "step": 3,
       "prompt": {
         "en": "The lām of Allāh here is…",
@@ -1454,6 +1510,7 @@
     },
     {
       "id": "ch17-q017",
+      "rules": ["lam-allah-light"],
       "step": 3,
       "prompt": {
         "en": "The lām of Allāh here is…",
@@ -1477,6 +1534,7 @@
     },
     {
       "id": "ch17-q003",
+      "rules": ["alif-light"],
       "step": 3,
       "prompt": {
         "en": "How is the \"a\" after ع?",
@@ -1500,6 +1558,7 @@
     },
     {
       "id": "ch17-q006",
+      "rules": ["heavy-letters"],
       "step": 3,
       "prompt": {
         "en": "The fatḥah on ص here is…",
@@ -1523,6 +1582,7 @@
     },
     {
       "id": "ch17-q007",
+      "rules": ["light-letters"],
       "step": 3,
       "prompt": {
         "en": "The fatḥah on س here is…",
@@ -1546,6 +1606,7 @@
     },
     {
       "id": "ch17-q019",
+      "rules": ["alif-heavy"],
       "step": 3,
       "prompt": {
         "en": "The alif after خ here is…",
@@ -1569,6 +1630,7 @@
     },
     {
       "id": "ch17-q020",
+      "rules": ["alif-light"],
       "step": 3,
       "prompt": {
         "en": "The alif after ح here is…",
@@ -1592,6 +1654,7 @@
     },
     {
       "id": "ch17-q004",
+      "rules": ["alif-heavy", "heavy-letters"],
       "step": 3,
       "prompt": {
         "en": "How is this word read?",
@@ -1618,6 +1681,7 @@
     },
     {
       "id": "ch17-q008",
+      "rules": ["heavy-letters"],
       "step": 3,
       "prompt": {
         "en": "How heavy is ظ here?",
@@ -1641,6 +1705,7 @@
     },
     {
       "id": "ch17-q009",
+      "rules": ["heavy-letters"],
       "step": 3,
       "prompt": {
         "en": "How heavy is ص here?",
@@ -1664,6 +1729,7 @@
     },
     {
       "id": "ch17-q001",
+      "rules": ["alif-heavy"],
       "step": 3,
       "prompt": {
         "en": "Is the alif heavy or light here?",
@@ -1687,6 +1753,7 @@
     },
     {
       "id": "ch17-q002",
+      "rules": ["alif-light"],
       "step": 3,
       "prompt": {
         "en": "Is the alif heavy or light here?",
@@ -1710,6 +1777,7 @@
     },
     {
       "id": "ch17-q005",
+      "rules": ["alif-light"],
       "step": 3,
       "prompt": {
         "en": "How is this word read?",
@@ -1736,6 +1804,7 @@
     },
     {
       "id": "ch17-q015",
+      "rules": ["ra-heavy", "alif-heavy"],
       "step": 3,
       "prompt": {
         "en": "The alif after the first rā is…",
@@ -1759,6 +1828,7 @@
     },
     {
       "id": "ch17-q030",
+      "rules": ["dad"],
       "step": 3,
       "prompt": {
         "en": "Correct reading?",
@@ -1785,6 +1855,7 @@
     },
     {
       "id": "ch17-q033",
+      "rules": ["dad", "alif-heavy"],
       "step": 3,
       "prompt": {
         "en": "Which reading is correct?",
@@ -1811,6 +1882,7 @@
     },
     {
       "id": "ch17-q014",
+      "rules": ["heavy-letters"],
       "step": 4,
       "prompt": {
         "en": "Which first letter is heavy here?",
@@ -1837,6 +1909,7 @@
     },
     {
       "id": "ch17-q021",
+      "rules": ["light-letters"],
       "step": 4,
       "prompt": {
         "en": "Which letter and weight is this?",
@@ -1860,6 +1933,7 @@
     },
     {
       "id": "ch17-q013",
+      "rules": ["alif-heavy"],
       "step": 4,
       "prompt": {
         "en": "Do the madd and shaddah change the alif here?",
@@ -1883,6 +1957,7 @@
     },
     {
       "id": "ch17-q018",
+      "rules": ["light-letters"],
       "step": 4,
       "prompt": {
         "en": "Hamzah with fatḥah (أَ) is…",
@@ -1905,6 +1980,7 @@
     },
     {
       "id": "ch17-q024",
+      "rules": ["dad"],
       "step": 4,
       "prompt": {
         "en": "The most common ض mistake?",
@@ -1927,6 +2003,7 @@
     },
     {
       "id": "ch17-q025",
+      "rules": ["dad"],
       "step": 4,
       "prompt": {
         "en": "Your ض sounds like ظ or a heavy \"z\". Most likely cause?",
@@ -1949,6 +2026,7 @@
     },
     {
       "id": "ch17-q027",
+      "rules": ["dad"],
       "step": 4,
       "prompt": {
         "en": "Which letter is this, and what does the word mean?",
@@ -1972,6 +2050,7 @@
     },
     {
       "id": "ch17-q028",
+      "rules": ["heavy-letters"],
       "step": 4,
       "prompt": {
         "en": "Which letter is this, and what does the word mean?",
@@ -1995,6 +2074,7 @@
     },
     {
       "id": "ch17-q029",
+      "rules": ["heavy-letters"],
       "step": 4,
       "prompt": {
         "en": "Which letter is this, and where is it made?",
@@ -2018,6 +2098,7 @@
     },
     {
       "id": "ch17-q031",
+      "rules": ["dad-zha"],
       "step": 4,
       "prompt": {
         "en": "ض meets ظ here. What do you do?",
@@ -2041,6 +2122,7 @@
     },
     {
       "id": "ch17-q032",
+      "rules": ["dad"],
       "step": 4,
       "prompt": {
         "en": "What does this line of al-Jazariyyah ask?",
@@ -2065,6 +2147,7 @@
   "spot": [
     {
       "id": "ch17-s001",
+      "rules": ["heavy-letters"],
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "غَيْرِ",
@@ -2090,6 +2173,7 @@
     },
     {
       "id": "ch17-s002",
+      "rules": ["alif-heavy"],
       "quran": "101:1",
       "ar": "ٱلْقَارِعَةُ",
       "word": "ٱلْقَارِعَةُ",
@@ -2115,6 +2199,7 @@
     },
     {
       "id": "ch17-s003",
+      "rules": ["alif-heavy"],
       "quran": "2:9",
       "ar": "يُخَٰدِعُونَ ٱللَّهَ وَٱلَّذِينَ ءَامَنُوا۟ وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
       "word": "يُخَٰدِعُونَ",
@@ -2140,6 +2225,7 @@
     },
     {
       "id": "ch17-s004",
+      "rules": ["alif-light"],
       "quran": "19:3",
       "ar": "إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا",
       "word": "نَادَىٰ",
@@ -2165,6 +2251,7 @@
     },
     {
       "id": "ch17-s005",
+      "rules": ["ra-heavy", "alif-heavy"],
       "quran": "76:5",
       "ar": "إِنَّ ٱلْأَبْرَارَ يَشْرَبُونَ مِن كَأْسٍ كَانَ مِزَاجُهَا كَافُورًا",
       "word": "ٱلْأَبْرَارَ",
@@ -2190,6 +2277,7 @@
     },
     {
       "id": "ch17-s006",
+      "rules": ["lam-allah-heavy"],
       "quran": "112:1",
       "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
       "word": "ٱللَّهُ",
@@ -2215,6 +2303,7 @@
     },
     {
       "id": "ch17-s007",
+      "rules": ["lam-allah-light"],
       "quran": "1:1",
       "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
       "word": "ٱللَّهِ",
@@ -2240,6 +2329,7 @@
     },
     {
       "id": "ch17-s008",
+      "rules": ["alif-light"],
       "quran": "1:2",
       "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
       "word": "ٱلْعَٰلَمِينَ",
@@ -2265,6 +2355,7 @@
     },
     {
       "id": "ch17-s009",
+      "rules": ["alif-light"],
       "quran": "23:5",
       "ar": "وَٱلَّذِينَ هُمْ لِفُرُوجِهِمْ حَٰفِظُونَ",
       "word": "حَٰفِظُونَ",
@@ -2290,6 +2381,7 @@
     },
     {
       "id": "ch17-s010",
+      "rules": ["alif-heavy"],
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "ٱلضَّآلِّينَ",
@@ -2315,6 +2407,7 @@
     },
     {
       "id": "ch17-s011",
+      "rules": ["alif-light"],
       "quran": "1:5",
       "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
       "word": "إِيَّاكَ",
@@ -2340,6 +2433,7 @@
     },
     {
       "id": "ch17-s012",
+      "rules": ["alif-light"],
       "quran": "73:4",
       "ar": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
       "word": "ٱلْقُرْءَانَ",
@@ -2365,6 +2459,7 @@
     },
     {
       "id": "ch17-s013",
+      "rules": ["ra-heavy"],
       "quran": "2:102",
       "ar": "وَلَٰكِنَّ ٱلشَّيَٰطِينَ كَفَرُوا۟ يُعَلِّمُونَ ٱلنَّاسَ ٱلسِّحْرَ وَمَآ أُنزِلَ عَلَى ٱلْمَلَكَيْنِ بِبَابِلَ هَٰرُوتَ وَمَٰرُوتَ",
       "word": "ٱلسِّحْرَ",
@@ -2390,6 +2485,7 @@
     },
     {
       "id": "ch17-s014",
+      "rules": ["ra-heavy", "alif-heavy"],
       "quran": "1:6",
       "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
       "word": "ٱلصِّرَٰطَ",
@@ -2415,6 +2511,7 @@
     },
     {
       "id": "ch17-s015",
+      "rules": ["lam-light"],
       "quran": "2:29",
       "ar": "هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًا ثُمَّ ٱسْتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبْعَ سَمَٰوَٰتٍ ۚ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
       "word": "خَلَقَ",

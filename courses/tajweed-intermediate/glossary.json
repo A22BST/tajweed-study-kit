@@ -1,0 +1,1861 @@
+{
+  "terms": [
+    {
+      "id": "tajweed",
+      "term": "Tajweed",
+      "ar": "تَجْوِيد",
+      "translit": "tajwīd",
+      "meaning": "The study of the rules that govern how you recite the Qurʾān and pronounce its words correctly; literally \"to beautify, perfect\".",
+      "source": "p. 2",
+      "example": {
+        "ar": "تَجْوِيد",
+        "translit": "tajwīd"
+      },
+      "chapter": 1
+    },
+    {
+      "id": "fard-kifayah",
+      "term": "Farḍ kifāyah",
+      "ar": "فَرْضُ كِفَايَةٍ",
+      "translit": "farḍu kifāyah",
+      "meaning": "A duty on the community, not on every Muslim: knowing tajweed rules by name and definition is farḍ kifāyah.",
+      "source": "p. 2",
+      "example": {
+        "ar": "فَرْضُ كِفَايَةٍ",
+        "translit": "farḍu kifāyah"
+      },
+      "chapter": 1
+    },
+    {
+      "id": "fard-ayn",
+      "term": "Farḍ ʿayn",
+      "ar": "فَرْضُ عَيْنٍ",
+      "translit": "farḍu ʿayn",
+      "meaning": "A duty on every Muslim: applying tajweed, reciting properly to the best of your ability, is farḍ ʿayn.",
+      "source": "p. 2",
+      "example": {
+        "ar": "فَرْضُ عَيْنٍ",
+        "translit": "farḍu ʿayn"
+      },
+      "chapter": 1
+    },
+    {
+      "id": "lahn",
+      "term": "Laḥn",
+      "ar": "لَحْن",
+      "translit": "laḥn",
+      "meaning": "An error or mistake in Qurʾān recitation. Two types: laḥn jalī (clear) and laḥn khafī (hidden).",
+      "source": "p. 3",
+      "example": {
+        "ar": "لَحْن",
+        "translit": "laḥn"
+      },
+      "chapter": 1
+    },
+    {
+      "id": "lahn-jali",
+      "term": "Laḥn jalī",
+      "ar": "لَحْنٌ جَلِيٌّ",
+      "translit": "laḥn jalī",
+      "meaning": "Clear mistake: any mistake that changes the meaning of an āyah, such as a wrong vowel. Ḥarām if you make no effort to learn.",
+      "source": "p. 3",
+      "example": {
+        "ar": "أَنْعَمْتَ",
+        "quran": "1:7",
+        "translit": "ʾanʿamta",
+        "note": "Reading ʾanʿamtu (ḍammah) turns \"You have blessed\" into \"I have blessed\"."
+      },
+      "chapter": 1,
+      "match": [
+        "clear mistake",
+        "clear mistakes"
+      ]
+    },
+    {
+      "id": "lahn-khafi",
+      "term": "Laḥn khafī",
+      "ar": "لَحْنٌ خَفِيٌّ",
+      "translit": "laḥn khafī",
+      "meaning": "Hidden mistake: it does not change the meaning but makes the recitation less beautiful, e.g. a 5-count madd read with 2. Not ḥarām.",
+      "source": "p. 4",
+      "example": {
+        "ar": "ٱلسَّمَآءَ",
+        "quran": "67:5",
+        "translit": "as-samāʾa",
+        "note": "Giving this 5-count madd only 2 counts is laḥn khafī."
+      },
+      "chapter": 1,
+      "match": [
+        "hidden mistake",
+        "hidden mistakes"
+      ]
+    },
+    {
+      "id": "tashkil",
+      "term": "Tashkīl",
+      "ar": "تَشْكِيل",
+      "translit": "tashkīl",
+      "meaning": "The diacritics on the letters: the short vowels and the other vowel signs. Pronouncing them correctly is part of the minimum tajweed.",
+      "source": "p. 4",
+      "example": {
+        "ar": "بَ بُ بِ بْ",
+        "translit": "ba bu bi b"
+      },
+      "chapter": 1,
+      "match": [
+        "diacritics",
+        "diacritic"
+      ]
+    },
+    {
+      "id": "quran",
+      "term": "Qurʾān",
+      "ar": "قُرْآن",
+      "translit": "qurʾān",
+      "meaning": "The word of Allāh, however little or much of it, written or spoken. A single āyah is Qurʾān, but not the Muṣḥaf.",
+      "source": "p. 5",
+      "example": {
+        "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "quran": "1:2",
+        "translit": "al-ḥamdu lillāhi rabbil-ʿālamīn",
+        "note": "This single āyah is called Qurʾān."
+      },
+      "chapter": 1
+    },
+    {
+      "id": "mushaf",
+      "term": "Muṣḥaf",
+      "ar": "مُصْحَف",
+      "translit": "muṣḥaf",
+      "meaning": "The physical copy of the entire Qurʾān, from Al-Fātiḥah to An-Nās.",
+      "source": "p. 5",
+      "example": {
+        "ar": "مُصْحَف",
+        "translit": "muṣḥaf"
+      },
+      "chapter": 1,
+      "match": [
+        "Muṣḥafs"
+      ]
+    },
+    {
+      "id": "uthmani-codex",
+      "term": "Uthmānī Codex",
+      "ar": "ٱلرَّسْمُ ٱلْعُثْمَانِيُّ",
+      "translit": "ar-rasm al-ʿuthmānī",
+      "meaning": "The system of spelling the ṣaḥābah used to write down the Qurʾān, named after Khalīfah ʿUthmān. Not a font or calligraphy style.",
+      "source": "p. 6",
+      "example": {
+        "ar": "ٱلصَّلَوٰةَ",
+        "quran": "2:43",
+        "translit": "aṣ-ṣalāta",
+        "note": "Spelt with wāw and a small alif in every Muṣḥaf, whatever the font."
+      },
+      "chapter": 1,
+      "match": [
+        "Uthmānī script"
+      ]
+    },
+    {
+      "id": "tartil",
+      "term": "Tartīl",
+      "ar": "تَرْتِيل",
+      "translit": "tartīl",
+      "meaning": "Reciting at a measured speed, never so fast that you or a listener cannot follow; also the name of the medium speed of recitation.",
+      "source": "p. 8",
+      "example": {
+        "ar": "وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+        "quran": "73:4",
+        "translit": "wa rattilil-qurʾāna tartīlā"
+      },
+      "chapter": 1
+    },
+    {
+      "id": "surah",
+      "term": "Sūrah",
+      "ar": "سُورَة",
+      "translit": "sūrah",
+      "meaning": "A chapter of the Qurʾān. The Qurʾān has 114 sūrahs.",
+      "source": "p. 8",
+      "example": {
+        "ar": "سُورَة",
+        "translit": "sūrah"
+      },
+      "chapter": 1,
+      "match": [
+        "sūrahs"
+      ]
+    },
+    {
+      "id": "ayah",
+      "term": "Āyah",
+      "ar": "آيَة",
+      "translit": "āyah",
+      "meaning": "A single verse of a sūrah; plural āyāt. The Qurʾān has 6236 āyāt (Riwāyah of Ḥafṣ).",
+      "source": "p. 8",
+      "example": {
+        "ar": "آيَة",
+        "translit": "āyah"
+      },
+      "chapter": 1,
+      "match": [
+        "āyāt"
+      ]
+    },
+    {
+      "id": "ijtihadat",
+      "term": "Ijtihādāt",
+      "ar": "اجْتِهَادَات",
+      "translit": "ijtihādāt",
+      "meaning": "The efforts of scholars to derive rulings. The placement of Qurʾān symbols comes from them, so Muṣḥafs may differ without changing the meaning.",
+      "source": "p. 10",
+      "example": {
+        "ar": "اجْتِهَادَات",
+        "translit": "ijtihādāt"
+      },
+      "chapter": 2,
+      "match": [
+        "ijtihād"
+      ]
+    },
+    {
+      "id": "riwayah",
+      "term": "Riwāyah",
+      "ar": "رِوَايَة",
+      "translit": "riwāyah",
+      "meaning": "A transmitted way of reciting the Qurʾān. This book follows the Riwāyah of Ḥafṣ ʿan ʿĀṣim; another is Warsh ʿan Nāfiʿ.",
+      "source": "p. 11",
+      "example": {
+        "ar": "رِوَايَة",
+        "translit": "riwāyah"
+      },
+      "chapter": 2
+    },
+    {
+      "id": "stopping-symbols",
+      "term": "Stopping symbols",
+      "ar": "عَلَامَاتُ الْوَقْفِ",
+      "translit": "ʿalāmāt al-waqf",
+      "meaning": "Signs in the Muṣḥaf that guide where you may, should or must stop, and where you may not end your recitation.",
+      "source": "p. 11",
+      "example": {
+        "ar": "يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ",
+        "quran": "6:36",
+        "translit": "yasmaʿūn, wal-mawtā",
+        "note": "The small mīm here is a stopping symbol: must stop."
+      },
+      "chapter": 2,
+      "match": [
+        "stopping symbol"
+      ]
+    },
+    {
+      "id": "ayah-end",
+      "term": "End of an āyah",
+      "ar": "۝",
+      "meaning": "The numbered circle ۝ closing each āyah. Stopping there is the sunnah, how the Prophet recited.",
+      "source": "p. 11",
+      "example": {
+        "ar": "۝"
+      },
+      "chapter": 2,
+      "match": [
+        "āyah end",
+        "end of the āyah"
+      ],
+      "rule": "ayah-end-stop"
+    },
+    {
+      "id": "waqf-lazim",
+      "term": "Al-Waqf al-Lāzim",
+      "ar": "الْوَقْفُ اللَّازِمُ",
+      "translit": "al-waqf al-lāzim",
+      "meaning": "The small mīm sign ـۘ: a mandatory stop, because joining the words would change the meaning.",
+      "source": "p. 11",
+      "example": {
+        "ar": "يَسْمَعُونَ ۘ",
+        "quran": "6:36",
+        "translit": "yasmaʿūn",
+        "note": "Small mīm: you must stop here."
+      },
+      "chapter": 2,
+      "match": [
+        "mandatory stop"
+      ],
+      "rule": "waqf-lazim"
+    },
+    {
+      "id": "waqf-muanaqah",
+      "term": "Al-Waqf al-Mutaʿāniq",
+      "ar": "الْوَقْفُ الْمُتَعَانِقُ",
+      "translit": "al-waqf al-mutaʿāniq",
+      "meaning": "A pair of three-dot signs ـۛ … ـۛ: stop at one of them, never at both.",
+      "source": "p. 12",
+      "example": {
+        "ar": "رَيْبَ ۛ فِيهِ ۛ",
+        "quran": "2:2",
+        "translit": "rayba fīhi",
+        "note": "Stop at رَيْبَ or at فِيهِ, not both."
+      },
+      "chapter": 2,
+      "match": [
+        "Mutaʿāniq"
+      ],
+      "rule": "waqf-muanaqah"
+    },
+    {
+      "id": "la-sign",
+      "term": "Lā sign",
+      "ar": "لَا",
+      "translit": "lā",
+      "meaning": "The small لا ـۙ: do not end your recitation (or go to rukūʿ) here; pausing for breath and going on is fine.",
+      "source": "p. 13",
+      "example": {
+        "ar": "ٱلصَّٰلِحَٰتِ ۙ",
+        "quran": "5:9",
+        "translit": "aṣ-ṣāliḥāti",
+        "note": "The meaning continues after the sign."
+      },
+      "chapter": 2,
+      "match": [
+        "Lā symbol"
+      ],
+      "rule": "la-no-end"
+    },
+    {
+      "id": "sila",
+      "term": "Ṣila",
+      "ar": "الْوَصْلُ أَوْلَى",
+      "translit": "al-waṣlu ʾawlā",
+      "meaning": "The sign ـۖ (from al-waṣlu ʾawlā, \"joining is better\"): stopping is allowed, but continuing is better.",
+      "source": "p. 13",
+      "example": {
+        "ar": "كَلَّا ۖ",
+        "quran": "104:4",
+        "translit": "kallā"
+      },
+      "chapter": 2,
+      "rule": "sila"
+    },
+    {
+      "id": "qila",
+      "term": "Qila",
+      "ar": "الْوَقْفُ أَوْلَى",
+      "translit": "al-waqfu ʾawlā",
+      "meaning": "The sign ـۗ (from al-waqfu ʾawlā, \"stopping is better\"): continuing is allowed, but stopping is better.",
+      "source": "p. 14",
+      "example": {
+        "ar": "ٱلْقُدُسِ ۗ",
+        "quran": "2:87",
+        "translit": "al-qudus"
+      },
+      "chapter": 2,
+      "rule": "qila"
+    },
+    {
+      "id": "waqf-jaiz",
+      "term": "Waqf jāʾiz",
+      "ar": "وَقْفٌ جَائِزٌ",
+      "translit": "waqf jāʾiz",
+      "meaning": "The jīm sign ـۚ: a permissible stop; stopping and continuing are equally good.",
+      "source": "p. 14",
+      "example": {
+        "ar": "وَٱسْتَغْفِرْهُ ۚ",
+        "quran": "110:3",
+        "translit": "wastaghfirh"
+      },
+      "chapter": 2,
+      "match": [
+        "Jīm sign"
+      ],
+      "rule": "waqf-jaiz"
+    },
+    {
+      "id": "saktah",
+      "term": "Saktah",
+      "ar": "سَكْتَة",
+      "translit": "saktah",
+      "meaning": "The small sīn ـۜ: a momentary pause without taking a breath, so the words before and after it are not joined.",
+      "source": "p. 15",
+      "example": {
+        "ar": "عِوَجَا ۜ",
+        "quran": "18:1",
+        "translit": "ʿiwajā"
+      },
+      "chapter": 2,
+      "match": [
+        "small sīn"
+      ],
+      "rule": "saktah"
+    },
+    {
+      "id": "waqf-ibtida",
+      "term": "Al-Waqf wal-Ibtidāʾ",
+      "ar": "الْوَقْفُ وَالِابْتِدَاءُ",
+      "translit": "al-waqf wal-ibtidāʾ",
+      "meaning": "Stopping and resuming: a separate branch of Qurʾān knowledge with its own rules and schools.",
+      "source": "p. 15",
+      "example": {
+        "ar": "الْوَقْفُ وَالِابْتِدَاءُ",
+        "translit": "al-waqf wal-ibtidāʾ"
+      },
+      "chapter": 2,
+      "match": [
+        "stopping and resuming"
+      ]
+    },
+    {
+      "id": "dagger-alif",
+      "term": "Al-Alif al-Khinjariyyah",
+      "ar": "الْأَلِفُ الْخَنْجَرِيَّةُ",
+      "translit": "al-alif al-khinjariyyah",
+      "meaning": "The dagger alif ـٰ, a small upright alif: pronounce a full alif (long ā). Skipping it is a clear mistake.",
+      "source": "p. 16",
+      "example": {
+        "ar": "ٱلْكِتَٰبُ",
+        "quran": "2:2",
+        "translit": "al-kitābu"
+      },
+      "chapter": 2,
+      "match": [
+        "dagger alif"
+      ],
+      "rule": "dagger-alif"
+    },
+    {
+      "id": "small-waw",
+      "term": "Small wāw",
+      "ar": "ـۥ",
+      "meaning": "A tiny wāw ـۥ: pronounce a long ū. Between two words, only when you join them.",
+      "source": "p. 16",
+      "example": {
+        "ar": "يَلْوُۥنَ",
+        "quran": "3:78",
+        "translit": "yalwūna"
+      },
+      "chapter": 2,
+      "rule": "small-waw"
+    },
+    {
+      "id": "small-ya",
+      "term": "Small yāʾ",
+      "ar": "ـۦ",
+      "meaning": "A tiny yāʾ ـۦ: pronounce a long ī. Between two words, only when you join them.",
+      "source": "p. 17",
+      "example": {
+        "ar": "إِۦلَٰفِهِمْ",
+        "quran": "106:2",
+        "translit": "ʾīlāfihim"
+      },
+      "chapter": 2,
+      "rule": "small-ya"
+    },
+    {
+      "id": "madd-sign",
+      "term": "Madd sign",
+      "ar": "مَدّ",
+      "translit": "madd",
+      "meaning": "The wavy sign ـٓ over a letter (from مَدّ, \"extend\"): extend its sound 4 to 6 counts (details in Ch 5).",
+      "source": "p. 18",
+      "example": {
+        "ar": "ٱلضَّآلِّينَ",
+        "quran": "1:7",
+        "translit": "aḍ-ḍāllīn",
+        "note": "6 counts here, the longest in the Qurʾān."
+      },
+      "chapter": 2
+    },
+    {
+      "id": "sukun",
+      "term": "Sukūn",
+      "ar": "سُكُون",
+      "translit": "sukūn",
+      "meaning": "No vowel on a letter. In the Muṣḥaf: the sign ـۡ (not a round zero), or a letter with no tashkīl at all.",
+      "source": "p. 18",
+      "example": {
+        "ar": "تُصِبْكُمْ",
+        "quran": "3:120",
+        "translit": "tuṣibkum",
+        "note": "Sukūn sign on the bāʾ and the final mīm."
+      },
+      "chapter": 2
+    },
+    {
+      "id": "sakin",
+      "term": "Sākin",
+      "ar": "سَاكِن",
+      "translit": "sākin",
+      "meaning": "A letter that has sukūn (no vowel). A letter with no tashkīl sign at all is also sākin.",
+      "source": "p. 18",
+      "example": {
+        "ar": "يُدْرِككُّمُ",
+        "quran": "4:78",
+        "translit": "yudrikkumu",
+        "note": "The first kāf carries no sign: it is sākin."
+      },
+      "chapter": 2
+    },
+    {
+      "id": "silent-letter",
+      "term": "Silent letter",
+      "ar": "ـ۟",
+      "meaning": "A letter with the small round zero ـ۟: never pronounced, whether you stop or keep reading.",
+      "source": "p. 19",
+      "example": {
+        "ar": "يَفْرَحُوا۟",
+        "quran": "3:120",
+        "translit": "yafraḥū"
+      },
+      "chapter": 2,
+      "match": [
+        "round zero"
+      ],
+      "rule": "silent-letter"
+    },
+    {
+      "id": "oval-zero",
+      "term": "Conditional silent alif",
+      "ar": "ا۠",
+      "meaning": "A final alif with the oval zero ـ۠: silent when you keep reading, pronounced when you stop on the word.",
+      "source": "p. 20",
+      "example": {
+        "ar": "أَنَا۠",
+        "quran": "38:76",
+        "translit": "ʾanā"
+      },
+      "chapter": 2,
+      "match": [
+        "oval zero"
+      ],
+      "rule": "oval-zero"
+    },
+    {
+      "id": "alifat-sab",
+      "term": "Al-Alifāt as-Sabʿ",
+      "ar": "الْأَلِفَاتُ السَّبْعُ",
+      "translit": "al-alifāt as-sabʿ",
+      "meaning": "\"The seven alifs\": the seven cases of a final alif with the oval zero, silent when joining and pronounced on a stop.",
+      "source": "p. 20",
+      "example": {
+        "ar": "ٱلظُّنُونَا۠",
+        "quran": "33:10",
+        "translit": "aẓ-ẓunūnā"
+      },
+      "chapter": 2,
+      "match": [
+        "seven alifs"
+      ],
+      "rule": "oval-zero"
+    },
+    {
+      "id": "small-mim",
+      "term": "Small mīm of Iqlāb",
+      "ar": "ـۢ",
+      "meaning": "A small mīm on a nūn or tanwīn (before ب): pronounce mīm instead of the nūn. It is the sign of Iqlāb (Ch 8).",
+      "source": "p. 21",
+      "example": {
+        "ar": "ٱلْأَنۢبِيَآءَ",
+        "quran": "3:112",
+        "translit": "al-ʾambiyāʾa"
+      },
+      "chapter": 2,
+      "rule": "iqlab",
+      "match": [
+        "Iqlāb mīm"
+      ]
+    },
+    {
+      "id": "tanwin",
+      "term": "Tanwīn",
+      "ar": "تَنْوِين",
+      "translit": "tanwīn",
+      "meaning": "The doubled vowel sign at the end of a noun, heard as an extra n (\"adding nūn\", p. 88). Pronounced only when you keep reading.",
+      "source": "p. 21",
+      "example": {
+        "ar": "عَلِيمٌ",
+        "quran": "2:29",
+        "translit": "ʿalīmun",
+        "note": "Reading on: ʿalīmun; on a stop: ʿalīm."
+      },
+      "chapter": 2
+    },
+    {
+      "id": "sujud",
+      "term": "Sujūd",
+      "ar": "سُجُود",
+      "translit": "sujūd",
+      "meaning": "Prostration. The sign ۩ at an āyah end means: perform sujūd after reading it (sunnah).",
+      "source": "p. 22",
+      "example": {
+        "ar": "يَسْجُدُونَ ۩",
+        "quran": "7:206",
+        "translit": "yasjudūn"
+      },
+      "chapter": 2,
+      "match": [
+        "sajdah"
+      ],
+      "rule": "sajdah"
+    },
+    {
+      "id": "hizb",
+      "term": "Ḥizb",
+      "ar": "حِزْب",
+      "translit": "ḥizb",
+      "meaning": "Half a juzʾ; each ḥizb has 4 quarters. The sign ۞ marks a new quarter and needs no action in reading.",
+      "source": "p. 22",
+      "example": {
+        "ar": "۞ أَتَأْمُرُونَ",
+        "quran": "2:44",
+        "translit": "ʾataʾmurūna",
+        "note": "The quarter of أَتَأْمُرُونَ."
+      },
+      "chapter": 2
+    },
+    {
+      "id": "juz",
+      "term": "Juzʾ",
+      "ar": "جُزْء",
+      "translit": "juzʾ",
+      "meaning": "One of the 30 parts of the Muṣḥaf; each juzʾ has 2 ḥizb, so 8 quarters.",
+      "source": "p. 22",
+      "example": {
+        "ar": "جُزْء",
+        "translit": "juzʾ"
+      },
+      "chapter": 2
+    },
+    {
+      "id": "ruku",
+      "term": "Rukūʿ",
+      "ar": "رُكُوع",
+      "translit": "rukūʿ",
+      "meaning": "Bowing in prayer. Urdu/Turkish sign ع: a story or teaching ends here, a good place to end or go to rukūʿ.",
+      "source": "p. 23",
+      "example": {
+        "ar": "ع"
+      },
+      "chapter": 2
+    },
+    {
+      "id": "rukhsah",
+      "term": "Rukhṣah",
+      "ar": "رُخْصَة",
+      "translit": "rukhṣah",
+      "meaning": "Urdu/Turkish sign ص, \"licence to pause\": in a long āyah, pause for breath and continue without repeating, but do not end there.",
+      "source": "p. 24",
+      "example": {
+        "ar": "ص"
+      },
+      "chapter": 2
+    },
+    {
+      "id": "qaf-zay-sign",
+      "term": "Qāf / Zāy sign",
+      "ar": "ق",
+      "translit": "qāf",
+      "meaning": "Urdu/Turkish signs ق and ز (the same): a weak place to stop because the meaning gets weaker, so better keep going.",
+      "source": "p. 24",
+      "example": {
+        "ar": "ق"
+      },
+      "chapter": 2
+    },
+    {
+      "id": "ta-sign",
+      "term": "Ṭāʾ sign",
+      "ar": "ط",
+      "translit": "ṭāʾ",
+      "meaning": "Urdu/Turkish sign ط: a sentence ends here, so stopping is better, but do not end your recitation: important information follows.",
+      "source": "pp. 24-25",
+      "example": {
+        "ar": "ط"
+      },
+      "chapter": 2
+    },
+    {
+      "id": "qiraat",
+      "term": "Qirāʾāt",
+      "ar": "قِرَاءَات",
+      "translit": "qirāʾāt",
+      "meaning": "The ten confirmed readings of the Qurʾān. In Urdu/Turkish Muṣḥafs ۵ marks an āyah end in another qirāʾah: you may stop there.",
+      "source": "p. 25",
+      "example": {
+        "ar": "قِرَاءَات",
+        "translit": "qirāʾāt"
+      },
+      "chapter": 2,
+      "match": [
+        "qirāʾah"
+      ]
+    },
+    {
+      "id": "case-ending",
+      "term": "Case ending",
+      "ar": "حَرَكَةُ الْإِعْرَابِ",
+      "translit": "ḥarakat al-iʿrāb",
+      "meaning": "The vowel or tanwīn on the last letter of a word, set by its grammatical role. On a stop it turns into sukūn.",
+      "source": "p. 33",
+      "example": {
+        "ar": "ٱللَّهِ",
+        "quran": "14:2",
+        "translit": "allāhi",
+        "note": "Kasrah case ending: grammatically tied to āyah 1."
+      },
+      "chapter": 3,
+      "rule": "stop-sukun"
+    },
+    {
+      "id": "unsound-beginning",
+      "term": "Unsound beginning",
+      "ar": "الِابْتِدَاءُ الْقَبِيحُ",
+      "translit": "al-ibtidāʾ al-qabīḥ",
+      "meaning": "Starting or resuming in the middle of a sentence, so that what you read does not give a full meaning.",
+      "source": "p. 34",
+      "example": {
+        "ar": "ءَأَنذَرْتَهُمْ",
+        "quran": "2:6",
+        "translit": "ʾaʾandhartahum",
+        "note": "Starting here after a stop at عَلَيْهِمْ splits one sentence."
+      },
+      "chapter": 3,
+      "match": [
+        "al-ibtidāʾ al-qabīḥ"
+      ],
+      "rule": "stop-and-continue"
+    },
+    {
+      "id": "fathah",
+      "term": "Fatḥah",
+      "ar": "فَتْحَة",
+      "translit": "fatḥah",
+      "meaning": "The short vowel a, written as a small stroke above the letter (بَ).",
+      "source": "p. 37",
+      "example": {
+        "ar": "بَ",
+        "translit": "ba"
+      },
+      "chapter": 3
+    },
+    {
+      "id": "dammah",
+      "term": "Ḍammah",
+      "ar": "ضَمَّة",
+      "translit": "ḍammah",
+      "meaning": "The short vowel u, written as a small wāw above the letter (بُ).",
+      "source": "p. 37",
+      "example": {
+        "ar": "بُ",
+        "translit": "bu"
+      },
+      "chapter": 3
+    },
+    {
+      "id": "kasrah",
+      "term": "Kasrah",
+      "ar": "كَسْرَة",
+      "translit": "kasrah",
+      "meaning": "The short vowel i, written as a small stroke under the letter (بِ).",
+      "source": "p. 33",
+      "example": {
+        "ar": "بِ",
+        "translit": "bi"
+      },
+      "chapter": 3
+    },
+    {
+      "id": "temporary-sukun",
+      "term": "Temporary sukūn",
+      "ar": "سُكُونٌ عَارِضٌ",
+      "translit": "sukūn ʿāriḍ",
+      "meaning": "The sukūn put on the last letter when you stop at a word; it is not an original part of the word.",
+      "source": "p. 37",
+      "example": {
+        "ar": "ٱلرَّسُولِ",
+        "quran": "29:18",
+        "translit": "ar-rasūl",
+        "note": "On a stop: ar-rasūl."
+      },
+      "chapter": 3,
+      "match": [
+        "sukūn ʿāriḍ"
+      ],
+      "rule": "stop-sukun"
+    },
+    {
+      "id": "harakah-count",
+      "term": "Ḥarakah (count)",
+      "ar": "حَرَكَة",
+      "translit": "ḥarakah",
+      "meaning": "The unit for the length of a Madd: the time it takes to say one letter with a short vowel (بَ), about half a second.",
+      "source": "p. 46",
+      "example": {
+        "ar": "بَ + بَ",
+        "translit": "ba ba",
+        "note": "2 ḥarakāt, about one second."
+      },
+      "chapter": 4,
+      "match": [
+        "ḥarakah",
+        "ḥarakāt"
+      ]
+    },
+    {
+      "id": "madd",
+      "term": "Madd",
+      "ar": "مَدٌّ",
+      "translit": "madd",
+      "meaning": "Literally 'extend' or 'elongate'. In tajweed: lengthening alif, wāw or yāʾ, only under certain conditions.",
+      "source": "p. 44",
+      "example": {
+        "ar": "عَذَابٌ",
+        "quran": "2:7",
+        "translit": "ʿadhābun",
+        "note": "the alif is stretched"
+      },
+      "chapter": 4
+    },
+    {
+      "id": "madd-letter",
+      "term": "Madd letter",
+      "ar": "حَرْفُ مَدٍّ",
+      "translit": "ḥarfu madd",
+      "meaning": "Alif, wāw or yāʾ with no vowel of its own, after the matching short vowel (fatḥah-alif, ḍammah-wāw, kasrah-yāʾ): the long vowels.",
+      "source": "p. 44",
+      "example": {
+        "ar": "نُوحِيهَآ",
+        "quran": "11:49",
+        "translit": "nūḥīhā",
+        "note": "all three Madd letters in one word"
+      },
+      "match": [
+        "Madd letters"
+      ],
+      "rule": "madd-natural",
+      "chapter": 4
+    },
+    {
+      "id": "lin-letter",
+      "term": "Līn letter",
+      "ar": "حَرْفُ لِينٍ",
+      "translit": "ḥarfu līn",
+      "meaning": "'Easy letter': wāw or yāʾ sākinah after fatḥah. No Madd, except at a stop when it is the letter before last (2, 4 or 6).",
+      "source": "p. 44",
+      "example": {
+        "ar": "قُرَيْشٍ",
+        "quran": "106:1",
+        "translit": "qurayshin",
+        "note": "yāʾ sākinah after fatḥah"
+      },
+      "match": [
+        "līn letters"
+      ],
+      "rule": "lin-no-madd",
+      "chapter": 4
+    },
+    {
+      "id": "nuhiha",
+      "term": "Nūḥīhā",
+      "ar": "نُوحِيهَآ",
+      "translit": "nūḥīhā",
+      "meaning": "The book's memory word (Hūd 11:49) for the three Madd letters and their conditions: nū (ḍammah-wāw), ḥī (kasrah-yāʾ), hā (fatḥah-alif).",
+      "source": "p. 45",
+      "example": {
+        "ar": "نُوحِيهَآ",
+        "quran": "11:49",
+        "translit": "nūḥīhā"
+      },
+      "chapter": 4
+    },
+    {
+      "id": "natural-madd",
+      "term": "Natural Madd",
+      "ar": "الْمَدُّ الطَّبِيعِيُّ",
+      "translit": "al-madd aṭ-ṭabīʿī",
+      "meaning": "The basic, mandatory Madd of every Madd letter: exactly 2 counts. Also called Basic Madd (al-madd al-aṣlī).",
+      "source": "p. 46",
+      "example": {
+        "ar": "يَقُولُ",
+        "quran": "2:8",
+        "translit": "yaqūlu",
+        "note": "wāw after ḍammah: 2 counts"
+      },
+      "match": [
+        "Basic Madd"
+      ],
+      "rule": "madd-natural",
+      "chapter": 4
+    },
+    {
+      "id": "shaddah",
+      "term": "Shaddah",
+      "ar": "شَدَّة",
+      "translit": "shaddah",
+      "meaning": "The sign ـّ: the letter is doubled, and the first of the two letters has sukūn.",
+      "source": "p. 56",
+      "example": {
+        "ar": "ٱلضَّآلِّينَ",
+        "quran": "1:7",
+        "translit": "aḍ-ḍāllīn",
+        "note": "Shaddah on the ḍād and on the lām: each is doubled."
+      },
+      "chapter": 5
+    },
+    {
+      "id": "secondary-madd",
+      "term": "Secondary Madd",
+      "ar": "الْمَدُّ الْفَرْعِيُّ",
+      "translit": "al-madd al-farʿī",
+      "meaning": "Extending a Madd letter beyond 2 counts because a hamzah or a sukūn comes right after it: Connected, Disconnected, Lāzim or Temporary Madd.",
+      "source": "p. 52",
+      "example": {
+        "ar": "ٱلضَّآلِّينَ",
+        "quran": "1:7",
+        "translit": "aḍ-ḍāllīn",
+        "note": "Madd letter before a shaddah: 6 counts"
+      },
+      "chapter": 5
+    },
+    {
+      "id": "connected-madd",
+      "term": "Connected Madd",
+      "ar": "الْمَدُّ الْمُتَّصِلُ",
+      "translit": "al-madd al-muttaṣil",
+      "meaning": "Madd letter and hamzah in the same word: 5 counts, mandatory. Also called مَدٌّ وَاجِبٌ (mandatory Madd).",
+      "source": "p. 53",
+      "example": {
+        "ar": "عِشَآءً",
+        "quran": "12:16",
+        "translit": "ʿishāʾan"
+      },
+      "rule": "madd-connected",
+      "chapter": 5
+    },
+    {
+      "id": "disconnected-madd",
+      "term": "Disconnected Madd",
+      "ar": "الْمَدُّ الْمُنْفَصِلُ",
+      "translit": "al-madd al-munfaṣil",
+      "meaning": "Madd letter ends one word, hamzah starts the next: 4 counts, optional (otherwise 2). Also called مَدٌّ جَائِزٌ (optional Madd).",
+      "source": "p. 53",
+      "example": {
+        "ar": "بِمَآ أُنزِلَ",
+        "quran": "2:4",
+        "translit": "bimā ʾunzila"
+      },
+      "match": [
+        "Optional Madd"
+      ],
+      "rule": "madd-disconnected",
+      "chapter": 5
+    },
+    {
+      "id": "madd-lazim",
+      "term": "Madd Lāzim",
+      "ar": "مَدٌّ لَازِمٌ",
+      "translit": "madd lāzim",
+      "meaning": "'Binding/necessary Madd': a Madd letter followed by a sukūn or a shaddah in the same word. 6 counts, mandatory.",
+      "source": "p. 56",
+      "example": {
+        "ar": "ٱلْحَآقَّةُ",
+        "quran": "69:1",
+        "translit": "al-ḥāqqah",
+        "note": "alif before قّ: 6 counts"
+      },
+      "rule": "madd-lazim",
+      "chapter": 5
+    },
+    {
+      "id": "temporary-madd",
+      "term": "Temporary Madd",
+      "ar": "الْمَدُّ الْعَارِضُ لِلسُّكُونِ",
+      "translit": "al-madd al-ʿāriḍ lis-sukūn",
+      "meaning": "Madd caused by the temporary sukūn of stopping, when a Madd letter is the letter before last: 2, 4 or 6 counts.",
+      "source": "p. 57",
+      "example": {
+        "ar": "نَسْتَعِينُ",
+        "quran": "1:5",
+        "translit": "nastaʿīn",
+        "note": "at a stop"
+      },
+      "rule": "madd-temporary",
+      "chapter": 5
+    },
+    {
+      "id": "hamzah",
+      "term": "Hamzah",
+      "ar": "هَمْزَة",
+      "translit": "hamzah",
+      "meaning": "The first letter of the Arabic alphabet (ء): a consonant, not to be confused with alif, a long vowel. It is either Qaṭʿ or Waṣl.",
+      "source": "p. 66",
+      "example": {
+        "ar": "يُؤْمِنُونَ",
+        "quran": "2:3",
+        "translit": "yuʾminūna",
+        "note": "hamzah written on a wāw (ؤ)"
+      },
+      "chapter": 6
+    },
+    {
+      "id": "hamzat-al-qat",
+      "term": "Hamzat al-Qaṭʿ",
+      "ar": "هَمْزَةُ الْقَطْعِ",
+      "translit": "hamzat al-qaṭʿ",
+      "meaning": "The 'cutting hamzah' (ء أ إ ؤ ئ): always pronounced, whether you start at its word or read on.",
+      "source": "pp. 66-67",
+      "example": {
+        "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ",
+        "quran": "2:156",
+        "translit": "qālū innā lillāhi",
+        "note": "the hamzah of إِنَّا is said while reading on"
+      },
+      "rule": "hamzat-qat",
+      "chapter": 6
+    },
+    {
+      "id": "hamzat-al-wasl",
+      "term": "Hamzat al-Waṣl",
+      "ar": "هَمْزَةُ الْوَصْلِ",
+      "translit": "hamzat al-waṣl",
+      "meaning": "The 'connecting hamzah' ٱ (small ص, no vowel) at a word's start: said only when you start there with no prefix before it; otherwise dropped.",
+      "source": "p. 67",
+      "example": {
+        "ar": "حَجَّ ٱلْبَيْتَ",
+        "quran": "2:158",
+        "translit": "ḥajja l-bayta",
+        "note": "ٱ dropped after حَجَّ"
+      },
+      "rule": "hamzat-wasl",
+      "chapter": 6
+    },
+    {
+      "id": "lam-sakinah",
+      "term": "Lām Sākinah",
+      "ar": "اللَّامُ السَّاكِنَةُ",
+      "translit": "al-lām as-sākinah",
+      "meaning": "An unvowelled lām, carrying sukūn. Usually a plain /l/ as in 'list'; care is needed in the article ٱلْ and the Honored Word.",
+      "source": "p. 76",
+      "example": {
+        "ar": "قُلْ هُوَ",
+        "quran": "112:1",
+        "translit": "qul huwa",
+        "note": "lām sākinah of a verb: a normal /l/"
+      },
+      "chapter": 7
+    },
+    {
+      "id": "definite-article",
+      "term": "Definite article",
+      "ar": "ٱلْ",
+      "translit": "al",
+      "meaning": "The prefix ٱلْ (Hamzat al-Waṣl + lām sākinah) that makes a noun definite, 'the'. Its lām is a Moon Lām or a Sun Lām.",
+      "source": "p. 76",
+      "example": {
+        "ar": "ٱلْقَمَرُ",
+        "quran": "54:1",
+        "translit": "al-qamaru",
+        "note": "qamar 'a moon' -> al-qamar 'the moon'"
+      },
+      "chapter": 7
+    },
+    {
+      "id": "lam-qamaryyah",
+      "term": "Lām Qamaryyah",
+      "ar": "اللَّامُ الْقَمَرِيَّةُ",
+      "translit": "al-lām al-qamariyyah",
+      "meaning": "Moon Lām: the lām of ٱلْ is clearly pronounced before a moon letter; written with sukūn, no shaddah on the next letter.",
+      "source": "pp. 76-77",
+      "example": {
+        "ar": "ٱلْقَمَرُ",
+        "quran": "54:1",
+        "translit": "al-qamaru",
+        "note": "the prime example: lām said before ق"
+      },
+      "match": [
+        "Moon Lām"
+      ],
+      "rule": "lam-qamariyyah",
+      "chapter": 7
+    },
+    {
+      "id": "moon-letters",
+      "term": "Moon letters",
+      "ar": "الْحُرُوفُ الْقَمَرِيَّةُ",
+      "translit": "al-ḥurūf al-qamariyyah",
+      "meaning": "The 14 letters of the mnemonic إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ. Before them the lām of ٱلْ is pronounced (Moon Lām).",
+      "source": "p. 77",
+      "example": {
+        "ar": "إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ",
+        "note": "mnemonic: every letter in it is a moon letter"
+      },
+      "match": [
+        "moon letter"
+      ],
+      "rule": "lam-qamariyyah",
+      "chapter": 7
+    },
+    {
+      "id": "lam-shamsyyah",
+      "term": "Lām Shamsyyah",
+      "ar": "اللَّامُ الشَّمْسِيَّةُ",
+      "translit": "al-lām ash-shamsiyyah",
+      "meaning": "Sun Lām: the lām of ٱلْ is not pronounced but fused into a following sun letter; bare lām, shaddah on the next letter.",
+      "source": "pp. 76-77",
+      "example": {
+        "ar": "وَٱلشَّمْسِ وَضُحَىٰهَا",
+        "quran": "91:1",
+        "translit": "wa-sh-shamsi wa ḍuḥāhā",
+        "note": "ٱ and lām silent; ش doubled"
+      },
+      "match": [
+        "Sun Lām"
+      ],
+      "rule": "lam-shamsiyyah",
+      "chapter": 7
+    },
+    {
+      "id": "sun-letters",
+      "term": "Sun letters",
+      "ar": "الْحُرُوفُ الشَّمْسِيَّةُ",
+      "translit": "al-ḥurūf ash-shamsiyyah",
+      "meaning": "The other 14 letters (not in إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ). Before them the lām of ٱلْ disappears into the doubled letter (Sun Lām).",
+      "source": "p. 77",
+      "example": {
+        "ar": "ٱلشَّمْسُ",
+        "quran": "75:9",
+        "translit": "ash-shamsu",
+        "note": "the prime example: ش is a sun letter"
+      },
+      "match": [
+        "sun letter"
+      ],
+      "rule": "lam-shamsiyyah",
+      "chapter": 7
+    },
+    {
+      "id": "honored-word",
+      "term": "Honored Word",
+      "ar": "ٱللَّه",
+      "translit": "allāh",
+      "meaning": "The book's name for the word Allāh. First lām: a silent Sun Lām. Second lām: heavy or light by the vowel before it.",
+      "source": "p. 80",
+      "example": {
+        "ar": "ٱللَّهُ ٱلصَّمَدُ",
+        "quran": "112:2",
+        "translit": "allāhu-ṣ-ṣamad",
+        "note": "started here: heavy lām"
+      },
+      "match": [
+        "Honored Name"
+      ],
+      "chapter": 7
+    },
+    {
+      "id": "tafkhim",
+      "term": "Tafkhīm",
+      "ar": "تَفْخِيم",
+      "translit": "tafkhīm",
+      "meaning": "'Full-mouth': pronouncing a letter heavy (dark), like the /l/ in 'luck'. A letter said this way is mufakhkham.",
+      "source": "p. 80",
+      "example": {
+        "ar": "خَلَقَ ٱللَّهُ",
+        "quran": "71:15",
+        "translit": "khalaqa-llāhu",
+        "note": "lām of ٱللَّه mufakhkham after fatḥah"
+      },
+      "match": [
+        "mufakhkham"
+      ],
+      "chapter": 7
+    },
+    {
+      "id": "tarqiq",
+      "term": "Tarqīq",
+      "ar": "تَرْقِيق",
+      "translit": "tarqīq",
+      "meaning": "'Empty-mouth': pronouncing a letter light (thin), like the /l/ in 'list'. A letter said this way is muraqqaq.",
+      "source": "p. 80",
+      "example": {
+        "ar": "مَن يَهْدِ ٱللَّهُ",
+        "quran": "7:178",
+        "translit": "man yahdi-llāhu",
+        "note": "lām of ٱللَّه muraqqaq after kasrah"
+      },
+      "match": [
+        "muraqqaq"
+      ],
+      "chapter": 7
+    },
+    {
+      "id": "makhraj",
+      "term": "Makhraj",
+      "ar": "مَخْرَج",
+      "translit": "makhraj",
+      "meaning": "The articulation point at which the sound of a letter is produced.",
+      "source": "p. 97",
+      "example": {
+        "ar": "مَخْرَج",
+        "translit": "makhraj"
+      },
+      "chapter": 8
+    },
+    {
+      "id": "ghunnah",
+      "term": "Ghunnah",
+      "ar": "غُنَّة",
+      "translit": "ghunnah",
+      "meaning": "Nasal sound made by letting air pass through the nose; in tajweed, that sound prolonged for 2 counts (about one second).",
+      "source": "p. 88",
+      "example": {
+        "ar": "ءَامَنَّا",
+        "quran": "2:8",
+        "translit": "ʾāmannā",
+        "note": "ghunnah on the nūn with shaddah"
+      },
+      "chapter": 8
+    },
+    {
+      "id": "nun-sakinah",
+      "term": "Nūn Sākinah",
+      "ar": "النُّونُ السَّاكِنَةُ",
+      "translit": "an-nūn as-sākinah",
+      "meaning": "A nūn with no vowel: written with sukūn (نْ), bare (ن), or heard in tanwīn. Its four rules: Iẓhār, Idghām, Iqlāb, Ikhfāʾ.",
+      "source": "p. 88",
+      "example": {
+        "ar": "وَمِنْ أَهْلِ",
+        "quran": "9:101",
+        "translit": "wa min ʾahli",
+        "note": "nūn with sukūn"
+      },
+      "chapter": 8
+    },
+    {
+      "id": "izhar",
+      "term": "Iẓhār",
+      "ar": "إِظْهَار",
+      "translit": "iẓhār",
+      "meaning": "'Manifestation': pronouncing the nūn (or mīm) sākinah clearly, with no ghunnah. For nūn: before the six throat letters.",
+      "source": "p. 89",
+      "example": {
+        "ar": "مِّنْ غِلٍّ",
+        "quran": "7:43",
+        "translit": "min ghillin",
+        "note": "clear nūn before غ"
+      },
+      "rule": "izhar",
+      "chapter": 8
+    },
+    {
+      "id": "idgham",
+      "term": "Idghām",
+      "ar": "إِدْغَام",
+      "translit": "idghām",
+      "meaning": "'Merging': a sākin letter is said as one doubled letter with the next. Nūn/tanwīn: before ي ر م ل و ن; mīm sākinah: before م.",
+      "source": "p. 91",
+      "example": {
+        "ar": "مِن رَّبِّكَ",
+        "quran": "22:54",
+        "translit": "mir rabbika",
+        "note": "nūn merged into رّ"
+      },
+      "chapter": 8
+    },
+    {
+      "id": "yarmalun",
+      "term": "Yarmalūn",
+      "ar": "يَرْمَلُونَ",
+      "translit": "yarmalūn",
+      "meaning": "Mnemonic word holding the six Idghām letters ي ر م ل و ن.",
+      "source": "p. 91",
+      "example": {
+        "ar": "يَرْمَلُونَ",
+        "note": "ي ر م ل و ن"
+      },
+      "chapter": 8
+    },
+    {
+      "id": "idgham-with-ghunnah",
+      "term": "Idghām with ghunnah",
+      "ar": "إِدْغَامٌ بِغُنَّةٍ",
+      "translit": "idghām bighunnah",
+      "meaning": "Idghām before ي ن م و (يَنْمُو): the nūn disappears except for its ghunnah, held 2 counts.",
+      "source": "p. 91",
+      "example": {
+        "ar": "مَن يَعْمَلْ",
+        "quran": "4:123",
+        "translit": "may yaʿmal",
+        "note": "nūn merged into ي with ghunnah"
+      },
+      "rule": "idgham-ghunnah",
+      "chapter": 8
+    },
+    {
+      "id": "yanmu",
+      "term": "Yanmū",
+      "ar": "يَنْمُو",
+      "translit": "yanmū",
+      "meaning": "Mnemonic word holding the four letters of Idghām with ghunnah: ي ن م و.",
+      "source": "p. 91",
+      "example": {
+        "ar": "يَنْمُو",
+        "note": "ي ن م و"
+      },
+      "rule": "idgham-ghunnah",
+      "chapter": 8
+    },
+    {
+      "id": "idgham-without-ghunnah",
+      "term": "Idghām without ghunnah",
+      "ar": "إِدْغَامٌ بِغَيْرِ غُنَّةٍ",
+      "translit": "idghām bighayri ghunnah",
+      "meaning": "Idghām before ل or ر: the nūn merges fully into the doubled letter with no nasal sound.",
+      "source": "p. 93",
+      "example": {
+        "ar": "مِن لَّدُنكَ",
+        "quran": "3:38",
+        "translit": "mil ladunka",
+        "note": "nūn merged into لّ, no ghunnah"
+      },
+      "rule": "idgham-no-ghunnah",
+      "chapter": 8
+    },
+    {
+      "id": "iqlab",
+      "term": "Iqlāb",
+      "ar": "إِقْلَاب",
+      "translit": "iqlāb",
+      "meaning": "'Conversion': nūn sākinah or tanwīn before ب is turned into a mīm with ghunnah of 2 counts; marked by a small mīm.",
+      "source": "p. 94",
+      "example": {
+        "ar": "مِنۢ بَعْدِ",
+        "quran": "10:3",
+        "translit": "mim baʿdi",
+        "note": "small mīm on the nūn"
+      },
+      "rule": "iqlab",
+      "chapter": 8
+    },
+    {
+      "id": "ikhfa",
+      "term": "Ikhfāʾ",
+      "ar": "إِخْفَاء",
+      "translit": "ikhfāʾ",
+      "meaning": "'Concealing': partial articulation of the nūn sākinah before the 15 remaining letters; only a 2-count ghunnah, mouth set for the next letter.",
+      "source": "p. 96",
+      "example": {
+        "ar": "أَن تَذْبَحُوا۟",
+        "quran": "2:67",
+        "translit": "an tadhbaḥū",
+        "note": "nūn concealed before ت"
+      },
+      "rule": "ikhfa",
+      "chapter": 8
+    },
+    {
+      "id": "mim-sakinah",
+      "term": "Mīm Sākinah",
+      "ar": "الْمِيمُ السَّاكِنَةُ",
+      "translit": "al-mīm as-sākinah",
+      "meaning": "A mīm with no vowel: written with sukūn (مْ) or bare (م). Its three rules: Ikhfāʾ, Idghām, Iẓhār.",
+      "source": "p. 104",
+      "example": {
+        "ar": "ٱلْحَمْدُ",
+        "quran": "1:2",
+        "translit": "al-ḥamdu",
+        "note": "mīm with sukūn"
+      },
+      "chapter": 9
+    },
+    {
+      "id": "ikhfa-shafawi",
+      "term": "Ikhfāʾ Shafawī",
+      "ar": "إِخْفَاءٌ شَفَوِيٌّ",
+      "translit": "ikhfāʾ shafawī",
+      "meaning": "'Labial concealment': mīm sākinah before ب, concealed with the lips and a 2-count ghunnah; only between two words.",
+      "source": "p. 105",
+      "example": {
+        "ar": "تَرْمِيهِم بِحِجَارَةٍ",
+        "quran": "105:4",
+        "translit": "tarmīhim biḥijāratin",
+        "note": "bare mīm before ب"
+      },
+      "match": [
+        "Labial concealment"
+      ],
+      "rule": "ikhfa-shafawi",
+      "chapter": 9
+    },
+    {
+      "id": "qalqalah",
+      "term": "Qalqalah",
+      "ar": "قَلْقَلَة",
+      "translit": "qalqalah",
+      "meaning": "Literally shaking or disturbance: releasing the trapped sound of a sākin ق ط ب ج د, a state between sukūn and a vowel.",
+      "source": "p. 114",
+      "chapter": 10,
+      "example": {
+        "ar": "لَقَدْ خَلَقْنَا",
+        "quran": "95:4",
+        "translit": "laqad khalaqnā",
+        "note": "دْ and قْ are released"
+      }
+    },
+    {
+      "id": "qalqalah-letters",
+      "term": "Qalqalah Letters",
+      "ar": "قُطْبُ جَدّ",
+      "translit": "quṭbu jadd",
+      "meaning": "The five letters that take Qalqalah: ق ط ب ج د, remembered by the mnemonic قُطْبُ جَدّ.",
+      "source": "p. 114",
+      "chapter": 10,
+      "match": [
+        "Qalqalah letter"
+      ],
+      "example": {
+        "ar": "قُطْبُ جَدّ",
+        "translit": "quṭbu jadd",
+        "note": "ق ط ب ج د"
+      }
+    },
+    {
+      "id": "original-sukun",
+      "term": "Original sukūn",
+      "ar": "السُّكُونُ الأَصْلِيُّ",
+      "translit": "as-sukūn al-ʾaṣlī",
+      "meaning": "A sukūn written on the letter; stopping or continuing does not change it, so a Qalqalah letter with it always gets Qalqalah.",
+      "source": "p. 116",
+      "chapter": 10,
+      "example": {
+        "ar": "فَٱهْبِطْ",
+        "quran": "7:13",
+        "translit": "fahbiṭ",
+        "note": "the sukūn on ط is written"
+      }
+    },
+    {
+      "id": "major-qalqalah",
+      "term": "Major Qalqalah",
+      "ar": "قَلْقَلَةٌ كُبْرَى",
+      "translit": "qalqalah kubrā",
+      "meaning": "The stronger degree of Qalqalah: a Qalqalah letter at the end of a word where you stop, with or without shaddah.",
+      "source": "p. 117",
+      "chapter": 10,
+      "rule": "qalqalah-major",
+      "example": {
+        "ar": "بِٱلْحَقِّ",
+        "quran": "50:19",
+        "translit": "bil-ḥaqq",
+        "note": "stopping on the word"
+      }
+    },
+    {
+      "id": "minor-qalqalah",
+      "term": "Minor Qalqalah",
+      "ar": "قَلْقَلَةٌ صُغْرَى",
+      "translit": "qalqalah ṣughrā",
+      "meaning": "The lighter degree of Qalqalah: a sākin Qalqalah letter in the middle of a word, or at its end when you read on.",
+      "source": "p. 117",
+      "chapter": 10,
+      "rule": "qalqalah-minor",
+      "example": {
+        "ar": "عَبْدِهِۦ",
+        "quran": "53:10",
+        "translit": "ʿabdihī",
+        "note": "بْ in the middle of the word"
+      }
+    },
+    {
+      "id": "identical-letters",
+      "term": "Identical letters",
+      "ar": "ك كَ",
+      "meaning": "The exact same letter twice, even with a different diacritic (ك and كَ). A sākin first one is fully assimilated into the second.",
+      "source": "p. 125",
+      "chapter": 11,
+      "rule": "assimilation-identical",
+      "match": [
+        "identical letter",
+        "identical-letter"
+      ],
+      "example": {
+        "ar": "يُسْرِف فِّى",
+        "quran": "17:33",
+        "translit": "yusrif fī",
+        "note": "ف into فِّ"
+      }
+    },
+    {
+      "id": "similar-letters",
+      "term": "Similar letters",
+      "ar": "ت طّ",
+      "meaning": "Different letters that share a point of articulation (makhraj) or a characteristic, like ت and ط.",
+      "source": "p. 125",
+      "chapter": 11,
+      "rule": "assimilation-similar-full",
+      "match": [
+        "similar letter",
+        "similar-letter"
+      ],
+      "example": {
+        "ar": "وَقَالَت طَّآئِفَةٌ",
+        "quran": "3:72",
+        "translit": "wa qālaṭ ṭāʾifatun",
+        "note": "ت into طَّ"
+      }
+    },
+    {
+      "id": "full-assimilation",
+      "term": "Full assimilation",
+      "ar": "إِدْغَامٌ كَامِلٌ",
+      "translit": "idghām kāmil",
+      "meaning": "The first letter disappears completely into the next one, which is pronounced with shaddah.",
+      "source": "p. 125",
+      "chapter": 11,
+      "match": [
+        "fully assimilated"
+      ],
+      "example": {
+        "ar": "قَد تَّبَيَّنَ",
+        "quran": "2:256",
+        "translit": "qat tabayyana",
+        "note": "د disappears into تَّ"
+      }
+    },
+    {
+      "id": "partial-assimilation",
+      "term": "Partial assimilation",
+      "ar": "إِدْغَامٌ نَاقِصٌ",
+      "translit": "idghām nāqiṣ",
+      "meaning": "Both letters are still heard, each only partly: the single case ط + ت (start ط without Qalqalah, release as ت).",
+      "source": "p. 130",
+      "chapter": 11,
+      "rule": "assimilation-similar-partial",
+      "example": {
+        "ar": "أَحَطتُ",
+        "quran": "27:22",
+        "translit": "ʾaḥaṭtu",
+        "note": "ط + ت inside one word"
+      }
+    },
+    {
+      "id": "heavy-letters",
+      "term": "Heavy letters",
+      "ar": "خُصَّ ضَغْطٍ قِظْ",
+      "translit": "khuṣṣa ḍaghṭin qiẓ",
+      "meaning": "The seven letters that are always heavy: خ ص ض غ ط ق ظ, mnemonic خُصَّ ضَغْطٍ قِظْ.",
+      "source": "p. 136",
+      "chapter": 12,
+      "rule": "heavy-letters",
+      "match": [
+        "heavy letter"
+      ],
+      "example": {
+        "ar": "غَيْرِ ٱلْمَغْضُوبِ",
+        "quran": "1:7",
+        "translit": "ghayril-maghḍūbi",
+        "note": "heavy غ, غ and ض"
+      }
+    },
+    {
+      "id": "hybrid-letters",
+      "term": "Hybrid letters",
+      "ar": "ا لَ رَ",
+      "meaning": "ا ل ر: the three letters that can be heavy or light depending on their context.",
+      "source": "p. 138",
+      "chapter": 12,
+      "match": [
+        "hybrid letter",
+        "hybrid"
+      ],
+      "example": {
+        "ar": "ٱلْأَبْرَارَ",
+        "quran": "76:5",
+        "translit": "al-ʾabrāra",
+        "note": "heavy rāʾ, and the alif after it is heavy"
+      }
+    },
+    {
+      "id": "least-heavy",
+      "term": "Least heavy",
+      "ar": "خِصِ ضِغِطِ قِظِ",
+      "meaning": "The lowest degree of heaviness: a heavy letter with kasrah, still heavy but close to a light letter.",
+      "source": "p. 137",
+      "chapter": 12,
+      "rule": "heavy-letters",
+      "example": {
+        "ar": "طِينًا",
+        "quran": "17:61",
+        "translit": "ṭīnan",
+        "note": "ط with kasrah"
+      }
+    },
+    {
+      "id": "heaviest",
+      "term": "Heaviest",
+      "ar": "خَا صَا ضَا غَا طَا قَا ظَا",
+      "meaning": "The highest degree of heaviness: a heavy letter followed by alif.",
+      "source": "p. 137",
+      "chapter": 12,
+      "rule": "heavy-letters",
+      "example": {
+        "ar": "ٱلطَّآمَّةُ",
+        "quran": "79:34",
+        "translit": "aṭ-ṭāmmatu",
+        "note": "ط followed by alif"
+      }
+    },
+    {
+      "id": "original-kasrah",
+      "term": "Original kasrah",
+      "ar": "كَسْرَةٌ أَصْلِيَّةٌ",
+      "translit": "kasrah ʾaṣliyyah",
+      "meaning": "A kasrah that belongs to the word itself; the kasrah of Hamzat al-Waṣl is not one, so it cannot make a rāʾ sākinah light.",
+      "source": "p. 139",
+      "chapter": 12,
+      "rule": "ra-light",
+      "example": {
+        "ar": "فِرْعَوْنَ",
+        "quran": "2:49",
+        "translit": "firʿawna",
+        "note": "original kasrah on ف before the rāʾ sākinah"
+      }
+    },
+    {
+      "id": "disassociating-letters",
+      "term": "Disassociating letters",
+      "ar": "خَلَقَ",
+      "translit": "khalaqa",
+      "meaning": "Pronouncing neighbouring heavy and light letters each with its own weight, without one colouring the next.",
+      "source": "p. 142",
+      "chapter": 12,
+      "match": [
+        "disassociating"
+      ],
+      "example": {
+        "ar": "خَلَقَ",
+        "quran": "96:2",
+        "translit": "khalaqa",
+        "note": "heavy kha, light la, heavy qa"
+      }
+    },
+    {
+      "id": "istitalah",
+      "term": "Istiṭālah",
+      "ar": "اِسْتِطَالَة",
+      "translit": "istiṭālah",
+      "meaning": "Elongation: the ḍād sound stretches along the edge of the tongue; with its makhraj this keeps ض apart from ظ.",
+      "source": "Extra -- beyond the book: Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah, ḍād and ẓāʾ section",
+      "chapter": 12,
+      "rule": "dad",
+      "example": {
+        "ar": "وَالضَّادَ بِاسْتِطَالَةٍ",
+        "note": "al-Jazariyyah"
+      }
+    },
+    {
+      "id": "jahr",
+      "term": "Jahr",
+      "ar": "جَهْر",
+      "translit": "jahr",
+      "meaning": "'Audibility': the breath is held back so the letter is voiced. ض is heavy and has jahr.",
+      "source": "Extra -- beyond the book: islamweb.net fatwa 292798 (ḍād and ẓāʾ)",
+      "chapter": 12,
+      "rule": "dad",
+      "example": {
+        "ar": "ضَلَّ",
+        "quran": "4:116",
+        "translit": "ḍalla",
+        "note": "voiced, heavy ض"
+      }
+    },
+    {
+      "id": "iltiqa-as-sakinain",
+      "term": "Iltiqāʾ As-Sākinain",
+      "ar": "اِلْتِقَاءُ السَّاكِنَيْنِ",
+      "translit": "iltiqāʾ as-sākinain",
+      "meaning": "Literally 'two consecutive consonants': the rule that prevents two sākin letters from following one another.",
+      "source": "p. 148",
+      "example": {
+        "ar": "وَقَالَا ٱلْحَمْدُ",
+        "quran": "27:15",
+        "translit": "wa qālal-ḥamdu",
+        "note": "the alif of qālā is dropped when you read on"
+      },
+      "chapter": 13
+    },
+    {
+      "id": "nun-qutni",
+      "term": "Nūn Quṭnī",
+      "ar": "النُّونُ الْقُطْنِيَّةُ",
+      "translit": "nūn quṭnī",
+      "meaning": "Name in Urdu and Turkish Muṣḥafs for tanwīn before Hamzat al-Waṣl, marked with a small nūn on the tanwīn. The Arabic Muṣḥaf has no sign.",
+      "source": "p. 150",
+      "example": {
+        "ar": "قَوْمًا ۙ ٱللَّهُ",
+        "quran": "7:164",
+        "translit": "qawmanil-lāhu",
+        "note": "read the tanwīn's nūn with kasrah"
+      },
+      "rule": "sakinain-tanwin-kasrah",
+      "chapter": 13
+    },
+    {
+      "id": "disjointed-letters",
+      "term": "Disjointed letters",
+      "ar": "الْحُرُوفُ الْمُقَطَّعَةُ",
+      "translit": "al-ḥurūf al-muqaṭṭaʿah",
+      "meaning": "Letters read by their names at the start of 29 sūrahs, also called fawātiḥ ('openers'). By length: 2 counts, 6 counts, or none (alif).",
+      "source": "p. 156",
+      "example": {
+        "ar": "كٓهيعٓصٓ",
+        "quran": "19:1",
+        "translit": "kāf hā yā ʿayn ṣād",
+        "note": "6 · 2 · 2 · 6 · 6"
+      },
+      "match": [
+        "disjointed letter",
+        "fawātiḥ"
+      ],
+      "chapter": 14
+    },
+    {
+      "id": "hayyun-tahura",
+      "term": "Ḥayyun ṭahura",
+      "ar": "حَيٌّ طَهُرَ",
+      "translit": "ḥayyun ṭahura",
+      "meaning": "Memory phrase for the five disjointed letters of Natural Madd: ح ى ط ه ر, said ḥā yā ṭā hā rā, 2 counts each.",
+      "source": "p. 156",
+      "example": {
+        "ar": "حمٓ",
+        "quran": "41:1",
+        "translit": "ḥā mīm",
+        "note": "ḥā: 2 counts"
+      },
+      "rule": "disjointed-two",
+      "chapter": 14
+    },
+    {
+      "id": "naqasa-asalukum",
+      "term": "Naqaṣa ʿasalukum",
+      "ar": "نَقَصَ عَسَلُكُمْ",
+      "translit": "naqaṣa ʿasalukum",
+      "meaning": "Memory phrase for the eight disjointed letters of Madd Lāzim: ن ق ص ع س ل ك م, 6 counts each, with the Madd symbol.",
+      "source": "p. 157",
+      "example": {
+        "ar": "عٓسٓقٓ",
+        "quran": "42:2",
+        "translit": "ʿayn sīn qāf",
+        "note": "6 counts each"
+      },
+      "rule": "disjointed-six",
+      "chapter": 14
+    },
+    {
+      "id": "tariq",
+      "term": "Ṭarīq",
+      "ar": "طَرِيقٌ",
+      "translit": "ṭarīq",
+      "meaning": "The Ṭarīq (path of transmission) of a Riwāyah; plural Ṭuruq. The book says the Iẓhār/Idghām choice after Yā Sīn and Nūn depends on it.",
+      "source": "p. 160",
+      "example": {
+        "ar": "يسٓ وَٱلْقُرْءَانِ",
+        "quran": "36:1-2",
+        "translit": "yā sīn wal-qurʾān",
+        "note": "Iẓhār (more common) or Idghām"
+      },
+      "match": [
+        "Ṭuruq"
+      ],
+      "chapter": 14
+    },
+    {
+      "id": "ta-marbutah",
+      "term": "Tāʾ marbūṭah",
+      "ar": "تَاءٌ مَرْبُوطَةٌ",
+      "translit": "tāʾ marbūṭah",
+      "meaning": "The round ة / ـة with two dots, only at the end of words: /h/ when you stop on it, /t/ when you keep reading.",
+      "source": "p. 165",
+      "example": {
+        "ar": "ٱلصَّلَوٰةَ",
+        "quran": "2:3",
+        "translit": "aṣ-ṣalāh",
+        "note": "On a stop: aṣ-ṣalāh; reading on: aṣ-ṣalāta."
+      },
+      "chapter": 15,
+      "rule": "ta-marbutah"
+    },
+    {
+      "id": "alif-maqsurah",
+      "term": "Alif maqṣūrah",
+      "ar": "أَلِفٌ مَقْصُورَةٌ",
+      "translit": "alif maqṣūrah",
+      "meaning": "A final ى read as alif (ā): always when it has a dagger alif; with no symbol, only on a stop after fatḥah.",
+      "source": "p. 167",
+      "example": {
+        "ar": "إِلَىٰ",
+        "quran": "22:67",
+        "translit": "ʾilā",
+        "note": "Dagger alif on the ى: always ā."
+      },
+      "chapter": 15,
+      "rule": "alif-maqsurah-dagger"
+    },
+    {
+      "id": "imalah",
+      "term": "Imālah",
+      "ar": "إِمَالَة",
+      "translit": "imālah",
+      "meaning": "Tilting a sound: in مَجْر۪ىٰهَا (Hūd 41) the first alif sounds between alif and yāʾ and the rāʾ is light.",
+      "source": "p. 170",
+      "chapter": 16,
+      "rule": "imalah",
+      "example": {
+        "ar": "مَجْر۪ىٰهَا",
+        "quran": "11:41"
+      }
+    },
+    {
+      "id": "tashil",
+      "term": "Tas-hīl",
+      "ar": "تَسْهِيل",
+      "translit": "tas-hīl",
+      "meaning": "Easing: a hamzah loses its stop and sounds between alif and hamzah; marked by a full circle, as in ءَا۬عْجَمِىٌّ.",
+      "source": "p. 171",
+      "chapter": 16,
+      "rule": "tashil",
+      "example": {
+        "ar": "ءَا۬عْجَمِىٌّ",
+        "quran": "41:44",
+        "note": "the second hamzah is eased"
+      }
+    },
+    {
+      "id": "ishmam",
+      "term": "Ishmām",
+      "ar": "إِشْمَام",
+      "translit": "ishmām",
+      "meaning": "Pursing the lips in an 'O' shape; applied to the doubled nūn of تَأْمَ۫نَّا (Yūsuf 11) right before its ghunnah ends.",
+      "source": "p. 171",
+      "chapter": 16,
+      "rule": "ishmam",
+      "example": {
+        "ar": "تَأْمَ۫نَّا",
+        "quran": "12:11",
+        "translit": "taʾmannā"
+      }
+    },
+    {
+      "id": "ikhtilas",
+      "term": "Ikhtilās",
+      "ar": "اِخْتِلَاس",
+      "translit": "ikhtilās",
+      "meaning": "A second way to read تَأْمَ۫نَّا; the book leaves it to the advanced level and teaches Ishmām here.",
+      "source": "p. 171",
+      "chapter": 16,
+      "example": {
+        "ar": "تَأْمَ۫نَّا",
+        "quran": "12:11",
+        "translit": "taʾmannā"
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+// Optional reference content and course-wide study tools. No progress is recorded here.
+import { splitWord, shuffle } from './logic.js';
+const object = v => v && typeof v === 'object' && !Array.isArray(v);
+const str = v => typeof v === 'string' && v.trim().length > 0;
+const id = v => typeof v === 'string' && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(v);
+const list = (v, key) => Array.isArray(v?.[key]) ? v[key] : [];
+const unique = values => { const seen = new Set(); return values.filter(v => !seen.has(v.id) && seen.add(v.id)); };
+export const foldArabic = v => String(v).replace(/[\u064b-\u065f\u0670\u06d6-\u06ed\u08f0-\u08f2\u0640]/gu, '').replace(/[أإآٱ]/gu, 'ا');
+export const foldTerm = v => String(v).normalize('NFD').replace(/\p{M}/gu, '').replace(/[ʾʿ'\-]/g, '').toLowerCase();
+export function matchesTerm(term, query) {
+  const q = query.trim();
+  return !q || [term.term, term.meaning, ...(term.match || []), term.translit ?? ''].some(s => foldTerm(s).includes(foldTerm(q))) || foldArabic(term.ar).includes(foldArabic(q));
+}
+export function cleanReference(raw, course, items) {
+  const chapter = n => Number.isInteger(n) && course.chapters.some(c => c.n === n);
+  const example = e => object(e) && str(e.ar) && ['translit', 'note'].every(k => e[k] === undefined || typeof e[k] === 'string')
+    && (e.quran === undefined || (typeof e.quran === 'string' && /^[1-9]\d{0,2}:[1-9]\d{0,2}(?:-[1-9]\d{0,2})?$/.test(e.quran)))
+    && (e.occurrence === undefined || (Number.isInteger(e.occurrence) && e.occurrence > 0));
+  const families = unique(list(raw[0], 'families').filter(f => object(f) && id(f.id) && str(f.title) && Array.isArray(f.chapters) && f.chapters.every(chapter)));
+  const rules = unique(list(raw[0], 'rules').filter(r => object(r) && id(r.id) && families.some(f => f.id === r.family) && chapter(r.chapter)
+    && ['name', 'what', 'when', 'sound', 'mistake', 'source'].every(k => str(r[k])) && ['ar', 'translit'].every(k => r[k] === undefined || typeof r[k] === 'string')
+    && example(r.example) && str(r.example.quran) && items.has(r.example.item) && items.get(r.example.item).quran === r.example.quran
+    && Array.isArray(items.get(r.example.item).rules) && items.get(r.example.item).rules.includes(r.id) && (r.example.word === undefined || (str(r.example.word) && splitWord(r.example.ar, r.example.word, r.example.occurrence ?? 1)))));
+  const ruleIds = new Set(rules.map(r => r.id));
+  const terms = unique(list(raw[1], 'terms').filter(t => object(t) && id(t.id) && chapter(t.chapter) && ['term', 'ar', 'meaning', 'source'].every(k => str(t[k])) && (t.translit === undefined || str(t.translit))
+    && example(t.example) && (t.rule === undefined || ruleIds.has(t.rule)) && (t.match === undefined || (Array.isArray(t.match) && t.match.every(str)))));
+  const trees = unique(list(raw[2], 'trees').filter(t => {
+    if (!object(t) || !id(t.id) || !['title', 'intro', 'source', 'start'].every(k => str(t[k])) || !families.some(f => f.id === t.family) || !object(t.nodes) || !Object.hasOwn(t.nodes, t.start)) return false;
+    const active = new Set(), seen = new Set(), leaves = new Set();
+    function visit(n) {
+      if (active.has(n) || !Object.hasOwn(t.nodes, n)) return false;
+      if (seen.has(n)) return true;
+      const node = t.nodes[n];
+      if (!id(n) || !object(node) || !str(node.question) || !Array.isArray(node.answers) || node.answers.length < 2 || node.answers.length > 8) return false;
+      active.add(n); seen.add(n);
+      for (const a of node.answers) {
+        if (!object(a) || !str(a.label) || (a.next !== undefined) === (a.rule !== undefined) || (a.note !== undefined && !str(a.note))) return false;
+        if (a.next !== undefined) { if (!id(a.next) || !visit(a.next)) return false; }
+        else { if (!ruleIds.has(a.rule)) return false; leaves.add(a.rule); }
+      }
+      active.delete(n); return true;
+    }
+    if (!visit(t.start) || seen.size !== Object.keys(t.nodes).length || !Array.isArray(t.practice) || t.practice.length < 6) return false;
+    return t.practice.every(p => object(p) && leaves.has(p.rule) && typeof p.item === 'string' && /-s\d{3}$/.test(p.item) && Array.isArray(items.get(p.item)?.rules) && items.get(p.item).rules.includes(p.rule));
+  }));
+  return { families, rules, terms, trees };
+}
+export function createReference(api) {
+  const { el, button, textBlock, rich, ayah, recite } = api;
+  let data = { families: [], rules: [], terms: [], trees: [] }, items = new Map(), tab = 'Rules', treeState = null;
+  const rule = id => data.rules.find(r => r.id === id);
+  const family = id => data.families.find(f => f.id === id)?.title || '';
+  const text = (p, t, cls) => textBlock(p, t, cls, { terms: true });
+  const leaves = t => Object.values(t.nodes).flatMap(n => n.answers.filter(a => a.rule).map(a => a.rule));
+  function dialog(title, fill) {
+    const previous = document.activeElement, d = el('dialog', undefined, 'reference-dialog'); d.setAttribute('aria-label', title);
+    d.append(button('Close', () => d.close(), 'reference-close'), el('h2', title)); document.body.append(d);
+    fill(d); d.addEventListener('close', () => { d.remove(); if (previous?.isConnected) previous.focus(); }, { once: true });
+    d.showModal(); d.querySelector('button').focus(); return d;
+  }
+  function showExample(parent, e, useItem = false) {
+    ayah(parent, e.ar, e.word, e.occurrence); text(parent, e.translit, 'translit'); text(parent, e.note);
+    const item = items.get(e.item), ownAr = item?.front?.ar ?? item?.prompt?.ar ?? item?.ar;
+    const r = recite({ id: useItem && e.ar === ownAr ? e.item : 'reference-whole-verse', quran: e.quran }); if (r) parent.append(r);
+  }
+  function openRule(id) {
+    const r = rule(id); if (!r) return;
+    dialog(r.name, d => {
+      text(d, r.ar); text(d, r.translit, 'translit'); text(d, `${family(r.family)} · Chapter ${r.chapter}`, 'meta');
+      for (const [label, value] of [['What it is', r.what], ['When it applies', r.when], ['How it sounds', r.sound]]) { d.append(el('h3', label)); text(d, value); }
+      d.append(el('h3', 'Example')); showExample(d, r.example, true);
+      d.append(el('h3', 'Common mistake')); text(d, r.mistake); text(d, `Book ${r.source}`, 'meta');
+      const cards = api.allCards().filter(c => c.rules?.includes(r.id));
+      if (cards.length) d.append(button(`Practise this rule's flashcards (${cards.length})`, () => { d.close(); api.practiseCards(r); }, 'primary'));
+      for (const t of data.trees.filter(t => leaves(t).includes(r.id))) d.append(button(`Open decision tree: ${t.title}`, () => { d.close(); openTree(t); }));
+    });
+  }
+  function openTerm(id) {
+    const t = data.terms.find(t => t.id === id); if (!t) return;
+    dialog(t.term, d => {
+      text(d, t.ar); text(d, t.translit, 'translit'); text(d, `Chapter ${t.chapter}`, 'meta'); text(d, t.meaning);
+      showExample(d, t.example); text(d, `Book ${t.source}`, 'meta');
+      if (rule(t.rule)) d.append(button('Open rule explainer', () => openRule(t.rule)));
+    });
+  }
+  function ruleLinks(parent, item) {
+    const rs = (Array.isArray(item.rules) ? item.rules : []).map(rule).filter(Boolean); if (!rs.length) return;
+    const row = el('p', 'Rule: ', 'rule-links'); for (const r of rs) row.append(button(r.name, () => openRule(r.id), 'term')); parent.append(row);
+  }
+  // Link matches in the original text, keeping bold and Arabic rendering in rich().
+  function linkText(target, value, renderPlain, seen = new Set()) {
+    const forms = data.terms.flatMap(t => [t.term, ...(t.match || [])].map(form => ({ t, form }))).sort((a, b) => b.form.length - a.form.length);
+    let at = 0;
+    const boundary = c => !c || !/[\p{L}\p{M}\p{N}ʾʿ]/u.test(c);
+    for (let i = 0; i < value.length;) {
+      const hit = forms.find(f => !seen.has(f.t.id) && value.slice(i, i + f.form.length).toLowerCase() === f.form.toLowerCase() && boundary(value[i - 1]) && boundary(value[i + f.form.length]));
+      if (!hit) { i++; continue; }
+      renderPlain(target, value.slice(at, i));
+      const b = button('', () => openTerm(hit.t.id), 'term'); rich(b, value.slice(i, i + hit.form.length)); target.append(b);
+      seen.add(hit.t.id); i += hit.form.length; at = i;
+    }
+    renderPlain(target, value.slice(at));
+  }
+  function openTree(t) { treeState = { tree: t, trail: [], entries: null, index: 0, score: 0 }; tab = 'Decision trees'; api.showRules(); }
+  function renderTree(area) {
+    const s = treeState, t = s.tree;
+    area.append(button('All decision trees', () => { treeState = null; api.render(); }), el('h3', t.title)); text(area, t.intro); text(area, `Book ${t.source}`, 'meta');
+    if (!s.entries) area.append(button('Practise with real words', () => {
+      const scoped = new Set(api.scopedSpots().map(x => x.id)), selected = t.practice.filter(p => scoped.has(p.item));
+      s.entries = shuffle(selected.length ? selected : t.practice); s.fallback = !selected.length; s.index = 0; s.score = 0; s.trail = []; api.render();
+    }, 'primary'));
+    if (s.entries && s.index >= s.entries.length) { area.append(el('h3', `Score: ${s.score} / ${s.entries.length}`)); area.append(button('Start again', () => { s.entries = null; s.trail = []; api.render(); })); return; }
+    const practice = s.entries?.[s.index], item = practice && items.get(practice.item);
+    if (item) {
+      text(area, `${s.index + 1} / ${s.entries.length}${s.fallback ? ' · from all chapters' : ''}`, 'meta');
+      textBlock(area, item.prompt); ayah(area, item.ar, item.word, item.occurrence); const r = recite({ quran: item.quran }); if (r) area.append(r);
+    }
+    const trail = el('ol', undefined, 'tree-trail'); for (const a of s.trail) { const li = el('li'); rich(li, a.label); trail.append(li); } area.append(trail);
+    const last = s.trail.at(-1), node = t.nodes[last?.next || t.start];
+    if (last?.rule) {
+      const r = rule(last.rule); area.append(el('h3', `Rule: ${r.name}`)); text(area, last.note);
+      area.append(button('Open explainer', () => openRule(r.id)));
+      if (practice) {
+        const ok = last.rule === practice.rule, feedback = el('div', undefined, ok ? 'feedback ok' : 'feedback wrong'); feedback.setAttribute('role', 'status');
+        text(feedback, ok ? 'Correct' : 'Incorrect'); text(feedback, `Expected rule: ${rule(practice.rule).name}`); text(feedback, item.explanation); text(feedback, `Book ${item.source}`, 'meta'); ruleLinks(feedback, { rules: [practice.rule] }); area.append(feedback);
+        area.append(button('Next', () => { if (ok) s.score++; s.index++; s.trail = []; api.render(); }, 'primary'));
+      }
+    } else {
+      textBlock(area, node.question); const answers = el('div', undefined, 'tree-answers');
+      for (const a of node.answers) { const b = button('', () => { s.trail.push(a); api.render(); }); rich(b, a.label); answers.append(b); } area.append(answers);
+    }
+    const back = button('Back', () => { s.trail.pop(); api.render(); }); back.disabled = !s.trail.length; area.append(back, button('Start again', () => { s.trail = []; api.render(); }));
+  }
+  function render(area) {
+    const tabs = el('div', undefined, 'reference-tabs');
+    for (const name of ['Rules', 'Glossary', 'Decision trees']) { const b = button(name, () => { tab = name; treeState = null; api.render(); }); b.setAttribute('aria-pressed', String(name === tab)); tabs.append(b); } area.append(tabs);
+    if (tab === 'Rules') for (const f of data.families) {
+      const rs = data.rules.filter(r => r.family === f.id); if (!rs.length) continue;
+      const section = el('section', undefined, 'reference-list'); section.append(el('h3', f.title));
+      for (const r of rs) section.append(button(`${r.name} · Ch ${r.chapter}`, () => openRule(r.id))); area.append(section);
+    }
+    if (tab === 'Glossary') {
+      const label = el('label', 'Search terms'), search = el('input'); search.type = 'search'; label.append(search); const results = el('div', undefined, 'reference-list');
+      const update = () => { results.replaceChildren(); for (const t of data.terms.filter(t => matchesTerm(t, search.value))) {
+        const entry = el('section'); entry.append(button(t.term, () => openTerm(t.id), 'term')); textBlock(entry, t.ar); textBlock(entry, t.translit, 'translit'); text(entry, t.meaning); text(entry, `Ch ${t.chapter}`, 'meta'); results.append(entry);
+      } if (!results.children.length) results.append(el('p', 'No matching terms.')); };
+      search.oninput = update; area.append(label, results); update();
+    }
+    if (tab === 'Decision trees') {
+      if (treeState) renderTree(area);
+      else for (const t of data.trees) { const section = el('section', undefined, 'reference-list'); section.append(button(t.title, () => openTree(t))); text(section, family(t.family)); const chapters = data.families.find(f => f.id === t.family)?.chapters || []; text(section, `Ch ${chapters.join(', ')}`, 'meta'); area.append(section); }
+    }
+  }
+  return { render, openRule, ruleLinks, linkText, set(raw, course, allItems) {
+    items = new Map(allItems.map(i => [i.id, i])); data = cleanReference(raw, course, items); treeState = null; tab = 'Rules';
+    return data.rules.length + data.terms.length + data.trees.length > 0;
+  } };
+}
