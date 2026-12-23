@@ -336,23 +336,6 @@
       "source": "p. 44"
     },
     {
-      "id": "ch04-c044",
-      "front": {
-        "ar": "",
-        "en": "Where does the Sunnah mention Madd?"
-      },
-      "back": {
-        "ar": "مَدُّ الْقِرَاءَةِ",
-        "en": "Al-Bukhārī has a chapter 'The Madd of recitation': Anas said the Prophet would **stretch** his words when reciting."
-      },
-      "tags": [
-        "madd",
-        "background"
-      ],
-      "step": 1,
-      "source": "p. 44"
-    },
-    {
       "id": "ch04-c002",
       "rules": [
         "madd-natural"

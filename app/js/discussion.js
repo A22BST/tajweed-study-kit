@@ -77,7 +77,7 @@ export function createDiscussion(ctx) {
   function recorderPanel(item) {
     const panel = el('div', undefined, item.passages.length > 1 || item.passages[0].ar.length > 250 ? 'recorder sticky' : 'recorder');
     textBlock(panel, 'Recordings stay on this device, are never uploaded, and are deleted when you leave.', 'subtle');
-    const reciter = () => item.passages.flatMap(p => playlist(p.quran));
+    const reciter = () => passageList(item);
     (item.takes || ['Your recitation']).forEach((name, i) => {
       const take = rec.takes[name] ??= {};
       const box = el('div', undefined, 'take'), row = el('div', undefined, 'actions'), status = el('p', undefined, 'subtle take-status');
@@ -97,16 +97,18 @@ export function createDiscussion(ctx) {
     });
     return panel;
   }
+  // What the reciter plays for a recite task: the part each passage shows where there is a cut, else the whole āyāt.
+  const passageList = item => item.passages.flatMap(p => playlist(p.quran, ctx.partOf(p)?.pieces));
   /** The recite task: the āyāt, the reciter, an optional recording and a self mark. */
   function renderRecite(area, item, hooks) {
     if (rec.id !== item.id) { discard(); rec.id = item.id; }
     rec.seen = true;
     const prompt = el('div', undefined, 'quiz-prompt'); textBlock(prompt, item.prompt.en); textBlock(prompt, item.note, 'subtle'); area.append(prompt);
-    if (ctx.audioOk && item.passages.length > 1) area.append(playButton('Play all', `all:${item.id}`, () => item.passages.flatMap(p => playlist(p.quran))));
+    if (ctx.audioOk && item.passages.length > 1) area.append(playButton('Play all', `all:${item.id}`, () => passageList(item)));
     const list = el('div', undefined, 'passages');
     for (const p of item.passages) {
       const box = el('div', undefined, 'passage'); box.append(el('p', `Qurʾān ${p.quran}`, 'meta')); ayah(box, p.ar, p.part);
-      if (ctx.audioOk) box.append(ctx.reciteButton({ quran: p.quran }, null, false));
+      const r = ctx.recite(p); if (r) box.append(r);
       list.append(box);
     }
     area.append(list, recorderPanel(item));

@@ -61,7 +61,7 @@ export function createReference(api) {
   function showExample(parent, e, useItem = false) {
     ayah(parent, e.ar, e.word, e.occurrence); text(parent, e.translit, 'translit'); text(parent, e.note);
     const item = items.get(e.item), ownAr = item?.front?.ar ?? item?.prompt?.ar ?? item?.ar;
-    const r = recite({ id: useItem && e.ar === ownAr ? e.item : 'reference-whole-verse', quran: e.quran }); if (r) parent.append(r);
+    const r = recite({ id: useItem && e.ar === ownAr ? e.item : undefined, quran: e.quran, ar: e.ar }); if (r) parent.append(r);
   }
   function openRule(id) {
     const r = rule(id); if (!r) return;
@@ -113,7 +113,7 @@ export function createReference(api) {
     const practice = s.entries?.[s.index], item = practice && items.get(practice.item);
     if (item) {
       text(area, `${s.index + 1} / ${s.entries.length}${s.fallback ? ' · from all chapters' : ''}`, 'meta');
-      textBlock(area, item.prompt); ayah(area, item.ar, item.word, item.occurrence); const r = recite({ quran: item.quran }); if (r) area.append(r);
+      textBlock(area, item.prompt); ayah(area, item.ar, item.word, item.occurrence); const r = recite(item); if (r) area.append(r);
     }
     const trail = el('ol', undefined, 'tree-trail'); for (const a of s.trail) { const li = el('li'); rich(li, a.label); trail.append(li); } area.append(trail);
     const last = s.trail.at(-1), node = t.nodes[last?.next || t.start];

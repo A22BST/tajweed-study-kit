@@ -86,6 +86,11 @@ export function validClip(ref, clip) {
   }
   return clip;
 }
+/** Player key: the reference, plus the cut when only part of it is played (two parts of a verse differ). */
+export function clipKey(ref, clip) {
+  const pieces = validClip(ref, clip);
+  return pieces ? `${ref}#${pieces.flat().join(',')}` : ref;
+}
 /** Playlist [{url, from, to}] (seconds; `to` null = to the end of the file) for a reference and optional clip. */
 export function playlist(ref, clip) {
   const verses = parseRef(ref) || [];
@@ -127,7 +132,7 @@ export async function cutClip(url, fromMs, toMs) {
 
 /**
  * One shared <audio> element; `onChange(state, key)` fires on 'playing', 'stopped' and 'error'.
- * A key is the reference, plus "#clip" when only the item's fragment is played.
+ * A key is clipKey(): the reference, plus the cut when only part of it is played.
  */
 export function createPlayer(onChange) {
   const audio = new Audio();
@@ -218,9 +223,9 @@ export function createPlayer(onChange) {
       stop(); onChange?.('error', key);
     }
   }
-  const play = (ref, clip) => playList(ref + (validClip(ref, clip) ? '#clip' : ''), playlist(ref, clip));
+  const play = (ref, clip) => playList(clipKey(ref, clip), playlist(ref, clip));
   return {
-    play, playList, stop, toggle: (ref, clip) => (current === ref + (validClip(ref, clip) ? '#clip' : '') ? stop() : play(ref, clip)),
+    play, playList, stop, toggle: (ref, clip) => (current === clipKey(ref, clip) ? stop() : play(ref, clip)),
     get current() { return current; },
   };
 }

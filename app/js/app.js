@@ -4,7 +4,7 @@ import { createChapterTest, testLine } from './chapter-test.js';
 import { createPrepare, preparedDay } from './prepare.js';
 import { createLookalike } from './lookalike.js';
 import { buildDaily, migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES, answerDiscussion, seedDiscussion, stampDiscussion, seedFirstTry } from './logic.js';
-import { parseRef, validClip, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
+import { parseRef, validClip, clipKey, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
 const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
 const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { $('backup-status').textContent = 'Storage unavailable. Export progress before leaving.'; } };
@@ -55,8 +55,9 @@ function speaker(text) {
   },'speak');
 }
 // Verse recitation (EveryAyah, Al-Ḥuṣarī Muʿallim). The button is only shown when it can play.
-// Items that show a fragment of the verse play just that fragment (timings from audio.json); a second
-// button plays the whole āyah.
+// Items that show part of a verse play just that part (audio.json: "clip" = exactly the words shown, "phrase" =
+// the phrase(s) the reciter reads them in, pause to pause); a second button plays the whole āyah. "partial": no
+// cut passed the checks, so the whole āyah plays and the button says so.
 const audioOk = canPlayMp3();
 let clips = {};
 const player = createPlayer((state, key) => {
@@ -69,27 +70,35 @@ const player = createPlayer((state, key) => {
 });
 function paintRecite(b, playing) {
   const many = parseRef(b.dataset.ref)?.length > 1;
-  const part = b.dataset.mode === 'clip';
-  b.textContent = playing ? 'Stop' : part ? 'Recite this part' : many ? (b.classList.contains('secondary') ? 'Whole verses' : 'Recite verses') : (b.classList.contains('secondary') ? 'Whole āyah' : 'Recite verse');
+  const mode = b.dataset.mode, part = mode === 'clip' ? 'part' : mode === 'phrase' ? 'phrase' : null;
+  const partial = mode === 'partial' ? `Plays the whole ${many ? 'verses' : 'āyah'}` : null;
+  b.textContent = playing ? 'Stop' : part ? `Recite this ${part}` : partial ? partial : many ? (b.classList.contains('secondary') ? 'Whole verses' : 'Recite verses') : (b.classList.contains('secondary') ? 'Whole āyah' : 'Recite verse');
   b.setAttribute('aria-pressed', String(playing));
-  b.setAttribute('aria-label', `${playing ? 'Stop' : part ? 'Recite the part shown from' : 'Recite the whole of'} Qurʾān ${b.dataset.ref}`);
+  b.setAttribute('aria-label', `${playing ? 'Stop' : part === 'part' ? 'Recite the part shown from' : part ? 'Recite the phrase with the words shown from' : 'Recite the whole of'} Qurʾān ${b.dataset.ref}`);
 }
 async function reciteVisible(b) {
   b.hidden = navigator.onLine === false && !(await allCached(refUrls(b.dataset.ref)));
 }
-function reciteButton(item, clip, secondary) {
+// The cut for what an item shows: by item id, or by "S:A|shown Arabic" for rule examples and recite passages.
+function partOf(item) {
+  const entry = clips[item.id] ?? clips[`${item.quran}|${item.ar}`];
+  for (const mode of ['clip', 'phrase']) { const pieces = validClip(item.quran, entry?.[mode]); if (pieces) return { mode, pieces }; }
+  return entry?.partial ? { mode: 'partial', pieces: null } : null;
+}
+function reciteButton(item, part, secondary) {
+  const clip = part?.pieces ?? null;
   const b = button('', () => { $('audio-status').textContent = ''; player.toggle(item.quran, clip); }, secondary ? 'recite secondary' : 'recite');
-  b.dataset.ref = item.quran; b.dataset.mode = clip ? 'clip' : 'whole'; b.dataset.key = item.quran + (clip ? '#clip' : '');
+  b.dataset.ref = item.quran; b.dataset.mode = part?.mode ?? 'whole'; b.dataset.key = clipKey(item.quran, clip);
   paintRecite(b, player.current === b.dataset.key);
   if (navigator.onLine === false) { b.hidden = true; reciteVisible(b); }
   return b;
 }
 function recite(item) {
   if (!audioOk || !item?.quran || !parseRef(item.quran)) return null;
-  const clip = validClip(item.quran, clips[item.id]?.clip);
+  const part = partOf(item);
   const row = el('div', undefined, 'recite-row');
-  row.append(reciteButton(item, clip, false));
-  if (clip) row.append(reciteButton(item, null, true));
+  row.append(reciteButton(item, part, false));
+  if (part?.pieces) row.append(reciteButton(item, null, true));
   return row;
 }
 function refreshRecite() { document.querySelectorAll('.recite').forEach(reciteVisible); }
@@ -496,7 +505,7 @@ reference = createReference({ el, button, textBlock, rich, ayah, recite, render,
   showRules: () => { mode = 'rules'; render(); },
   practiseCards: r => { document.querySelectorAll('dialog[open]').forEach(d => d.close()); ruleFilter = r; mode = 'cards'; start(); }
 });
-discussion = createDiscussion({ el, button, textBlock, ayah, player, audioOk, reciteButton, renderItem, answerKey,
+discussion = createDiscussion({ el, button, textBlock, ayah, player, audioOk, recite, partOf, renderItem, answerKey,
   ruleLinks: (parent, item) => reference.ruleLinks(parent, item),
   scope, progress: () => progress, save, title: n => course.chapters.find(c => c.n === n)?.title, fresh: () => { answered = false; render(); },
   answer: (n, meta, item, correct) => { answered = true; record(progress, item.id, correct); answerDiscussion(progress, n, meta, item.id, correct); save(); }
