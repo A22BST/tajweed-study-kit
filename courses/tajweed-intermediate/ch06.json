@@ -3764,6 +3764,261 @@
       "quran": "3:155",
       "source": "p. 74; key p. 177",
       "step": 2
+    },
+    {
+      "id": "ch06-e026",
+      "task": "Task 2",
+      "kind": "recite",
+      "prompt": {
+        "en": "Now pronounce each of these words, giving its hamzah the right treatment."
+      },
+      "passages": [
+        {
+          "quran": "5:69",
+          "ar": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلصَّٰبِـُٔونَ وَٱلنَّصَٰرَىٰ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَعَمِلَ صَٰلِحًا فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "part": "وَٱلصَّٰبِـُٔونَ"
+        },
+        {
+          "quran": "17:95",
+          "ar": "قُل لَّوْ كَانَ فِى ٱلْأَرْضِ مَلَٰٓئِكَةٌ يَمْشُونَ مُطْمَئِنِّينَ لَنَزَّلْنَا عَلَيْهِم مِّنَ ٱلسَّمَآءِ مَلَكًا رَّسُولًا",
+          "part": "مَلَٰٓئِكَةٌ"
+        },
+        {
+          "quran": "5:46",
+          "ar": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ فِيهِ هُدًى وَنُورٌ وَمُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًى وَمَوْعِظَةً لِّلْمُتَّقِينَ",
+          "part": "ٱلْإِنجِيلَ"
+        },
+        {
+          "quran": "2:8",
+          "ar": "وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْـَٔاخِرِ وَمَا هُم بِمُؤْمِنِينَ",
+          "part": "ٱلْـَٔاخِرِ"
+        },
+        {
+          "quran": "5:75",
+          "ar": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْـَٔايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "part": "يُؤْفَكُونَ"
+        },
+        {
+          "quran": "2:5",
+          "ar": "أُو۟لَٰٓئِكَ عَلَىٰ هُدًى مِّن رَّبِّهِمْ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+          "part": "أُو۟لَٰٓئِكَ"
+        },
+        {
+          "quran": "5:62",
+          "ar": "وَتَرَىٰ كَثِيرًا مِّنْهُمْ يُسَٰرِعُونَ فِى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ وَأَكْلِهِمُ ٱلسُّحْتَ ۚ لَبِئْسَ مَا كَانُوا۟ يَعْمَلُونَ",
+          "part": "لَبِئْسَ"
+        },
+        {
+          "quran": "12:85",
+          "ar": "قَالُوا۟ تَٱللَّهِ تَفْتَؤُا۟ تَذْكُرُ يُوسُفَ حَتَّىٰ تَكُونَ حَرَضًا أَوْ تَكُونَ مِنَ ٱلْهَٰلِكِينَ",
+          "part": "تَفْتَؤُا۟"
+        },
+        {
+          "quran": "2:286",
+          "ar": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+          "part": "أَخْطَأْنَا"
+        },
+        {
+          "quran": "2:178",
+          "ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلْقِصَاصُ فِى ٱلْقَتْلَى ۖ ٱلْحُرُّ بِٱلْحُرِّ وَٱلْعَبْدُ بِٱلْعَبْدِ وَٱلْأُنثَىٰ بِٱلْأُنثَىٰ ۚ فَمَنْ عُفِىَ لَهُۥ مِنْ أَخِيهِ شَىْءٌ فَٱتِّبَاعٌۢ بِٱلْمَعْرُوفِ وَأَدَآءٌ إِلَيْهِ بِإِحْسَٰنٍ ۗ ذَٰلِكَ تَخْفِيفٌ مِّن رَّبِّكُمْ وَرَحْمَةٌ ۗ فَمَنِ ٱعْتَدَىٰ بَعْدَ ذَٰلِكَ فَلَهُۥ عَذَابٌ أَلِيمٌ",
+          "part": "بِٱلْمَعْرُوفِ"
+        }
+      ],
+      "source": "p. 73",
+      "step": 3
+    },
+    {
+      "id": "ch06-e027",
+      "task": "Challenge",
+      "kind": "recite",
+      "prompt": {
+        "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
+      },
+      "passages": [
+        {
+          "quran": "35:42",
+          "ar": "فَلَمَّا جَآءَهُمْ نَذِيرٌ مَّا زَادَهُمْ إِلَّا نُفُورًا"
+        },
+        {
+          "quran": "35:43",
+          "ar": "ٱسْتِكْبَارًا فِى ٱلْأَرْضِ وَمَكْرَ ٱلسَّيِّئِ ۚ"
+        }
+      ],
+      "takes": [
+        "In one breath",
+        "With pauses"
+      ],
+      "source": "p. 74",
+      "step": 4,
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
+    },
+    {
+      "id": "ch06-e028",
+      "task": "Challenge",
+      "kind": "recite",
+      "prompt": {
+        "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
+      },
+      "passages": [
+        {
+          "quran": "41:34",
+          "ar": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ"
+        }
+      ],
+      "takes": [
+        "In one breath",
+        "With pauses"
+      ],
+      "source": "p. 74",
+      "step": 4,
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
+    },
+    {
+      "id": "ch06-e029",
+      "task": "Challenge",
+      "kind": "recite",
+      "prompt": {
+        "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
+      },
+      "passages": [
+        {
+          "quran": "46:4",
+          "ar": "أَمْ لَهُمْ شِرْكٌ فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى بِكِتَٰبٍ مِّن قَبْلِ هَٰذَآ أَوْ أَثَٰرَةٍ مِّنْ عِلْمٍ"
+        }
+      ],
+      "takes": [
+        "In one breath",
+        "With pauses"
+      ],
+      "source": "p. 74",
+      "step": 4,
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
+    },
+    {
+      "id": "ch06-e030",
+      "task": "Challenge",
+      "kind": "recite",
+      "prompt": {
+        "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
+      },
+      "passages": [
+        {
+          "quran": "3:133",
+          "ar": "وَجَنَّةٍ عَرْضُهَا ٱلسَّمَٰوَٰتُ وَٱلْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ"
+        },
+        {
+          "quran": "3:134",
+          "ar": "ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ"
+        }
+      ],
+      "takes": [
+        "In one breath",
+        "With pauses"
+      ],
+      "source": "p. 74",
+      "step": 4,
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
+    },
+    {
+      "id": "ch06-e031",
+      "task": "Challenge",
+      "kind": "recite",
+      "prompt": {
+        "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
+      },
+      "passages": [
+        {
+          "quran": "17:13",
+          "ar": "وَنُخْرِجُ لَهُۥ يَوْمَ ٱلْقِيَٰمَةِ كِتَٰبًا يَلْقَىٰهُ مَنشُورًا"
+        },
+        {
+          "quran": "17:14",
+          "ar": "ٱقْرَأْ كِتَٰبَكَ"
+        }
+      ],
+      "takes": [
+        "In one breath",
+        "With pauses"
+      ],
+      "source": "p. 74",
+      "step": 4,
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
     }
-  ]
+  ],
+  "discussion": {
+    "pages": "pp. 73-74",
+    "tasks": [
+      {
+        "task": "Task 1",
+        "page": 73,
+        "instruction": "Āyāt from Al-Qiyāmah: find each hamzah and how to recite them.",
+        "optional": false,
+        "items": [
+          "ch06-e001",
+          "ch06-e002",
+          "ch06-e003",
+          "ch06-e004",
+          "ch06-e005",
+          "ch06-e006",
+          "ch06-e007",
+          "ch06-e008",
+          "ch06-e009",
+          "ch06-e010",
+          "ch06-e011",
+          "ch06-e012"
+        ]
+      },
+      {
+        "task": "Task 2",
+        "page": 73,
+        "instruction": "Hamzat al-Waṣl or al-Qaṭʿ? Then pronounce the words.",
+        "optional": false,
+        "items": [
+          "ch06-e013",
+          "ch06-e014",
+          "ch06-e026"
+        ]
+      },
+      {
+        "task": "Task 3",
+        "page": 74,
+        "instruction": "How to start reciting at one word of Sūrah Hūd.",
+        "optional": false,
+        "items": [
+          "ch06-e015"
+        ]
+      },
+      {
+        "task": "Task 4",
+        "page": 74,
+        "instruction": "Which short vowel does Hamzat al-Waṣl get?",
+        "optional": false,
+        "items": [
+          "ch06-e016",
+          "ch06-e017",
+          "ch06-e018",
+          "ch06-e019",
+          "ch06-e020",
+          "ch06-e021",
+          "ch06-e022",
+          "ch06-e023",
+          "ch06-e024",
+          "ch06-e025"
+        ]
+      },
+      {
+        "task": "Challenge",
+        "page": 74,
+        "instruction": "Record in one breath and with pauses; compare with a reciter.",
+        "optional": true,
+        "items": [
+          "ch06-e027",
+          "ch06-e028",
+          "ch06-e029",
+          "ch06-e030",
+          "ch06-e031"
+        ]
+      }
+    ]
+  }
 }

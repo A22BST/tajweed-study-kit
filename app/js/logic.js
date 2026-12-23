@@ -74,6 +74,87 @@ export function recordScores(progress, kind, results, at = Date.now()) {
   }
   return progress;
 }
+/** Exercise items per chapter before step 24 (ids e001..eNNN): only these can be credited from old sessions. */
+export const LEGACY_EXERCISES = { 2: 12, 3: 4, 4: 20, 5: 21, 6: 25, 7: 21, 8: 23, 9: 14, 10: 11, 11: 17, 12: 12, 13: 8 };
+/** progress.discussion[chapter] = { answers: { id: true | false | null }, attempt, first?, last? }; null = answered, result not saved. */
+export const discussionState = (progress, n) => progress.discussion?.[n] || { answers: {}, attempt: 1 };
+export function taskStatus(task, answers = {}) {
+  const done = task.items.filter(id => id in answers);
+  return { total: task.items.length, answered: done.length, right: done.filter(id => answers[id] === true).length,
+    unknown: done.filter(id => answers[id] === null).length, done: done.length === task.items.length };
+}
+/** Status of a chapter's discussion. Optional tasks (challenges) are counted apart and never block completion. */
+export function discussionStatus(discussion, state) {
+  const tasks = discussion.tasks.map(t => ({ ...t, ...taskStatus(t, state.answers) }));
+  const required = tasks.filter(t => !t.optional), optional = tasks.filter(t => t.optional);
+  const requiredDone = required.filter(t => t.done).length;
+  return { tasks, required: required.length, requiredDone, optional: optional.length, optionalDone: optional.filter(t => t.done).length,
+    complete: required.length > 0 && requiredDone === required.length, started: tasks.some(t => t.answered > 0),
+    first: state.first, last: state.last, attempt: state.attempt || 1 };
+}
+/** First answer of an item in this attempt; dates the chapter when it becomes complete. */
+export function answerDiscussion(progress, n, discussion, id, correct, now = Date.now()) {
+  progress.discussion ??= {};
+  const state = progress.discussion[n] ??= { answers: {}, attempt: 1 };
+  if (id in state.answers) return progress;
+  const was = discussionStatus(discussion, state).complete;
+  state.answers[id] = correct;
+  if (!was && discussionStatus(discussion, state).complete) { state.first ??= now; state.last = now; }
+  return progress;
+}
+export function clearTask(progress, n, ids) {
+  const state = progress.discussion?.[n];
+  if (state) for (const id of ids) delete state.answers[id];
+  return progress;
+}
+/** "Do it again": a new attempt; the completion dates stay. */
+export function restartDiscussion(progress, n) {
+  const state = progress.discussion?.[n];
+  if (state) { state.answers = {}; state.attempt = (state.attempt || 1) + 1; }
+  return progress;
+}
+/** Progress saved before step 24: credit only what the old Exercises mode shows was answered. A finished session of a whole
+ * chapter counts every item of that session; otherwise only missed items (still in Mistakes) count. Returns { progress, changed }. */
+export function seedDiscussion(progress, chapters = []) {
+  if (progress.discussion !== undefined) return { progress, changed: false };
+  const discussion = {};
+  for (const [n, count] of Object.entries(LEGACY_EXERCISES)) {
+    const ids = Array.from({ length: count }, (_, i) => `ch${n.padStart(2, '0')}-e${String(i + 1).padStart(3, '0')}`);
+    const scores = progress.scores?.[n]?.exercises;
+    const full = [scores?.last, scores?.best].find(s => s?.total === count);
+    const answers = {};
+    if (full) {
+      const wrong = count - full.score, listed = ids.filter(id => id in progress.mistakes).length;
+      for (const id of ids) answers[id] = !wrong ? true : listed === wrong ? !(id in progress.mistakes) : null;
+    } else for (const id of ids) if (id in progress.mistakes) answers[id] = false;
+    if (!Object.keys(answers).length) continue;
+    const state = discussion[n] = { answers, attempt: 1 };
+    const meta = chapters.find(c => c.chapter === Number(n))?.discussion;
+    if (meta && full && discussionStatus(meta, state).complete) state.first = state.last = full.at;
+  }
+  return { progress: { ...progress, discussion }, changed: Object.keys(discussion).length > 0 };
+}
+/** After a merge two half-done copies can add up to a finished chapter: give it a date. */
+export function stampDiscussion(progress, chapters, now = Date.now()) {
+  for (const c of chapters) {
+    const state = progress.discussion?.[c.chapter];
+    if (state && c.discussion && !state.first && discussionStatus(c.discussion, state).complete) state.first = state.last = now;
+  }
+  return progress;
+}
+function mergeDiscussion(a = {}, b = {}) {
+  const out = {};
+  for (const n of new Set([...Object.keys(a), ...Object.keys(b)])) {
+    const x = a[n], y = b[n];
+    if (!x || !y) { const only = x || y; out[n] = { ...only, answers: { ...only.answers } }; continue; }
+    // A newer attempt replaces an older one; the same attempt on two devices adds up.
+    const answers = { ...(y.attempt > x.attempt ? y : x).answers };
+    if (x.attempt === y.attempt) for (const [id, v] of Object.entries(y.answers)) if (v !== null || !(id in answers)) answers[id] = v;
+    const first = [x.first, y.first].filter(Number.isFinite), last = [x.last, y.last].filter(Number.isFinite);
+    out[n] = { answers, attempt: Math.max(x.attempt, y.attempt), ...(first.length && { first: Math.min(...first) }), ...(last.length && { last: Math.max(...last) }) };
+  }
+  return out;
+}
 /** Older saved progress has no scores: give it an empty map. */
 export const normalizeProgress = p => ({ ...p, scores: p.scores ?? {} });
 /** Whole-word split of text at the occ-th match of word: [before, word, after], or null. Whitespace is kept as is. */
@@ -100,7 +181,11 @@ export function validateProgress(p) {
     && Object.entries(p.mistakes).every(([k,v]) => id(k) && (v === 0 || v === 1))
     && p.history.every(entry)
     && (p.scores === undefined || (object(p.scores) && Object.entries(p.scores).every(([n, kinds]) => /^\d+$/.test(n) && object(kinds)
-      && Object.entries(kinds).every(([k, v]) => SCORE_KINDS.includes(k) && object(v) && entry(v.last) && entry(v.best)))));
+      && Object.entries(kinds).every(([k, v]) => SCORE_KINDS.includes(k) && object(v) && entry(v.last) && entry(v.best)))))
+    && (p.discussion === undefined || (object(p.discussion) && Object.entries(p.discussion).every(([n, s]) => /^\d+$/.test(n) && object(s)
+      && Number.isInteger(s.attempt) && s.attempt >= 1 && object(s.answers)
+      && Object.entries(s.answers).every(([k, v]) => /^ch\d{2}-e\d{3}$/.test(k) && (v === true || v === false || v === null))
+      && ['first', 'last'].every(k => s[k] === undefined || Number.isFinite(s[k])))));
 }
 export function mergeProgress(a, b) {
   const scores = {};
@@ -108,7 +193,8 @@ export function mergeProgress(a, b) {
     const have = (scores[n] ??= {})[k];
     scores[n][k] = have ? { last: v.last.at >= have.last.at ? v.last : have.last, best: pickBest(have.best, v.best) } : { last: v.last, best: v.best };
   }
-  return { boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20), scores };
+  return { boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20), scores,
+    ...((a.discussion || b.discussion) && { discussion: mergeDiscussion(a.discussion, b.discussion) }) };
 }
 /** Release A2: ch00/ch17 were dissolved into book chapters. Rewrites old item ids in boxes and mistakes through map (courses/<id>/idmap.json),
  * folds chapter 17 scores into chapter 12 and drops chapter 0 scores (its items went to many chapters). Ids with no map entry are dropped.

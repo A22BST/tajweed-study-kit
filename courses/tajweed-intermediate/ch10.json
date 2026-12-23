@@ -2900,6 +2900,230 @@
       },
       "source": "p. 122; key p. 178",
       "step": 3
+    },
+    {
+      "id": "ch10-e012",
+      "task": "Task 2",
+      "kind": "multi",
+      "prompt": {
+        "en": "This āyah contains two instances of Qalqalah: which words hold them?",
+        "ar": "وَمَن يُعَظِّمْ شَعَٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقْوَى ٱلْقُلُوبِ"
+      },
+      "quran": "22:32",
+      "options": [
+        {
+          "ar": "يُعَظِّمْ"
+        },
+        {
+          "ar": "شَعَٰٓئِرَ"
+        },
+        {
+          "ar": "تَقْوَى"
+        },
+        {
+          "ar": "ٱلْقُلُوبِ"
+        }
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "answer": {
+        "en": "The qāf with sukūn in the first of the last two words, and the final bāʾ of the last word when you stop on it. (The printed key answers Hūd 11:62 here, not this āyah.)",
+        "ar": ""
+      },
+      "notInKey": "p. 116",
+      "source": "p. 121",
+      "step": 3
+    },
+    {
+      "id": "ch10-e013",
+      "task": "Task 2",
+      "kind": "choice",
+      "prompt": {
+        "en": "One of the two cases of Qalqalah can be dropped. Which one, and when?",
+        "ar": "وَمَن يُعَظِّمْ شَعَٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقْوَى ٱلْقُلُوبِ"
+      },
+      "quran": "22:32",
+      "options": [
+        {
+          "en": "The final bāʾ, when you keep on reading"
+        },
+        {
+          "en": "The final bāʾ, when you stop"
+        },
+        {
+          "en": "The qāf, when you keep on reading"
+        },
+        {
+          "en": "The qāf, when you stop"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "The bāʾ: its sukūn exists only because you stop. Reading on, it keeps its vowel. The qāf has an original sukūn, so its Qalqalah always stays.",
+        "ar": ""
+      },
+      "notInKey": "p. 116",
+      "source": "p. 121",
+      "step": 3
+    },
+    {
+      "id": "ch10-e014",
+      "task": "Task 3.2",
+      "kind": "self",
+      "prompt": {
+        "en": "Mention two Tajweed rules you have studied that you can find in this āyah.",
+        "ar": "جَزَآءً مِّن رَّبِّكَ عَطَآءً حِسَابًا"
+      },
+      "quran": "78:36",
+      "answer": {
+        "en": "The key says answers differ. Any two of these count: Idghām with ghunnah (tanwīn before م); Idghām without ghunnah (nūn before ر); Iẓhār (tanwīn before ح); the connected (mandatory) Madd in the two words ending in hamzah.",
+        "ar": ""
+      },
+      "notInKey": "pp. 53, 89-93",
+      "source": "p. 121",
+      "step": 4
+    },
+    {
+      "id": "ch10-e015",
+      "task": "Challenge",
+      "kind": "recite",
+      "prompt": {
+        "en": "Recite Sūrah At-Ṭāriq, then listen to the reciter and compare your Qalqalah."
+      },
+      "passages": [
+        {
+          "quran": "86:1",
+          "ar": "وَٱلسَّمَآءِ وَٱلطَّارِقِ"
+        },
+        {
+          "quran": "86:2",
+          "ar": "وَمَآ أَدْرَىٰكَ مَا ٱلطَّارِقُ"
+        },
+        {
+          "quran": "86:3",
+          "ar": "ٱلنَّجْمُ ٱلثَّاقِبُ"
+        },
+        {
+          "quran": "86:4",
+          "ar": "إِن كُلُّ نَفْسٍ لَّمَّا عَلَيْهَا حَافِظٌ"
+        },
+        {
+          "quran": "86:5",
+          "ar": "فَلْيَنظُرِ ٱلْإِنسَٰنُ مِمَّ خُلِقَ"
+        },
+        {
+          "quran": "86:6",
+          "ar": "خُلِقَ مِن مَّآءٍ دَافِقٍ"
+        },
+        {
+          "quran": "86:7",
+          "ar": "يَخْرُجُ مِنۢ بَيْنِ ٱلصُّلْبِ وَٱلتَّرَآئِبِ"
+        },
+        {
+          "quran": "86:8",
+          "ar": "إِنَّهُۥ عَلَىٰ رَجْعِهِۦ لَقَادِرٌ"
+        },
+        {
+          "quran": "86:9",
+          "ar": "يَوْمَ تُبْلَى ٱلسَّرَآئِرُ"
+        },
+        {
+          "quran": "86:10",
+          "ar": "فَمَا لَهُۥ مِن قُوَّةٍ وَلَا نَاصِرٍ"
+        },
+        {
+          "quran": "86:11",
+          "ar": "وَٱلسَّمَآءِ ذَاتِ ٱلرَّجْعِ"
+        },
+        {
+          "quran": "86:12",
+          "ar": "وَٱلْأَرْضِ ذَاتِ ٱلصَّدْعِ"
+        },
+        {
+          "quran": "86:13",
+          "ar": "إِنَّهُۥ لَقَوْلٌ فَصْلٌ"
+        },
+        {
+          "quran": "86:14",
+          "ar": "وَمَا هُوَ بِٱلْهَزْلِ"
+        },
+        {
+          "quran": "86:15",
+          "ar": "إِنَّهُمْ يَكِيدُونَ كَيْدًا"
+        },
+        {
+          "quran": "86:16",
+          "ar": "وَأَكِيدُ كَيْدًا"
+        },
+        {
+          "quran": "86:17",
+          "ar": "فَمَهِّلِ ٱلْكَٰفِرِينَ أَمْهِلْهُمْ رُوَيْدًۢا"
+        }
+      ],
+      "source": "p. 122",
+      "step": 4
     }
-  ]
+  ],
+  "discussion": {
+    "pages": "pp. 121-122",
+    "tasks": [
+      {
+        "task": "Task 1",
+        "page": 121,
+        "instruction": "True or false: Qalqalah.",
+        "optional": false,
+        "items": [
+          "ch10-e001",
+          "ch10-e002",
+          "ch10-e003",
+          "ch10-e004",
+          "ch10-e005"
+        ]
+      },
+      {
+        "task": "Task 2",
+        "page": 121,
+        "instruction": "The two cases of Qalqalah in one āyah, and which can be dropped.",
+        "optional": false,
+        "items": [
+          "ch10-e012",
+          "ch10-e013"
+        ]
+      },
+      {
+        "task": "Task 3",
+        "page": 121,
+        "instruction": "One āyah: is there Qalqalah, and which other rules?",
+        "optional": false,
+        "items": [
+          "ch10-e006",
+          "ch10-e014"
+        ]
+      },
+      {
+        "task": "Task 4",
+        "page": 122,
+        "instruction": "Do these āyāt contain a possible Qalqalah?",
+        "optional": false,
+        "items": [
+          "ch10-e007",
+          "ch10-e008",
+          "ch10-e009",
+          "ch10-e010",
+          "ch10-e011"
+        ]
+      },
+      {
+        "task": "Challenge",
+        "page": 122,
+        "instruction": "Recite At-Ṭāriq and compare with a reciter.",
+        "optional": true,
+        "items": [
+          "ch10-e015"
+        ]
+      }
+    ]
+  }
 }

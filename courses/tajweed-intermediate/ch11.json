@@ -3698,5 +3698,51 @@
       "source": "p. 134; key p. 178",
       "step": 1
     }
-  ]
+  ],
+  "discussion": {
+    "pages": "pp. 133-134",
+    "tasks": [
+      {
+        "task": "Task 1",
+        "page": 133,
+        "instruction": "Match each āyah with its type of assimilation.",
+        "optional": false,
+        "items": [
+          "ch11-e001",
+          "ch11-e002",
+          "ch11-e003",
+          "ch11-e004",
+          "ch11-e005",
+          "ch11-e006",
+          "ch11-e007",
+          "ch11-e008"
+        ]
+      },
+      {
+        "task": "Task 2",
+        "page": 134,
+        "instruction": "Is there assimilation, of what kind, and if none why?",
+        "optional": false,
+        "items": [
+          "ch11-e009",
+          "ch11-e010",
+          "ch11-e011",
+          "ch11-e012",
+          "ch11-e013",
+          "ch11-e014",
+          "ch11-e015",
+          "ch11-e016"
+        ]
+      },
+      {
+        "task": "Task 3",
+        "page": 134,
+        "instruction": "Two signs that identify assimilation.",
+        "optional": false,
+        "items": [
+          "ch11-e017"
+        ]
+      }
+    ]
+  }
 }

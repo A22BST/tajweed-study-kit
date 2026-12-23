@@ -2720,17 +2720,22 @@
         "sakinain-drop-madd"
       ],
       "task": "Task 2.1",
-      "kind": "self",
-      "quran": "8:32",
+      "kind": "recite",
       "prompt": {
-        "en": "Recite this āyah while avoiding Iltiqāʾ As-Sākinain.",
-        "ar": "وَإِذْ قَالُوا۟ ٱللَّهُمَّ"
+        "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
       },
       "answer": {
         "en": "Key: qālul-lāhumma: the Madd wāw of qālū is dropped (and Hamzat al-Waṣl with it)."
       },
       "source": "p. 153; key p. 178",
-      "step": 3
+      "step": 3,
+      "passages": [
+        {
+          "quran": "8:32",
+          "ar": "وَإِذْ قَالُوا۟ ٱللَّهُمَّ"
+        }
+      ],
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
     },
     {
       "id": "ch13-e005",
@@ -2738,17 +2743,22 @@
         "sakinain-drop-madd"
       ],
       "task": "Task 2.2",
-      "kind": "self",
-      "quran": "14:10",
+      "kind": "recite",
       "prompt": {
-        "en": "Recite this āyah while avoiding Iltiqāʾ As-Sākinain.",
-        "ar": "أَفِى ٱللَّهِ شَكٌّ فَاطِرِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ"
+        "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
       },
       "answer": {
         "en": "Key: afil-lāhi: the Madd yāʾ of fī is dropped."
       },
       "source": "p. 153; key p. 178",
-      "step": 3
+      "step": 3,
+      "passages": [
+        {
+          "quran": "14:10",
+          "ar": "أَفِى ٱللَّهِ شَكٌّ فَاطِرِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ"
+        }
+      ],
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
     },
     {
       "id": "ch13-e006",
@@ -2756,17 +2766,22 @@
         "sakinain-prevented"
       ],
       "task": "Task 2.3",
-      "kind": "self",
-      "quran": "12:39",
+      "kind": "recite",
       "prompt": {
-        "en": "Recite this āyah while avoiding Iltiqāʾ As-Sākinain.",
-        "ar": "يَٰصَٰحِبَىِ ٱلسِّجْنِ"
+        "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
       },
       "answer": {
         "en": "Key: no case of Iltiqāʾ As-Sākinain (the yāʾ already carries a kasrah; read as written)."
       },
       "source": "p. 153; key p. 178",
-      "step": 4
+      "step": 4,
+      "passages": [
+        {
+          "quran": "12:39",
+          "ar": "يَٰصَٰحِبَىِ ٱلسِّجْنِ"
+        }
+      ],
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
     },
     {
       "id": "ch13-e007",
@@ -2774,17 +2789,22 @@
         "sakinain-drop-madd"
       ],
       "task": "Task 2.4",
-      "kind": "self",
-      "quran": "2:25",
+      "kind": "recite",
       "prompt": {
-        "en": "Recite this āyah while avoiding Iltiqāʾ As-Sākinain.",
-        "ar": "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ"
+        "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
       },
       "answer": {
         "en": "Key: wa ʿamiluṣ-ṣāliḥāti: the Madd wāw of ʿamilū is dropped."
       },
       "source": "p. 153; key p. 178",
-      "step": 3
+      "step": 3,
+      "passages": [
+        {
+          "quran": "2:25",
+          "ar": "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ"
+        }
+      ],
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
     },
     {
       "id": "ch13-e008",
@@ -2792,17 +2812,169 @@
         "sakinain-drop-madd"
       ],
       "task": "Task 2.5",
-      "kind": "self",
-      "quran": "104:4",
+      "kind": "recite",
       "prompt": {
-        "en": "Recite this āyah while avoiding Iltiqāʾ As-Sākinain.",
-        "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ"
+        "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
       },
       "answer": {
         "en": "Key: fil-ḥuṭamah: the Madd yāʾ of fī is dropped."
       },
       "source": "p. 153; key p. 178",
+      "step": 3,
+      "passages": [
+        {
+          "quran": "104:4",
+          "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ"
+        }
+      ]
+    },
+    {
+      "id": "ch13-e009",
+      "task": "Challenge 1",
+      "kind": "choice",
+      "prompt": {
+        "en": "If you stop at the end of āyah 16, how do you recite its last word and then the first word of āyah 17?",
+        "ar": "إِذْ نَادَىٰهُ رَبُّهُۥ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى ۝ ٱذْهَبْ إِلَىٰ فِرْعَوْنَ"
+      },
+      "options": [
+        {
+          "en": "ṭuwā, then start idhhab with a kasrah"
+        },
+        {
+          "en": "ṭuwan, then start udhhab with a ḍammah"
+        },
+        {
+          "en": "ṭuwā, then start adhhab with a fatḥah"
+        },
+        {
+          "en": "ṭuwanidh-hab, joined"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "Stopping on tanwīn fatḥ gives a long alif (ṭuwā). Starting the verb: its third letter has a fatḥah, so Hamzat al-Waṣl takes a kasrah (idhhab), and Qalqalah on its final bāʾ (the sukūn is original).",
+        "ar": ""
+      },
+      "notInKey": "pp. 38, 69",
+      "source": "p. 154",
       "step": 3
+    },
+    {
+      "id": "ch13-e010",
+      "task": "Challenge 1",
+      "kind": "choice",
+      "prompt": {
+        "en": "If you do not stop between the two āyāt, how do you recite from the last word of āyah 16 into āyah 17?",
+        "ar": "إِذْ نَادَىٰهُ رَبُّهُۥ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى ۝ ٱذْهَبْ إِلَىٰ فِرْعَوْنَ"
+      },
+      "options": [
+        {
+          "en": "ṭuwanidh-hab: the tanwīn nūn takes a kasrah"
+        },
+        {
+          "en": "ṭuwā idhhab: the alif stays long"
+        },
+        {
+          "en": "ṭuwan idhhab: start the verb again with a kasrah"
+        },
+        {
+          "en": "ṭuwadh-hab: the tanwīn is dropped"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "Tanwīn meets Hamzat al-Waṣl: that is Iltiqāʾ as-Sākinain. The hamzah is dropped and the nūn of the tanwīn gets a kasrah: ṭuwanidh-hab.",
+        "ar": ""
+      },
+      "notInKey": "pp. 149-150",
+      "source": "p. 154",
+      "step": 3
+    },
+    {
+      "id": "ch13-e011",
+      "task": "Challenge 2",
+      "kind": "recite",
+      "prompt": {
+        "en": "Recite this excerpt while stopping only at the word بِٱلْغَيْبِ."
+      },
+      "passages": [
+        {
+          "quran": "19:61",
+          "ar": "جَنَّٰتِ عَدْنٍ ٱلَّتِى وَعَدَ ٱلرَّحْمَٰنُ عِبَادَهُۥ بِٱلْغَيْبِ ۚ إِنَّهُۥ كَانَ وَعْدُهُۥ مَأْتِيًّا"
+        },
+        {
+          "quran": "19:62",
+          "ar": "لَّا يَسْمَعُونَ فِيهَا لَغْوًا إِلَّا سَلَٰمًا ۖ"
+        }
+      ],
+      "note": "The reciter also pauses at the end of āyah 61; the book asks you to stop only at the named word. The book asks for an excerpt; the reciter’s audio plays the whole āyah.",
+      "source": "p. 154",
+      "step": 4
+    },
+    {
+      "id": "ch13-e012",
+      "task": "Challenge 2",
+      "kind": "self",
+      "prompt": {
+        "en": "List 3 different tajweed rules you have learned that you can find in these two āyāt.",
+        "ar": "جَنَّٰتِ عَدْنٍ ٱلَّتِى وَعَدَ ٱلرَّحْمَٰنُ عِبَادَهُۥ بِٱلْغَيْبِ ۚ إِنَّهُۥ كَانَ وَعْدُهُۥ مَأْتِيًّا ۝ لَّا يَسْمَعُونَ فِيهَا لَغْوًا إِلَّا سَلَٰمًا ۖ"
+      },
+      "answer": {
+        "en": "Examples (any three correct ones count): Qalqalah on the dāl in عَدْنٍ; Qalqalah on the bāʾ when you stop at بِٱلْغَيْبِ; ghunnah on the nūn with shaddah in إِنَّهُۥ; Sun Lām in ٱلرَّحْمَٰنُ; Moon Lām in بِٱلْغَيْبِ.",
+        "ar": ""
+      },
+      "notInKey": "pp. 76-77, 93, 116",
+      "source": "p. 154",
+      "step": 4
     }
-  ]
+  ],
+  "discussion": {
+    "pages": "pp. 153-154",
+    "tasks": [
+      {
+        "task": "Task 1",
+        "page": 153,
+        "instruction": "True or false: Iltiqāʾ as-Sākinain.",
+        "optional": false,
+        "items": [
+          "ch13-e001",
+          "ch13-e002",
+          "ch13-e003"
+        ]
+      },
+      {
+        "task": "Task 2",
+        "page": 153,
+        "instruction": "Recite each āyah while avoiding Iltiqāʾ as-Sākinain.",
+        "optional": false,
+        "items": [
+          "ch13-e004",
+          "ch13-e005",
+          "ch13-e006",
+          "ch13-e007",
+          "ch13-e008"
+        ]
+      },
+      {
+        "task": "Challenge 1",
+        "page": 154,
+        "instruction": "An-Nāziʿāt 16-17: recite with and without a stop, and explain.",
+        "optional": true,
+        "items": [
+          "ch13-e009",
+          "ch13-e010"
+        ]
+      },
+      {
+        "task": "Challenge 2",
+        "page": 154,
+        "instruction": "Maryam 61-62: recite with one stop and name 3 rules.",
+        "optional": true,
+        "items": [
+          "ch13-e011",
+          "ch13-e012"
+        ]
+      }
+    ]
+  }
 }

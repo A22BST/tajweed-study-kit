@@ -5619,6 +5619,81 @@
       },
       "source": "p. 146; key p. 178",
       "step": 4
+    },
+    {
+      "id": "ch12-e013",
+      "task": "Challenge",
+      "kind": "recite",
+      "prompt": {
+        "en": "Study these āyāt: decide which letters are light and which heavy, then recite them out loud."
+      },
+      "passages": [
+        {
+          "quran": "19:16",
+          "ar": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ مَرْيَمَ إِذِ ٱنتَبَذَتْ مِنْ أَهْلِهَا مَكَانًا شَرْقِيًّا"
+        },
+        {
+          "quran": "19:59",
+          "ar": "۞ فَخَلَفَ مِنۢ بَعْدِهِمْ خَلْفٌ أَضَاعُوا۟ ٱلصَّلَوٰةَ وَٱتَّبَعُوا۟ ٱلشَّهَوَٰتِ ۖ فَسَوْفَ يَلْقَوْنَ غَيًّا"
+        }
+      ],
+      "answer": {
+        "en": "Heavy -- āyah 16: the rā of وَٱذْكُرْ, مَرْيَمَ and شَرْقِيًّا, and the qāf of شَرْقِيًّا. Āyah 59: the khāʾ of فَخَلَفَ and خَلْفٌ, the ḍād (and its alif) of أَضَاعُوا۟, the ṣād of ٱلصَّلَوٰةَ, the qāf of يَلْقَوْنَ and the ghayn of غَيًّا. All the other letters are light.",
+        "ar": ""
+      },
+      "notInKey": "pp. 136-140",
+      "source": "p. 146",
+      "step": 4
     }
-  ]
+  ],
+  "discussion": {
+    "pages": "pp. 145-146",
+    "tasks": [
+      {
+        "task": "Task 1",
+        "page": 145,
+        "instruction": "Which are the letters of tafkhīm?",
+        "optional": false,
+        "items": [
+          "ch12-e001"
+        ]
+      },
+      {
+        "task": "Task 2",
+        "page": 145,
+        "instruction": "Heavy, light, or both?",
+        "optional": false,
+        "items": [
+          "ch12-e002",
+          "ch12-e003",
+          "ch12-e004",
+          "ch12-e005",
+          "ch12-e006",
+          "ch12-e007",
+          "ch12-e008",
+          "ch12-e009",
+          "ch12-e010",
+          "ch12-e011"
+        ]
+      },
+      {
+        "task": "Task 3",
+        "page": 146,
+        "instruction": "The correct mouth shape for one word.",
+        "optional": false,
+        "items": [
+          "ch12-e012"
+        ]
+      },
+      {
+        "task": "Challenge",
+        "page": 146,
+        "instruction": "Decide heavy or light in two āyāt of Maryam, then recite.",
+        "optional": true,
+        "items": [
+          "ch12-e013"
+        ]
+      }
+    ]
+  }
 }

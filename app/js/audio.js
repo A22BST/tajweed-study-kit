@@ -130,6 +130,12 @@ export function createPlayer(onChange) {
         audio.play().catch(e => { if (!stale()) reject(e); });
       };
       audio.onended = done;
+      if (url.startsWith('blob:')) { // the learner's own recording, held in memory
+        audio.onerror = () => { if (!stale()) reject(new Error('unplayable')); };
+        arm(); setBlob(null); audio.src = url;
+        audio.play().catch(e => { if (!stale()) reject(e); });
+        return;
+      }
       audio.onerror = () => { if (!stale()) fromCache(); };
       if (navigator.onLine !== false) {
         // Called synchronously from the tap, so iOS accepts it as a user gesture.
@@ -148,11 +154,10 @@ export function createPlayer(onChange) {
     audio.muted = false; audio.removeAttribute('src'); setBlob(null);
     const previous = current; current = null; if (previous) onChange?.('stopped', previous);
   }
-  async function play(ref, clip) {
-    const list = playlist(ref, clip);
+  /** Play pieces [{url, from, to}] in order under one key. */
+  async function playList(key, list) {
     if (!list.length) return;
     stop();
-    const key = ref + (validClip(ref, clip) ? '#clip' : '');
     const token = generation; current = key; onChange?.('playing', key);
     try {
       for (const item of list) { if (token !== generation) return; await playOne(item, token); }
@@ -162,8 +167,9 @@ export function createPlayer(onChange) {
       stop(); onChange?.('error', key);
     }
   }
+  const play = (ref, clip) => playList(ref + (validClip(ref, clip) ? '#clip' : ''), playlist(ref, clip));
   return {
-    play, stop, toggle: (ref, clip) => (current === ref + (validClip(ref, clip) ? '#clip' : '') ? stop() : play(ref, clip)),
+    play, playList, stop, toggle: (ref, clip) => (current === ref + (validClip(ref, clip) ? '#clip' : '') ? stop() : play(ref, clip)),
     get current() { return current; },
   };
 }

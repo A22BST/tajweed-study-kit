@@ -4315,6 +4315,257 @@
       },
       "source": "p. 102; key p. 177",
       "step": 3
+    },
+    {
+      "id": "ch08-e024",
+      "task": "Task 3.1",
+      "kind": "recite",
+      "prompt": {
+        "en": "Now recite it, applying the Nūn Sākinah rule you chose."
+      },
+      "passages": [
+        {
+          "quran": "26:220",
+          "ar": "إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ"
+        }
+      ],
+      "source": "p. 102",
+      "step": 4
+    },
+    {
+      "id": "ch08-e025",
+      "task": "Task 3.2",
+      "kind": "recite",
+      "prompt": {
+        "en": "Now recite it, applying the Nūn Sākinah rule you chose."
+      },
+      "passages": [
+        {
+          "quran": "6:37",
+          "ar": "وَقَالُوا۟ لَوْلَا نُزِّلَ عَلَيْهِ ءَايَةٌ مِّن رَّبِّهِۦ"
+        }
+      ],
+      "source": "p. 102",
+      "step": 4,
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
+    },
+    {
+      "id": "ch08-e026",
+      "task": "Task 3.3",
+      "kind": "recite",
+      "prompt": {
+        "en": "Now recite it, applying the Nūn Sākinah rule you chose."
+      },
+      "passages": [
+        {
+          "quran": "61:4",
+          "ar": "كَأَنَّهُم بُنْيَٰنٌ مَّرْصُوصٌ"
+        }
+      ],
+      "source": "p. 102",
+      "step": 4,
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
+    },
+    {
+      "id": "ch08-e027",
+      "task": "Task 3.4",
+      "kind": "recite",
+      "prompt": {
+        "en": "Now recite it, applying the Nūn Sākinah rule you chose."
+      },
+      "passages": [
+        {
+          "quran": "28:34",
+          "ar": "وَأَخِى هَٰرُونُ هُوَ أَفْصَحُ مِنِّى لِسَانًا فَأَرْسِلْهُ مَعِىَ رِدْءًا يُصَدِّقُنِىٓ"
+        }
+      ],
+      "source": "p. 102",
+      "step": 4,
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
+    },
+    {
+      "id": "ch08-e028",
+      "task": "Task 3.5",
+      "kind": "recite",
+      "prompt": {
+        "en": "Now recite it, applying the Nūn Sākinah rule you chose."
+      },
+      "passages": [
+        {
+          "quran": "28:38",
+          "ar": "وَإِنِّى لَأَظُنُّهُۥ مِنَ ٱلْكَٰذِبِينَ"
+        }
+      ],
+      "source": "p. 102",
+      "step": 4,
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
+    },
+    {
+      "id": "ch08-e029",
+      "task": "Task 3.6",
+      "kind": "recite",
+      "prompt": {
+        "en": "Now recite it, applying the Nūn Sākinah rule you chose."
+      },
+      "passages": [
+        {
+          "quran": "5:76",
+          "ar": "قُلْ أَتَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَمْلِكُ لَكُمْ ضَرًّا وَلَا نَفْعًا"
+        }
+      ],
+      "source": "p. 102",
+      "step": 4,
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
+    },
+    {
+      "id": "ch08-e030",
+      "task": "Task 3.7",
+      "kind": "recite",
+      "prompt": {
+        "en": "Now recite it, applying the Nūn Sākinah rule you chose."
+      },
+      "passages": [
+        {
+          "quran": "5:108",
+          "ar": "أَوْ يَخَافُوٓا۟ أَن تُرَدَّ أَيْمَٰنٌۢ بَعْدَ أَيْمَٰنِهِمْ"
+        }
+      ],
+      "source": "p. 102",
+      "step": 4,
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
+    },
+    {
+      "id": "ch08-e031",
+      "task": "Task 3.8",
+      "kind": "recite",
+      "prompt": {
+        "en": "Now recite it, applying the Nūn Sākinah rule you chose."
+      },
+      "passages": [
+        {
+          "quran": "6:36",
+          "ar": "إِنَّمَا يَسْتَجِيبُ ٱلَّذِينَ يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ يَبْعَثُهُمُ ٱللَّهُ ثُمَّ إِلَيْهِ يُرْجَعُونَ"
+        }
+      ],
+      "source": "p. 102",
+      "step": 4,
+      "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
     }
-  ]
+  ],
+  "discussion": {
+    "pages": "pp. 101-102",
+    "tasks": [
+      {
+        "task": "Task 1",
+        "page": 101,
+        "instruction": "Find every Nūn Sākinah in these āyāt.",
+        "optional": false,
+        "items": [
+          "ch08-e001",
+          "ch08-e002",
+          "ch08-e003",
+          "ch08-e004"
+        ]
+      },
+      {
+        "task": "Task 2",
+        "page": 101,
+        "instruction": "Match each letter set to its Nūn Sākinah rule.",
+        "optional": false,
+        "items": [
+          "ch08-e005",
+          "ch08-e006",
+          "ch08-e007",
+          "ch08-e008",
+          "ch08-e009",
+          "ch08-e010"
+        ]
+      },
+      {
+        "task": "Task 3.1",
+        "page": 102,
+        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
+        "optional": false,
+        "items": [
+          "ch08-e011",
+          "ch08-e024"
+        ]
+      },
+      {
+        "task": "Task 3.2",
+        "page": 102,
+        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
+        "optional": false,
+        "items": [
+          "ch08-e012",
+          "ch08-e025"
+        ]
+      },
+      {
+        "task": "Task 3.3",
+        "page": 102,
+        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
+        "optional": false,
+        "items": [
+          "ch08-e013",
+          "ch08-e014",
+          "ch08-e026"
+        ]
+      },
+      {
+        "task": "Task 3.4",
+        "page": 102,
+        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
+        "optional": false,
+        "items": [
+          "ch08-e015",
+          "ch08-e016",
+          "ch08-e027"
+        ]
+      },
+      {
+        "task": "Task 3.5",
+        "page": 102,
+        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
+        "optional": false,
+        "items": [
+          "ch08-e017",
+          "ch08-e018",
+          "ch08-e028"
+        ]
+      },
+      {
+        "task": "Task 3.6",
+        "page": 102,
+        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
+        "optional": false,
+        "items": [
+          "ch08-e019",
+          "ch08-e020",
+          "ch08-e029"
+        ]
+      },
+      {
+        "task": "Task 3.7",
+        "page": 102,
+        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
+        "optional": false,
+        "items": [
+          "ch08-e021",
+          "ch08-e022",
+          "ch08-e030"
+        ]
+      },
+      {
+        "task": "Task 3.8",
+        "page": 102,
+        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
+        "optional": false,
+        "items": [
+          "ch08-e023",
+          "ch08-e031"
+        ]
+      }
+    ]
+  }
 }

@@ -3227,5 +3227,48 @@
       "source": "p. 112; key p. 178",
       "step": 3
     }
-  ]
+  ],
+  "discussion": {
+    "pages": "pp. 111-112",
+    "tasks": [
+      {
+        "task": "Task 1",
+        "page": 111,
+        "instruction": "True or false: Mīm Sākinah.",
+        "optional": false,
+        "items": [
+          "ch09-e001",
+          "ch09-e002",
+          "ch09-e003",
+          "ch09-e004",
+          "ch09-e005",
+          "ch09-e006"
+        ]
+      },
+      {
+        "task": "Task 2",
+        "page": 111,
+        "instruction": "Which Mīm Sākinah rule applies to each āyah?",
+        "optional": false,
+        "items": [
+          "ch09-e007",
+          "ch09-e008",
+          "ch09-e009",
+          "ch09-e010",
+          "ch09-e011",
+          "ch09-e012",
+          "ch09-e013"
+        ]
+      },
+      {
+        "task": "Challenge",
+        "page": 112,
+        "instruction": "How many Mīm should you pronounce in this āyah?",
+        "optional": true,
+        "items": [
+          "ch09-e014"
+        ]
+      }
+    ]
+  }
 }

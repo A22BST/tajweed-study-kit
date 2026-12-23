@@ -1,5 +1,6 @@
 import { createReference } from './reference.js';
-import { buildDaily, migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES } from './logic.js';
+import { createDiscussion } from './discussion.js';
+import { buildDaily, migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES, answerDiscussion, seedDiscussion, stampDiscussion } from './logic.js';
 import { parseRef, validClip, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
 const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
@@ -8,7 +9,7 @@ const root = new URL(new URLSearchParams(location.search).get('root') || '../cou
 root.pathname = root.pathname.replace(/\/?$/, '/');
 if (root.origin !== location.origin) throw new Error('Content root must be on this site.');
 const outRoot = new URL('../out/', root);
-let sheetChapter, reference, ruleFilter = null;
+let sheetChapter, reference, discussion, ruleFilter = null;
 let course, chapters = [], progress = emptyProgress(), mode = 'cards', queue = [], pos = 0, flipped = false, answered = false, score = 0, missed = [], results = [], voice;
 let noTts = false; // items with a verse use the recitation button, never the device voice
 let prefs = read('tsk:selection') || {}, loadGeneration = 0;
@@ -57,6 +58,7 @@ const audioOk = canPlayMp3();
 let clips = {};
 const player = createPlayer((state, key) => {
   document.querySelectorAll('.recite').forEach(b => { if (b.dataset.key === key) paintRecite(b, state === 'playing'); });
+  document.querySelectorAll('.seq').forEach(b => { if (b.dataset.key === key) { b.textContent = state === 'playing' ? 'Stop' : b.dataset.label; b.setAttribute('aria-pressed', String(state === 'playing')); } });
   if (state === 'error') {
     document.querySelectorAll('.recite').forEach(b => { if (b.dataset.key === key) b.hidden = true; });
     $('audio-status').textContent = navigator.onLine ? 'Recitation could not be loaded.' : 'Recitation is not saved for offline use. Download the chapter audio when online.';
@@ -115,6 +117,7 @@ function updateScope(changed) {
 }
 function start() {
   if (!course) return;
+  discussion.reset();
   sheetChapter = Number($('scope').value === 'range' ? $('from').value : $('chapter').value);
   queue = mode === 'cards' ? orderFlashcards(cardPool(), progress) : [];
   if (mode === 'daily') queue = buildDaily({ cards: cardPool(), spots: pool('spot'), quiz: pool('quiz') }, progress);
@@ -122,13 +125,15 @@ function start() {
   pos = 0; flipped = false; answered = false; score = 0; missed = []; results = []; render(); renderAudioPanel();
 }
 function advance() { pos++; flipped = false; answered = false; render(); }
-function render() {
+function render() { discussion.begin(); draw(); discussion.end(); }
+function draw() {
   const area = $('study'); area.replaceChildren(); stats(); noTts = false;
   document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
   if (mode === 'rules') { reference.render(area); return; }
   if (mode === 'cards' && ruleFilter) { const banner = el('div', undefined, 'rule-banner'); textBlock(banner, `Rule: ${ruleFilter.name} · ${cardPool().length} cards from all chapters`); banner.append(button('Back to my chapters', () => { ruleFilter = null; start(); })); area.append(banner); }
   if (mode === 'sheet') { renderSheet(area); return; }
   if (mode === 'progress') { renderProgress(area); return; }
+  if (mode === 'exercises') { discussion.render(area); return; }
   if (DRILLS[mode] && !queue.length) { startScreen(area); return; }
   if (!queue.length && mode === 'daily') { area.append(el('h2', 'Nothing to practise today')); textBlock(area, 'No cards are due, there are no new cards, no spot items and no mistakes in this selection. Choose another chapter range.'); return; }
   if (!queue.length) { area.append(el('h2', mode === 'mistakes' ? 'No mistakes to review' : 'No cards available')); textBlock(area, mode === 'mistakes' ? 'Items you miss will appear here. Two consecutive correct answers clear an item.' : 'Choose another chapter or check the file messages above.'); return; }
@@ -143,7 +148,7 @@ function render() {
   const meter = el('progress'); meter.max = queue.length; meter.value = pos; meter.setAttribute('aria-label','Session progress'); area.append(meter);
   const type = typeOf(item);
   if (type === 'q' || type === 's') { renderQuiz(area, item.optionsShuffled ? item : prepareQuizInPlace(item)); return; }
-  if (type === 'e') { renderExercise(area, item); return; }
+  if (type === 'e') { renderItem(area, item); return; }
   const counts = [`New: ${cardPool().filter(c => isNew(c, progress)).length}`, ...[1,2,3,4,5].map(n => `Box ${n}: ${cardPool().filter(c => (progress.boxes[c.id]?.box || 1) === n).length}`)].join(' · ');
   textBlock(area, counts, 'boxes');
   const face = el('div', undefined, 'card-face'); face.id = 'card'; face.tabIndex = 0; face.setAttribute('role', 'button'); face.setAttribute('aria-label', flipped ? 'Card back. Tap to show front' : 'Card front. Tap to reveal answer');
@@ -252,9 +257,9 @@ function renderQuiz(area,item) {
     const row=el('div'); row.append(b); const audio=noTts ? null : speaker([option.value.en,option.value.ar].filter(Boolean).join(' ')); if(audio) row.append(audio); options.append(row);
   }); area.append(options);
 }
-const DRILLS = { quiz: 'quiz', spot: 'spot', exercises: 'exercises' };
+const DRILLS = { quiz: 'quiz', spot: 'spot' };
 const typeOf = item => /-([cqse])\d{3}$/.exec(item?.id)?.[1];
-// One answered item: record it, count it, and when the last item of a quiz/spot/exercises session is answered, store its scores.
+// One answered item: record it, count it, and when the last item of a quiz/spot session is answered, store its scores.
 function tally(item, correct) {
   answered = true; record(progress, item.id, correct); if (correct) score++; else missed.push(item);
   if (DRILLS[mode]) {
@@ -279,7 +284,13 @@ function ayah(parent, text, word, occ = 1) {
   }
   parent.append(p);
 }
-function answerKey(parent, item) { textBlock(parent, 'Answer key:'); bilingual(parent, item.answer, { terms: true }); textBlock(parent, item.source, 'meta'); reference.ruleLinks(parent, item); }
+function answerKey(parent, item) {
+  if (item.answer) {
+    textBlock(parent, item.notInKey ? `Not in the answer key: worked out from the chapter's rule (${item.notInKey}).` : 'Answer key:', item.notInKey ? 'not-in-key' : undefined);
+    bilingual(parent, item.answer, { terms: true });
+  } else textBlock(parent, 'The answer key gives no answer for this: mark yourself.');
+  textBlock(parent, item.source, 'meta'); reference.ruleLinks(parent, item);
+}
 function missedEntry(li, item) {
   const type = typeOf(item);
   if (type !== 'e') reference.ruleLinks(li, item);
@@ -290,6 +301,7 @@ function missedEntry(li, item) {
   } else if (type === 'e') {
     textBlock(li, `Chapter ${chapterOf(item)} · ${item.task}`, 'meta'); bilingual(li, { en: item.prompt.en });
     if (item.prompt.ar) ayah(li, item.prompt.ar, item.highlight, item.occurrence);
+    if (item.kind === 'recite') textBlock(li, `Qurʾān ${item.passages.map(p => p.quran).join(', ')}`, 'meta');
     answerKey(li, item);
   } else {
     bilingual(li, item.prompt); textBlock(li, 'Correct answer:'); bilingual(li, item.options[item.correct], { terms: true }); textBlock(li, item.explanation, undefined, { terms: true }); textBlock(li, item.source, 'meta');
@@ -297,23 +309,18 @@ function missedEntry(li, item) {
 }
 const DRILL_TEXT = {
   quiz: { title: 'Test your recall', count: n => `${n} questions in this scope.`, empty: 'No quiz questions available in this scope.', start: 'Start quiz' },
-  spot: { title: 'Spot the rule', count: n => `${n} items in this scope.`, empty: 'No spot-the-rule items in this scope', start: 'Start' },
-  exercises: { title: 'Exercises', count: n => `${n} exercise items from the book in this scope.`, empty: 'No exercise items in this scope', start: 'Start' }
+  spot: { title: 'Spot the rule', count: n => `${n} items in this scope.`, empty: 'No spot-the-rule items in this scope', start: 'Start' }
 };
 function startScreen(area) {
   const t = DRILL_TEXT[mode], items = pool(mode);
   area.append(el('h2', t.title));
   if (!items.length && mode !== 'quiz') { textBlock(area, t.empty); return; }
   textBlock(area, t.count(items.length), 'subtle');
-  let select;
-  if (mode !== 'exercises') {
-    const label = el('label', 'Questions'); select = el('select'); select.id = `${mode}-size`;
-    for (const [v,x] of [['10','10'],['20','20'],['all','All']]) { const o = el('option', x); o.value = v; select.append(o); }
-    label.append(select); area.append(label);
-  }
+  const label = el('label', 'Questions'), select = el('select'); select.id = `${mode}-size`;
+  for (const [v,x] of [['10','10'],['20','20'],['all','All']]) { const o = el('option', x); o.value = v; select.append(o); }
+  label.append(select); area.append(label);
   area.append(button(t.start, () => {
-    queue = mode === 'exercises' ? [...items].sort((a, b) => chapterOf(a) - chapterOf(b))
-      : orderQuiz(shuffle(items).slice(0, select.value === 'all' ? undefined : Number(select.value))).map(prepareQuiz);
+    queue = orderQuiz(shuffle(items).slice(0, select.value === 'all' ? undefined : Number(select.value))).map(prepareQuiz);
     if (queue.length) render(); else textBlock(area, t.empty);
   }, 'primary'));
 }
@@ -323,21 +330,29 @@ function exerciseOption(b, option, i) {
   if (option.en) rich(b, option.en);
   if (option.ar) { if (option.en) b.append(el('br')); rich(b, option.ar); }
 }
-function exerciseFeedback(area, item, correct) {
+function exerciseFeedback(area, item, correct, next) {
   const feedback = el('div', undefined, correct ? 'feedback ok' : 'feedback wrong'); feedback.setAttribute('role', 'status');
-  textBlock(feedback, correct ? 'Correct' : 'Incorrect'); answerKey(feedback, item); area.append(feedback, button('Next', advance, 'primary'));
+  textBlock(feedback, correct ? 'Correct' : 'Incorrect'); answerKey(feedback, item); area.append(feedback, button('Next', next, 'primary'));
 }
-function renderExercise(area, item) {
-  textBlock(area, `Chapter ${chapterOf(item)} · ${item.task}`, 'meta');
+// One Discussion item, in the task runner or in the Mistakes queue (hooks say what answering and Next do there).
+function renderItem(area, item, hooks = { answer: ok => tally(item, ok), next: advance }) {
+  // Inside a task runner the heading already names the task; only a finer label (Task 2.3) is worth repeating.
+  const label = item.task === hooks.heading ? null : `Chapter ${chapterOf(item)} · ${item.task}`;
+  noTts = Boolean(item.quran) || item.kind === 'recite';
+  textBlock(area, label, 'meta');
+  if (item.kind !== 'recite') { renderExercise(area, item, hooks); return; }
+  discussion.renderRecite(area, item, hooks);
+}
+function renderExercise(area, item, hooks) {
   const prompt = el('div', undefined, 'quiz-prompt'); textBlock(prompt, item.prompt.en);
   if (item.prompt.ar) { if (item.highlight) ayah(prompt, item.prompt.ar, item.highlight, item.occurrence); else textBlock(prompt, item.prompt.ar); }
   const r = recite(item); if (r) prompt.append(r); area.append(prompt);
   if (item.kind === 'self') {
     const box = el('div');
-    const show = button("Show the key's answer", () => {
+    const show = button(item.notInKey ? 'Show the answer' : "Show the key's answer", () => {
       show.remove(); answerKey(box, item);
       const actions = el('div', undefined, 'actions');
-      for (const [name, ok] of [['I had it right', true], ['I missed it', false]]) actions.append(button(name, () => { tally(item, ok); advance(); }, ok ? 'good' : 'again'));
+      for (const [name, ok] of [['I had it right', true], ['I missed it', false]]) actions.append(button(name, () => { hooks.answer(ok); hooks.next(); }, ok ? 'good' : 'again'));
       box.append(actions);
     }, 'primary');
     box.append(show); area.append(box); return;
@@ -346,14 +361,14 @@ function renderExercise(area, item) {
   const chosen = new Set(), multi = item.kind === 'multi', right = new Set(multi ? item.correct : [item.correct]);
   const finish = () => {
     const ok = chosen.size === right.size && [...chosen].every(i => right.has(i));
-    tally(item, ok);
+    hooks.answer(ok);
     buttons.forEach((b, i) => {
       b.disabled = true;
       const note = right.has(i) ? (chosen.has(i) ? 'Right, chosen' : 'Right, missed') : chosen.has(i) ? 'Wrong, chosen' : '';
       if (right.has(i)) b.classList.add(chosen.has(i) || !multi ? 'correct' : 'missed'); else if (chosen.has(i)) b.classList.add('incorrect');
       if (note && multi) b.append(el('span', note, 'note'));
     });
-    exerciseFeedback(area, item, ok);
+    exerciseFeedback(area, item, ok, hooks.next);
   };
   item.options.forEach((option, i) => {
     const b = el('button', undefined, 'option'); b.type = 'button'; exerciseOption(b, option, i); buttons.push(b);
@@ -373,19 +388,19 @@ function renderProgress(area) {
   const now = Date.now(), rows = course.chapters.map(c => {
     const data = chapters.find(x => x.chapter === c.n), cards = data?.cards || [], stats = cardStats(cards, progress, now);
     const prefix = `ch${String(c.n).padStart(2, '0')}-`;
-    return { c, stats, mistakes: Object.keys(progress.mistakes).filter(k => k.startsWith(prefix)).length, scores: progress.scores?.[c.n] || {} };
+    return { c, data, stats, mistakes: Object.keys(progress.mistakes).filter(k => k.startsWith(prefix)).length, scores: progress.scores?.[c.n] || {} };
   });
   const sum = f => rows.reduce((a, r) => a + f(r), 0);
   area.append(el('h2', 'Progress'));
   textBlock(area, `Course total: cards seen ${sum(r => r.stats.seen)} / ${sum(r => r.stats.total)} · learned ${sum(r => r.stats.learned)} · due today ${sum(r => r.stats.due)} · mistakes ${sum(r => r.mistakes)}`, 'subtle');
   const score = v => v ? `last ${v.last.score}/${v.last.total} · best ${v.best.score}/${v.best.total}` : '--';
-  for (const { c, stats, mistakes, scores } of rows) {
+  for (const { c, data, stats, mistakes, scores } of rows) {
     const block = el('section', undefined, 'pchap'); block.dataset.chapter = c.n;
     block.append(el('h3', `Chapter ${c.n} · ${c.title}`));
     for (const line of [
       `Cards: seen ${stats.seen} / ${stats.total} · learned ${stats.learned} · due today ${stats.due}`,
       `Highest step: ${stats.step ? `${stats.step} ${STEP_NAMES[stats.step]}` : 'not started'}`,
-      `Quiz: ${score(scores.quiz)}`, `Spot the rule: ${score(scores.spot)}`, `Exercises: ${score(scores.exercises)}`, `Mistakes: ${mistakes}`
+      `Quiz: ${score(scores.quiz)}`, `Spot the rule: ${score(scores.spot)}`, discussion.summary(data), `Mistakes: ${mistakes}`
     ]) block.append(el('p', line));
     area.append(block);
   }
@@ -415,6 +430,7 @@ async function loadCourse(id) {
     }));
     if (generation !== loadGeneration) return;
     chapters = results.filter(Boolean);
+    { const seeded = seedDiscussion(progress, chapters); progress = seeded.progress; if (seeded.changed) write(key(), progress); }
     const hasReference = reference.set(optionalReference, course, chapters.flatMap(c => ['cards','quiz','spot','exercises'].flatMap(k => c[k] || [])));
     document.querySelector('[data-mode=rules]').hidden = !hasReference;
     if (!hasReference && mode === 'rules') mode = 'cards';
@@ -438,7 +454,11 @@ function validChapter(data,n) {
   const spot = x => item(x,'s') && str(x.quran) && str(x.ar) && str(x.word) && occ(x) && splitWord(x.ar,x.word,x.occurrence ?? 1) && str(x.prompt) && typeof x.explanation === 'string'
     && Array.isArray(x.options) && x.options.length >= 2 && x.options.every(o => o && str(o.en)) && index(x.correct,x.options.length);
   const exercise = x => {
-    if (!item(x,'e') || !str(x.task) || !bilingual(x.prompt) || !bilingual(x.answer) || !['choice','multi','self'].includes(x.kind) || !occ(x)) return false;
+    if (!item(x,'e') || !str(x.task) || !bilingual(x.prompt) || !['choice','multi','self','recite'].includes(x.kind) || !occ(x)) return false;
+    if (x.answer !== undefined ? !bilingual(x.answer) : x.kind !== 'recite') return false;
+    if (x.kind === 'recite') return Array.isArray(x.passages) && x.passages.length > 0
+      && x.passages.every(p => p && str(p.quran) && parseRef(p.quran) && str(p.ar) && (p.part === undefined || splitWord(p.ar, p.part, 1)))
+      && (x.takes === undefined || (Array.isArray(x.takes) && x.takes.every(str)));
     if (x.highlight !== undefined && !(str(x.highlight) && str(x.prompt.ar) && splitWord(x.prompt.ar,x.highlight,x.occurrence ?? 1))) return false;
     if (x.kind === 'self') return true;
     if (!Array.isArray(x.options) || x.options.length < 2 || !x.options.every(bilingual)) return false;
@@ -449,12 +469,22 @@ function validChapter(data,n) {
     && data.quiz.every(x => item(x,'q') && bilingual(x.prompt) && Array.isArray(x.options) && x.options.length >= 3 && x.options.every(bilingual) && Number.isInteger(x.correct) && x.correct >= 0 && x.correct < x.options.length && typeof x.explanation === 'string');
   // Optional drills: missing arrays are fine, malformed items are dropped, never the whole chapter.
   if (ok) { data.spot = (Array.isArray(data.spot) ? data.spot : []).filter(spot); data.exercises = (Array.isArray(data.exercises) ? data.exercises : []).filter(exercise); }
+  if (ok && data.discussion !== undefined) {
+    const d = data.discussion, ids = new Set(data.exercises.map(x => x.id));
+    data.discussion = d && str(d.pages) && Array.isArray(d.tasks) ? { pages: d.pages, tasks: d.tasks.filter(t => t && str(t.task) && Array.isArray(t.items))
+      .map(t => ({ ...t, items: t.items.filter(id => ids.has(id)) })).filter(t => t.items.length) } : undefined;
+  }
   return ok;
 }
 reference = createReference({ el, button, textBlock, rich, ayah, recite, render,
   allCards: () => chapters.flatMap(c => c.cards), scopedSpots: () => pool('spot'),
   showRules: () => { mode = 'rules'; render(); },
   practiseCards: r => { document.querySelectorAll('dialog[open]').forEach(d => d.close()); ruleFilter = r; mode = 'cards'; start(); }
+});
+discussion = createDiscussion({ el, button, textBlock, ayah, player, audioOk, reciteButton, renderItem, answerKey,
+  ruleLinks: (parent, item) => reference.ruleLinks(parent, item),
+  scope, progress: () => progress, save, fresh: () => { answered = false; render(); },
+  answer: (n, meta, item, correct) => { answered = true; record(progress, item.id, correct); answerDiscussion(progress, n, meta, item.id, correct); save(); }
 });
 for (const id of ['scope', 'from', 'chapter', 'symbols']) $(id).onchange = () => { ruleFilter = null; updateScope(id); remember(); start(); };
 $('course').onchange = () => loadCourse($('course').value);
@@ -465,7 +495,7 @@ $('theme').onclick = () => { const next = $('theme').getAttribute('aria-pressed'
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => theme(read('tsk:theme')));
 $('export').onclick = () => {
   if (!course) return;
-  const url = URL.createObjectURL(new Blob([JSON.stringify({version:2,courseId:course.id,progress},null,2)],{type:'application/json'}));
+  const url = URL.createObjectURL(new Blob([JSON.stringify({version:3,courseId:course.id,progress},null,2)],{type:'application/json'}));
   const a = el('a'); a.href = url; a.download = `tajweed-study-${course.id}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(url),1000);
 };
 $('import').onchange = async () => {
@@ -473,11 +503,11 @@ $('import').onchange = async () => {
     if (!course) throw new Error('Load a course first.');
     const file = $('import').files[0]; if (!file) return; if (file.size > 5000000) throw new Error('Backup is too large.');
     const data = JSON.parse(await file.text());
-    if (![1, 2].includes(data.version) || data.courseId !== course.id || !validateProgress(data.progress)) throw new Error('Invalid backup or different course.');
+    if (![1, 2, 3].includes(data.version) || data.courseId !== course.id || !validateProgress(data.progress)) throw new Error('Invalid backup or different course.');
     const replace = $('import-method').value === 'replace';
     if (!confirm(`${replace ? 'Replace' : 'Merge'} progress for ${course.title}?`)) return;
-    const incoming = migrateProgress(normalizeProgress(data.progress), idmap).progress;
-    progress = replace ? incoming : mergeProgress(progress,incoming); save(); start(); $('backup-status').textContent = 'Progress imported.';
+    const incoming = seedDiscussion(migrateProgress(normalizeProgress(data.progress), idmap).progress, chapters).progress;
+    progress = stampDiscussion(replace ? incoming : mergeProgress(progress,incoming), chapters); save(); start(); $('backup-status').textContent = 'Progress imported.';
   } catch(e) { $('backup-status').textContent = `Import failed: ${e.message}`; }
   finally { $('import').value = ''; }
 };

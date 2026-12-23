@@ -3861,6 +3861,173 @@
       },
       "source": "p. 64; key p. 176",
       "step": 4
+    },
+    {
+      "id": "ch05-e022",
+      "task": "Task 1",
+      "kind": "recite",
+      "prompt": {
+        "en": "Recite the āyah in a beautiful way, extending the Natural Madd letters by two counts."
+      },
+      "passages": [
+        {
+          "quran": "69:25",
+          "ar": "وَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَٰلَيْتَنِى لَمْ أُوتَ كِتَٰبِيَهْ"
+        }
+      ],
+      "source": "p. 63",
+      "step": 4
+    },
+    {
+      "id": "ch05-e023",
+      "task": "Task 3",
+      "kind": "choice",
+      "prompt": {
+        "en": "Can the highlighted word receive Madd if we stop at it?",
+        "ar": "ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ"
+      },
+      "quran": "2:3",
+      "highlight": "بِٱلْغَيْبِ",
+      "options": [
+        {
+          "en": "Yes: its līn letter is then extended 2, 4 or 6 counts"
+        },
+        {
+          "en": "No: a līn letter is never extended"
+        },
+        {
+          "en": "Yes: it is then Madd Lāzim, 6 counts"
+        },
+        {
+          "en": "Only when you keep on reading"
+        }
+      ],
+      "correct": 0,
+      "answer": {
+        "en": "Yes. The līn yāʾ is the letter before the last, so stopping on the word lets you extend it 2, 4 or 6 counts.",
+        "ar": ""
+      },
+      "notInKey": "p. 60",
+      "source": "p. 63",
+      "step": 3
+    },
+    {
+      "id": "ch05-e024",
+      "task": "Task 3",
+      "kind": "recite",
+      "prompt": {
+        "en": "Now recite the āyah, applying your answers."
+      },
+      "passages": [
+        {
+          "quran": "2:3",
+          "ar": "ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ"
+        }
+      ],
+      "source": "p. 63",
+      "step": 4
+    },
+    {
+      "id": "ch05-e025",
+      "task": "Challenge",
+      "kind": "recite",
+      "prompt": {
+        "en": "Highlight each Madd case in these āyāt (including Madd from līn letters) and say how you pronounce it. Then recite them."
+      },
+      "passages": [
+        {
+          "quran": "2:153",
+          "ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ"
+        },
+        {
+          "quran": "2:154",
+          "ar": "وَلَا تَقُولُوا۟ لِمَن يُقْتَلُ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتٌۢ ۚ بَلْ أَحْيَآءٌ وَلَٰكِن لَّا تَشْعُرُونَ"
+        },
+        {
+          "quran": "2:155",
+          "ar": "وَلَنَبْلُوَنَّكُم بِشَىْءٍ مِّنَ ٱلْخَوْفِ وَٱلْجُوعِ وَنَقْصٍ مِّنَ ٱلْأَمْوَٰلِ وَٱلْأَنفُسِ وَٱلثَّمَرَٰتِ ۗ وَبَشِّرِ ٱلصَّٰبِرِينَ"
+        }
+      ],
+      "source": "p. 64",
+      "step": 4
     }
-  ]
+  ],
+  "discussion": {
+    "pages": "pp. 63-64",
+    "tasks": [
+      {
+        "task": "Task 1",
+        "page": 63,
+        "instruction": "Find the Madd letters, then recite with Natural Madd of two counts.",
+        "optional": false,
+        "items": [
+          "ch05-e001",
+          "ch05-e022"
+        ]
+      },
+      {
+        "task": "Task 2",
+        "page": 63,
+        "instruction": "Name the types of Madd in this āyah.",
+        "optional": false,
+        "items": [
+          "ch05-e002",
+          "ch05-e003",
+          "ch05-e004",
+          "ch05-e005"
+        ]
+      },
+      {
+        "task": "Task 3",
+        "page": 63,
+        "instruction": "Līn and temporary Madd in one āyah, then recite it.",
+        "optional": false,
+        "items": [
+          "ch05-e006",
+          "ch05-e023",
+          "ch05-e007",
+          "ch05-e024"
+        ]
+      },
+      {
+        "task": "Task 4",
+        "page": 64,
+        "instruction": "Which Madd rule applies to the highlighted letters?",
+        "optional": false,
+        "items": [
+          "ch05-e008",
+          "ch05-e009",
+          "ch05-e010",
+          "ch05-e011",
+          "ch05-e012",
+          "ch05-e013",
+          "ch05-e014",
+          "ch05-e015",
+          "ch05-e016",
+          "ch05-e017",
+          "ch05-e018",
+          "ch05-e019",
+          "ch05-e020"
+        ]
+      },
+      {
+        "task": "Task 5",
+        "page": 64,
+        "instruction": "Two ways to pronounce one word in Sūrah Ṭā-Hā, and why.",
+        "optional": false,
+        "items": [
+          "ch05-e021"
+        ]
+      },
+      {
+        "task": "Challenge",
+        "page": 64,
+        "instruction": "Highlight every Madd case and say how it is pronounced.",
+        "optional": true,
+        "items": [
+          "ch05-e025"
+        ]
+      }
+    ]
+  }
 }

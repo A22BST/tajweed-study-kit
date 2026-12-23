@@ -3720,5 +3720,62 @@
       "source": "p. 50; key p. 176",
       "step": 3
     }
-  ]
+  ],
+  "discussion": {
+    "pages": "pp. 49-50",
+    "tasks": [
+      {
+        "task": "Task 1",
+        "page": 49,
+        "instruction": "True or false: Madd and līn letters.",
+        "optional": false,
+        "items": [
+          "ch04-e001",
+          "ch04-e002",
+          "ch04-e003",
+          "ch04-e004",
+          "ch04-e005",
+          "ch04-e006",
+          "ch04-e007",
+          "ch04-e008"
+        ]
+      },
+      {
+        "task": "Task 2",
+        "page": 49,
+        "instruction": "Sūrah Al-Māʿūn: count the Natural Madd and find two līn letters.",
+        "optional": false,
+        "items": [
+          "ch04-e009",
+          "ch04-e010",
+          "ch04-e011",
+          "ch04-e012",
+          "ch04-e013",
+          "ch04-e014",
+          "ch04-e015",
+          "ch04-e016",
+          "ch04-e017",
+          "ch04-e018"
+        ]
+      },
+      {
+        "task": "Task 3",
+        "page": 50,
+        "instruction": "Which words contain a Madd letter?",
+        "optional": false,
+        "items": [
+          "ch04-e019"
+        ]
+      },
+      {
+        "task": "Task 4",
+        "page": 50,
+        "instruction": "Which words contain a līn letter?",
+        "optional": false,
+        "items": [
+          "ch04-e020"
+        ]
+      }
+    ]
+  }
 }
