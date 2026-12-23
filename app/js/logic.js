@@ -92,11 +92,13 @@ export function discussionStatus(discussion, state) {
     complete: required.length > 0 && requiredDone === required.length, started: tasks.some(t => t.answered > 0),
     first: state.first, last: state.last, attempt: state.attempt || 1 };
 }
-/** First answer of an item in this attempt; dates the chapter when it becomes complete. */
+/** First answer of an item in this attempt; dates the chapter when it becomes complete. firstTry keeps the very first result
+ * of each item (never overwritten, survives redo); noFirst = that history is gone for this chapter, so none is recorded. */
 export function answerDiscussion(progress, n, discussion, id, correct, now = Date.now()) {
   progress.discussion ??= {};
-  const state = progress.discussion[n] ??= { answers: {}, attempt: 1 };
+  const state = progress.discussion[n] ??= { answers: {}, attempt: 1, firstTry: {} };
   if (id in state.answers) return progress;
+  if (!state.noFirst && !(id in (state.firstTry ??= {}))) state.firstTry[id] = correct;
   const was = discussionStatus(discussion, state).complete;
   state.answers[id] = correct;
   if (!was && discussionStatus(discussion, state).complete) { state.first ??= now; state.last = now; }
@@ -134,6 +136,63 @@ export function seedDiscussion(progress, chapters = []) {
   }
   return { progress: { ...progress, discussion }, changed: Object.keys(discussion).length > 0 };
 }
+/** Progress saved before first results were kept (step 25): nothing is invented. A redone chapter, or one played in the old
+ * repeatable Exercises mode, gets noFirst. Otherwise the saved answers are first results, except that an item still in
+ * Mistakes without a saved wrong answer was tried before (result of the first try unknown). Mutates; true if changed. */
+export function seedFirstTry(progress) {
+  let changed = false;
+  for (const [n, state] of Object.entries(progress.discussion || {})) {
+    if (state.firstTry) continue;
+    changed = true;
+    if (state.attempt > 1 || progress.scores?.[n]?.exercises) { state.noFirst = true; state.firstTry = {}; continue; }
+    state.firstTry = { ...state.answers };
+    for (const id of Object.keys(progress.mistakes))
+      if (id.startsWith(`ch${n.padStart(2, '0')}-e`) && state.firstTry[id] !== false) state.firstTry[id] = null;
+  }
+  return changed;
+}
+const dayOf = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+/** Step 25: the plain-text homework summary of one chapter. No personal data. Only choice and multi items are checked by the
+ * app, so only they count as "right first time"; recite and self items are reported as self-marked. */
+export function homeworkSummary({ chapter, title, discussion, exercises, state, note = '' }) {
+  const s = discussionStatus(discussion, state), firstTry = state.firstTry || {};
+  const kind = new Map(exercises.map(x => [x.id, x.kind]));
+  const tried = id => id in state.answers || id in firstTry;
+  const all = s.tasks.flatMap(t => t.items.map((id, i) => ({ id, no: i + 1, task: t.task, optional: Boolean(t.optional), kind: kind.get(id) })));
+  const checkable = x => x.kind === 'choice' || x.kind === 'multi';
+  const main = all.filter(x => !x.optional);
+  const lines = [`Tajweed homework: Chapter ${chapter}${title ? `, ${title}` : ''}`, `DISCUSSION, book ${discussion.pages}`,
+    s.complete || s.first ? `Completed${s.first ? ` ${dayOf(s.first)}` : ''}` : `In progress, ${s.requiredDone} of ${s.required} tasks`];
+  const done = list => list.filter(x => tried(x.id) || Boolean(s.first)).length;
+  const answered = main.filter(x => checkable(x) && x.id in firstTry);
+  const known = !state.noFirst && answered.every(x => firstTry[x.id] !== null)
+    // Every item answered now must have a first result, or the numbers would be incomplete.
+    && all.every(x => !(x.id in state.answers) || x.id in firstTry);
+  if (known && answered.length) {
+    const right = answered.filter(x => firstTry[x.id] === true).length, total = main.filter(checkable).length;
+    lines.push(answered.length === total ? `Right first time: ${right} of ${total} items with a checkable answer`
+      : `Right first time: ${right} of ${answered.length} checkable items answered so far (${total} in all)`);
+  }
+  for (const [label, k] of [['Recited, self-marked', 'recite'], ['Written answers, self-marked', 'self']]) {
+    const list = main.filter(x => x.kind === k);
+    if (list.length) lines.push(`${label}: ${done(list)} of ${list.length}`);
+  }
+  if (s.optional) {
+    const tasks = s.tasks.filter(t => t.optional);
+    lines.push(`Challenges (optional, counted apart): ${tasks.filter(t => t.items.every(tried)).length} of ${tasks.length} done`);
+  }
+  if (known) {
+    const places = list => [...new Set(list.map(x => x.task))].map(task => `${task} no. ${list.filter(x => x.task === task).map(x => x.no).join(', ')}`).join('; ');
+    const wrong = all.filter(x => checkable(x) && firstTry[x.id] === false);
+    if (wrong.length) lines.push(`Wrong first time: ${places(wrong)}`);
+    else if (answered.length) lines.push('Wrong first time: none');
+    const own = all.filter(x => !checkable(x) && firstTry[x.id] === false);
+    if (own.length) lines.push(`Marked by me as not right first time: ${places(own)}`);
+  }
+  const extra = note.replace(/\s+/g, ' ').trim();
+  if (extra) lines.push(`Note: ${extra}`);
+  return lines.join('\n');
+}
 /** After a merge two half-done copies can add up to a finished chapter: give it a date. */
 export function stampDiscussion(progress, chapters, now = Date.now()) {
   for (const c of chapters) {
@@ -146,12 +205,19 @@ function mergeDiscussion(a = {}, b = {}) {
   const out = {};
   for (const n of new Set([...Object.keys(a), ...Object.keys(b)])) {
     const x = a[n], y = b[n];
-    if (!x || !y) { const only = x || y; out[n] = { ...only, answers: { ...only.answers } }; continue; }
+    if (!x || !y) { const only = x || y; out[n] = { ...only, answers: { ...only.answers }, ...(only.firstTry && { firstTry: { ...only.firstTry } }) }; continue; }
     // A newer attempt replaces an older one; the same attempt on two devices adds up.
     const answers = { ...(y.attempt > x.attempt ? y : x).answers };
     if (x.attempt === y.attempt) for (const [id, v] of Object.entries(y.answers)) if (v !== null || !(id in answers)) answers[id] = v;
     const first = [x.first, y.first].filter(Number.isFinite), last = [x.last, y.last].filter(Number.isFinite);
-    out[n] = { answers, attempt: Math.max(x.attempt, y.attempt), ...(first.length && { first: Math.min(...first) }), ...(last.length && { last: Math.max(...last) }) };
+    // First results from two copies: never claim more than either one does (wrong beats unknown beats right).
+    let firstTry;
+    if (x.firstTry || y.firstTry) {
+      firstTry = { ...x.firstTry };
+      for (const [id, v] of Object.entries(y.firstTry || {})) firstTry[id] = !(id in firstTry) ? v : firstTry[id] === false || v === false ? false : firstTry[id] === null || v === null ? null : true;
+    }
+    out[n] = { answers, attempt: Math.max(x.attempt, y.attempt), ...(first.length && { first: Math.min(...first) }), ...(last.length && { last: Math.max(...last) }),
+      ...(firstTry && { firstTry }), ...((x.noFirst || y.noFirst) && { noFirst: true }) };
   }
   return out;
 }
@@ -185,7 +251,9 @@ export function validateProgress(p) {
     && (p.discussion === undefined || (object(p.discussion) && Object.entries(p.discussion).every(([n, s]) => /^\d+$/.test(n) && object(s)
       && Number.isInteger(s.attempt) && s.attempt >= 1 && object(s.answers)
       && Object.entries(s.answers).every(([k, v]) => /^ch\d{2}-e\d{3}$/.test(k) && (v === true || v === false || v === null))
-      && ['first', 'last'].every(k => s[k] === undefined || Number.isFinite(s[k])))));
+      && ['first', 'last'].every(k => s[k] === undefined || Number.isFinite(s[k]))
+      && (s.noFirst === undefined || typeof s.noFirst === 'boolean')
+      && (s.firstTry === undefined || (object(s.firstTry) && Object.entries(s.firstTry).every(([k, v]) => /^ch\d{2}-e\d{3}$/.test(k) && (v === true || v === false || v === null)))))));
 }
 export function mergeProgress(a, b) {
   const scores = {};

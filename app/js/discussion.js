@@ -1,6 +1,6 @@
 // Discussion (homework): the book's DISCUSSION tasks chapter by chapter, and the recite task type.
 // Recordings live only in this module's memory and are dropped as soon as the task is left.
-import { discussionState, discussionStatus, clearTask, restartDiscussion } from './logic.js';
+import { discussionState, discussionStatus, clearTask, restartDiscussion, homeworkSummary } from './logic.js';
 import { playlist } from './audio.js';
 
 export const day = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
@@ -21,6 +21,7 @@ export function createDiscussion(ctx) {
   const { el, button, textBlock, ayah, player } = ctx;
   let view = null; // { chapter, task: index, current: id of the item just answered }
   let rec = { id: null, takes: {}, seen: false }, generation = 0;
+  const shares = new Map(); // chapter -> { open, note }; the note is not saved
 
   // ---- recordings ----
   function release(take) {
@@ -118,6 +119,39 @@ export function createDiscussion(ctx) {
     area.append(marks); textBlock(area, item.source, 'meta'); ctx.ruleLinks(area, item);
   }
 
+  // ---- homework summary (step 25) ----
+  async function copy(text, target, status) {
+    try { await navigator.clipboard.writeText(text); status.textContent = 'Copied. Paste it into a message to your teacher.'; }
+    catch {
+      const range = document.createRange(); range.selectNodeContents(target);
+      getSelection().removeAllRanges(); getSelection().addRange(range);
+      status.textContent = 'Copying is not available here. The text is selected: copy it by hand.';
+    }
+  }
+  function summaryPanel(data) {
+    const n = data.chapter, share = shares.get(n) || shares.set(n, { open: false, note: '' }).get(n);
+    const wrap = el('div', undefined, 'share'), panel = el('div', undefined, 'share-panel');
+    const text = () => homeworkSummary({ chapter: n, title: ctx.title(n), discussion: data.discussion, exercises: data.exercises, state: discussionState(ctx.progress(), n), note: share.note });
+    const toggle = button('Share summary', () => { share.open = !share.open; paint(); });
+    const paint = () => {
+      toggle.setAttribute('aria-expanded', String(share.open)); panel.replaceChildren();
+      if (!share.open) return;
+      const label = el('label', 'Note for your teacher (optional)'), input = el('input');
+      input.type = 'text'; input.maxLength = 200; input.value = share.note; label.append(input);
+      const out = el('pre', text(), 'summary-text'), status = el('p', undefined, 'subtle'); status.setAttribute('role', 'status');
+      input.oninput = () => { share.note = input.value; out.textContent = text(); status.textContent = ''; };
+      const actions = el('div', undefined, 'actions');
+      if (navigator.share) actions.append(button('Share', async () => {
+        try { await navigator.share({ text: out.textContent }); status.textContent = ''; }
+        catch (e) { if (e?.name !== 'AbortError') await copy(out.textContent, out, status); }
+      }, 'primary'));
+      actions.append(button('Copy text', () => copy(out.textContent, out, status), navigator.share ? undefined : 'primary'));
+      panel.append(label, out, actions, status);
+      textBlock(panel, 'Nothing is sent until you send it. The text has no name in it.', 'subtle');
+    };
+    paint(); wrap.append(toggle, panel); return wrap;
+  }
+
   // ---- task list and runner ----
   const open = (chapter, task) => { view = { chapter, task }; ctx.fresh(); document.getElementById('study').scrollIntoView(); };
   const close = () => { view = null; ctx.fresh(); document.getElementById('study').scrollIntoView(); };
@@ -128,6 +162,7 @@ export function createDiscussion(ctx) {
     box.append(el('h2', `Chapter ${n} Discussion, ${data.discussion.pages}`));
     box.append(el('p', chapterLine(s), s.complete ? 'chapter-state complete' : 'chapter-state'));
     if (s.optional) box.append(el('p', challengeLine(s), 'subtle'));
+    if (s.started || s.first) box.append(summaryPanel(data));
     s.tasks.forEach((t, i) => {
       const row = button('', () => open(n, i), t.done ? 'task-row done' : 'task-row');
       row.append(el('strong', t.task), el('span', `p. ${t.page}${t.optional ? ' · optional' : ''}`, 'meta'), el('span', t.instruction),

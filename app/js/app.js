@@ -1,6 +1,6 @@
 import { createReference } from './reference.js';
 import { createDiscussion } from './discussion.js';
-import { buildDaily, migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES, answerDiscussion, seedDiscussion, stampDiscussion } from './logic.js';
+import { buildDaily, migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES, answerDiscussion, seedDiscussion, stampDiscussion, seedFirstTry } from './logic.js';
 import { parseRef, validClip, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
 const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
@@ -430,7 +430,7 @@ async function loadCourse(id) {
     }));
     if (generation !== loadGeneration) return;
     chapters = results.filter(Boolean);
-    { const seeded = seedDiscussion(progress, chapters); progress = seeded.progress; if (seeded.changed) write(key(), progress); }
+    { const seeded = seedDiscussion(progress, chapters); progress = seeded.progress; const first = seedFirstTry(progress); if (seeded.changed || first) write(key(), progress); }
     const hasReference = reference.set(optionalReference, course, chapters.flatMap(c => ['cards','quiz','spot','exercises'].flatMap(k => c[k] || [])));
     document.querySelector('[data-mode=rules]').hidden = !hasReference;
     if (!hasReference && mode === 'rules') mode = 'cards';
@@ -483,7 +483,7 @@ reference = createReference({ el, button, textBlock, rich, ayah, recite, render,
 });
 discussion = createDiscussion({ el, button, textBlock, ayah, player, audioOk, reciteButton, renderItem, answerKey,
   ruleLinks: (parent, item) => reference.ruleLinks(parent, item),
-  scope, progress: () => progress, save, fresh: () => { answered = false; render(); },
+  scope, progress: () => progress, save, title: n => course.chapters.find(c => c.n === n)?.title, fresh: () => { answered = false; render(); },
   answer: (n, meta, item, correct) => { answered = true; record(progress, item.id, correct); answerDiscussion(progress, n, meta, item.id, correct); save(); }
 });
 for (const id of ['scope', 'from', 'chapter', 'symbols']) $(id).onchange = () => { ruleFilter = null; updateScope(id); remember(); start(); };
@@ -495,7 +495,7 @@ $('theme').onclick = () => { const next = $('theme').getAttribute('aria-pressed'
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => theme(read('tsk:theme')));
 $('export').onclick = () => {
   if (!course) return;
-  const url = URL.createObjectURL(new Blob([JSON.stringify({version:3,courseId:course.id,progress},null,2)],{type:'application/json'}));
+  const url = URL.createObjectURL(new Blob([JSON.stringify({version:4,courseId:course.id,progress},null,2)],{type:'application/json'}));
   const a = el('a'); a.href = url; a.download = `tajweed-study-${course.id}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(url),1000);
 };
 $('import').onchange = async () => {
@@ -503,10 +503,11 @@ $('import').onchange = async () => {
     if (!course) throw new Error('Load a course first.');
     const file = $('import').files[0]; if (!file) return; if (file.size > 5000000) throw new Error('Backup is too large.');
     const data = JSON.parse(await file.text());
-    if (![1, 2, 3].includes(data.version) || data.courseId !== course.id || !validateProgress(data.progress)) throw new Error('Invalid backup or different course.');
+    if (![1, 2, 3, 4].includes(data.version) || data.courseId !== course.id || !validateProgress(data.progress)) throw new Error('Invalid backup or different course.');
     const replace = $('import-method').value === 'replace';
     if (!confirm(`${replace ? 'Replace' : 'Merge'} progress for ${course.title}?`)) return;
     const incoming = seedDiscussion(migrateProgress(normalizeProgress(data.progress), idmap).progress, chapters).progress;
+    seedFirstTry(incoming);
     progress = stampDiscussion(replace ? incoming : mergeProgress(progress,incoming), chapters); save(); start(); $('backup-status').textContent = 'Progress imported.';
   } catch(e) { $('backup-status').textContent = `Import failed: ${e.message}`; }
   finally { $('import').value = ''; }
