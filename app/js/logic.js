@@ -105,6 +105,31 @@ export function finishTest(progress, items, picks, at = Date.now()) {
   const wrong = items.filter((_, i) => !results[i].correct);
   return { score: items.length - wrong.length, total: items.length, wrong, rules: [...new Set(wrong.map(x => x.rules?.[0]).filter(Boolean))] };
 }
+/** Step 27: Prepare for class. rules = the chapter's rules in learning (file) order. Only existing content, less of it where the chapter has less. */
+export const PREPARE = { rules: 5, examples: 3, questions: 5 };
+export function buildPrepare(data, rules = [], random = Math.random) {
+  const main = rules.slice(0, PREPARE.rules);
+  const examples = [], seen = new Set();
+  const add = e => { const key = `${e.quran} ${e.ar}`; if (examples.length < PREPARE.examples && !seen.has(key)) { seen.add(key); examples.push(e); } };
+  for (const rule of main) add({ rule, quran: rule.example.quran, ar: rule.example.ar });
+  // Too few rule examples: cards that show a verse fragment.
+  for (const card of data.cards) { const ar = card.front?.ar || card.back?.ar; if (card.quran && ar) add({ card, quran: card.quran, ar, translit: card.translit }); }
+  // Easy questions: one per main rule in turn, together with the questions on none of them.
+  const easy = shuffle(data.quiz.filter(x => x.step === 1 || x.step === 2), random), ids = main.map(r => r.id);
+  const queues = [...ids.map(id => easy.filter(x => x.rules?.[0] === id)), easy.filter(x => !ids.includes(x.rules?.[0]))];
+  const questions = [];
+  while (questions.length < PREPARE.questions && queues.some(q => q.length)) for (const q of queues) if (q.length && questions.length < PREPARE.questions) questions.push(q.shift());
+  questions.sort((a, b) => a.step - b.step);
+  const numbered = (kind, key, list) => list.map((x, i) => ({ kind, [key]: x, n: i + 1, of: list.length }));
+  const core = data.sheet?.coreIdea;
+  return { main, more: rules.length - main.length, screens: [...(core ? [{ kind: 'core', text: core }] : []),
+    ...numbered('rule', 'rule', main), ...numbered('example', 'example', examples), ...numbered('question', 'item', questions), { kind: 'end' }] };
+}
+/** progress.prepared[chapter] = when its preparation was last finished. */
+export function markPrepared(progress, n, at = Date.now()) {
+  (progress.prepared ??= {})[n] = at;
+  return progress;
+}
 /** Exercise items per chapter before step 24 (ids e001..eNNN): only these can be credited from old sessions. */
 export const LEGACY_EXERCISES = { 2: 12, 3: 4, 4: 20, 5: 21, 6: 25, 7: 21, 8: 23, 9: 14, 10: 11, 11: 17, 12: 12, 13: 8 };
 /** progress.discussion[chapter] = { answers: { id: true | false | null }, attempt, first?, last? }; null = answered, result not saved. */
@@ -279,6 +304,7 @@ export function validateProgress(p) {
     && p.history.every(entry)
     && (p.scores === undefined || (object(p.scores) && Object.entries(p.scores).every(([n, kinds]) => /^\d+$/.test(n) && object(kinds)
       && Object.entries(kinds).every(([k, v]) => SCORE_KINDS.includes(k) && object(v) && entry(v.last) && entry(v.best)))))
+    && (p.prepared === undefined || (object(p.prepared) && Object.entries(p.prepared).every(([n, at]) => /^\d+$/.test(n) && Number.isFinite(at))))
     && (p.discussion === undefined || (object(p.discussion) && Object.entries(p.discussion).every(([n, s]) => /^\d+$/.test(n) && object(s)
       && Number.isInteger(s.attempt) && s.attempt >= 1 && object(s.answers)
       && Object.entries(s.answers).every(([k, v]) => /^ch\d{2}-e\d{3}$/.test(k) && (v === true || v === false || v === null))
@@ -292,7 +318,9 @@ export function mergeProgress(a, b) {
     const have = (scores[n] ??= {})[k];
     scores[n][k] = have ? { last: v.last.at >= have.last.at ? v.last : have.last, best: pickBest(have.best, v.best) } : { last: v.last, best: v.best };
   }
-  return { boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20), scores,
+  const prepared = { ...a.prepared };
+  for (const [n, at] of Object.entries(b.prepared || {})) prepared[n] = Math.max(at, prepared[n] ?? at);
+  return { ...((a.prepared || b.prepared) && { prepared }), boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20), scores,
     ...((a.discussion || b.discussion) && { discussion: mergeDiscussion(a.discussion, b.discussion) }) };
 }
 /** Release A2: ch00/ch17 were dissolved into book chapters. Rewrites old item ids in boxes and mistakes through map (courses/<id>/idmap.json),

@@ -151,7 +151,7 @@ export function createReference(api) {
       else for (const t of data.trees) { const section = el('section', undefined, 'reference-list'); section.append(button(t.title, () => openTree(t))); text(section, family(t.family)); const chapters = data.families.find(f => f.id === t.family)?.chapters || []; text(section, `Ch ${chapters.join(', ')}`, 'meta'); area.append(section); }
     }
   }
-  return { render, openRule, ruleLinks, linkText, set(raw, course, allItems) {
+  return { render, openRule, ruleLinks, linkText, showExample, chapterRules: n => data.rules.filter(r => r.chapter === n), set(raw, course, allItems) {
     items = new Map(allItems.map(i => [i.id, i])); data = cleanReference(raw, course, items); treeState = null; tab = 'Rules';
     return data.rules.length + data.terms.length + data.trees.length > 0;
   } };
