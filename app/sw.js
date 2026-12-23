@@ -1,8 +1,8 @@
-const CACHE = 'tsk-v15-20261223-1';
+const CACHE = 'tsk-v16-20261223-1';
 // Recitation lives in 'tsk-audio-*' caches written by the page (js/audio.js). Never delete those here,
 // and never touch caches without our 'tsk-' prefix: the Arabic kit shares this origin with 'ask-' caches.
 const KEEP = k => k.startsWith('tsk-audio-');
-const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/audio.js','js/reference.js','js/discussion.js','js/chapter-test.js','js/prepare.js','manifest.webmanifest','fonts/AmiriQuran.ttf','fonts/AmiriQuran-OFL.txt','fonts/NotoNaskhArabic.ttf','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
+const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/audio.js','js/reference.js','js/discussion.js','js/chapter-test.js','js/prepare.js','js/lookalike.js','manifest.webmanifest','fonts/AmiriQuran.ttf','fonts/AmiriQuran-OFL.txt','fonts/NotoNaskhArabic.ttf','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 const base = new URL('./',self.location);
 async function cacheContent(root) {
   const cache = await caches.open(CACHE), errors = [];
@@ -21,6 +21,7 @@ async function cacheContent(root) {
     await Promise.all(['rules', 'glossary', 'trees'].map(name => get(`${id}/${name}.json`, true, true)));
     await get(`${id}/audio.json`, true, true); // optional fragment timings
     await get(`${id}/idmap.json`, true, true); // optional one-time id migration map
+    await get(`${id}/lookalike.json`, true, true); // optional sound drill
     await Promise.all((course?.chapters || []).flatMap(ch => {
       const name = `ch${String(ch.n).padStart(2,'0')}`;
       return [get(`${id}/${name}.json`), ...[1,2].map(n => get(`../out/${id}/web/${name}-p${n}.webp`, false))];

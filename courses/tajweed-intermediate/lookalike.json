@@ -1,0 +1,39 @@
+{
+ "version": 1,
+ "reciter": "Husary_Muallim_128kbps",
+ "pairs": [
+  {"letters": ["ض", "ظ"], "rules": ["dad", "heavy-letters"]},
+  {"letters": ["ض", "د"], "rules": ["dad", "heavy-letters", "light-letters"]},
+  {"letters": ["ص", "س"], "rules": ["heavy-letters", "light-letters"]},
+  {"letters": ["ق", "ك"], "rules": ["heavy-letters", "light-letters"]},
+  {"letters": ["ط", "ت"], "rules": ["heavy-letters", "light-letters"]}
+ ],
+ "items": [
+  {"id": "la-01-009082-1", "letter": "ض", "pairs": ["ض/ظ", "ض/د"], "word": "فَلْيَضْحَكُوا۟", "quran": "9:82", "wordIndex": 1, "start": 140, "end": 2600},
+  {"id": "la-02-083032-6", "letter": "ض", "pairs": ["ض/ظ", "ض/د"], "word": "لَضَآلُّونَ", "quran": "83:32", "wordIndex": 6, "start": 10910, "end": 15480},
+  {"id": "la-03-009116-6", "letter": "ض", "pairs": ["ض/ظ", "ض/د"], "word": "وَٱلْأَرْضِ", "quran": "9:116", "wordIndex": 6, "start": 6440, "end": 8200},
+  {"id": "la-04-004113-33", "letter": "ظ", "pairs": ["ض/ظ"], "word": "عَظِيمًا", "quran": "4:113", "wordIndex": 33, "start": 69680, "end": 71760},
+  {"id": "la-05-059002-17", "letter": "ظ", "pairs": ["ض/ظ"], "word": "وَظَنُّوٓا۟", "quran": "59:2", "wordIndex": 17, "start": 25500, "end": 28150},
+  {"id": "la-06-055064-1", "letter": "د", "pairs": ["ض/د"], "word": "مُدْهَآمَّتَانِ", "quran": "55:64", "wordIndex": 1, "start": 440, "end": 5840},
+  {"id": "la-07-035043-21", "letter": "د", "pairs": ["ض/د"], "word": "تَبْدِيلًا", "quran": "35:43", "wordIndex": 21, "start": 39760, "end": 41780},
+  {"id": "la-08-007172-17", "letter": "د", "pairs": ["ض/د"], "word": "شَهِدْنَآ", "quran": "7:172", "wordIndex": 17, "start": 41340, "end": 43140},
+  {"id": "la-09-079005-1", "letter": "د", "pairs": ["ض/د"], "word": "فَٱلْمُدَبِّرَٰتِ", "quran": "79:5", "wordIndex": 1, "start": 20, "end": 2850},
+  {"id": "la-10-033046-1", "letter": "د", "pairs": ["ض/د"], "word": "وَدَاعِيًا", "quran": "33:46", "wordIndex": 1, "start": 120, "end": 1750},
+  {"id": "la-11-004115-20", "letter": "ص", "pairs": ["ص/س"], "word": "مَصِيرًا", "quran": "4:115", "wordIndex": 20, "start": 37780, "end": 40020},
+  {"id": "la-12-025020-17", "letter": "ص", "pairs": ["ص/س"], "word": "أَتَصْبِرُونَ", "quran": "25:20", "wordIndex": 17, "start": 37000, "end": 39340},
+  {"id": "la-13-038036-8", "letter": "ص", "pairs": ["ص/س"], "word": "أَصَابَ", "quran": "38:36", "wordIndex": 8, "start": 9500, "end": 11200},
+  {"id": "la-14-050041-1", "letter": "س", "pairs": ["ص/س"], "word": "وَٱسْتَمِعْ", "quran": "50:41", "wordIndex": 1, "start": 180, "end": 1740},
+  {"id": "la-15-019035-8", "letter": "س", "pairs": ["ص/س"], "word": "سُبْحَٰنَهُۥٓ", "quran": "19:35", "wordIndex": 8, "start": 9380, "end": 11240},
+  {"id": "la-16-004115-19", "letter": "س", "pairs": ["ص/س"], "word": "وَسَآءَتْ", "quran": "4:115", "wordIndex": 19, "start": 35500, "end": 37840},
+  {"id": "la-17-007080-1", "letter": "ط", "pairs": ["ط/ت"], "word": "وَلُوطًا", "quran": "7:80", "wordIndex": 1, "start": 260, "end": 1800},
+  {"id": "la-18-023067-4", "letter": "ت", "pairs": ["ط/ت"], "word": "تَهْجُرُونَ", "quran": "23:67", "wordIndex": 4, "start": 5560, "end": 7760},
+  {"id": "la-19-016016-1", "letter": "ت", "pairs": ["ط/ت"], "word": "وَعَلَٰمَٰتٍ", "quran": "16:16", "wordIndex": 1, "start": 100, "end": 2660},
+  {"id": "la-20-026160-1", "letter": "ت", "pairs": ["ط/ت"], "word": "كَذَّبَتْ", "quran": "26:160", "wordIndex": 1, "start": 180, "end": 1580},
+  {"id": "la-21-101001-1", "letter": "ق", "pairs": ["ق/ك"], "word": "ٱلْقَارِعَةُ", "quran": "101:1", "wordIndex": 1, "start": 140, "end": 2420},
+  {"id": "la-22-002135-1", "letter": "ق", "pairs": ["ق/ك"], "word": "وَقَالُوا۟", "quran": "2:135", "wordIndex": 1, "start": 220, "end": 2200},
+  {"id": "la-23-028025-6", "letter": "ق", "pairs": ["ق/ك"], "word": "قَالَتْ", "quran": "28:25", "wordIndex": 6, "start": 15580, "end": 16700},
+  {"id": "la-24-089017-1", "letter": "ك", "pairs": ["ق/ك"], "word": "كَلَّا", "quran": "89:17", "wordIndex": 1, "start": 0, "end": 1540},
+  {"id": "la-25-033068-8", "letter": "ك", "pairs": ["ق/ك"], "word": "كَبِيرًا", "quran": "33:68", "wordIndex": 8, "start": 10760, "end": 12500},
+  {"id": "la-26-017111-21", "letter": "ك", "pairs": ["ق/ك"], "word": "تَكْبِيرًۢا", "quran": "17:111", "wordIndex": 21, "start": 29360, "end": 31560}
+ ]
+}

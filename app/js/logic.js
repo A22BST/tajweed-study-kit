@@ -125,6 +125,43 @@ export function buildPrepare(data, rules = [], random = Math.random) {
   return { main, more: rules.length - main.length, screens: [...(core ? [{ kind: 'core', text: core }] : []),
     ...numbered('rule', 'rule', main), ...numbered('example', 'example', examples), ...numbered('question', 'item', questions), { kind: 'end' }] };
 }
+/** Step 28: Look-alike sounds. A pair is named "ض/ظ"; it is offered on its own only when each letter has two or more words
+ * (with one word the answer is known after hearing it once). */
+export const pairKey = pair => pair.letters.join('/');
+export const lookalikeItems = (data, key = 'all') => key === 'all' ? data.items : data.items.filter(x => x.pairs.includes(key));
+export const lookalikePairs = data => data.pairs.filter(pair => pair.letters.every(l => lookalikeItems(data, pairKey(pair)).filter(x => x.letter === l).length >= 2));
+/** One round: every word of the pair (or of all pairs) once, shuffled. Each question has its two letters in the pair's fixed
+ * order and one word with the other letter to compare with afterwards. In "all", a word of two pairs takes one at random. */
+export function buildLookalike(data, key = 'all', random = Math.random) {
+  return shuffle(lookalikeItems(data, key), random).map(item => {
+    const name = key === 'all' ? item.pairs[Math.floor(random() * item.pairs.length)] : key;
+    const letters = name.split('/'), other = letters.find(l => l !== item.letter);
+    return { item, pair: name, letters, compare: shuffle(lookalikeItems(data, name).filter(x => x.letter === other), random)[0] };
+  });
+}
+/** progress.lookalike[letter] = { right, total, at }: counted by the letter that was played. */
+export function recordLookalike(progress, letter, right, at = Date.now()) {
+  const slot = (progress.lookalike ??= {})[letter] ??= { right: 0, total: 0, at };
+  slot.total++; if (right) slot.right++; slot.at = at;
+  return progress;
+}
+/** Two copies of the counts: the one with more answers wins, so importing your own backup never counts twice. */
+function mergeLookalike(a = {}, b = {}) {
+  const out = { ...a };
+  for (const [letter, v] of Object.entries(b)) { const have = out[letter]; if (!have || v.total > have.total || (v.total === have.total && v.at > have.at)) out[letter] = v; }
+  return out;
+}
+/** Word split at the letter (with its vowel signs): [before, letter, after], or null. Zero-width joiners keep the Arabic
+ * joined across the three pieces in browsers that shape each piece alone. */
+export function splitLetter(word, letter) {
+  const hit = new RegExp(`${letter}\\p{M}*`, 'u').exec(word); if (!hit) return null;
+  const before = word.slice(0, hit.index), after = word.slice(hit.index + hit[0].length);
+  const dual = /[\u0626\u0628\u062A-\u062E\u0633-\u063A\u0640-\u0647\u0649\u064A]/, base = /[\u0621-\u063A\u0640-\u064A\u0671]/g;
+  const joinsBefore = letter !== '\u0621' && dual.test((before.match(base) || []).at(-1) || ' ');
+  const joinsAfter = dual.test(letter) && ![undefined, '\u0621'].includes((after.match(base) || [])[0]);
+  const zwj = '\u200D', l = joinsBefore ? zwj : '', r = joinsAfter ? zwj : '';
+  return [before && before + l, l + hit[0] + r, after && r + after];
+}
 /** progress.prepared[chapter] = when its preparation was last finished. */
 export function markPrepared(progress, n, at = Date.now()) {
   (progress.prepared ??= {})[n] = at;
@@ -304,6 +341,8 @@ export function validateProgress(p) {
     && p.history.every(entry)
     && (p.scores === undefined || (object(p.scores) && Object.entries(p.scores).every(([n, kinds]) => /^\d+$/.test(n) && object(kinds)
       && Object.entries(kinds).every(([k, v]) => SCORE_KINDS.includes(k) && object(v) && entry(v.last) && entry(v.best)))))
+    && (p.lookalike === undefined || (object(p.lookalike) && Object.entries(p.lookalike).every(([letter, v]) => /^[\u0621-\u064A]$/.test(letter) && object(v)
+      && Number.isInteger(v.right) && Number.isInteger(v.total) && v.total > 0 && v.right >= 0 && v.right <= v.total && Number.isFinite(v.at))))
     && (p.prepared === undefined || (object(p.prepared) && Object.entries(p.prepared).every(([n, at]) => /^\d+$/.test(n) && Number.isFinite(at))))
     && (p.discussion === undefined || (object(p.discussion) && Object.entries(p.discussion).every(([n, s]) => /^\d+$/.test(n) && object(s)
       && Number.isInteger(s.attempt) && s.attempt >= 1 && object(s.answers)
@@ -320,7 +359,7 @@ export function mergeProgress(a, b) {
   }
   const prepared = { ...a.prepared };
   for (const [n, at] of Object.entries(b.prepared || {})) prepared[n] = Math.max(at, prepared[n] ?? at);
-  return { ...((a.prepared || b.prepared) && { prepared }), boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20), scores,
+  return { ...((a.lookalike || b.lookalike) && { lookalike: mergeLookalike(a.lookalike, b.lookalike) }), ...((a.prepared || b.prepared) && { prepared }), boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20), scores,
     ...((a.discussion || b.discussion) && { discussion: mergeDiscussion(a.discussion, b.discussion) }) };
 }
 /** Release A2: ch00/ch17 were dissolved into book chapters. Rewrites old item ids in boxes and mistakes through map (courses/<id>/idmap.json),

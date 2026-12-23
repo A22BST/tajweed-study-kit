@@ -2,6 +2,7 @@ import { createReference } from './reference.js';
 import { createDiscussion } from './discussion.js';
 import { createChapterTest, testLine } from './chapter-test.js';
 import { createPrepare, preparedDay } from './prepare.js';
+import { createLookalike } from './lookalike.js';
 import { buildDaily, migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES, answerDiscussion, seedDiscussion, stampDiscussion, seedFirstTry } from './logic.js';
 import { parseRef, validClip, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
@@ -11,7 +12,7 @@ const root = new URL(new URLSearchParams(location.search).get('root') || '../cou
 root.pathname = root.pathname.replace(/\/?$/, '/');
 if (root.origin !== location.origin) throw new Error('Content root must be on this site.');
 const outRoot = new URL('../out/', root);
-let sheetChapter, reference, discussion, chapterTest, prepare, ruleFilter = null;
+let sheetChapter, reference, discussion, chapterTest, prepare, lookalike, ruleFilter = null;
 let course, chapters = [], progress = emptyProgress(), mode = 'cards', queue = [], pos = 0, flipped = false, answered = false, score = 0, missed = [], results = [], voice;
 let noTts = false; // items with a verse use the recitation button, never the device voice
 let prefs = read('tsk:selection') || {}, loadGeneration = 0;
@@ -138,9 +139,10 @@ function draw() {
   if (mode === 'exercises') { discussion.render(area); return; }
   if (mode === 'test') { chapterTest.render(area); return; }
   if (mode === 'daily' && prepare.active) { prepare.render(area); return; }
+  if (mode === 'spot' && lookalike.active) { lookalike.render(area); return; }
   // The way into Prepare for class: above the start and the end of today's practice.
   if (mode === 'daily' && (pos === 0 || pos >= queue.length)) prepare.entry(area);
-  if (DRILLS[mode] && !queue.length) { startScreen(area); return; }
+  if (DRILLS[mode] && !queue.length) { startScreen(area); if (mode === 'spot') lookalike.entry(area); return; }
   if (!queue.length && mode === 'daily') { area.append(el('h2', 'Nothing to practise today')); textBlock(area, 'No cards are due, there are no new cards, no spot items and no mistakes in this selection. Choose another chapter range.'); return; }
   if (!queue.length) { area.append(el('h2', mode === 'mistakes' ? 'No mistakes to review' : 'No cards available')); textBlock(area, mode === 'mistakes' ? 'Items you miss will appear here. Two consecutive correct answers clear an item.' : 'Choose another chapter or check the file messages above.'); return; }
   if (pos >= queue.length) {
@@ -170,6 +172,11 @@ function draw() {
 // Per-chapter offline audio: download or remove the verse files of each chapter in scope.
 const mb = bytes => `${(bytes / 1048576).toFixed(1)} MB`;
 let panelBusy = false;
+// The verses of every set in `sets` that is fully saved: removing something else must leave them.
+async function keptAudio(sets) {
+  const now = await cachedSet();
+  return new Set(sets.filter(u => u.length && u.every(x => now.has(x))).flat());
+}
 async function renderAudioPanel() {
   const box = $('audio-list'), section = $('audio-panel');
   if (!audioOk || typeof caches === 'undefined' || !course || panelBusy) { if (!panelBusy) section.hidden = true; return; }
@@ -194,10 +201,8 @@ async function renderAudioPanel() {
     dl.disabled = saved === urls.length; dl.setAttribute('aria-label', `${dl.textContent} for chapter ${c.chapter}`);
     const rm = button('Remove', async () => {
       panelBusy = true; dl.disabled = rm.disabled = true;
-      // Keep verses that another chapter still has fully saved.
-      const now = await cachedSet(), keep = new Set();
-      for (const other of chapters) if (other !== c) { const u = chapterUrls(other); if (u.length && u.every(x => now.has(x))) u.forEach(x => keep.add(x)); }
-      const r = await removeUrls(urls, keep); panelBusy = false; await renderAudioPanel();
+      // Keep verses that another chapter, or the sound drill, still has fully saved.
+      const r = await removeUrls(urls, await keptAudio([...chapters.filter(other => other !== c).map(chapterUrls), lookalike.urls()])); panelBusy = false; await renderAudioPanel();
       $('audio-status').textContent = `Removed ${r.removed} verses${r.kept ? `; kept ${r.kept} that other saved chapters use` : ''}.`;
     }, 'again');
     rm.disabled = !saved; rm.setAttribute('aria-label', `Remove saved audio for chapter ${c.chapter}`);
@@ -399,6 +404,7 @@ function renderProgress(area) {
   const sum = f => rows.reduce((a, r) => a + f(r), 0);
   area.append(el('h2', 'Progress'));
   textBlock(area, `Course total: cards seen ${sum(r => r.stats.seen)} / ${sum(r => r.stats.total)} · learned ${sum(r => r.stats.learned)} · due today ${sum(r => r.stats.due)} · mistakes ${sum(r => r.mistakes)}`, 'subtle');
+  const sounds = lookalike.line(progress); if (sounds) textBlock(area, `Look-alike sounds: ${sounds}`, 'subtle la-line');
   const score = v => v ? `last ${v.last.score}/${v.last.total} · best ${v.best.score}/${v.best.total}` : '--';
   for (const { c, data, stats, mistakes, scores } of rows) {
     const block = el('section', undefined, 'pchap'); block.dataset.chapter = c.n;
@@ -425,6 +431,9 @@ async function loadCourse(id) {
     // Optional: word timings for fragment playback. Without them every item plays the whole āyah.
     try { const t = await json(new URL(`${id}/audio.json`,root)); clips = t && typeof t.items === 'object' && t.items ? t.items : {}; } catch { clips = {}; }
     if (generation !== loadGeneration) return;
+    const sounds = await json(new URL(`${id}/lookalike.json`, root)).catch(() => null); // optional sound drill
+    if (generation !== loadGeneration) return;
+    lookalike.set(sounds);
     if (course.id !== id || !Array.isArray(course.chapters)) throw new Error('Invalid course metadata');
     try { const m = await json(new URL(`${id}/idmap.json`,root)); idmap = m && typeof m.map === 'object' && m.map ? m.map : {}; } catch { idmap = {}; }
     if (generation !== loadGeneration) return;
@@ -505,6 +514,11 @@ prepare = createPrepare({ el, button, textBlock, rich, bilingual, ayah, recite, 
   fresh: () => { answered = false; render(); }, quiet: value => { noTts = value; }, close: () => { start(); $('study').scrollIntoView(); },
   openSheet: n => { mode = 'sheet'; start(); sheetChapter = n; render(); $('study').scrollIntoView(); },
   openDiscussion: n => { mode = 'exercises'; start(); document.querySelector(`.disc[data-chapter="${n}"]`)?.scrollIntoView(); }
+});
+lookalike = createLookalike({ el, button, textBlock, rich, player, audioOk,
+  ruleLinks: (parent, item) => reference.ruleLinks(parent, item),
+  progress: () => progress, save, fresh: () => { answered = false; render(); }, quiet: () => { noTts = true; },
+  keptByChapters: () => keptAudio(chapters.map(chapterUrls)), audioChanged: () => renderAudioPanel()
 });
 for (const id of ['scope', 'from', 'chapter', 'symbols']) $(id).onchange = () => { if (id !== 'symbols') prepare.reset(); ruleFilter = null; updateScope(id); remember(); start(); };
 $('course').onchange = () => loadCourse($('course').value);

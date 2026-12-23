@@ -93,6 +93,36 @@ export function playlist(ref, clip) {
   return pieces.map(([i, from, to]) => ({ url: verseUrl(verses[i]), from: from / 1000, to: to === null ? null : to / 1000 }));
 }
 
+/** Mono 16-bit WAV bytes of samples [fromMs, toMs) of the channels (averaged), sample-exact. */
+export function wavBytes(channels, rate, fromMs, toMs) {
+  const first = Math.floor(fromMs * rate / 1000), last = Math.min(channels[0].length, Math.floor(toMs * rate / 1000));
+  if (!(first >= 0 && last > first)) throw new Error('empty cut');
+  const bytes = new ArrayBuffer(44 + (last - first) * 2), view = new DataView(bytes);
+  const text = (at, s) => [...s].forEach((c, i) => view.setUint8(at + i, c.charCodeAt(0)));
+  text(0, 'RIFF'); view.setUint32(4, bytes.byteLength - 8, true); text(8, 'WAVEfmt '); view.setUint32(16, 16, true);
+  view.setUint16(20, 1, true); view.setUint16(22, 1, true); view.setUint32(24, rate, true); view.setUint32(28, rate * 2, true);
+  view.setUint16(32, 2, true); view.setUint16(34, 16, true); text(36, 'data'); view.setUint32(40, (last - first) * 2, true);
+  for (let i = first; i < last; i++) {
+    let v = 0; for (const c of channels) v += c[i];
+    view.setInt16(44 + (i - first) * 2, Math.max(-32768, Math.min(32767, Math.round(v / channels.length * 32768))), true);
+  }
+  return bytes;
+}
+/** An exact cut of a verse file as a blob URL (the caller revokes it). Timed <audio> playback starts and stops some tens of
+ * milliseconds off, too much for a single word, so the file is decoded and cut here. Uses the saved copy when there is one;
+ * decoding needs no user gesture, so the clip can be ready before Play is tapped. */
+export async function cutClip(url, fromMs, toMs) {
+  let response = null;
+  try { response = await (await caches.open(CACHE_NAME)).match(url); } catch {}
+  response ??= await fetch(url, { mode: 'cors' });
+  if (response.status !== 200) throw new Error('unavailable');
+  const Context = globalThis.OfflineAudioContext || globalThis.webkitOfflineAudioContext;
+  const data = await response.arrayBuffer();
+  const audio = await new Promise((resolve, reject) => { new Context(1, 1, 44100).decodeAudioData(data, resolve, reject)?.catch(reject); });
+  const channels = Array.from({ length: audio.numberOfChannels }, (_, i) => audio.getChannelData(i));
+  return URL.createObjectURL(new Blob([wavBytes(channels, audio.sampleRate, fromMs, toMs)], { type: 'audio/wav' }));
+}
+
 /**
  * One shared <audio> element; `onChange(state, key)` fires on 'playing', 'stopped' and 'error'.
  * A key is the reference, plus "#clip" when only the item's fragment is played.
