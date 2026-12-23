@@ -1,5 +1,6 @@
 import { createReference } from './reference.js';
 import { createDiscussion } from './discussion.js';
+import { createChapterTest, testLine } from './chapter-test.js';
 import { buildDaily, migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES, answerDiscussion, seedDiscussion, stampDiscussion, seedFirstTry } from './logic.js';
 import { parseRef, validClip, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
@@ -9,7 +10,7 @@ const root = new URL(new URLSearchParams(location.search).get('root') || '../cou
 root.pathname = root.pathname.replace(/\/?$/, '/');
 if (root.origin !== location.origin) throw new Error('Content root must be on this site.');
 const outRoot = new URL('../out/', root);
-let sheetChapter, reference, discussion, ruleFilter = null;
+let sheetChapter, reference, discussion, chapterTest, ruleFilter = null;
 let course, chapters = [], progress = emptyProgress(), mode = 'cards', queue = [], pos = 0, flipped = false, answered = false, score = 0, missed = [], results = [], voice;
 let noTts = false; // items with a verse use the recitation button, never the device voice
 let prefs = read('tsk:selection') || {}, loadGeneration = 0;
@@ -134,6 +135,7 @@ function draw() {
   if (mode === 'sheet') { renderSheet(area); return; }
   if (mode === 'progress') { renderProgress(area); return; }
   if (mode === 'exercises') { discussion.render(area); return; }
+  if (mode === 'test') { chapterTest.render(area); return; }
   if (DRILLS[mode] && !queue.length) { startScreen(area); return; }
   if (!queue.length && mode === 'daily') { area.append(el('h2', 'Nothing to practise today')); textBlock(area, 'No cards are due, there are no new cards, no spot items and no mistakes in this selection. Choose another chapter range.'); return; }
   if (!queue.length) { area.append(el('h2', mode === 'mistakes' ? 'No mistakes to review' : 'No cards available')); textBlock(area, mode === 'mistakes' ? 'Items you miss will appear here. Two consecutive correct answers clear an item.' : 'Choose another chapter or check the file messages above.'); return; }
@@ -400,7 +402,7 @@ function renderProgress(area) {
     for (const line of [
       `Cards: seen ${stats.seen} / ${stats.total} · learned ${stats.learned} · due today ${stats.due}`,
       `Highest step: ${stats.step ? `${stats.step} ${STEP_NAMES[stats.step]}` : 'not started'}`,
-      `Quiz: ${score(scores.quiz)}`, `Spot the rule: ${score(scores.spot)}`, discussion.summary(data), `Mistakes: ${mistakes}`
+      `Quiz: ${score(scores.quiz)}`, `Spot the rule: ${score(scores.spot)}`, `Chapter test: ${testLine(scores.test)}`, discussion.summary(data), `Mistakes: ${mistakes}`
     ]) block.append(el('p', line));
     area.append(block);
   }
@@ -413,7 +415,7 @@ async function loadCourse(id) {
   try {
     const metadata = await json(new URL(`${id}/course.json`,root));
     if (generation !== loadGeneration) return;
-    course = metadata; ruleFilter = null;
+    course = metadata; ruleFilter = null; chapterTest.reset();
     const optionalReference = await Promise.all(['rules', 'glossary', 'trees'].map(name => json(new URL(`${id}/${name}.json`, root)).catch(() => null)));
     if (generation !== loadGeneration) return;
     // Optional: word timings for fragment playback. Without them every item plays the whole āyah.
@@ -485,6 +487,11 @@ discussion = createDiscussion({ el, button, textBlock, ayah, player, audioOk, re
   ruleLinks: (parent, item) => reference.ruleLinks(parent, item),
   scope, progress: () => progress, save, title: n => course.chapters.find(c => c.n === n)?.title, fresh: () => { answered = false; render(); },
   answer: (n, meta, item, correct) => { answered = true; record(progress, item.id, correct); answerDiscussion(progress, n, meta, item.id, correct); save(); }
+});
+chapterTest = createChapterTest({ el, button, textBlock, rich, ayah, recite, answerKey, shuffle,
+  ruleLinks: (parent, item) => reference.ruleLinks(parent, item),
+  scope, chapter: n => chapters.find(c => c.chapter === n), title: n => course.chapters.find(c => c.n === n)?.title,
+  progress: () => progress, save, fresh: () => { answered = false; render(); }, quiet: (value = true) => { noTts = value; }
 });
 for (const id of ['scope', 'from', 'chapter', 'symbols']) $(id).onchange = () => { ruleFilter = null; updateScope(id); remember(); start(); };
 $('course').onchange = () => loadCourse($('course').value);

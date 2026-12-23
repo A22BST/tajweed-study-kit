@@ -56,7 +56,7 @@ export const signShift = text => {
   const c = text.codePointAt(1);
   return c >= 0x06D6 && c <= 0x06DC ? 0.9 : c === 0x0670 ? 0 : c === 0x06EB ? -0.2 : c === 0x06EA ? -1.2 : c === 0x06ED ? -1 : 0.33;
 };
-const SCORE_KINDS = ['quiz', 'spot', 'exercises'];
+const SCORE_KINDS = ['quiz', 'spot', 'exercises', 'test'];
 /** Candidate b replaces best a when its ratio is higher; equal ratio: larger total, then later (or equal) time. */
 export function pickBest(a, b) {
   if (!a) return b; if (!b) return a;
@@ -73,6 +73,37 @@ export function recordScores(progress, kind, results, at = Date.now()) {
     slot ? (slot.last = entry, slot.best = pickBest(slot.best, entry)) : (progress.scores[n][kind] = { last: entry, best: { ...entry } });
   }
   return progress;
+}
+export const TEST_SIZE = 15;
+/** Step 26: what a chapter test can ask. Quiz, spot, and the exercise items the answer key decides that the app can check. */
+export const testPool = data => [...data.quiz, ...(data.spot || []), ...(data.exercises || []).filter(x => (x.kind === 'choice' || x.kind === 'multi') && x.answer && !x.notInKey)];
+/** Up to 15 questions, one rule (item.rules[0]) at a time in turn so the test spreads over the chapter; no question twice; shuffled. */
+export function buildTest(data, random = Math.random, size = TEST_SIZE) {
+  const seen = new Set(), groups = new Map();
+  for (const item of shuffle(testPool(data), random)) {
+    const text = JSON.stringify([item.prompt?.en ?? item.prompt, item.prompt?.ar ?? item.ar, item.highlight ?? item.word, item.occurrence ?? 1]);
+    if (seen.has(item.id) || seen.has(text)) continue;
+    seen.add(item.id); seen.add(text);
+    const rule = item.rules?.[0] ?? '';
+    if (!groups.has(rule)) groups.set(rule, []);
+    groups.get(rule).push(item);
+  }
+  const queues = shuffle([...groups.values()], random), picked = [];
+  while (picked.length < size && queues.some(q => q.length)) for (const q of queues) if (q.length && picked.length < size) picked.push(q.shift());
+  return shuffle(picked, random);
+}
+/** picks = chosen option indexes. A multi item needs exactly the right set. */
+export function isRightAnswer(item, picks) {
+  const right = Array.isArray(item.correct) ? item.correct : [item.correct];
+  return picks.length === right.length && right.every(i => picks.includes(i));
+}
+/** Records a finished test: every answer counts as in the quiz (wrong ones go to Mistakes) and the chapter's last and best test score. */
+export function finishTest(progress, items, picks, at = Date.now()) {
+  const results = items.map((item, i) => ({ id: item.id, correct: isRightAnswer(item, picks[i]) }));
+  for (const r of results) record(progress, r.id, r.correct, false, at);
+  recordScores(progress, 'test', results, at);
+  const wrong = items.filter((_, i) => !results[i].correct);
+  return { score: items.length - wrong.length, total: items.length, wrong, rules: [...new Set(wrong.map(x => x.rules?.[0]).filter(Boolean))] };
 }
 /** Exercise items per chapter before step 24 (ids e001..eNNN): only these can be credited from old sessions. */
 export const LEGACY_EXERCISES = { 2: 12, 3: 4, 4: 20, 5: 21, 6: 25, 7: 21, 8: 23, 9: 14, 10: 11, 11: 17, 12: 12, 13: 8 };
