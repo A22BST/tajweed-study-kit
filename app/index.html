@@ -2,6 +2,8 @@
 <html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Scripts, styles and data only from this site; requests only to it, GitHub (sync, off until set up) and the recitation server. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' data: blob: https://everyayah.com https://www.everyayah.com; connect-src 'self' https://api.github.com https://everyayah.com https://www.everyayah.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="theme-color" content="#123c32">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -19,6 +21,7 @@
     <div class="scope"><label>Scope<select id="scope"><option value="single">Only chapter</option><option value="range">Chapter range</option></select></label><div class="chapter-selects"><label id="from-label" hidden><span id="from-text">From</span><select id="from" aria-labelledby="from-text"></select></label><label><span id="chapter-label">Chapter</span><select id="chapter" aria-labelledby="chapter-label"></select></label></div></div>
     <label class="check" id="symbols-label"><input type="checkbox" id="symbols"> Symbols only (flashcards and quiz: signs and visual cues)</label>
   </section>
+  <div id="sync-note" class="sync-note" role="status" hidden></div>
   <p id="loading" role="status">Loading your course…</p><div id="errors" role="status"></div>
   <nav aria-label="Study modes"><button data-mode="daily" aria-pressed="false">Today</button><button data-mode="cards" aria-pressed="true">Flashcards</button><button data-mode="quiz" aria-pressed="false">Quiz</button><button data-mode="spot" aria-pressed="false">Spot the rule</button><button data-mode="test" aria-pressed="false">Chapter test</button><button data-mode="exercises" aria-pressed="false">Discussion (homework)</button><button data-mode="practice" aria-pressed="false">Practise what I missed <span id="missed-count">0</span></button><button data-mode="mistakes" aria-pressed="false">Mistakes <span id="mistake-count">0</span></button><button data-mode="sheet" aria-pressed="false">Sheet</button><button data-mode="rules" hidden>Rules</button>
       <button data-mode="progress" aria-pressed="false">Progress</button></nav>
@@ -26,6 +29,7 @@
   <section id="study" aria-label="Study area"></section>
   <section id="audio-panel" class="audio-panel" aria-label="Offline recitation" hidden><h2>Offline recitation</h2><p class="subtle">Save a chapter's verse recitations on this device to hear them without a connection.</p><div id="audio-list"></div></section>
   <section class="backup"><h2>Your progress</h2><p id="history"></p><p>iOS can clear local storage. Export your progress occasionally to keep a backup.</p><div class="actions"><button id="export">Export progress</button><label class="button" for="import">Import progress</label><input id="import" type="file" accept="application/json,.json" hidden></div><label>Import method<select id="import-method"><option value="merge">Merge with saved progress</option><option value="replace">Replace saved progress</option></select></label><p id="backup-status" role="status"></p></section>
+  <section id="sync" class="backup sync" aria-label="Sync between your devices"></section>
 </main>
 <footer class="wrap"><p id="course-title"></p><p>Content: Learners' Handbook of Tajweed (Intermediate), Drs. Islam Fekry</p><p>Qurʾān text: <a href="https://tanzil.net">Tanzil Project</a></p><p>Recitation: Maḥmūd Khalīl al-Ḥuṣarī (Muʿallim, teaching recitation), audio from <a href="https://everyayah.com">EveryAyah.com</a></p><p id="offline-status" role="status"></p></footer>
 </body></html>

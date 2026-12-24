@@ -1,8 +1,8 @@
-const CACHE = 'tsk-v22-20261224-1';
+const CACHE = 'tsk-v23-20261224-1';
 // Recitation lives in 'tsk-audio-*' caches written by the page (js/audio.js). Never delete those here,
 // and never touch caches without our 'tsk-' prefix: the Arabic kit shares this origin with 'ask-' caches.
 const KEEP = k => k.startsWith('tsk-audio-');
-const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/audio.js','js/reference.js','js/discussion.js','js/tap.js','js/chapter-test.js','js/prepare.js','js/lookalike.js','js/practice.js','manifest.webmanifest','fonts/AmiriQuran.ttf','fonts/AmiriQuran-OFL.txt','fonts/NotoNaskhArabic.ttf','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
+const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/audio.js','js/reference.js','js/discussion.js','js/tap.js','js/chapter-test.js','js/prepare.js','js/lookalike.js','js/practice.js','js/sync.js','js/sync-panel.js','manifest.webmanifest','fonts/AmiriQuran.ttf','fonts/AmiriQuran-OFL.txt','fonts/NotoNaskhArabic.ttf','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 const base = new URL('./',self.location);
 async function cacheContent(root) {
   const cache = await caches.open(CACHE), errors = [];

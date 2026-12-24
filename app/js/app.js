@@ -5,7 +5,9 @@ import { createPrepare, preparedDay } from './prepare.js';
 import { createLookalike } from './lookalike.js';
 import { createTap } from './tap.js';
 import { createPractice } from './practice.js';
-import { buildDaily, migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES, answerDiscussion, seedDiscussion, stampDiscussion, seedFirstTry, pruneMistakes, isRightAnswer, wordLetters, saveResponse } from './logic.js';
+import { createSync } from './sync.js';
+import { createSyncPanel } from './sync-panel.js';
+import { buildDaily, migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES, answerDiscussion, seedDiscussion, stampDiscussion, seedFirstTry, pruneMistakes, isRightAnswer, wordLetters, saveResponse, setDevice, stable, liveMistakes } from './logic.js';
 import { parseRef, validClip, clipKey, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
 const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
@@ -14,6 +16,7 @@ const root = new URL(new URLSearchParams(location.search).get('root') || '../cou
 root.pathname = root.pathname.replace(/\/?$/, '/');
 if (root.origin !== location.origin) throw new Error('Content root must be on this site.');
 const outRoot = new URL('../out/', root);
+let sync, syncPanel, loaded = false, touched = false; // touched = the learner has started on what is on screen
 let sheetChapter, reference, discussion, chapterTest, prepare, lookalike, tap, practice, ruleFilter = null;
 let extra = []; // step 33: practice.json, new āyāt to tap (not part of any chapter's drills)
 let course, chapters = [], progress = emptyProgress(), mode = 'cards', queue = [], pos = 0, flipped = false, answered = false, score = 0, missed = [], results = [], voice;
@@ -115,9 +118,27 @@ function bilingual(parent, value, options) {
 }
 function updateVoices() { const previous = voice; voice = window.speechSynthesis?.getVoices().find(v => /^ar(?:-|$)/i.test(v.lang)); if (!!previous !== !!voice && course && !answered) render(); }
 if (window.speechSynthesis) { speechSynthesis.addEventListener('voiceschanged', updateVoices); updateVoices(); }
-function save() { write(key(), progress); stats(); }
+function save() { write(key(), progress); stats(); sync.changed(); }
+/** Progress from a backup or another device, brought up to date the same way as this device's own. */
+function prepareIncoming(raw) {
+  const incoming = seedDiscussion(migrateProgress(normalizeProgress(JSON.parse(JSON.stringify(raw))), idmap).progress, chapters).progress;
+  seedFirstTry(incoming); return incoming;
+}
+/** Merges another copy of the progress into this one (step 34). What is on screen stays as it is once the learner has started on it. */
+function takeProgress(raw) {
+  const merged = stampDiscussion(mergeProgress(progress, prepareIncoming(raw)), chapters);
+  if (stable(merged) === stable(progress)) return;
+  progress = merged; write(key(), progress);
+  try { refresh(); } catch (e) { console.error(e); } // the answers are saved and are sent on, whatever happens on screen
+}
+function refresh() {
+  stats();
+  const typing = $('study').contains(document.activeElement) && document.activeElement.matches('input, textarea, select');
+  if (!touched && !typing) { if (queue.length || ['cards', 'daily', 'mistakes'].includes(mode)) start(); else render(); }
+  else if (!typing && (mode === 'progress' || (mode === 'exercises' && discussion.atList()))) render();
+}
 function stats() {
-  $('mistake-count').textContent = Object.keys(progress.mistakes).length;
+  $('mistake-count').textContent = liveMistakes(progress, chapters).length;
   if (course && practice) $('missed-count').textContent = practice.open().length;
   $('history').textContent = progress.history.length ? 'Recent quiz scores: ' + progress.history.slice(-5).map(h => `${h.score}/${h.total}`).join(' · ') : 'Your study progress is saved on this device.';
 }
@@ -133,7 +154,7 @@ function updateScope(changed) {
 }
 function start() {
   if (!course) return;
-  discussion.reset(); practice.reset();
+  discussion.reset(); practice.reset(); touched = false;
   sheetChapter = Number($('scope').value === 'range' ? $('from').value : $('chapter').value);
   queue = mode === 'cards' ? orderFlashcards(cardPool(), progress) : [];
   if (mode === 'daily') queue = buildDaily({ cards: cardPool(), spots: pool('spot'), quiz: pool('quiz') }, progress);
@@ -445,7 +466,7 @@ function renderProgress(area) {
   const now = Date.now(), rows = course.chapters.map(c => {
     const data = chapters.find(x => x.chapter === c.n), cards = data?.cards || [], stats = cardStats(cards, progress, now);
     const prefix = `ch${String(c.n).padStart(2, '0')}-`;
-    return { c, data, stats, mistakes: Object.keys(progress.mistakes).filter(k => k.startsWith(prefix)).length, scores: progress.scores?.[c.n] || {} };
+    return { c, data, stats, mistakes: liveMistakes(progress, chapters).filter(k => k.startsWith(prefix)).length, scores: progress.scores?.[c.n] || {} };
   });
   const sum = f => rows.reduce((a, r) => a + f(r), 0);
   area.append(el('h2', 'Progress'));
@@ -466,7 +487,7 @@ function renderProgress(area) {
 async function json(url) { const r = await fetch(url); if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }
 function error(file,e) { textBlock($('errors'),`Could not load ${file}: ${e.message}. Other available content remains usable.`); }
 async function loadCourse(id) {
-  const generation = ++loadGeneration;
+  const generation = ++loadGeneration; loaded = false;
   $('loading').textContent = 'Loading your course…'; $('errors').replaceChildren(); $('study').replaceChildren();
   try {
     const metadata = await json(new URL(`${id}/course.json`,root));
@@ -485,6 +506,7 @@ async function loadCourse(id) {
     try { const m = await json(new URL(`${id}/idmap.json`,root)); idmap = m && typeof m.map === 'object' && m.map ? m.map : {}; } catch { idmap = {}; }
     if (generation !== loadGeneration) return;
     const stored = read(key()); progress = validateProgress(stored) ? normalizeProgress(stored) : emptyProgress();
+    if (stored && !validateProgress(stored)) write(`tsk:unreadable:${course.id}`, stored); // never throw saved answers away
     { const moved = migrateProgress(progress, idmap); if (moved.changed) { progress = moved.progress; write(key(), progress); } }
     const results = await Promise.all(course.chapters.map(async c => {
       const file = `${id}/ch${String(c.n).padStart(2,'0')}.json`;
@@ -506,7 +528,7 @@ async function loadCourse(id) {
     $('symbols').checked = prefs.symbols === true;
     $('scope').value = prefs.mode === 'range' || prefs.scope === 'cumulative' ? 'range' : 'single';
     updateScope();
-    $('course-title').replaceChildren(); rich($('course-title'),course.title); $('loading').textContent = ''; remember(); start();
+    $('course-title').replaceChildren(); rich($('course-title'),course.title); $('loading').textContent = ''; remember(); start(); loaded = true; sync.wake();
   } catch(e) { if (generation === loadGeneration) { error(`${id}/course.json`,e); $('loading').textContent = 'Choose an available course to continue.'; } }
 }
 const filled = x => typeof x === 'string' && x.trim() !== '';
@@ -609,7 +631,7 @@ $('theme').onclick = () => { const next = $('theme').getAttribute('aria-pressed'
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => theme(read('tsk:theme')));
 $('export').onclick = () => {
   if (!course) return;
-  const url = URL.createObjectURL(new Blob([JSON.stringify({version:4,courseId:course.id,progress},null,2)],{type:'application/json'}));
+  const url = URL.createObjectURL(new Blob([JSON.stringify({version:5,courseId:course.id,progress},null,2)],{type:'application/json'}));
   const a = el('a'); a.href = url; a.download = `tajweed-study-${course.id}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(url),1000);
 };
 $('import').onchange = async () => {
@@ -617,15 +639,31 @@ $('import').onchange = async () => {
     if (!course) throw new Error('Load a course first.');
     const file = $('import').files[0]; if (!file) return; if (file.size > 5000000) throw new Error('Backup is too large.');
     const data = JSON.parse(await file.text());
-    if (![1, 2, 3, 4].includes(data.version) || data.courseId !== course.id || !validateProgress(data.progress)) throw new Error('Invalid backup or different course.');
+    if (![1, 2, 3, 4, 5].includes(data.version) || data.courseId !== course.id || !validateProgress(data.progress)) throw new Error('Invalid backup or different course.');
     const replace = $('import-method').value === 'replace';
     if (!confirm(`${replace ? 'Replace' : 'Merge'} progress for ${course.title}?`)) return;
-    const incoming = seedDiscussion(migrateProgress(normalizeProgress(data.progress), idmap).progress, chapters).progress;
-    seedFirstTry(incoming); pruneMistakes(incoming, chapters);
-    progress = stampDiscussion(replace ? incoming : mergeProgress(progress,incoming), chapters); save(); start(); $('backup-status').textContent = 'Progress imported.';
+    const incoming = prepareIncoming(data.progress);
+    progress = stampDiscussion(replace ? incoming : mergeProgress(progress,incoming), chapters); pruneMistakes(progress, chapters); save(); start(); $('backup-status').textContent = 'Progress imported.';
   } catch(e) { $('backup-status').textContent = `Import failed: ${e.message}`; }
   finally { $('import').value = ''; }
 };
+// Step 34: the same progress on phone and computer. Off until it is set up on this device.
+{
+  const id = read('tsk:device') || [...crypto.getRandomValues(new Uint8Array(10))].map(n => (n % 36).toString(36)).join('');
+  write('tsk:device', id); setDevice(id);
+  sync = createSync({ course: () => loaded ? course.id : null, progress: () => progress, take: takeProgress, show: () => syncPanel?.show(),
+    store: { get: read, set: write, remove: key => { try { localStorage.removeItem(key); } catch {} } } });
+  syncPanel = createSyncPanel({ el, button, sync }, { panel: $('sync'), note: $('sync-note'), replace: $('import-method') });
+  syncPanel.show();
+  for (const type of ['pointerdown', 'keydown', 'input']) $('study').addEventListener(type, () => { touched = true; });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') sync.wake(); else sync.leave(); });
+  for (const type of ['online', 'focus']) window.addEventListener(type, () => sync.wake());
+  setInterval(() => { if (document.visibilityState === 'visible') sync.poll(); }, 30000);
+  // The same app in a second tab: take over what was answered there, instead of overwriting it with the next answer here.
+  const otherTab = () => { const other = loaded && read(key()); if (other && validateProgress(other)) takeProgress(other); };
+  window.addEventListener('storage', e => { if (loaded && e.key === key() && e.newValue) otherTab(); });
+  window.addEventListener('pageshow', e => { if (e.persisted) { otherTab(); sync.wake(); } });
+}
 async function offline() {
   if (!('serviceWorker' in navigator)) { $('offline-status').textContent = 'Offline installation is unavailable in this browser.'; return; }
   try {

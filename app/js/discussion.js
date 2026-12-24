@@ -291,6 +291,8 @@ export function createDiscussion(ctx) {
       const extra = s.optional ? ` · challenges ${s.optionalDone} of ${s.optional}` : '';
       return `Discussion: ${s.complete || s.first || s.started ? chapterLine(s).replace(/^Discussion complete/, 'complete') : 'not started'}${extra}`;
     },
+    /** The list of tasks is on screen, nothing opened or being written. */
+    atList: () => !view && !document.querySelector('#study .share-panel:not(:empty)'),
     reset() { view = null; },
     // Around every app render: a recite task that is no longer on screen loses its recordings.
     begin() { rec.seen = false; },

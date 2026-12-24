@@ -46,3 +46,6 @@ textarea{display:block;width:100%;font:inherit;color:var(--ink);background:var(-
 .tap-basmalah{text-align:center}
 #missed-count{font-size:12px}.practice-start,.practice-next,.practise-missed{display:block;width:100%;margin:10px 0}.practice-rule button{margin:6px 0}.practice-rule h3{margin-top:4px}.practice-stop{margin:18px 0 0}.practice-result{font-weight:600}.howto{border-left:4px solid var(--accent);padding:2px 0 2px 14px;margin:18px 0 10px}.howto h3{margin-top:4px}.howto h4{margin:12px 0 4px}.howto ol,.how ul{margin:0;padding-left:22px}.howto li,.how li{margin:7px 0}.mistake-wrong{font-weight:600}.how a{color:var(--accent);overflow-wrap:anywhere}
 .tap-named{color:var(--accent);font-weight:700}
+.sync input{display:block;width:100%;min-width:0;margin-top:5px;padding:12px;font:inherit;font-size:16px;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px}.sync ol{padding-left:22px;font-size:14px}.sync a,.sync-note a{color:var(--accent);overflow-wrap:anywhere}.sync .actions{margin-top:14px}.sync .sync-problem{border-left:3px solid var(--bad);background:var(--badbg);padding:10px;color:var(--ink)}
+.sync-note:not([hidden]){border-left:3px solid var(--bad);background:var(--badbg);padding:10px 14px;margin:16px 0;font-size:14px}.sync-note p{margin:0 0 8px}
+.sync .actions>*{flex:1 1 150px}

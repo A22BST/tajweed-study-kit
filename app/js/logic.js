@@ -1,4 +1,28 @@
 export const emptyProgress = () => ({ boxes: {}, mistakes: {}, history: [], scores: {} });
+/** Step 34. Every change that can be undone carries a time, so two copies can be merged again and again: the later change
+ * wins, also when it is a removal. A change always gets a later time than the one it replaces, even if this device's clock is behind. */
+const after = (now, ...before) => Math.max(now, ...before.map(t => (t ?? -1) + 1));
+/** Counts are kept per device (by[device] = [right, total]) and added up. Without a device they count as shared. */
+let device = '';
+export const setDevice = id => { device = id || ''; };
+function addCount(slot, right, total) {
+  slot.right += right; slot.total += total;
+  if (device) { const mine = (slot.by ??= {})[device] ??= [0, 0]; mine[0] += right; mine[1] += total; }
+}
+const sumBy = (by, i) => Object.values(by || {}).reduce((n, v) => n + v[i], 0);
+/** What was counted before devices were told apart (step 33 and older) is the same history in both copies: the longer one counts. */
+function mergeCounts(x, y) {
+  const more = (p, q) => q[1] > p[1] || (q[1] === p[1] && q[0] > p[0]) ? q : p;
+  const shared = v => [v.right - sumBy(v.by, 0), v.total - sumBy(v.by, 1)], base = more(shared(x), shared(y)), by = {};
+  for (const id of new Set([...Object.keys(x.by || {}), ...Object.keys(y.by || {})])) by[id] = [...more(x.by?.[id] || [0, 0], y.by?.[id] || [0, 0])];
+  return { right: base[0] + sumBy(by, 0), total: base[1] + sumBy(by, 1), ...(Object.keys(by).length && { by }) };
+}
+/** Text that is equal for equal data, whatever the order of the keys. */
+export const stable = value => JSON.stringify(value, (_, v) => v && typeof v === 'object' && !Array.isArray(v) ? Object.fromEntries(Object.keys(v).sort().map(k => [k, v[k]])) : v);
+const BOX_DAYS = [0, 0, 1, 3, 7, 14];
+/** When a card was last answered: its due date minus the interval of its box, so old saved progress has it too. `at` is only
+ * there when the clock of this device was behind the answer it replaced; the due date always follows this device's clock. */
+const boxTime = v => v.at ?? v.due - BOX_DAYS[v.box] * 86400000;
 export function inScope(chapters, { mode, from = 0, to }) {
   const start = Math.min(from, to), end = Math.max(from, to);
   return chapters.filter(c => mode === 'range' ? start <= c.chapter && c.chapter <= end : c.chapter === to);
@@ -14,12 +38,14 @@ export function shuffle(items, random = Math.random) {
 export function record(progress, id, correct, card = false, now = Date.now()) {
   if (card) {
     const box = correct ? Math.min(5, (progress.boxes[id]?.box || 1) + 1) : 1;
-    progress.boxes[id] = { box, due: now + [0, 0, 1, 3, 7, 14][box] * 86400000 };
+    const before = progress.boxes[id], at = after(now, before && boxTime(before));
+    progress.boxes[id] = { box, due: now + BOX_DAYS[box] * 86400000, ...(at !== now && { at }) };
   }
-  if (!correct) progress.mistakes[id] = 0;
-  else if (id in progress.mistakes) {
-    progress.mistakes[id]++;
-    if (progress.mistakes[id] >= 2) delete progress.mistakes[id];
+  if (!correct || id in progress.mistakes) {
+    // The time stays when the mistake is cleared: an older copy must not bring it back.
+    const times = progress.mistakeTimes ??= {}; times[id] = after(now, times[id]);
+    if (!correct) progress.mistakes[id] = 0;
+    else if (++progress.mistakes[id] >= 2) delete progress.mistakes[id];
   }
   return progress;
 }
@@ -69,7 +95,7 @@ export function recordScores(progress, kind, results, at = Date.now()) {
   const by = {};
   for (const r of results) { const n = chapterOf(r); (by[n] ??= { score: 0, total: 0 }); by[n].total++; if (r.correct) by[n].score++; }
   for (const [n, v] of Object.entries(by)) {
-    const entry = { score: v.score, total: v.total, at }, slot = (progress.scores[n] ??= {})[kind];
+    const slot = (progress.scores[n] ??= {})[kind], entry = { score: v.score, total: v.total, at: after(at, slot?.last.at) };
     slot ? (slot.last = entry, slot.best = pickBest(slot.best, entry)) : (progress.scores[n][kind] = { last: entry, best: { ...entry } });
   }
   return progress;
@@ -140,16 +166,18 @@ export function buildLookalike(data, key = 'all', random = Math.random) {
     return { item, pair: name, letters, compare: shuffle(lookalikeItems(data, name).filter(x => x.letter === other), random)[0] };
   });
 }
-/** progress.lookalike[letter] = { right, total, at }: counted by the letter that was played. */
+/** progress.lookalike[letter] = { right, total, at, by? }: counted by the letter that was played. */
 export function recordLookalike(progress, letter, right, at = Date.now()) {
   const slot = (progress.lookalike ??= {})[letter] ??= { right: 0, total: 0, at };
-  slot.total++; if (right) slot.right++; slot.at = at;
+  addCount(slot, right ? 1 : 0, 1); slot.at = at;
   return progress;
 }
-/** Two copies of the counts: the one with more answers wins, so importing your own backup never counts twice. */
 function mergeLookalike(a = {}, b = {}) {
-  const out = { ...a };
-  for (const [letter, v] of Object.entries(b)) { const have = out[letter]; if (!have || v.total > have.total || (v.total === have.total && v.at > have.at)) out[letter] = v; }
+  const out = {};
+  for (const letter of new Set([...Object.keys(a), ...Object.keys(b)])) {
+    const x = a[letter] || b[letter], y = b[letter] || a[letter];
+    out[letter] = { ...mergeCounts(x, y), at: Math.max(x.at, y.at) };
+  }
   return out;
 }
 /** Word split at the letter (with its vowel signs): [before, letter, after], or null. Zero-width joiners keep the Arabic
@@ -216,14 +244,16 @@ export function tapHint(item, marks, level) {
 /** What the learner answered, kept to talk about with a teacher: responses[id] = { first, last }, each { at, ok, picks | marks | text, hints? }.
  * Unlike `answers` it survives "Do it again". */
 export function saveResponse(progress, n, id, ok, response = {}, now = Date.now()) {
-  const state = (progress.discussion ??= {})[n] ??= { answers: {}, attempt: 1, firstTry: {} }, entry = { at: now, ok, ...response };
-  const have = (state.responses ??= {})[id];
+  const state = (progress.discussion ??= {})[n] ??= { answers: {}, attempt: 1, firstTry: {} };
+  const have = (state.responses ??= {})[id], entry = { at: after(now, have?.last.at), ok, ...response };
   state.responses[id] = { first: have?.first || entry, last: entry };
   return progress;
 }
-/** The learner's own question for the teacher at one item; an empty one is removed. */
-export function saveQuestion(progress, n, id, text) {
+/** The learner's own question for the teacher at one item; an empty one is removed. questionTimes[id] = last change, removal included. */
+export function saveQuestion(progress, n, id, text, now = Date.now()) {
   const state = (progress.discussion ??= {})[n] ??= { answers: {}, attempt: 1, firstTry: {} }, value = text.trim().slice(0, 500);
+  if (value === (state.questions?.[id] || '')) return progress;
+  (state.questionTimes ??= {})[id] = after(now, state.questionTimes[id]);
   if (value) (state.questions ??= {})[id] = value; else if (state.questions) delete state.questions[id];
   return progress;
 }
@@ -258,14 +288,16 @@ export function answersText({ chapter, title, discussion, exercises, state, only
   });
   return out.join('\n');
 }
-/** Discussion items that no longer exist (the book's questions are now one item each): their old mistakes can never be reviewed. */
+/** The open mistakes that can be reviewed. Discussion items that no longer exist (the book's questions are now one item each) do not count. */
+export function liveMistakes(progress, chapters) {
+  const live = new Map(chapters.map(c => [`ch${String(c.chapter).padStart(2, '0')}-e`, new Set((c.exercises || []).map(x => x.id))]));
+  return Object.keys(progress.mistakes).filter(id => live.get(id.slice(0, 6))?.has(id) ?? true);
+}
+/** Removes the others from this device's copy. Not used on a merged copy that is sent back: a device with older chapters would put them in again. */
 export function pruneMistakes(progress, chapters) {
-  let changed = false;
-  for (const c of chapters) {
-    const live = new Set((c.exercises || []).map(x => x.id)), prefix = `ch${String(c.chapter).padStart(2, '0')}-e`;
-    for (const id of Object.keys(progress.mistakes)) if (id.startsWith(prefix) && !live.has(id)) { delete progress.mistakes[id]; changed = true; }
-  }
-  return changed;
+  const live = new Set(liveMistakes(progress, chapters)), dead = Object.keys(progress.mistakes).filter(id => !live.has(id));
+  for (const id of dead) { delete progress.mistakes[id]; delete progress.mistakeTimes?.[id]; }
+  return dead.length > 0;
 }
 /** progress.prepared[chapter] = when its preparation was last finished. */
 export function markPrepared(progress, n, at = Date.now()) {
@@ -274,7 +306,8 @@ export function markPrepared(progress, n, at = Date.now()) {
 }
 /** Exercise items per chapter before step 24 (ids e001..eNNN): only these can be credited from old sessions. */
 export const LEGACY_EXERCISES = { 2: 12, 3: 4, 4: 20, 5: 21, 6: 25, 7: 21, 8: 23, 9: 14, 10: 11, 11: 17, 12: 12, 13: 8 };
-/** progress.discussion[chapter] = { answers: { id: true | false | null }, attempt, first?, last? }; null = answered, result not saved. */
+/** progress.discussion[chapter] = { answers: { id: true | false | null }, attempt, first?, last?, times?, restarted? }; null = answered,
+ * result not saved. times[id] = when the answer was given or taken back ("Do this task again"); restarted = the last "Do it again". */
 export const discussionState = (progress, n) => progress.discussion?.[n] || { answers: {}, attempt: 1 };
 export function taskStatus(task, answers = {}) {
   const done = task.items.filter(id => id in answers);
@@ -298,19 +331,19 @@ export function answerDiscussion(progress, n, discussion, id, correct, now = Dat
   if (id in state.answers) return progress;
   if (!state.noFirst && !(id in (state.firstTry ??= {}))) state.firstTry[id] = correct;
   const was = discussionStatus(discussion, state).complete;
-  state.answers[id] = correct;
+  state.answers[id] = correct; (state.times ??= {})[id] = after(now, state.times[id], state.restarted);
   if (!was && discussionStatus(discussion, state).complete) { state.first ??= now; state.last = now; }
   return progress;
 }
-export function clearTask(progress, n, ids) {
+export function clearTask(progress, n, ids, now = Date.now()) {
   const state = progress.discussion?.[n];
-  if (state) for (const id of ids) delete state.answers[id];
+  if (state) for (const id of ids) if (id in state.answers) { delete state.answers[id]; (state.times ??= {})[id] = after(now, state.times[id], state.restarted); }
   return progress;
 }
 /** "Do it again": a new attempt; the completion dates stay. */
-export function restartDiscussion(progress, n) {
+export function restartDiscussion(progress, n, now = Date.now()) {
   const state = progress.discussion?.[n];
-  if (state) { state.answers = {}; state.attempt = (state.attempt || 1) + 1; }
+  if (state) { state.restarted = after(now, state.restarted, ...Object.values(state.times || {})); state.answers = {}; delete state.times; state.attempt = (state.attempt || 1) + 1; }
   return progress;
 }
 /** Progress saved before step 24: credit only what the old Exercises mode shows was answered. A finished session of a whole
@@ -391,22 +424,65 @@ export function homeworkSummary({ chapter, title, discussion, exercises, state, 
   if (extra) lines.push(`Note: ${extra}`);
   return lines.join('\n');
 }
-/** After a merge two half-done copies can add up to a finished chapter: give it a date. */
+/** After a merge two half-done copies can add up to a finished chapter: give it the date of the latest answer (the same on every device). */
 export function stampDiscussion(progress, chapters, now = Date.now()) {
   for (const c of chapters) {
     const state = progress.discussion?.[c.chapter];
-    if (state && c.discussion && !state.first && discussionStatus(c.discussion, state).complete) state.first = state.last = now;
+    if (state && c.discussion && !state.first && discussionStatus(c.discussion, state).complete) {
+      const times = Object.keys(state.answers).map(id => state.times?.[id]).filter(Number.isFinite);
+      state.first = state.last = times.length ? Math.max(...times) : now;
+    }
   }
   return progress;
 }
+/** The best of two by an order: [numbers], compared from the left. */
+const best = (list, rank) => list.reduce((p, q) => { const x = rank(p), y = rank(q), i = x.findIndex((v, k) => v !== y[k]); return i >= 0 && y[i] > x[i] ? q : p; });
+const keysOf = (...maps) => new Set(maps.flatMap(m => Object.keys(m || {})));
+/** Two copies of open and cleared mistakes: the later change wins. Without times (older progress) an open mistake stays. */
+function mergeMistakes(a, b) {
+  const mistakes = {}, mistakeTimes = {};
+  for (const id of keysOf(a.mistakes, b.mistakes, a.mistakeTimes, b.mistakeTimes)) {
+    const copies = [a, b].map(p => ({ at: p.mistakeTimes?.[id] ?? -1, count: p.mistakes[id] })).filter(c => c.at >= 0 || c.count !== undefined);
+    const win = best(copies, c => [c.at, c.count === undefined ? 0 : 2 - c.count]);
+    if (win.count !== undefined) mistakes[id] = win.count;
+    if (win.at >= 0) mistakeTimes[id] = win.at;
+  }
+  return { mistakes, ...(Object.keys(mistakeTimes).length && { mistakeTimes }) };
+}
+/** Answers of one chapter: per question the later answer or removal wins. "Do it again" ends every answer given before it.
+ * Older progress has no times: the higher attempt counts, and the same attempt adds up (a result beats "unknown", wrong beats right). */
+function mergeAnswers(x, y) {
+  const attempt = Math.max(x.attempt, y.attempt), restarted = Math.max(x.restarted ?? -1, y.restarted ?? -1), answers = {}, times = {};
+  for (const id of keysOf(x.answers, y.answers, x.times, y.times)) {
+    const copies = [x, y].map(s => ({ at: s.times?.[id] ?? -1, has: id in s.answers, ok: s.answers[id], attempt: s.attempt }))
+      .filter(c => c.at >= 0 ? c.at >= restarted : c.has && restarted < 0 && c.attempt === attempt);
+    if (!copies.length) continue;
+    const win = best(copies, c => [c.at, !c.has ? 0 : c.ok === null ? 1 : c.ok ? 2 : 3]);
+    if (win.has) answers[id] = win.ok;
+    if (win.at >= 0) times[id] = win.at;
+  }
+  return { answers, attempt, ...(Object.keys(times).length && { times }), ...(restarted >= 0 && { restarted }) };
+}
+/** Questions for the teacher: the later text or removal wins. Two different texts from before step 34 are both kept. */
+function mergeQuestions(x, y) {
+  const questions = {}, questionTimes = {};
+  const join = (p, q) => {
+    if (p === q) return p;
+    const parts = [...new Set([p, q].flatMap(t => t.split(' / ')))].sort();
+    return parts.filter(t => !parts.some(u => u !== t && u.includes(t))).join(' / ').slice(0, 500);
+  };
+  for (const id of keysOf(x.questions, y.questions, x.questionTimes, y.questionTimes)) {
+    const [p, q] = [x, y].map(s => ({ at: s.questionTimes?.[id] ?? -1, text: s.questions?.[id] || '' }));
+    const at = Math.max(p.at, q.at), text = p.at !== q.at ? (p.at > q.at ? p : q).text : !p.text || !q.text ? p.text || q.text : at < 0 ? join(p.text, q.text) : p.text > q.text ? p.text : q.text;
+    if (text) questions[id] = text;
+    if (at >= 0) questionTimes[id] = at;
+  }
+  return { ...(Object.keys(questions).length && { questions }), ...(Object.keys(questionTimes).length && { questionTimes }) };
+}
 function mergeDiscussion(a = {}, b = {}) {
   const out = {};
-  for (const n of new Set([...Object.keys(a), ...Object.keys(b)])) {
-    const x = a[n], y = b[n];
-    if (!x || !y) { const only = x || y; out[n] = { ...only, answers: { ...only.answers }, ...(only.firstTry && { firstTry: { ...only.firstTry } }) }; continue; }
-    // A newer attempt replaces an older one; the same attempt on two devices adds up.
-    const answers = { ...(y.attempt > x.attempt ? y : x).answers };
-    if (x.attempt === y.attempt) for (const [id, v] of Object.entries(y.answers)) if (v !== null || !(id in answers)) answers[id] = v;
+  for (const n of keysOf(a, b)) {
+    const x = a[n] || b[n], y = b[n] || a[n];
     const first = [x.first, y.first].filter(Number.isFinite), last = [x.last, y.last].filter(Number.isFinite);
     // First results from two copies: never claim more than either one does (wrong beats unknown beats right).
     let firstTry;
@@ -414,11 +490,13 @@ function mergeDiscussion(a = {}, b = {}) {
       firstTry = { ...x.firstTry };
       for (const [id, v] of Object.entries(y.firstTry || {})) firstTry[id] = !(id in firstTry) ? v : firstTry[id] === false || v === false ? false : firstTry[id] === null || v === null ? null : true;
     }
-    const responses = { ...x.responses };
-    for (const [id, r] of Object.entries(y.responses || {})) { const h = responses[id]; responses[id] = !h ? r : { first: r.first.at < h.first.at ? r.first : h.first, last: r.last.at > h.last.at ? r.last : h.last }; }
-    const questions = { ...x.questions };
-    for (const [id, q] of Object.entries(y.questions || {})) questions[id] = !questions[id] || questions[id].includes(q) ? questions[id] || q : q.includes(questions[id]) ? q : `${questions[id]} / ${q}`.slice(0, 500);
-    out[n] = { ...(Object.keys(responses).length && { responses }), ...(Object.keys(questions).length && { questions }), answers, attempt: Math.max(x.attempt, y.attempt), ...(first.length && { first: Math.min(...first) }), ...(last.length && { last: Math.max(...last) }),
+    const responses = {};
+    for (const id of keysOf(x.responses, y.responses)) {
+      const r = x.responses?.[id] || y.responses[id], h = y.responses?.[id] || r;
+      const pick = (p, q, sign) => p.at !== q.at ? ((q.at - p.at) * sign > 0 ? q : p) : stable(q) > stable(p) ? q : p;
+      responses[id] = { first: pick(r.first, h.first, -1), last: pick(r.last, h.last, 1) };
+    }
+    out[n] = { ...(Object.keys(responses).length && { responses }), ...mergeQuestions(x, y), ...mergeAnswers(x, y), ...(first.length && { first: Math.min(...first) }), ...(last.length && { last: Math.max(...last) }),
       ...(firstTry && { firstTry }), ...((x.noFirst || y.noFirst) && { noFirst: true }) };
   }
   return out;
@@ -474,31 +552,29 @@ export function missedRules(progress, chapters) {
   return { rules: [...rules.values()].sort((a, b) => score(b) - score(a) || b.at - a.at || a.rule.localeCompare(b.rule)), other: other.sort((a, b) => b.at - a.at) };
 }
 const dayOfPractice = t => { const d = new Date(t); return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); };
-/** One time per calendar day (the latest), the last four days: enough to see two days, and safe to merge in any order. */
-function cleanDays(times) {
-  const days = new Map();
-  for (const t of times) { const d = dayOfPractice(t); days.set(d, Math.max(t, days.get(d) ?? t)); }
-  return [...days.values()].sort((a, b) => a - b).slice(-4);
+/** The latest time per half hour, the last sixty: always enough to see two days, and the same on devices in different time zones. */
+function cleanTimes(times) {
+  const slots = new Map();
+  for (const t of times) { const slot = Math.floor(t / 1800000); slots.set(slot, Math.max(t, slots.get(slot) ?? t)); }
+  return [...slots.values()].sort((a, b) => a - b).slice(-60);
 }
 /** A missed rule is done when, after the last miss, its new āyāt were all right without hints in sessions on two days. */
 export const ruleDone = (entry, lastMiss) => new Set((entry?.clean || []).filter(t => t > lastMiss).map(dayOfPractice)).size >= 2;
 export const openMissed = (missed, progress) => missed.rules.filter(r => !ruleDone(progress.practice?.[r.rule], r.at));
-/** progress.practice[rule] = { right, total, at, clean: [times], seen: { itemId: time } }. result = { right, total, clean, ids }. */
+/** progress.practice[rule] = { right, total, at, clean: [times], seen: { itemId: time }, by? }. result = { right, total, clean, ids }. */
 export function recordPractice(progress, rule, { right, total, clean, ids = [] }, at = Date.now()) {
   const e = (progress.practice ??= {})[rule] ??= { right: 0, total: 0, at, clean: [], seen: {} };
-  e.right += right; e.total += total; e.at = at;
-  e.clean = cleanDays(clean ? [...(e.clean || []), at] : e.clean || []);
+  addCount(e, right, total); e.at = at;
+  e.clean = cleanTimes(clean ? [...(e.clean || []), at] : e.clean || []);
   for (const id of ids) (e.seen ??= {})[id] = at;
   return progress;
 }
 function mergePractice(a = {}, b = {}) {
   const out = {};
   for (const rule of [...new Set([...Object.keys(a), ...Object.keys(b)])].sort()) {
-    const x = a[rule] || b[rule], y = b[rule] || a[rule];
-    // The copy with more answers gives the counts, so importing your own backup never counts twice.
-    const more = y.total > x.total || (y.total === x.total && y.right > x.right) ? y : x, seen = {};
+    const x = a[rule] || b[rule], y = b[rule] || a[rule], seen = {};
     for (const id of Object.keys({ ...x.seen, ...y.seen }).sort()) seen[id] = Math.max(x.seen?.[id] ?? 0, y.seen?.[id] ?? 0);
-    out[rule] = { right: more.right, total: more.total, at: Math.max(x.at, y.at), clean: cleanDays([...(x.clean || []), ...(y.clean || [])]), seen };
+    out[rule] = { ...mergeCounts(x, y), at: Math.max(x.at, y.at), clean: cleanTimes([...(x.clean || []), ...(y.clean || [])]), seen };
   }
   return out;
 }
@@ -537,7 +613,7 @@ export function buildMissed(entries, pools, progress, { other = [], random = Mat
 }
 /** Older saved progress has no scores: give it an empty map. */
 export const normalizeProgress = p => ({ ...p, scores: p.scores ?? {},
-  ...(p.practice && { practice: Object.fromEntries(Object.entries(p.practice).map(([rule, e]) => [rule, { ...e, clean: cleanDays(e.clean || []), seen: { ...e.seen } }])) }) });
+  ...(p.practice && { practice: Object.fromEntries(Object.entries(p.practice).map(([rule, e]) => [rule, { ...e, clean: cleanTimes(e.clean || []), seen: { ...e.seen } }])) }) });
 /** Whole-word split of text at the occ-th match of word: [before, word, after], or null. Whitespace is kept as is. */
 export function splitWord(text, word, occ = 1) {
   const hay = ` ${text} `, needle = ` ${word} `;
@@ -557,22 +633,29 @@ export function validateProgress(p) {
   const object = x => x && typeof x === 'object' && !Array.isArray(x);
   if (!object(p) || !object(p.boxes) || !object(p.mistakes) || !Array.isArray(p.history)) return false;
   const id = s => /^ch\d{2}-[cqsep]\d{3}$/.test(s), count = v => Number.isInteger(v) && v >= 0;
+  const times = (v, ok) => v === undefined || (object(v) && Object.entries(v).every(([k, at]) => ok.test(k) && Number.isFinite(at) && at >= 0));
+  const anyId = /^ch\d{2}-[cqsep]\d{3}$/, exerciseId = /^ch\d{2}-e\d{3}$/;
+  // Counts per device never add up to more than the whole.
+  const shares = v => v.by === undefined || (object(v.by) && Object.entries(v.by).every(([k, c]) => /^[a-z0-9]{4,32}$/.test(k) && Array.isArray(c) && c.length === 2 && c.every(count) && c[0] <= c[1])
+    && sumBy(v.by, 0) <= v.right && sumBy(v.by, 1) <= v.total && v.right - sumBy(v.by, 0) <= v.total - sumBy(v.by, 1));
   const entry = v => object(v) && Number.isInteger(v.score) && Number.isInteger(v.total) && v.total > 0 && v.score >= 0 && v.score <= v.total && Number.isFinite(v.at);
-  return Object.entries(p.boxes).every(([k,v]) => id(k) && object(v) && Number.isInteger(v.box) && v.box >= 1 && v.box <= 5 && Number.isFinite(v.due) && v.due >= 0)
+  return Object.entries(p.boxes).every(([k,v]) => id(k) && object(v) && Number.isInteger(v.box) && v.box >= 1 && v.box <= 5 && Number.isFinite(v.due) && v.due >= 0 && (v.at === undefined || (Number.isFinite(v.at) && v.at >= 0)))
     && Object.entries(p.mistakes).every(([k,v]) => id(k) && (v === 0 || v === 1))
+    && times(p.mistakeTimes, anyId)
     && p.history.every(entry)
     && (p.scores === undefined || (object(p.scores) && Object.entries(p.scores).every(([n, kinds]) => /^\d+$/.test(n) && object(kinds)
       && Object.entries(kinds).every(([k, v]) => SCORE_KINDS.includes(k) && object(v) && entry(v.last) && entry(v.best)))))
     && (p.lookalike === undefined || (object(p.lookalike) && Object.entries(p.lookalike).every(([letter, v]) => /^[\u0621-\u064A]$/.test(letter) && object(v)
-      && Number.isInteger(v.right) && Number.isInteger(v.total) && v.total > 0 && v.right >= 0 && v.right <= v.total && Number.isFinite(v.at))))
+      && Number.isInteger(v.right) && Number.isInteger(v.total) && v.total > 0 && v.right >= 0 && v.right <= v.total && Number.isFinite(v.at) && shares(v))))
     && (p.practice === undefined || (object(p.practice) && Object.entries(p.practice).every(([rule, v]) => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(rule) && object(v)
-      && count(v.right) && count(v.total) && v.right <= v.total && Number.isFinite(v.at)
+      && count(v.right) && count(v.total) && v.right <= v.total && Number.isFinite(v.at) && shares(v)
       && (v.clean === undefined || (Array.isArray(v.clean) && v.clean.every(Number.isFinite)))
       && (v.seen === undefined || (object(v.seen) && Object.entries(v.seen).every(([k, at]) => id(k) && Number.isFinite(at)))))))
     && (p.prepared === undefined || (object(p.prepared) && Object.entries(p.prepared).every(([n, at]) => /^\d+$/.test(n) && Number.isFinite(at))))
     && (p.discussion === undefined || (object(p.discussion) && Object.entries(p.discussion).every(([n, s]) => /^\d+$/.test(n) && object(s)
       && Number.isInteger(s.attempt) && s.attempt >= 1 && object(s.answers)
       && Object.entries(s.answers).every(([k, v]) => /^ch\d{2}-e\d{3}$/.test(k) && (v === true || v === false || v === null))
+      && times(s.times, exerciseId) && times(s.questionTimes, exerciseId) && (s.restarted === undefined || (Number.isFinite(s.restarted) && s.restarted >= 0))
       && ['first', 'last'].every(k => s[k] === undefined || Number.isFinite(s[k]))
       && (s.noFirst === undefined || typeof s.noFirst === 'boolean')
       && (s.questions === undefined || (object(s.questions) && Object.entries(s.questions).every(([k, v]) => /^ch\d{2}-e\d{3}$/.test(k) && typeof v === 'string')))
@@ -581,15 +664,20 @@ export function validateProgress(p) {
         && (r.marks === undefined || (Array.isArray(r.marks) && r.marks.every(m => Array.isArray(m) && /^\d+\.\d+(\.\d+)?$/.test(m[0]) && (m[1] === true || Number.isInteger(m[1])))))))))
       && (s.firstTry === undefined || (object(s.firstTry) && Object.entries(s.firstTry).every(([k, v]) => /^ch\d{2}-e\d{3}$/.test(k) && (v === true || v === false || v === null)))))));
 }
+/** Two copies of the progress as one. The order does not matter, merging again changes nothing, and an older copy never undoes
+ * a newer change (step 34; tested as such in tests-app/merge.test.mjs). The inputs are not modified. */
 export function mergeProgress(a, b) {
   const scores = {};
   for (const src of [a.scores || {}, b.scores || {}]) for (const [n, kinds] of Object.entries(src)) for (const [k, v] of Object.entries(kinds)) {
     const have = (scores[n] ??= {})[k];
-    scores[n][k] = have ? { last: v.last.at >= have.last.at ? v.last : have.last, best: pickBest(have.best, v.best) } : { last: v.last, best: v.best };
+    scores[n][k] = have ? { last: best([have.last, v.last], e => [e.at, e.total, e.score]), best: pickBest(have.best, v.best) } : { last: v.last, best: v.best };
   }
+  const boxes = {};
+  for (const id of keysOf(a.boxes, b.boxes)) boxes[id] = { ...best([a.boxes[id], b.boxes[id]].filter(Boolean), v => [boxTime(v), -v.box]) };
+  const history = [...new Map([...a.history, ...b.history].map(h => [`${h.at} ${h.total} ${h.score}`, h])).values()].sort((x, y) => x.at - y.at || x.total - y.total || x.score - y.score).slice(-20);
   const prepared = { ...a.prepared };
   for (const [n, at] of Object.entries(b.prepared || {})) prepared[n] = Math.max(at, prepared[n] ?? at);
-  return { ...((a.practice || b.practice) && { practice: mergePractice(a.practice, b.practice) }), ...((a.lookalike || b.lookalike) && { lookalike: mergeLookalike(a.lookalike, b.lookalike) }), ...((a.prepared || b.prepared) && { prepared }), boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20), scores,
+  return { ...((a.practice || b.practice) && { practice: mergePractice(a.practice, b.practice) }), ...((a.lookalike || b.lookalike) && { lookalike: mergeLookalike(a.lookalike, b.lookalike) }), ...((a.prepared || b.prepared) && { prepared }), boxes, ...mergeMistakes(a, b), history, scores,
     ...((a.discussion || b.discussion) && { discussion: mergeDiscussion(a.discussion, b.discussion) }) };
 }
 /** Release A2: ch00/ch17 were dissolved into book chapters. Rewrites old item ids in boxes and mistakes through map (courses/<id>/idmap.json),
