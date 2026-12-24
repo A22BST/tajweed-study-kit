@@ -5,7 +5,7 @@ import { buildPrepare, markPrepared } from './logic.js';
 export const preparedDay = t => t ? new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : null;
 
 export function createPrepare(ctx) {
-  const { el, button, textBlock, rich, bilingual, ayah, recite } = ctx;
+  const { el, button, textBlock, rich, bilingual, ayah, recite, asked } = ctx;
   let run = null; // { chapter, more, screens, orders, picks, pos }
   let chosen = null; // chapter picked in a range
   const show = () => { ctx.fresh(); document.getElementById('study').scrollIntoView(); };
@@ -43,7 +43,7 @@ export function createPrepare(ctx) {
     ctx.quiet(Boolean(item.quran));
     area.append(el('h3', `Question ${screen.n} of ${screen.of}`));
     const head = el('div', undefined, 'quiz-prompt'); head.dataset.item = item.id; bilingual(head, item.prompt);
-    const r = recite(item); if (r) head.append(r); area.append(head);
+    const r = recite(item, picked === undefined ? asked(item) : null); if (r) head.append(r); area.append(head);
     const options = el('div', undefined, 'options');
     for (const k of run.orders[i]) {
       const b = button('', () => {

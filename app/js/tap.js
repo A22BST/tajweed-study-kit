@@ -35,20 +35,21 @@ export function createTap(ctx) {
     return { box, words };
   }
   /** What the reciter plays for the passages: each one's cut where there is one, else its whole āyah. */
-  function listen(item) {
+  function listen(item, question) {
     if (!ctx.audioOk || item.layout === 'words') return null;
-    if (item.passages.length === 1) return ctx.recite(item.passages[0]);
+    if (item.passages.length === 1) return ctx.recite(item.passages[0], question);
     const key = `all:${item.id}`, b = button('Listen to the passage', () => {
       player.current === key ? player.stop() : player.playList(key, item.passages.flatMap(x => playlist(x.quran, ctx.partOf(x)?.pieces)));
     }, 'seq recite-all');
     b.dataset.key = key; b.dataset.label = 'Listen to the passage'; b.setAttribute('aria-pressed', String(player.current === key));
     if (player.current === key) b.textContent = 'Stop';
-    return b;
+    return ctx.withSays(b, item.passages.map(x => ({ says: ctx.partOf(x)?.says, shown: x.ar })), question);
   }
   /** Passages as reading matter above a question that is not a tap question. */
-  function context(area, item) {
+  function context(area, item, question) {
     const { box, words } = passageText(item); words.forEach(x => { x.node.classList.remove('tap-word'); if (item.passages[x.p].part?.split(' ').includes(x.text)) x.node.classList.add('tap-named'); }); area.append(box);
-    const r = listen(item); if (r) area.append(r);
+    const r = listen(item, question); if (r) area.append(r);
+    return r;
   }
 
   /** passageText plus the letters' positions and a layer of boxes behind the text. boxes([[key, class]]) redraws them. */

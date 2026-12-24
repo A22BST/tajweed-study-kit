@@ -63,7 +63,8 @@ function speaker(text) {
 // Verse recitation (EveryAyah, Al-Ḥuṣarī Muʿallim). The button is only shown when it can play.
 // Items that show part of a verse play just that part (audio.json: "clip" = exactly the words shown, "phrase" =
 // the phrase(s) the reciter reads them in, pause to pause); a second button plays the whole āyah. "partial": no
-// cut passed the checks, so the whole āyah plays and the button says so.
+// cut passed the checks, so the whole āyah plays and the button says so. Whenever a button plays more than the item
+// shows ("phrase", "partial"), the words that play ("says") are written under it.
 const audioOk = canPlayMp3();
 let clips = {};
 const player = createPlayer((state, key) => {
@@ -88,8 +89,64 @@ async function reciteVisible(b) {
 // The cut for what an item shows: by item id, or by "S:A|shown Arabic" for rule examples and recite passages.
 function partOf(item) {
   const entry = clips[item.id] ?? clips[`${item.quran}|${item.ar}`];
-  for (const mode of ['clip', 'phrase']) { const pieces = validClip(item.quran, entry?.[mode]); if (pieces) return { mode, pieces }; }
-  return entry?.partial ? { mode: 'partial', pieces: null } : null;
+  const says = typeof entry?.says === 'string' ? entry.says.trim().normalize('NFC') : '';
+  for (const mode of ['clip', 'phrase']) { const pieces = validClip(item.quran, entry?.[mode]); if (pieces) return { mode, pieces, says: mode === 'phrase' ? says : '' }; }
+  return entry?.partial ? { mode: 'partial', pieces: null, says } : null;
+}
+// What the item shows: a card's Arabic side, a quiz or exercise prompt, or the Arabic itself (spot, rule example, passage).
+const shownArabic = item => [item.front?.ar, item.back?.ar, item.ar, item.prompt?.ar].find(t => t?.trim()) || '';
+// The text without pause marks and doubled spaces, with each kept character's place in the original.
+function folded(text) {
+  let out = ''; const at = [];
+  for (let i = 0; i < text.length; i++) {
+    let c = text[i];
+    if (/[\u06d6-\u06dc\u06de\u06e9]/.test(c)) continue;
+    if (/\s/.test(c)) { if (!out || out.endsWith(' ')) continue; c = ' '; }
+    out += c; at.push(i);
+  }
+  return { out, at };
+}
+/** [from, to] of the shown words inside `says`, whole words first; null when they are not there. */
+function shownIn(says, shown) {
+  const { out, at } = folded(says), want = folded(shown.replaceAll('**', '').normalize('NFC')).out.trim();
+  if (!want) return null;
+  let i = ` ${out} `.indexOf(` ${want} `);
+  if (i < 0) i = out.indexOf(want);
+  return i < 0 ? null : [at[i], at[i + want.length - 1] + 1];
+}
+// A question and what may be read before it is answered: `hidden` is what the learner has to pick or find.
+const asked = item => ({
+  hidden: [...(item.options || []), item.kind === 'self' ? item.answer : null].flatMap(o => [o?.en, o?.ar]),
+  visible: [item.prompt, item.prompt?.en, item.prompt?.ar, item.ar, ...(item.passages || []).map(p => p.ar)]
+});
+function spoils(says, { hidden, visible }) {
+  const plain = t => folded(String(t).replaceAll('**', '').replaceAll('\u0640', '').normalize('NFC')).out.trim();
+  const text = plain(says), seen = visible.filter(t => typeof t === 'string').map(plain).join('\n');
+  return hidden.filter(t => typeof t === 'string').some(t => (t.match(/[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff \t]+/g) || [])
+    .flatMap(run => run.split(/[\u060c\u061b\u061f]/)).map(plain).some(run => run && text.includes(run) && !seen.includes(run)));
+}
+// "Plays: ..." under a button: one line per passage, the words the item shows underlined. Long texts stay folded.
+function saysLine(parts) {
+  const count = parts.reduce((n, p) => n + p.says.split(/\s+/).filter(t => /\p{L}/u.test(t)).length, 0);
+  const long = count > 40, line = el(long ? 'details' : 'div', undefined, 'says');
+  line.append(el(long ? 'summary' : 'span', long ? `Plays: (${count} words)` : 'Plays:', 'says-label'));
+  for (const { says, shown } of parts) {
+    const text = el('span', undefined, 'says-text'); text.lang = 'ar'; text.dir = 'rtl';
+    const display = displayArabic(says), hit = shownIn(says, shown); // the display mapping keeps every character's place
+    if (!hit) text.textContent = display;
+    else text.append(document.createTextNode(display.slice(0, hit[0])), el('span', display.slice(...hit), 'says-shown'), document.createTextNode(display.slice(hit[1])));
+    line.append(text);
+  }
+  return line;
+}
+// The button(s) with that line under them. In a question that the line would answer, it waits for reveal().
+function withSays(node, parts, question) {
+  if (!parts.some(p => p.says)) return node;
+  const block = el('div', undefined, 'recite-block'), line = saysLine(parts.map(p => ({ says: p.says || p.shown, shown: p.shown })));
+  line.hidden = Boolean(question) && spoils(parts.map(p => p.says || p.shown).join(' '), question);
+  block.reveal = () => { line.hidden = false; };
+  block.append(node, line);
+  return block;
 }
 function reciteButton(item, part, secondary) {
   const clip = part?.pieces ?? null;
@@ -99,13 +156,13 @@ function reciteButton(item, part, secondary) {
   if (navigator.onLine === false) { b.hidden = true; reciteVisible(b); }
   return b;
 }
-function recite(item) {
+function recite(item, question) {
   if (!audioOk || !item?.quran || !parseRef(item.quran)) return null;
   const part = partOf(item);
   const row = el('div', undefined, 'recite-row');
   row.append(reciteButton(item, part, false));
   if (part?.pieces) row.append(reciteButton(item, null, true));
-  return row;
+  return withSays(row, [{ says: part?.says, shown: shownArabic(item) }], question);
 }
 function refreshRecite() { document.querySelectorAll('.recite').forEach(reciteVisible); }
 for (const event of ['online', 'offline']) window.addEventListener(event, () => { refreshRecite(); if (course) renderAudioPanel(); });
@@ -204,7 +261,7 @@ function renderCard(area, item, done) {
   bilingual(face, flipped ? item.back : item.front, { terms: flipped });
   if (flipped) reference.ruleLinks(face, item);
   if (flipped) textBlock(face, item.translit, 'translit');
-  area.append(face); const r = recite(item); if (r) area.append(r);
+  area.append(face); const r = recite(item, flipped ? null : { hidden: [item.back?.ar, item.back?.en], visible: [item.front?.ar, item.front?.en] }); if (r) area.append(r);
   textBlock(area, flipped ? item.source : 'Tap the card or press Space to reveal.', 'meta');
   if (flipped) { const actions = el('div', undefined, 'actions'); for (const [name,correct] of [['Again',false],['Good',true]]) actions.append(button(name, () => { record(progress,item.id,correct,true); save(); done(); }, correct ? 'good' : 'again')); area.append(actions); }
 }
@@ -293,11 +350,11 @@ function prepareQuizInPlace(item) { item.optionsShuffled = prepareQuiz(item).opt
 function renderQuiz(area, item, hooks = { answer: ok => tally(item, ok), next: advance }) {
   const prompt = el('div', undefined, 'quiz-prompt'); const spot = typeOf(item) === 's';
   if (spot) { textBlock(prompt, item.prompt); ayah(prompt, item.ar, item.word, item.occurrence); } else bilingual(prompt,item.prompt);
-  const r = recite(item); if (r) prompt.append(r); area.append(prompt);
+  const r = recite(item, asked(item)); if (r) prompt.append(r); area.append(prompt);
   const options = el('div', undefined, 'options');
   item.optionsShuffled.forEach((option,index) => {
     const b = button('', () => {
-      if (answered) return; hooks.answer(option.correct);
+      if (answered) return; hooks.answer(option.correct); r?.reveal?.();
       [...options.querySelectorAll('.option')].forEach((node,i) => { node.disabled = true; if (item.optionsShuffled[i].correct) node.classList.add('correct'); else if (i === index) node.classList.add('incorrect'); });
       const feedback = el('div',undefined,option.correct ? 'feedback ok' : 'feedback wrong'); feedback.setAttribute('role','status'); textBlock(feedback,option.correct ? 'Correct' : 'Incorrect'); textBlock(feedback,item.explanation, undefined, { terms: true }); reference.ruleLinks(feedback, item); textBlock(feedback,spot ? `Book ${item.source}` : item.source,'meta'); area.append(feedback,button('Next',hooks.next,'primary'));
     },'option');
@@ -417,16 +474,17 @@ function withReason(item, hooks) {
 }
 const drafts = new Map(); // written answers not yet handed in, so that a redraw does not lose them
 function renderExercise(area, item, hooks) {
-  if (item.passages) tap.context(area, item);
+  const passages = item.passages ? tap.context(area, item, asked(item)) : null;
   const prompt = el('div', undefined, 'quiz-prompt'); textBlock(prompt, item.prompt.en);
   if (item.prompt.ar) { if (item.highlight) ayah(prompt, item.prompt.ar, item.highlight, item.occurrence); else textBlock(prompt, item.prompt.ar); }
-  const r = recite(item); if (r) prompt.append(r); area.append(prompt);
+  const r = recite(item, asked(item)); if (r) prompt.append(r); area.append(prompt);
+  const reveal = () => { r?.reveal?.(); passages?.reveal?.(); };
   if (item.kind === 'self') {
     const draft = hooks.practice ? `practice:${item.id}` : item.id; // words typed in practice never show up in the homework
     const box = el('div'), label = el('label', hooks.practice ? 'Your answer (practice only, not kept)' : 'Your answer (kept on this device, to go through with your teacher)', 'own-label'), own = el('textarea', undefined, 'own-answer');
     own.rows = 4; own.maxLength = 2000; own.value = drafts.get(draft) || ''; own.oninput = () => drafts.set(draft, own.value); label.append(own); box.append(label);
     const show = button(item.notInKey ? 'Show the answer' : "Show the key's answer", () => {
-      show.remove(); answerKey(box, item);
+      show.remove(); answerKey(box, item); reveal();
       const actions = el('div', undefined, 'actions');
       for (const [name, ok] of [['I had it right', true], ['I missed it', false]]) actions.append(button(name, () => { drafts.delete(draft); hooks.answer(ok, own.value.trim() ? { text: own.value.trim() } : {}); hooks.next(); }, ok ? 'good' : 'again'));
       box.append(actions);
@@ -439,7 +497,7 @@ function renderExercise(area, item, hooks) {
   const finish = () => {
     const ok = isRightAnswer(item, [...chosen]);
     if (ok && multi) { right.clear(); chosen.forEach(i => right.add(i)); } // one of the accepted sets
-    hooks.answer(ok, { picks: [...chosen].sort((a, b) => a - b) });
+    hooks.answer(ok, { picks: [...chosen].sort((a, b) => a - b) }); reveal();
     buttons.forEach((b, i) => {
       b.disabled = true;
       const note = right.has(i) ? (chosen.has(i) ? 'Right, chosen' : 'Right, missed') : chosen.has(i) ? 'Wrong, chosen' : '';
@@ -580,7 +638,7 @@ reference = createReference({ el, button, textBlock, rich, ayah, recite, render,
   showRules: () => { mode = 'rules'; render(); },
   practiseCards: r => { document.querySelectorAll('dialog[open]').forEach(d => d.close()); ruleFilter = r; mode = 'cards'; start(); }
 });
-tap = createTap({ el, button, textBlock, rich, player, audioOk, recite, partOf, answerKey });
+tap = createTap({ el, button, textBlock, rich, player, audioOk, recite, partOf, withSays, answerKey });
 discussion = createDiscussion({ el, button, textBlock, ayah, player, audioOk, recite, partOf, renderItem, answerKey,
   ruleLinks: (parent, item) => reference.ruleLinks(parent, item),
   scope, progress: () => progress, save, title: n => course.chapters.find(c => c.n === n)?.title, fresh: () => { answered = false; render(); },
@@ -608,7 +666,7 @@ chapterTest = createChapterTest({ el, button, textBlock, rich, ayah, recite, ans
   scope, chapter: n => chapters.find(c => c.chapter === n), title: n => course.chapters.find(c => c.n === n)?.title,
   progress: () => progress, save, fresh: () => { answered = false; render(); }, quiet: (value = true) => { noTts = value; }
 });
-prepare = createPrepare({ el, button, textBlock, rich, bilingual, ayah, recite, shuffle,
+prepare = createPrepare({ el, button, textBlock, rich, bilingual, ayah, recite, asked, shuffle,
   rules: n => reference.chapterRules(n), openRule: id => reference.openRule(id), showExample: (parent, e) => reference.showExample(parent, e, true),
   ruleLinks: (parent, item) => reference.ruleLinks(parent, item),
   scope, title: n => course.chapters.find(c => c.n === n)?.title, progress: () => progress, save,
