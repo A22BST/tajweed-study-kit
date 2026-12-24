@@ -23,13 +23,16 @@
   </section>
   <div id="sync-note" class="sync-note" role="status" hidden></div>
   <p id="loading" role="status">Loading your course…</p><div id="errors" role="status"></div>
-  <nav aria-label="Study modes"><button data-mode="daily" aria-pressed="false">Today</button><button data-mode="cards" aria-pressed="true">Flashcards</button><button data-mode="quiz" aria-pressed="false">Quiz</button><button data-mode="spot" aria-pressed="false">Spot the rule</button><button data-mode="test" aria-pressed="false">Chapter test</button><button data-mode="exercises" aria-pressed="false">Discussion (homework)</button><button data-mode="practice" aria-pressed="false">Practise what I missed <span id="missed-count">0</span></button><button data-mode="mistakes" aria-pressed="false">Mistakes <span id="mistake-count">0</span></button><button data-mode="sheet" aria-pressed="false">Sheet</button><button data-mode="rules" hidden>Rules</button>
-      <button data-mode="progress" aria-pressed="false">Progress</button></nav>
+  <nav class="menu" aria-label="Study modes"><button data-mode="daily" data-group="today" aria-pressed="false">Today</button><button data-group="learn" aria-pressed="false">Learn</button><button data-group="practise" aria-pressed="true">Practise</button><button data-mode="exercises" data-group="homework" aria-pressed="false">Homework</button><button data-mode="progress" data-group="progress" aria-pressed="false">Progress</button></nav>
+  <nav class="submenu" data-for="learn" aria-label="Learn" hidden><button data-mode="rules" hidden>Rules</button><button data-mode="sheet" aria-pressed="false">Sheet</button></nav>
+  <nav class="submenu" data-for="practise" aria-label="Practise"><button data-mode="cards" aria-pressed="true">Flashcards</button><button data-mode="quiz" aria-pressed="false">Quiz</button><button data-mode="spot" aria-pressed="false">Spot the rule</button><button data-mode="test" aria-pressed="false">Chapter test</button><button data-mode="practice" aria-pressed="false">Practise what I missed <span id="missed-count">0</span></button><button data-mode="mistakes" aria-pressed="false">Mistakes <span id="mistake-count">0</span></button></nav>
   <p id="audio-status" class="subtle" role="status"></p>
   <section id="study" aria-label="Study area"></section>
+  <div id="progress-extras" hidden>
   <section id="audio-panel" class="audio-panel" aria-label="Offline recitation" hidden><h2>Offline recitation</h2><p class="subtle">Save a chapter's verse recitations on this device to hear them without a connection.</p><div id="audio-list"></div></section>
   <section class="backup"><h2>Your progress</h2><p id="history"></p><p>iOS can clear local storage. Export your progress occasionally to keep a backup.</p><div class="actions"><button id="export">Export progress</button><label class="button" for="import">Import progress</label><input id="import" type="file" accept="application/json,.json" hidden></div><label>Import method<select id="import-method"><option value="merge">Merge with saved progress</option><option value="replace">Replace saved progress</option></select></label><p id="backup-status" role="status"></p></section>
   <section id="sync" class="backup sync" aria-label="Sync between your devices"></section>
+  </div>
 </main>
 <footer class="wrap"><p id="course-title"></p><p>Content: Learners' Handbook of Tajweed (Intermediate), Drs. Islam Fekry</p><p>Qurʾān text: <a href="https://tanzil.net">Tanzil Project</a></p><p>Recitation: Maḥmūd Khalīl al-Ḥuṣarī (Muʿallim, teaching recitation), audio from <a href="https://everyayah.com">EveryAyah.com</a></p><p id="offline-status" role="status"></p></footer>
 </body></html>

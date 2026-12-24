@@ -27,7 +27,7 @@ export function createSyncPanel({ el, button, sync }, { panel, note, replace }) 
   const link = (text, href) => { const a = el('a', text); a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; };
   const status = el('p'); status.id = 'sync-status'; status.setAttribute('role', 'status');
   const body = el('div'); panel.append(el('h2', 'Sync between your devices'), status, body);
-  const problem = el('p'), open = button('Open sync settings', () => { panel.scrollIntoView(); }); note.append(problem, open);
+  const problem = el('p'), open = button('Open sync settings', () => { document.querySelector('[data-mode=progress]').click(); panel.scrollIntoView(); }); note.append(problem, open);
   function line(s) {
     const last = s.last ? `Last synced: ${syncTime(s.last)}.` : 'Not synced yet.';
     if (!s.on) return 'Off on this device. Your answers are saved here only.';

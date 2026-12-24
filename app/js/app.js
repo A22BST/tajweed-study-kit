@@ -11,7 +11,7 @@ import { buildDaily, migrateProgress, emptyProgress, inScope, shuffle, record, o
 import { parseRef, validClip, clipKey, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
 const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
-const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { $('backup-status').textContent = 'Storage unavailable. Export progress before leaving.'; } };
+const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { const message = 'Storage unavailable. Export progress (under Progress) before leaving.'; $('backup-status').textContent = message; $('errors').textContent = message; } };
 const root = new URL(new URLSearchParams(location.search).get('root') || '../courses', location.href);
 root.pathname = root.pathname.replace(/\/?$/, '/');
 if (root.origin !== location.origin) throw new Error('Content root must be on this site.');
@@ -220,9 +220,19 @@ function start() {
 }
 function advance() { pos++; flipped = false; answered = false; render(); }
 function render() { discussion.begin(); draw(); discussion.end(); }
+// Five entries; Learn and Practise have a second row and reopen the screen used last there.
+const GROUPS = { daily: 'today', rules: 'learn', sheet: 'learn', cards: 'practise', quiz: 'practise', spot: 'practise', test: 'practise', practice: 'practise', mistakes: 'practise', exercises: 'homework', progress: 'progress' };
+const lastIn = { learn: 'rules', practise: 'cards' };
+function showMenu() {
+  const group = GROUPS[mode];
+  if (lastIn[group]) lastIn[group] = mode;
+  document.querySelectorAll('[data-mode], [data-group]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.group ? b.dataset.group === group : b.dataset.mode === mode)));
+  document.querySelectorAll('.submenu').forEach(n => { n.hidden = n.dataset.for !== group; });
+  $('progress-extras').hidden = group !== 'progress';
+}
 function draw() {
   const area = $('study'); area.replaceChildren(); stats(); noTts = false;
-  document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
+  showMenu();
   if (mode === 'rules') { reference.render(area); return; }
   if (mode === 'cards' && ruleFilter) { const banner = el('div', undefined, 'rule-banner'); textBlock(banner, `Rule: ${ruleFilter.name} · ${cardPool().length} cards from all chapters`); banner.append(button('Back to my chapters', () => { ruleFilter = null; start(); })); area.append(banner); }
   if (mode === 'sheet') { renderSheet(area); return; }
@@ -683,6 +693,11 @@ lookalike = createLookalike({ el, button, textBlock, rich, player, audioOk,
 for (const id of ['scope', 'from', 'chapter', 'symbols']) $(id).onchange = () => { if (id !== 'symbols') prepare.reset(); ruleFilter = null; updateScope(id); remember(); start(); };
 $('course').onchange = () => loadCourse($('course').value);
 document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { mode = b.dataset.mode; start(); });
+for (const b of document.querySelectorAll('[data-group]:not([data-mode])')) b.onclick = () => {
+  const group = b.dataset.group;
+  mode = group === 'learn' && document.querySelector('[data-mode=rules]').hidden ? 'sheet' : lastIn[group];
+  showMenu(); start();
+};
 function theme(value) { if (value) document.documentElement.dataset.theme = value; const dark = value ? value === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches; $('theme').textContent = dark ? 'Light mode' : 'Dark mode'; $('theme').setAttribute('aria-pressed',String(dark)); }
 theme(read('tsk:theme'));
 $('theme').onclick = () => { const next = $('theme').getAttribute('aria-pressed') === 'true' ? 'light' : 'dark'; theme(next); write('tsk:theme',next); };

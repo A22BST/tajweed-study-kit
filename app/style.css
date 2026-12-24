@@ -50,3 +50,5 @@ textarea{display:block;width:100%;font:inherit;color:var(--ink);background:var(-
 .sync-note:not([hidden]){border-left:3px solid var(--bad);background:var(--badbg);padding:10px 14px;margin:16px 0;font-size:14px}.sync-note p{margin:0 0 8px}
 .sync .actions>*{flex:1 1 150px}
 .says{margin:6px 0 10px;text-align:right;color:var(--muted)}.says-label{display:block;text-align:left;font-size:13px;font-weight:600}summary.says-label{display:list-item;cursor:pointer;min-height:40px;padding:8px 0}.recite-block .says .says-text{display:block;font-size:23px;line-height:2.1}.says-shown{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:.55em}.recite-block:has(.recite-row>.recite:first-child[hidden]) .says{display:none}
+.submenu{margin:-10px 0 18px}.submenu[hidden]{display:none}.submenu button{font-size:13px;min-width:96px;border-radius:999px}
+.menu{gap:5px}.menu button{flex:1 1 0;min-width:0;padding:9px 1px;font-size:13px}
