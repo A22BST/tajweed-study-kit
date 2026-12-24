@@ -163,8 +163,8 @@
           {
             "type": "callout",
             "tone": "info",
-            "title": "Nūn Quṭnī.",
-            "text": "Urdu and Turkish Muṣḥafs mark case 1 with a small nūn on the tanwīn (qawmanil-lāhu). The Arabic Muṣḥaf has no such sign: add the kasrah yourself."
+            "title": "No sign for case 1.",
+            "text": "The Muṣḥaf does not mark tanwīn + Hamzat al-Waṣl: add the kasrah to the tanwīn's nūn yourself (qawmanil-lāhu)."
           }
         ]
       },
@@ -341,45 +341,6 @@
         "cases"
       ],
       "source": "p. 148",
-      "step": 1
-    },
-    {
-      "id": "ch13-c025",
-      "rules": [
-        "sakinain-tanwin-kasrah"
-      ],
-      "front": {
-        "ar": "",
-        "en": "What is the Nūn Quṭnī?"
-      },
-      "back": {
-        "ar": "",
-        "en": "The name used in **Urdu and Turkish Muṣḥafs** for case 1 (tanwīn + Hamzat al-Waṣl), shown as a **small nūn on top of the tanwīn**."
-      },
-      "tags": [
-        "nun-qutni"
-      ],
-      "source": "p. 150",
-      "step": 1
-    },
-    {
-      "id": "ch13-c043",
-      "rules": [
-        "sakinain-tanwin-kasrah"
-      ],
-      "front": {
-        "ar": "بًۨ",
-        "en": "Small nūn written with a tanwīn (Urdu/Turkish Muṣḥaf)"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Nūn Quṭnī**: tanwīn followed by Hamzat al-Waṣl. Add a **kasrah** to the tanwīn's nūn and drop the hamzah (not printed in the Arabic Muṣḥaf)."
-      },
-      "tags": [
-        "symbol",
-        "nun-qutni"
-      ],
-      "source": "p. 150",
       "step": 1
     },
     {
@@ -1184,14 +1145,14 @@
       ],
       "front": {
         "ar": "",
-        "en": "Does the Arabic Muṣḥaf print the Nūn Quṭnī?"
+        "en": "Does the Muṣḥaf mark tanwīn before Hamzat al-Waṣl with a sign?"
       },
       "back": {
         "ar": "",
         "en": "**No.** You must recognise tanwīn + Hamzat al-Waṣl yourself and add the kasrah."
       },
       "tags": [
-        "nun-qutni"
+        "tanwin-kasrah"
       ],
       "source": "p. 150",
       "step": 4
@@ -1311,34 +1272,6 @@
       "correct": 0,
       "explanation": "A consonant is any letter free from the three short vowels, whether it shows a sukūn or no symbol at all (like Madd letters).",
       "source": "p. 148",
-      "step": 1
-    },
-    {
-      "id": "ch13-q016",
-      "rules": [
-        "sakinain-tanwin-kasrah"
-      ],
-      "prompt": {
-        "en": "What is the Nūn Quṭnī?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "A small nūn on the tanwīn in Urdu/Turkish Muṣḥafs, marking tanwīn + Hamzat al-Waṣl"
-        },
-        {
-          "en": "The small mīm sign for Iqlāb"
-        },
-        {
-          "en": "A nūn with shaddah read with ghunnah"
-        },
-        {
-          "en": "A printed kasrah on the final nūn of man before Hamzat al-Waṣl"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Nūn Quṭnī is the name given in Urdu and Turkish Muṣḥafs to the tanwīn + Hamzat al-Waṣl case; the Arabic Muṣḥaf does not print it.",
-      "source": "p. 150",
       "step": 1
     },
     {
@@ -1611,7 +1544,7 @@
           "en": "The Muṣḥaf already adjusted the tashkīl to prevent two sākins"
         },
         {
-          "en": "It is a Nūn Quṭnī you must add"
+          "en": "You must add it yourself: the Muṣḥaf does not print it"
         },
         {
           "en": "Tanwīn always becomes kasrah"
@@ -2254,34 +2187,6 @@
       "step": 4
     },
     {
-      "id": "ch13-q032",
-      "rules": [
-        "sakinain-tanwin-kasrah"
-      ],
-      "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: a small nūn written with a tanwīn. How do you read it?",
-        "ar": "بًۨ"
-      },
-      "options": [
-        {
-          "en": "Nūn Quṭnī: the tanwīn's nūn with kasrah"
-        },
-        {
-          "en": "Iqlāb: as mīm"
-        },
-        {
-          "en": "Iẓhār: a plain tanwīn"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Tanwīn before Hamzat al-Waṣl: the two sākin letters meet, so the nūn takes a kasrah.",
-      "step": 4,
-      "tags": [
-        "symbol"
-      ],
-      "source": "pp. 149-150"
-    },
-    {
       "id": "ch13-q033",
       "rules": [
         "sakinain-same-word",
@@ -2646,7 +2551,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "Tanwīn fatḥ before Hamzat al-Waṣl: its nūn takes a kasrah (the Nūn Quṭnī case): qawmanil-lāhu.",
+      "explanation": "Tanwīn fatḥ before Hamzat al-Waṣl: its nūn takes a kasrah: qawmanil-lāhu.",
       "source": "p. 149",
       "step": 3
     },

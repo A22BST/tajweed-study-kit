@@ -236,7 +236,7 @@
       "ar": "الْوَقْفُ الْمُتَعَانِقُ",
       "translit": "al-waqf al-mutaʿāniq",
       "what": "A pair of three-dot signs ـۛ … ـۛ close together: you must stop at **one** of them, but **not both**.",
-      "when": "When two three-dot signs ـۛ appear near each other, as on رَيْبَ and فِيهِ in Al-Baqarah 2. More common in Urdu/Turkish Muṣḥafs than Arabic ones.",
+      "when": "When two three-dot signs ـۛ appear near each other, as on رَيْبَ and فِيهِ in Al-Baqarah 2.",
       "sound": "Choose one of the two places. If you stop at the first, read through the second; if you read through the first, stop at the second.",
       "mistake": "Stopping at both signs. Each single stop gives a correct meaning (\"no doubt; in it is guidance\" or \"in which there is no doubt; it is guidance\").",
       "example": {
@@ -281,7 +281,7 @@
       "ar": "لَا",
       "translit": "lā",
       "what": "A small لا ـۙ means **you must not end** your recitation (or go to rukūʿ) at this point: the meaning is not complete yet.",
-      "when": "When ـۙ stands after a word inside an āyah, or above an āyah-end circle (e.g. Al-Māʿūn 4). Urdu/Turkish Muṣḥafs often put لا on the āyah sign (p. 26); some Arabic Muṣḥafs do not print it.",
+      "when": "When ـۙ stands after a word inside an āyah, or above an āyah-end circle (e.g. Al-Māʿūn 4). Some Muṣḥafs do not print it.",
       "sound": "You may pause here for a breath and then go on; at an āyah end, stopping stays the sunnah. Never end your recitation here, and never start a new recitation right after it (p. 32).",
       "mistake": "Confusing pausing with ending: ending at Al-Māʿūn 4 leaves \"Woe to those who pray\", the wrong message, prohibited if deliberate. The poster (p. 28) says \"do not stop\", but the text means \"do not end\".",
       "example": {
@@ -1857,7 +1857,7 @@
       "ar": "هَمْزَةُ الْوَصْلِ",
       "translit": "hamzat al-waṣl",
       "what": "The 'connecting hamzah' at the start of a word: pronounced **only when you start** at its word with nothing said before the ٱ, and **completely dropped** otherwise (after the word before, or after a prefix such as وَ or بِ).",
-      "when": "An alif with a small ص on top and no vowel mark: ٱ. It occurs only at the beginning of a word, never in the middle or at the end; most often in the definite article ٱلْ. (Urdu and Turkish Muṣḥafs leave out the small ص.)",
+      "when": "An alif with a small ص on top and no vowel mark: ٱ. It occurs only at the beginning of a word, never in the middle or at the end; most often in the definite article ٱلْ.",
       "sound": "Reading on: skip the ٱ and join the previous word straight to the next letter: ḥajja l-bayta, awi ʿtamara. Starting at the word: say it as a hamzah with the start vowel the book gives (fatḥah, kasrah or ḍammah). The same when a prefix is written before it: وَٱلشَّمْسِ = wa-sh-shamsi (p. 79).",
       "example": {
         "item": "ch06-s017",
@@ -2305,7 +2305,7 @@
       "translit": "iẓhār",
       "what": "**Manifestation**: the nūn sākinah or tanwīn is pronounced clearly as a normal /n/, without prolonging or shortening it.",
       "when": "Nūn sākinah or tanwīn followed by one of the six throat letters ء ه ع ح غ خ, in the same word or the next. Also the four exception words دُنْيَا، صِنْوَان، قِنْوَان، بُنْيَان, where ي or و follows the nūn inside the word (p. 94).",
-      "sound": "A plain /n/ with no ghunnah, then the next letter: wa min ʾahli, muʾminun khayrun. Arabic Muṣḥaf cue: a sukūn on the nūn (نْ), tanwīn marks stacked.",
+      "sound": "A plain /n/ with no ghunnah, then the next letter: wa min ʾahli, muʾminun khayrun. Muṣḥaf cue: a sukūn on the nūn (نْ), tanwīn marks stacked.",
       "example": {
         "item": "ch08-s001",
         "quran": "9:101",
@@ -2314,7 +2314,7 @@
         "translit": "wa min ʾahli",
         "note": "Nūn sākinah before أ, a throat letter."
       },
-      "mistake": "Do not add ghunnah or merge the nūn: the throat letters are too far from the tongue tip (p. 89). In an Arabic Muṣḥaf, a bare ن or staggered tanwīn marks are never Iẓhār (p. 90); Urdu/Turkish Muṣḥafs do not show this difference.",
+      "mistake": "Do not add ghunnah or merge the nūn: the throat letters are too far from the tongue tip (p. 89). In the Muṣḥaf, a bare ن or staggered tanwīn marks are never Iẓhār (p. 90).",
       "source": "pp. 89-90",
       "deep": {
         "steps": [
@@ -2880,7 +2880,7 @@
       "chapter": 9,
       "name": "Iẓhār of Mīm Sākinah",
       "what": "**Manifestation**: the mīm sākinah is said clearly, like English /m/, with no extended ghunnah.",
-      "when": "Mīm sākinah followed by any letter except ب and م. The Arabic Muṣḥaf writes the sukūn sign on it (مْ): ٱلْحَمْدُ، كُنتُمْ صَٰدِقِينَ.",
+      "when": "Mīm sākinah followed by any letter except ب and م. The Muṣḥaf writes the sukūn sign on it (مْ): ٱلْحَمْدُ، كُنتُمْ صَٰدِقِينَ.",
       "sound": "Close the lips for a normal /m/ and move straight on, with no elongation: al-ḥamdu, kuntum ṣādiqīn.",
       "example": {
         "item": "ch09-s007",
@@ -3947,7 +3947,7 @@
       "chapter": 13,
       "name": "Tanwīn before Hamzat al-Waṣl",
       "what": "Tanwīn is a nūn sākinah. Before Hamzat al-Waṣl it meets a sākin letter, so you **add a kasrah** to that nūn.",
-      "when": "A word ends in tanwīn (ـٌ ـٍ ـً), the next word starts with Hamzat al-Waṣl ٱ, and you read on: نُوحٌ ٱبْنَهُۥ، يَوْمَئِذٍ ٱلْحَقُّ، قَوْمًا ۙ ٱللَّهُ. Urdu and Turkish Muṣḥafs mark it with a small nūn (Nūn Quṭnī, p. 150); the Arabic Muṣḥaf has no sign.",
+      "when": "A word ends in tanwīn (ـٌ ـٍ ـً), the next word starts with Hamzat al-Waṣl ٱ, and you read on: نُوحٌ ٱبْنَهُۥ، يَوْمَئِذٍ ٱلْحَقُّ، قَوْمًا ۙ ٱللَّهُ. The Muṣḥaf has no sign for it.",
       "sound": "Say the tanwīn's nūn with kasrah and join it to the sākin letter after the dropped hamzah: nūḥunib-nahū, qawmanil-lāhu.",
       "mistake": "Every tanwīn (ḍamm, fatḥ or kasr) takes kasrah. Do not drop the tanwīn as if it were a Madd letter, and do not pronounce the hamzah. If you stop on the first word, nothing meets.",
       "example": {

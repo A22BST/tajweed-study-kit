@@ -5,10 +5,10 @@
   "sheet": {
     "kicker": "TAJWEED / CHAPTER 02",
     "title": "Read the signs, not just the letters.",
-    "subtitle": "Stopping signs, Uthmānī Codex signs, other signs and the extra Urdu/Turkish signs · Book pp. 9-30",
+    "subtitle": "Stopping signs, Uthmānī Codex signs and other signs · Book pp. 9-30",
     "coreIdeaLabel": "THE ONE IDEA TO REMEMBER",
     "coreIdea": "**Stopping signs** tell you where to stop, pause or keep going. **Uthmānī Codex signs** tell you how to pronounce a word, and they are **never optional**: skipping one skips a sound of the Qurʾān (a clear mistake).",
-    "coreIdeaNote": "Placement comes from the scholars' ijtihād, so Muṣḥafs differ (Urdu/Turkish ones carry more signs); the meaning never changes.",
+    "coreIdeaNote": "Placement comes from the scholars' ijtihād, so Muṣḥafs differ; the meaning never changes.",
     "sections": [
       {
         "heading": "1. Stopping signs",
@@ -141,9 +141,8 @@
         "note": "A letter with no sign at all is also sākin (An-Nisāʾ 78). Never confuse the round zero with the oval zero."
       },
       {
-        "heading": "3-4. Other signs, and Urdu/Turkish-only signs",
-        "bookPages": "22-26",
-        "note": "Rows from ع down: Urdu/Turkish Muṣḥafs only.",
+        "heading": "3. Other signs",
+        "bookPages": "22",
         "blocks": [
           {
             "type": "table",
@@ -160,22 +159,6 @@
               [
                 "۞",
                 "**Do nothing**: new ḥizb quarter (1/8 juzʾ)"
-              ],
-              [
-                "ع",
-                "Rukūʿ: story ends, good place to **end**"
-              ],
-              [
-                "ص · ط · لا on āyah",
-                "May **pause/stop**, but do not **end** there"
-              ],
-              [
-                "ق / ز",
-                "Better **keep going**"
-              ],
-              [
-                "۵",
-                "Āyah end in another qirāʾah: **may stop**"
               ]
             ]
           }
@@ -188,7 +171,7 @@
     "exerciseTips": [
       {
         "title": "Stop is not end",
-        "text": "The Lā sign and the Urdu/Turkish ṣ and ṭ signs allow a pause or breath, but you must not END your recitation (or go to rukūʿ) there."
+        "text": "The Lā sign allows a pause or breath, but you must not END your recitation (or go to rukūʿ) there."
       },
       {
         "title": "Joining decides",
@@ -780,129 +763,6 @@
       ],
       "step": 1,
       "source": "p. 22"
-    },
-    {
-      "id": "ch02-c047",
-      "front": {
-        "ar": "",
-        "en": "Why do Urdu/Turkish Muṣḥafs carry more symbols?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Most of their readers do not understand Arabic, so extra signs help them stop and resume correctly. Some signs exist only there."
-      },
-      "tags": [
-        "urdu-turkish"
-      ],
-      "step": 1,
-      "source": "p. 23"
-    },
-    {
-      "id": "ch02-c048",
-      "front": {
-        "ar": "ع",
-        "en": "Urdu/Turkish Muṣḥaf: meaning of this sign?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Rukūʿ**: a story or teaching ends here, so it is a good place to end your recitation or go to rukūʿ (not mandatory). Seen at the end of short sūrahs in juzʾ 30 and of each Prophet's story."
-      },
-      "tags": [
-        "urdu-turkish",
-        "symbol"
-      ],
-      "step": 1,
-      "source": "p. 23"
-    },
-    {
-      "id": "ch02-c049",
-      "front": {
-        "ar": "ص",
-        "en": "Urdu/Turkish Muṣḥaf: meaning of this sign?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Rukhṣah** (licence to pause): in a long āyah you may pause for breath and continue without repeating, but you must **not end** there."
-      },
-      "tags": [
-        "urdu-turkish",
-        "symbol"
-      ],
-      "step": 1,
-      "source": "p. 24"
-    },
-    {
-      "id": "ch02-c050",
-      "front": {
-        "ar": "",
-        "en": "Urdu/Turkish Muṣḥaf: what do ق and ز mean?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Both the same: a bad spot to stop because the meaning gets weaker, so **better to keep going**."
-      },
-      "tags": [
-        "urdu-turkish",
-        "symbol"
-      ],
-      "step": 1,
-      "source": "p. 24"
-    },
-    {
-      "id": "ch02-c051",
-      "front": {
-        "ar": "ط",
-        "en": "Urdu/Turkish Muṣḥaf: meaning of this sign?"
-      },
-      "back": {
-        "ar": "",
-        "en": "End of a sentence: **better to stop** (what follows is not grammatically tied to it), but do **not end** there, because important information follows."
-      },
-      "tags": [
-        "urdu-turkish",
-        "symbol"
-      ],
-      "step": 1,
-      "source": "pp. 24-25"
-    },
-    {
-      "id": "ch02-c052",
-      "front": {
-        "ar": "",
-        "en": "Urdu/Turkish Muṣḥaf: a ۵ sign inside an āyah (e.g. Al-Fātiḥah 7 after عَلَيْهِمْ). Meaning?"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Qirāʾah difference**: an āyah end in another of the ten qirāʾāt (e.g. Warsh ʿan Nāfiʿ). Treat it like an āyah sign: you may stop and continue after it."
-      },
-      "tags": [
-        "urdu-turkish",
-        "symbol"
-      ],
-      "step": 1,
-      "source": "pp. 25-26"
-    },
-    {
-      "id": "ch02-c053",
-      "rules": [
-        "la-no-end",
-        "ayah-end-stop"
-      ],
-      "front": {
-        "ar": "",
-        "en": "Urdu/Turkish Muṣḥaf: an āyah sign with لا on top. What may you do?"
-      },
-      "back": {
-        "ar": "",
-        "en": "Stop there as usual (sunnah), but do **not end** your recitation or go to rukūʿ. In Al-Layl 1-10 you may end only at āyah 7 or 10."
-      },
-      "tags": [
-        "urdu-turkish",
-        "la",
-        "symbol"
-      ],
-      "step": 1,
-      "source": "p. 26"
     },
     {
       "id": "ch02-c058",
@@ -1729,11 +1589,11 @@
       "id": "ch02-c003",
       "front": {
         "ar": "",
-        "en": "Your Muṣḥaf places symbols differently from an Urdu one. Problem?"
+        "en": "Your Muṣḥaf places symbols differently from another one. Problem?"
       },
       "back": {
         "ar": "",
-        "en": "No. Placement is scholarly ijtihād (more signs help non-Arab readers; schools differ). The differences **do not affect the meaning**."
+        "en": "No. Placement is scholarly ijtihād, and schools differ. The differences **do not affect the meaning**."
       },
       "tags": [
         "orientation",
@@ -1843,61 +1703,6 @@
       ],
       "step": 4,
       "source": "p. 20"
-    },
-    {
-      "id": "ch02-c074",
-      "front": {
-        "ar": "ق",
-        "en": "Also written ز"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Better keep going** (Urdu/Turkish Muṣḥaf) -- stopping weakens the meaning. ز means the same."
-      },
-      "step": 4,
-      "tags": [
-        "symbol",
-        "urdu"
-      ],
-      "source": "p. 24"
-    },
-    {
-      "id": "ch02-c075",
-      "front": {
-        "ar": "۵",
-        "en": ""
-      },
-      "back": {
-        "ar": "",
-        "en": "**Āyah end in another qirāʾah** (Urdu/Turkish Muṣḥaf) -- you may stop and continue, as at an āyah end."
-      },
-      "step": 4,
-      "tags": [
-        "symbol",
-        "urdu"
-      ],
-      "source": "pp. 25-26"
-    },
-    {
-      "id": "ch02-c076",
-      "rules": [
-        "la-no-end",
-        "ayah-end-stop"
-      ],
-      "front": {
-        "ar": "ـۙ",
-        "en": "Written on top of an āyah circle"
-      },
-      "back": {
-        "ar": "",
-        "en": "**Lā on an āyah end** (Urdu/Turkish Muṣḥaf) -- stop there as usual, but do **not end** your recitation."
-      },
-      "step": 4,
-      "tags": [
-        "symbol",
-        "urdu"
-      ],
-      "source": "p. 26"
     },
     {
       "id": "ch02-c079",
@@ -2286,172 +2091,6 @@
       "explanation": "1 juzʾ = 2 ḥizb, 1 ḥizb = 4 quarters, so 8 quarters (the poster: end of 1/8 juzʾ).",
       "step": 1,
       "source": "p. 22"
-    },
-    {
-      "id": "ch02-q032",
-      "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: ع above an āyah end means:"
-      },
-      "options": [
-        {
-          "en": "End of a story/teaching: good place to end or go to rukūʿ"
-        },
-        {
-          "en": "You must stop"
-        },
-        {
-          "en": "Qirāʾah difference"
-        },
-        {
-          "en": "Pronounce ʿayn"
-        }
-      ],
-      "correct": 0,
-      "explanation": "ع stands for rukūʿ; ending there is good but not mandatory.",
-      "step": 1,
-      "source": "p. 23",
-      "tags": [
-        "symbol"
-      ]
-    },
-    {
-      "id": "ch02-q033",
-      "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: ص means:"
-      },
-      "options": [
-        {
-          "en": "Better to continue (ṣila)"
-        },
-        {
-          "en": "Licence to pause for breath, but do not end"
-        },
-        {
-          "en": "You must stop"
-        },
-        {
-          "en": "End of a story"
-        }
-      ],
-      "correct": 1,
-      "explanation": "ص = rukhṣah: you may pause and continue without repeating, but the meaning is not complete, so do not end.",
-      "step": 1,
-      "source": "p. 24",
-      "tags": [
-        "symbol"
-      ]
-    },
-    {
-      "id": "ch02-q035",
-      "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: ق or ز means:"
-      },
-      "options": [
-        {
-          "en": "Better to stop"
-        },
-        {
-          "en": "Better to keep going"
-        },
-        {
-          "en": "Licence to pause"
-        },
-        {
-          "en": "Qirāʾah difference"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Both mark a bad spot to stop: the meaning gets weaker.",
-      "step": 1,
-      "source": "p. 24",
-      "tags": [
-        "symbol"
-      ]
-    },
-    {
-      "id": "ch02-q034",
-      "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: ط means:"
-      },
-      "options": [
-        {
-          "en": "You must stop and end there"
-        },
-        {
-          "en": "Better to keep going"
-        },
-        {
-          "en": "Better to stop, but do not end there"
-        },
-        {
-          "en": "Pronounce ṭāʾ"
-        }
-      ],
-      "correct": 2,
-      "explanation": "ط ends a sentence, so stopping is better, but more important information follows, so do not end.",
-      "step": 1,
-      "source": "pp. 24-25",
-      "tags": [
-        "symbol"
-      ]
-    },
-    {
-      "id": "ch02-q036",
-      "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: a ۵ sign inside an āyah means:"
-      },
-      "options": [
-        {
-          "en": "Silent letter"
-        },
-        {
-          "en": "An āyah end in another qirāʾah: you may stop there"
-        },
-        {
-          "en": "You must stop"
-        },
-        {
-          "en": "Do nothing"
-        }
-      ],
-      "correct": 1,
-      "explanation": "It marks where another of the ten qirāʾāt (e.g. Warsh) ends an āyah, so treat it like an āyah sign.",
-      "step": 1,
-      "source": "p. 25",
-      "tags": [
-        "symbol"
-      ]
-    },
-    {
-      "id": "ch02-q037",
-      "rules": [
-        "la-no-end",
-        "ayah-end-stop"
-      ],
-      "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: an āyah sign topped with لا means:"
-      },
-      "options": [
-        {
-          "en": "Never stop at this āyah end"
-        },
-        {
-          "en": "Stop as usual, but do not end or go to rukūʿ"
-        },
-        {
-          "en": "You must stop and end"
-        },
-        {
-          "en": "A new ḥizb quarter"
-        }
-      ],
-      "correct": 1,
-      "explanation": "Stopping at āyah ends stays sunnah; لا only forbids ending the recitation there.",
-      "step": 1,
-      "source": "p. 26",
-      "tags": [
-        "symbol"
-      ]
     },
     {
       "id": "ch02-q038",
@@ -2949,7 +2588,7 @@
           "en": "Optional reading aids"
         },
         {
-          "en": "Only for Urdu/Turkish Muṣḥafs"
+          "en": "Only for readers who do not know Arabic"
         },
         {
           "en": "Only relevant when stopping"
@@ -3534,161 +3173,6 @@
       "explanation": "The small wāw is read when joining. Sukūn on the hāʾ is what happens only if you stop.",
       "source": "pp. 16-17",
       "quran": "2:17"
-    },
-    {
-      "id": "ch02-q055",
-      "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: what does this sign mean?",
-        "ar": "ع"
-      },
-      "options": [
-        {
-          "en": "Rukūʿ: a good place to end"
-        },
-        {
-          "en": "Must stop"
-        },
-        {
-          "en": "Do not end here"
-        }
-      ],
-      "correct": 0,
-      "explanation": "ع = rukūʿ: a story or teaching ends.",
-      "step": 4,
-      "tags": [
-        "symbol"
-      ],
-      "source": "p. 23"
-    },
-    {
-      "id": "ch02-q056",
-      "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: what does this sign mean?",
-        "ar": "ص"
-      },
-      "options": [
-        {
-          "en": "May pause for breath; do not end here"
-        },
-        {
-          "en": "Better keep going"
-        },
-        {
-          "en": "Rukūʿ: a good place to end"
-        }
-      ],
-      "correct": 0,
-      "explanation": "ص = rukhṣah, a licence to pause.",
-      "step": 4,
-      "tags": [
-        "symbol"
-      ],
-      "source": "p. 24"
-    },
-    {
-      "id": "ch02-q057",
-      "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: what do both of these signs mean?",
-        "ar": "ق ز"
-      },
-      "options": [
-        {
-          "en": "Better keep going"
-        },
-        {
-          "en": "Better to stop"
-        },
-        {
-          "en": "May pause; do not end here"
-        }
-      ],
-      "correct": 0,
-      "explanation": "ق and ز are the same: stopping there weakens the meaning.",
-      "step": 4,
-      "tags": [
-        "symbol"
-      ],
-      "source": "p. 24",
-      "plain": true
-    },
-    {
-      "id": "ch02-q058",
-      "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: what does this sign mean?",
-        "ar": "ط"
-      },
-      "options": [
-        {
-          "en": "Better to stop, but do not end here"
-        },
-        {
-          "en": "Better keep going"
-        },
-        {
-          "en": "Must stop"
-        }
-      ],
-      "correct": 0,
-      "explanation": "ط = end of a sentence; important information follows.",
-      "step": 4,
-      "tags": [
-        "symbol"
-      ],
-      "source": "pp. 24-25"
-    },
-    {
-      "id": "ch02-q059",
-      "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: what does this sign mean?",
-        "ar": "۵"
-      },
-      "options": [
-        {
-          "en": "Āyah end in another qirāʾah: you may stop and continue"
-        },
-        {
-          "en": "Must stop"
-        },
-        {
-          "en": "Do nothing: a new ḥizb quarter"
-        }
-      ],
-      "correct": 0,
-      "explanation": "۵ marks an āyah end in another riwāyah (e.g. Warsh); treat it like an āyah end.",
-      "step": 4,
-      "tags": [
-        "symbol"
-      ],
-      "source": "p. 25"
-    },
-    {
-      "id": "ch02-q060",
-      "rules": [
-        "la-no-end",
-        "ayah-end-stop"
-      ],
-      "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: لا written on top of an āyah circle. What do you do?",
-        "ar": ""
-      },
-      "options": [
-        {
-          "en": "Stop there as usual, but do not end your recitation"
-        },
-        {
-          "en": "Do not stop there at all"
-        },
-        {
-          "en": "You must end your recitation there"
-        }
-      ],
-      "correct": 0,
-      "explanation": "Stopping at the āyah end is still the Sunnah; you only may not end there (or go to rukūʿ).",
-      "step": 4,
-      "tags": [
-        "symbol"
-      ],
-      "source": "p. 26"
     },
     {
       "id": "ch02-q062",

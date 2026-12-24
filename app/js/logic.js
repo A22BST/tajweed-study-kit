@@ -288,9 +288,9 @@ export function answersText({ chapter, title, discussion, exercises, state, only
   });
   return out.join('\n');
 }
-/** The open mistakes that can be reviewed. Discussion items that no longer exist (the book's questions are now one item each) do not count. */
+/** The open mistakes that can be reviewed. Items that were taken out of a loaded chapter do not count. */
 export function liveMistakes(progress, chapters) {
-  const live = new Map(chapters.map(c => [`ch${String(c.chapter).padStart(2, '0')}-e`, new Set((c.exercises || []).map(x => x.id))]));
+  const live = new Map(chapters.flatMap(c => [['c', c.cards], ['q', c.quiz], ['s', c.spot], ['e', c.exercises]].map(([k, list]) => [`ch${String(c.chapter).padStart(2, '0')}-${k}`, new Set((list || []).map(x => x.id))])));
   return Object.keys(progress.mistakes).filter(id => live.get(id.slice(0, 6))?.has(id) ?? true);
 }
 /** Removes the others from this device's copy. Not used on a merged copy that is sent back: a device with older chapters would put them in again. */

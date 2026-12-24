@@ -630,46 +630,10 @@
       "term": "Rukūʿ",
       "ar": "رُكُوع",
       "translit": "rukūʿ",
-      "meaning": "Bowing in prayer. Urdu/Turkish sign ع: a story or teaching ends here, a good place to end or go to rukūʿ.",
-      "source": "p. 23",
+      "meaning": "Bowing in prayer. Do not end your recitation to go to rukūʿ at a Lā sign (ـۙ).",
+      "source": "p. 13",
       "example": {
-        "ar": "ع"
-      },
-      "chapter": 2
-    },
-    {
-      "id": "rukhsah",
-      "term": "Rukhṣah",
-      "ar": "رُخْصَة",
-      "translit": "rukhṣah",
-      "meaning": "Urdu/Turkish sign ص, \"licence to pause\": in a long āyah, pause for breath and continue without repeating, but do not end there.",
-      "source": "p. 24",
-      "example": {
-        "ar": "ص"
-      },
-      "chapter": 2
-    },
-    {
-      "id": "qaf-zay-sign",
-      "term": "Qāf / Zāy sign",
-      "ar": "ق",
-      "translit": "qāf",
-      "meaning": "Urdu/Turkish signs ق and ز (the same): a weak place to stop because the meaning gets weaker, so better keep going.",
-      "source": "p. 24",
-      "example": {
-        "ar": "ق"
-      },
-      "chapter": 2
-    },
-    {
-      "id": "ta-sign",
-      "term": "Ṭāʾ sign",
-      "ar": "ط",
-      "translit": "ṭāʾ",
-      "meaning": "Urdu/Turkish sign ط: a sentence ends here, so stopping is better, but do not end your recitation: important information follows.",
-      "source": "pp. 24-25",
-      "example": {
-        "ar": "ط"
+        "ar": "رُكُوع"
       },
       "chapter": 2
     },
@@ -678,7 +642,7 @@
       "term": "Qirāʾāt",
       "ar": "قِرَاءَات",
       "translit": "qirāʾāt",
-      "meaning": "The ten confirmed readings of the Qurʾān. In Urdu/Turkish Muṣḥafs ۵ marks an āyah end in another qirāʾah: you may stop there.",
+      "meaning": "The ten confirmed readings of the Qurʾān. They can differ in where an āyah ends.",
       "source": "p. 25",
       "example": {
         "ar": "قِرَاءَات",
@@ -1680,22 +1644,6 @@
         "translit": "wa qālal-ḥamdu",
         "note": "the alif of qālā is dropped when you read on"
       },
-      "chapter": 13
-    },
-    {
-      "id": "nun-qutni",
-      "term": "Nūn Quṭnī",
-      "ar": "النُّونُ الْقُطْنِيَّةُ",
-      "translit": "nūn quṭnī",
-      "meaning": "Name in Urdu and Turkish Muṣḥafs for tanwīn before Hamzat al-Waṣl, marked with a small nūn on the tanwīn. The Arabic Muṣḥaf has no sign.",
-      "source": "p. 150",
-      "example": {
-        "ar": "قَوْمًا ۙ ٱللَّهُ",
-        "quran": "7:164",
-        "translit": "qawmanil-lāhu",
-        "note": "read the tanwīn's nūn with kasrah"
-      },
-      "rule": "sakinain-tanwin-kasrah",
       "chapter": 13
     },
     {

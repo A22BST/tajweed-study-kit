@@ -839,7 +839,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No.** It is the **system used to write each word** (spelling, order of letters). Urdu, Turkish etc. Muṣḥafs look different, but the difference is only aesthetic."
+        "en": "**No.** It is the **system used to write each word** (spelling, order of letters). Muṣḥafs can look different, but the difference is only aesthetic."
       },
       "tags": [
         "uthmani",
@@ -1347,7 +1347,7 @@
       "id": "ch01-q016",
       "step": 4,
       "prompt": {
-        "en": "Several Muṣḥafs (Urdu, Turkish...) print this āyah in very different calligraphy. Their spelling of the words is...",
+        "en": "Several Muṣḥafs print this āyah in very different calligraphy. Their spelling of the words is...",
         "ar": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ"
       },
       "quran": "2:43",

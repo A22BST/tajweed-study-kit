@@ -319,7 +319,7 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "In an Arabic Muṣḥaf, a letter with sukūn appears in which two states?"
+        "en": "In the Muṣḥaf, a letter with sukūn appears in which two states?"
       },
       "back": {
         "ar": "",
@@ -1228,23 +1228,6 @@
       },
       "tags": [
         "exception",
-        "sukun"
-      ],
-      "source": "p. 124"
-    },
-    {
-      "id": "ch11-c010",
-      "step": 4,
-      "front": {
-        "ar": "",
-        "en": "Does the 'no sukūn symbol' sign work the same in every Muṣḥaf?"
-      },
-      "back": {
-        "ar": "",
-        "en": "No -- **Urdu and Turkish Muṣḥafs** apply different rules here. The book follows the Arabic Muṣḥaf."
-      },
-      "tags": [
-        "caution",
         "sukun"
       ],
       "source": "p. 124"

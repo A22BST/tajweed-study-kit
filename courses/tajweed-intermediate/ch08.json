@@ -123,7 +123,7 @@
             "type": "callout",
             "tone": "tip",
             "title": "Iẓhār looks different",
-            "text": "In an Arabic Muṣḥaf, Iẓhār shows a **sukūn on the nūn** (نْ) and **stacked** tanwīn marks. A bare ن or staggered tanwīn = one of the other rules. A **small mīm** on the nūn or next to the tanwīn = **Iqlāb**; do not confuse it with the mīm-shaped **mandatory stop** sign."
+            "text": "In the Muṣḥaf, Iẓhār shows a **sukūn on the nūn** (نْ) and **stacked** tanwīn marks. A bare ن or staggered tanwīn = one of the other rules. A **small mīm** on the nūn or next to the tanwīn = **Iqlāb**; do not confuse it with the mīm-shaped **mandatory stop** sign."
           }
         ]
       },
@@ -411,7 +411,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Iẓhār** of the tanwīn: clear /n/, no ghunnah. Staggered (offset) tanwīn marks are not Iẓhār. Arabic Muṣḥaf only."
+        "en": "**Iẓhār** of the tanwīn: clear /n/, no ghunnah. Staggered (offset) tanwīn marks are not Iẓhār."
       },
       "tags": [
         "symbol",
@@ -695,11 +695,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "How does Iẓhār look in an Arabic Muṣḥaf?"
+        "en": "How does Iẓhār look in the Muṣḥaf?"
       },
       "back": {
         "ar": "",
-        "en": "The nūn shows a **sukūn** (نْ) and the two tanwīn marks are written **stacked**. A bare ن or **staggered** tanwīn marks is not Iẓhār. (Urdu/Turkish Muṣḥafs use one tanwīn shape for all cases.)"
+        "en": "The nūn shows a **sukūn** (نْ) and the two tanwīn marks are written **stacked**. A bare ن or **staggered** tanwīn marks is not Iẓhār."
       },
       "tags": [
         "izhar",
@@ -1968,7 +1968,7 @@
       ],
       "step": 2,
       "prompt": {
-        "en": "In an Arabic Muṣḥaf, which sign tells you a nūn takes Iẓhār?",
+        "en": "In the Muṣḥaf, which sign tells you a nūn takes Iẓhār?",
         "ar": ""
       },
       "options": [
@@ -2795,7 +2795,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Stacked tanwīn is the Iẓhār shape in an Arabic Muṣḥaf.",
+      "explanation": "Stacked tanwīn is the Iẓhār shape in the Muṣḥaf.",
       "step": 3,
       "tags": [
         "symbol"
