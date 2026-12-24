@@ -3635,6 +3635,12 @@
         "Sun Lām",
         "Nūn/Mīm Sākinah"
       ],
+      "labelRules": [
+        "assimilation-identical",
+        "assimilation-similar-full",
+        "lam-shamsiyyah",
+        null
+      ],
       "targets": [
         {
           "at": [
@@ -3686,6 +3692,12 @@
         "Similar letters",
         "Sun Lām",
         "Nūn/Mīm Sākinah"
+      ],
+      "labelRules": [
+        "assimilation-identical",
+        "assimilation-similar-full",
+        "lam-shamsiyyah",
+        null
       ],
       "targets": [
         {
@@ -3739,6 +3751,12 @@
         "Similar letters",
         "Sun Lām",
         "Nūn/Mīm Sākinah"
+      ],
+      "labelRules": [
+        "assimilation-identical",
+        "assimilation-similar-full",
+        "lam-shamsiyyah",
+        null
       ],
       "targets": [],
       "traps": [
@@ -3799,6 +3817,12 @@
         "Sun Lām",
         "Nūn/Mīm Sākinah"
       ],
+      "labelRules": [
+        "assimilation-identical",
+        "assimilation-similar-full",
+        "lam-shamsiyyah",
+        null
+      ],
       "targets": [
         {
           "at": [
@@ -3850,6 +3874,12 @@
         "Similar letters",
         "Sun Lām",
         "Nūn/Mīm Sākinah"
+      ],
+      "labelRules": [
+        "assimilation-identical",
+        "assimilation-similar-full",
+        "lam-shamsiyyah",
+        null
       ],
       "targets": [
         {
@@ -3914,6 +3944,12 @@
         "Similar letters",
         "Sun Lām",
         "Nūn/Mīm Sākinah"
+      ],
+      "labelRules": [
+        "assimilation-identical",
+        "assimilation-similar-full",
+        "lam-shamsiyyah",
+        null
       ],
       "targets": [
         {
@@ -3991,6 +4027,12 @@
         "Sun Lām",
         "Nūn/Mīm Sākinah"
       ],
+      "labelRules": [
+        "assimilation-identical",
+        "assimilation-similar-full",
+        "lam-shamsiyyah",
+        null
+      ],
       "targets": [
         {
           "at": [
@@ -4044,6 +4086,12 @@
         "Sun Lām",
         "Nūn/Mīm Sākinah"
       ],
+      "labelRules": [
+        "assimilation-identical",
+        "assimilation-similar-partial",
+        "lam-shamsiyyah",
+        null
+      ],
       "targets": [
         {
           "at": [
@@ -4058,6 +4106,7 @@
               0
             ]
           ],
+          "rule": "iqlab",
           "label": 3,
           "note": "Before ب: Iqlāb. The key counts it as Nūn Sākinah assimilation."
         },

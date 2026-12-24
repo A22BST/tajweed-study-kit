@@ -3176,6 +3176,10 @@
   "exercises": [
     {
       "id": "ch07-e001",
+      "rules": [
+        "lam-light",
+        "lam-allah-heavy"
+      ],
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
@@ -3542,6 +3546,10 @@
         "Sun Lām",
         "Moon Lām"
       ],
+      "labelRules": [
+        "lam-shamsiyyah",
+        "lam-qamariyyah"
+      ],
       "targets": [
         {
           "at": [
@@ -3663,6 +3671,10 @@
     },
     {
       "id": "ch07-e022",
+      "rules": [
+        "lam-shamsiyyah",
+        "lam-qamariyyah"
+      ],
       "task": "Task 4",
       "kind": "recite",
       "prompt": {

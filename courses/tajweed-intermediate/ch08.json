@@ -4375,6 +4375,13 @@
         "Iqlāb",
         "Ikhfāʾ"
       ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
       "targets": [
         {
           "at": [
@@ -4396,6 +4403,10 @@
     },
     {
       "id": "ch08-e024",
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
       "task": "Task 3.1",
       "kind": "recite",
       "prompt": {
@@ -4448,6 +4459,13 @@
         "Iqlāb",
         "Ikhfāʾ"
       ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
       "targets": [
         {
           "at": [
@@ -4482,6 +4500,9 @@
     },
     {
       "id": "ch08-e025",
+      "rules": [
+        "idgham-ghunnah"
+      ],
       "task": "Task 3.2",
       "kind": "recite",
       "prompt": {
@@ -4536,6 +4557,13 @@
         "Iqlāb",
         "Ikhfāʾ"
       ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
       "targets": [
         {
           "at": [
@@ -4580,6 +4608,10 @@
     },
     {
       "id": "ch08-e026",
+      "rules": [
+        "idgham-ghunnah",
+        "izhar"
+      ],
       "task": "Task 3.3",
       "kind": "recite",
       "prompt": {
@@ -4633,6 +4665,13 @@
         "Idghām without ghunnah",
         "Iqlāb",
         "Ikhfāʾ"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
       ],
       "targets": [
         {
@@ -4689,6 +4728,10 @@
     },
     {
       "id": "ch08-e027",
+      "rules": [
+        "ikhfa",
+        "idgham-ghunnah"
+      ],
       "task": "Task 3.4",
       "kind": "recite",
       "prompt": {
@@ -4743,6 +4786,13 @@
         "Iqlāb",
         "Ikhfāʾ"
       ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
       "targets": [
         {
           "at": [
@@ -4774,6 +4824,10 @@
     },
     {
       "id": "ch08-e028",
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
       "task": "Task 3.5",
       "kind": "recite",
       "prompt": {
@@ -4827,6 +4881,13 @@
         "Idghām without ghunnah",
         "Iqlāb",
         "Ikhfāʾ"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
       ],
       "targets": [
         {
@@ -4883,6 +4944,10 @@
     },
     {
       "id": "ch08-e029",
+      "rules": [
+        "ikhfa",
+        "idgham-ghunnah"
+      ],
       "task": "Task 3.6",
       "kind": "recite",
       "prompt": {
@@ -4937,6 +5002,13 @@
         "Iqlāb",
         "Ikhfāʾ"
       ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
       "targets": [
         {
           "at": [
@@ -4970,6 +5042,10 @@
     },
     {
       "id": "ch08-e030",
+      "rules": [
+        "ikhfa",
+        "iqlab"
+      ],
       "task": "Task 3.7",
       "kind": "recite",
       "prompt": {
@@ -5024,6 +5100,13 @@
         "Iqlāb",
         "Ikhfāʾ"
       ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
       "targets": [
         {
           "at": [
@@ -5045,6 +5128,10 @@
     },
     {
       "id": "ch08-e031",
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
       "task": "Task 3.8",
       "kind": "recite",
       "prompt": {

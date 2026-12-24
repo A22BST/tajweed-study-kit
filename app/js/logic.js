@@ -423,8 +423,121 @@ function mergeDiscussion(a = {}, b = {}) {
   }
   return out;
 }
+/** Step 33, "Practise what I missed". The places of one missed Discussion answer and the rules each one is about.
+ * A tap answer counts only the places that were missed or wrong: the rule of the right label there (a target's own `rule`
+ * wins; an unlabelled item has its `rules`), plus the rule of a wrongly chosen label (the two get mixed up). */
+export function missedPlaces(item, response) {
+  const all = item.rules || [];
+  if (response?.ok) return response.hints > 0 ? [{ rules: all }] : [];
+  if (item.kind !== 'tap' || !response?.marks) return [{ rules: all }];
+  const marks = new Map(response.marks), graded = gradeTap(item, marks), targets = new Map(), out = [];
+  item.targets.forEach(t => t.at.forEach(k => targets.set(tapKey(k), t)));
+  const labelled = Boolean(item.labels && item.labelRules), ruleOf = i => (labelled ? item.labelRules[i] : null) || null;
+  for (const [key, state] of graded.states) {
+    if (state !== 'missed' && state !== 'wrong') continue;
+    const t = targets.get(key), v = marks.get(key);
+    if (!t) { const note = graded.extras.find(x => x.key === key)?.note; out.push({ key, rules: all, extra: true, ...(note && { note }) }); continue; }
+    const right = t.rule ? [t.rule] : labelled ? [ruleOf([t.label].flat()[0])].filter(Boolean) : all;
+    const chose = state === 'wrong' && Number.isInteger(v) ? ruleOf(v) : null;
+    out.push({ key, rules: right, ...(chose && !right.includes(chose) && { chose }), ...(t.note && { note: t.note }) });
+  }
+  return out.length ? out : [{ rules: all }];
+}
+/** What is missed in the Discussion of these chapters, from the latest answer to each question. { rules, other }: rules
+ * sorted by number of misses (an answer that needed hints counts half), then most recent, each
+ * { rule, misses, weak, at, places: [{ item, chapter, key?, weak, chose?, note?, at }], items: [ids], mixedWith: [rules] };
+ * other = missed questions that are about no rule. */
+export function missedRules(progress, chapters) {
+  const rules = new Map(), other = [];
+  const entry = rule => rules.get(rule) || rules.set(rule, { rule, misses: 0, weak: 0, at: 0, places: [], items: [], mixedWith: [] }).get(rule);
+  const link = (a, b) => { const list = entry(a).mixedWith; if (a !== b && !list.includes(b)) list.push(b); };
+  for (const c of chapters) {
+    const state = progress.discussion?.[c.chapter]; if (!state) continue;
+    for (const item of c.exercises || []) {
+      const response = state.responses?.[item.id]?.last;
+      if (response ? response.ok && !(response.hints > 0) : state.answers?.[item.id] !== false) continue;
+      const weak = Boolean(response?.ok), at = response?.at ?? state.last ?? 0;
+      let used = false;
+      for (const place of missedPlaces(item, response)) {
+        for (const rule of new Set([...place.rules, ...(place.chose ? [place.chose] : [])])) {
+          const e = entry(rule); used = true;
+          e[weak ? 'weak' : 'misses']++; e.at = Math.max(e.at, at);
+          e.places.push({ item: item.id, chapter: c.chapter, weak, at, ...(place.key && { key: place.key }), ...(place.chose && { chose: place.chose }), ...(place.note && { note: place.note }), ...(place.extra && { extra: true }) });
+          if (!e.items.includes(item.id)) e.items.push(item.id);
+        }
+        if (place.chose) for (const rule of place.rules) { link(rule, place.chose); link(place.chose, rule); }
+      }
+      if (!used) other.push({ item: item.id, chapter: c.chapter, weak, at });
+    }
+  }
+  const score = e => e.misses + e.weak / 2;
+  return { rules: [...rules.values()].sort((a, b) => score(b) - score(a) || b.at - a.at || a.rule.localeCompare(b.rule)), other: other.sort((a, b) => b.at - a.at) };
+}
+const dayOfPractice = t => { const d = new Date(t); return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); };
+/** One time per calendar day (the latest), the last four days: enough to see two days, and safe to merge in any order. */
+function cleanDays(times) {
+  const days = new Map();
+  for (const t of times) { const d = dayOfPractice(t); days.set(d, Math.max(t, days.get(d) ?? t)); }
+  return [...days.values()].sort((a, b) => a - b).slice(-4);
+}
+/** A missed rule is done when, after the last miss, its new āyāt were all right without hints in sessions on two days. */
+export const ruleDone = (entry, lastMiss) => new Set((entry?.clean || []).filter(t => t > lastMiss).map(dayOfPractice)).size >= 2;
+export const openMissed = (missed, progress) => missed.rules.filter(r => !ruleDone(progress.practice?.[r.rule], r.at));
+/** progress.practice[rule] = { right, total, at, clean: [times], seen: { itemId: time } }. result = { right, total, clean, ids }. */
+export function recordPractice(progress, rule, { right, total, clean, ids = [] }, at = Date.now()) {
+  const e = (progress.practice ??= {})[rule] ??= { right: 0, total: 0, at, clean: [], seen: {} };
+  e.right += right; e.total += total; e.at = at;
+  e.clean = cleanDays(clean ? [...(e.clean || []), at] : e.clean || []);
+  for (const id of ids) (e.seen ??= {})[id] = at;
+  return progress;
+}
+function mergePractice(a = {}, b = {}) {
+  const out = {};
+  for (const rule of [...new Set([...Object.keys(a), ...Object.keys(b)])].sort()) {
+    const x = a[rule] || b[rule], y = b[rule] || a[rule];
+    // The copy with more answers gives the counts, so importing your own backup never counts twice.
+    const more = y.total > x.total || (y.total === x.total && y.right > x.right) ? y : x, seen = {};
+    for (const id of Object.keys({ ...x.seen, ...y.seen }).sort()) seen[id] = Math.max(x.seen?.[id] ?? 0, y.seen?.[id] ?? 0);
+    out[rule] = { right: more.right, total: more.total, at: Math.max(x.at, y.at), clean: cleanDays([...(x.clean || []), ...(y.clean || [])]), seen };
+  }
+  return out;
+}
+/** A session: at most three rules, about ten minutes. */
+export const MISSED = { rules: 3, cards: 3, fresh: 3, other: 2 };
+/** entries = open rules from missedRules (in their order); pools = { cards, spots, quiz, practice, exercises } (arrays).
+ * Per rule: what was missed, the how-to, cards not yet known first, new āyāt to tap (else spot, then quiz items), then
+ * the missed question again. No item twice. Returns { rules: [ids], steps: [{ kind, rule, item?, entry?, check? }] };
+ * check marks the items that decide whether the session counted for the rule. */
+export function buildMissed(entries, pools, progress, { other = [], random = Math.random } = {}) {
+  const used = new Set(), steps = [], byId = new Map((pools.exercises || []).map(x => [x.id, x]));
+  const list = entries.slice(0, MISSED.rules);
+  const take = (from, n) => { const got = []; for (const x of from) { if (got.length >= n) break; if (!used.has(x.id)) { used.add(x.id); got.push(x); } } return got; };
+  const wordCount = x => (x.passages || []).reduce((n, p) => n + p.ar.split(' ').length, 0);
+  for (const entry of list) {
+    const rule = entry.rule, has = x => x.rules?.includes(rule), seen = progress.practice?.[rule]?.seen || {};
+    const mixed = x => entry.mixedWith.some(r => x.rules.includes(r)) ? 0 : 1;
+    steps.push({ kind: 'missed', rule, entry }, { kind: 'howto', rule });
+    const known = x => Number((progress.boxes[x.id]?.box || 1) >= 3);
+    const cards = take(shuffle((pools.cards || []).filter(has), random).sort((a, b) => known(a) - known(b) || stepOf(a) - stepOf(b)), MISSED.cards);
+    for (const item of cards) steps.push({ kind: 'card', rule, item });
+    // New āyāt: both of two mixed-up rules first, then the ones not yet practised, short ones first.
+    const fresh = take(shuffle((pools.practice || []).filter(has), random).sort((a, b) => mixed(a) - mixed(b) || (seen[a.id] || 0) - (seen[b.id] || 0) || wordCount(a) - wordCount(b)), MISSED.fresh)
+      .map(item => ({ kind: 'tap', rule, item, check: true }));
+    for (const [kind, pool] of [['spot', pools.spots], ['quiz', pools.quiz]]) {
+      if (fresh.length >= 2) break;
+      const more = take(shuffle((pool || []).filter(has), random).sort((a, b) => (seen[a.id] || 0) - (seen[b.id] || 0)), MISSED.fresh - fresh.length);
+      for (const item of more) fresh.push({ kind, rule, item, check: true });
+    }
+    steps.push(...fresh);
+    const again = take([...entry.places].sort((a, b) => b.at - a.at).map(p => byId.get(p.item)).filter(Boolean), 1);
+    for (const item of again) steps.push({ kind: 'again', rule, item, ...(!fresh.length && { check: true }) });
+  }
+  for (const item of take(other.map(x => byId.get(x.item)).filter(Boolean), MISSED.other)) steps.push({ kind: 'again', item });
+  return { rules: list.map(x => x.rule), steps };
+}
 /** Older saved progress has no scores: give it an empty map. */
-export const normalizeProgress = p => ({ ...p, scores: p.scores ?? {} });
+export const normalizeProgress = p => ({ ...p, scores: p.scores ?? {},
+  ...(p.practice && { practice: Object.fromEntries(Object.entries(p.practice).map(([rule, e]) => [rule, { ...e, clean: cleanDays(e.clean || []), seen: { ...e.seen } }])) }) });
 /** Whole-word split of text at the occ-th match of word: [before, word, after], or null. Whitespace is kept as is. */
 export function splitWord(text, word, occ = 1) {
   const hay = ` ${text} `, needle = ` ${word} `;
@@ -443,7 +556,7 @@ export function cardStats(cards, progress, now = Date.now()) {
 export function validateProgress(p) {
   const object = x => x && typeof x === 'object' && !Array.isArray(x);
   if (!object(p) || !object(p.boxes) || !object(p.mistakes) || !Array.isArray(p.history)) return false;
-  const id = s => /^ch\d{2}-[cqse]\d{3}$/.test(s);
+  const id = s => /^ch\d{2}-[cqsep]\d{3}$/.test(s), count = v => Number.isInteger(v) && v >= 0;
   const entry = v => object(v) && Number.isInteger(v.score) && Number.isInteger(v.total) && v.total > 0 && v.score >= 0 && v.score <= v.total && Number.isFinite(v.at);
   return Object.entries(p.boxes).every(([k,v]) => id(k) && object(v) && Number.isInteger(v.box) && v.box >= 1 && v.box <= 5 && Number.isFinite(v.due) && v.due >= 0)
     && Object.entries(p.mistakes).every(([k,v]) => id(k) && (v === 0 || v === 1))
@@ -452,6 +565,10 @@ export function validateProgress(p) {
       && Object.entries(kinds).every(([k, v]) => SCORE_KINDS.includes(k) && object(v) && entry(v.last) && entry(v.best)))))
     && (p.lookalike === undefined || (object(p.lookalike) && Object.entries(p.lookalike).every(([letter, v]) => /^[\u0621-\u064A]$/.test(letter) && object(v)
       && Number.isInteger(v.right) && Number.isInteger(v.total) && v.total > 0 && v.right >= 0 && v.right <= v.total && Number.isFinite(v.at))))
+    && (p.practice === undefined || (object(p.practice) && Object.entries(p.practice).every(([rule, v]) => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(rule) && object(v)
+      && count(v.right) && count(v.total) && v.right <= v.total && Number.isFinite(v.at)
+      && (v.clean === undefined || (Array.isArray(v.clean) && v.clean.every(Number.isFinite)))
+      && (v.seen === undefined || (object(v.seen) && Object.entries(v.seen).every(([k, at]) => id(k) && Number.isFinite(at)))))))
     && (p.prepared === undefined || (object(p.prepared) && Object.entries(p.prepared).every(([n, at]) => /^\d+$/.test(n) && Number.isFinite(at))))
     && (p.discussion === undefined || (object(p.discussion) && Object.entries(p.discussion).every(([n, s]) => /^\d+$/.test(n) && object(s)
       && Number.isInteger(s.attempt) && s.attempt >= 1 && object(s.answers)
@@ -472,7 +589,7 @@ export function mergeProgress(a, b) {
   }
   const prepared = { ...a.prepared };
   for (const [n, at] of Object.entries(b.prepared || {})) prepared[n] = Math.max(at, prepared[n] ?? at);
-  return { ...((a.lookalike || b.lookalike) && { lookalike: mergeLookalike(a.lookalike, b.lookalike) }), ...((a.prepared || b.prepared) && { prepared }), boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20), scores,
+  return { ...((a.practice || b.practice) && { practice: mergePractice(a.practice, b.practice) }), ...((a.lookalike || b.lookalike) && { lookalike: mergeLookalike(a.lookalike, b.lookalike) }), ...((a.prepared || b.prepared) && { prepared }), boxes: { ...a.boxes, ...b.boxes }, mistakes: { ...a.mistakes, ...b.mistakes }, history: [...a.history, ...b.history].sort((x,y) => x.at-y.at).slice(-20), scores,
     ...((a.discussion || b.discussion) && { discussion: mergeDiscussion(a.discussion, b.discussion) }) };
 }
 /** Release A2: ch00/ch17 were dissolved into book chapters. Rewrites old item ids in boxes and mistakes through map (courses/<id>/idmap.json),

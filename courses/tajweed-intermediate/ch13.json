@@ -3130,6 +3130,11 @@
     },
     {
       "id": "ch13-e009",
+      "rules": [
+        "stop-tanwin-fath",
+        "wasl-start-kasrah",
+        "qalqalah-major"
+      ],
       "task": "Challenge 1",
       "kind": "choice",
       "prompt": {
@@ -3166,6 +3171,9 @@
     },
     {
       "id": "ch13-e010",
+      "rules": [
+        "sakinain-tanwin-kasrah"
+      ],
       "task": "Challenge 1",
       "kind": "choice",
       "prompt": {
@@ -3202,6 +3210,11 @@
     },
     {
       "id": "ch13-e013",
+      "rules": [
+        "sakinain-tanwin-kasrah",
+        "stop-tanwin-fath",
+        "wasl-start-kasrah"
+      ],
       "task": "Challenge 1",
       "kind": "self",
       "prompt": {

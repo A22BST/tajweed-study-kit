@@ -3304,6 +3304,12 @@
         "Hamzat al-Qaṭʿ with ḍammah",
         "Hamzat al-Waṣl"
       ],
+      "labelRules": [
+        "hamzat-qat",
+        "hamzat-qat",
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
       "targets": [
         {
           "at": [
@@ -3573,6 +3579,10 @@
         "Hamzat al-Qaṭʿ",
         "Hamzat al-Waṣl"
       ],
+      "labelRules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
       "targets": [
         {
           "at": [
@@ -3734,6 +3744,10 @@
     },
     {
       "id": "ch06-e026",
+      "rules": [
+        "hamzat-wasl",
+        "hamzat-qat"
+      ],
       "task": "Task 2",
       "kind": "recite",
       "prompt": {
@@ -3901,6 +3915,11 @@
         "Fatḥah",
         "Kasrah",
         "Ḍammah"
+      ],
+      "labelRules": [
+        "wasl-start-fathah",
+        "wasl-start-kasrah",
+        "wasl-start-dammah"
       ],
       "targets": [
         {

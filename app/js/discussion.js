@@ -171,6 +171,7 @@ export function createDiscussion(ctx) {
     if (navigator.share) send.append(button('Share as text', async () => { try { await navigator.share({ text: text() }); } catch (e) { if (e?.name !== 'AbortError') { out.textContent = text(); await copy(out.textContent, out, status); } } }));
     send.append(button('Copy as text', () => { out.textContent = text(); copy(out.textContent, out, status); }));
     area.append(row, send, status, out);
+    if (ctx.missedIn(n)) area.append(button('Practise what I missed', () => ctx.practise(n), 'primary practise-missed'));
     let count = 0;
     for (const task of data.discussion.tasks) {
       const box = el('section', undefined, 'review-task');
@@ -266,6 +267,7 @@ export function createDiscussion(ctx) {
     summary.append(el('h3', `${task.task} done`), el('p', resultLine(t)), el('p', chapterLine(s), s.complete ? 'chapter-state complete' : 'chapter-state'));
     if (s.optional) summary.append(el('p', challengeLine(s), 'subtle'));
     area.append(summary);
+    if (ctx.missedIn(n, task.items)) area.append(button('Practise what I missed', () => ctx.practise(n), 'practise-missed'));
     let next = s.tasks.findIndex(x => !x.done && !x.optional);
     if (next < 0) next = s.tasks.findIndex(x => !x.done);
     if (next >= 0) area.append(button(`Next: ${s.tasks[next].task}${s.tasks[next].optional ? ' (optional)' : ''}`, () => open(n, next), 'primary'));

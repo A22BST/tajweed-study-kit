@@ -2890,6 +2890,10 @@
     },
     {
       "id": "ch10-e012",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
       "task": "Task 2",
       "kind": "tap",
       "prompt": {
@@ -2917,6 +2921,7 @@
               1
             ]
           ],
+          "rule": "qalqalah-minor",
           "note": "Original sukūn."
         },
         {
@@ -2927,6 +2932,7 @@
               5
             ]
           ],
+          "rule": "qalqalah-major",
           "note": "Temporary sukūn, when you stop."
         }
       ],
@@ -2940,6 +2946,10 @@
     },
     {
       "id": "ch10-e013",
+      "rules": [
+        "qalqalah-major",
+        "qalqalah-minor"
+      ],
       "task": "Task 2",
       "kind": "choice",
       "prompt": {

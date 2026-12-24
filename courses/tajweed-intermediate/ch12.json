@@ -5514,6 +5514,11 @@
         "Light (Tarqīq state)",
         "Can be both heavy and light"
       ],
+      "labelRules": [
+        null,
+        null,
+        null
+      ],
       "targets": [
         {
           "at": [
@@ -5523,6 +5528,7 @@
               2
             ]
           ],
+          "rule": "alif-light",
           "label": 1,
           "name": "The alif after the ʿayn",
           "note": "Light (ا). In the print the colour sits on the lām-alif shape; the row is labelled ا."
@@ -5535,6 +5541,7 @@
               0
             ]
           ],
+          "rule": "heavy-letters",
           "label": 0,
           "name": "The khāʾ",
           "note": "Heavy (خ)."
@@ -5547,6 +5554,7 @@
               2
             ]
           ],
+          "rule": "lam-allah-heavy",
           "label": 0,
           "name": "The lām",
           "note": "Heavy (ل)."
@@ -5559,6 +5567,7 @@
               1
             ]
           ],
+          "rule": "lam-allah-light",
           "label": 1,
           "name": "The lām",
           "note": "Light (ل)."
@@ -5571,6 +5580,7 @@
               0
             ]
           ],
+          "rule": "ra-light",
           "label": 1,
           "name": "The rāʾ",
           "note": "Light (ر)."
@@ -5583,6 +5593,7 @@
               1
             ]
           ],
+          "rule": "ra-heavy",
           "label": 0,
           "name": "The rāʾ",
           "note": "Heavy (ر)."
@@ -5595,6 +5606,7 @@
               1
             ]
           ],
+          "rule": "ra-heavy",
           "label": 0,
           "name": "The rāʾ",
           "note": "Heavy (ر)."
@@ -5607,6 +5619,7 @@
               1
             ]
           ],
+          "rule": "ra-heavy",
           "label": 0,
           "name": "The rāʾ",
           "note": "Heavy (ر)."
@@ -5619,6 +5632,7 @@
               1
             ]
           ],
+          "rule": "ra-light",
           "label": 2,
           "name": "The rāʾ",
           "note": "Heavy/light (key): فِرْقٍ is a known exception. The heavy ق after the rāʾ itself has a kasrah, which weakens it, so both are allowed. By the general rule (p. 140, case 3) it would be heavy, like قِرْطَاسٍ."
@@ -5631,6 +5645,7 @@
               5
             ]
           ],
+          "rule": "alif-light",
           "label": [
             1,
             0
@@ -5715,6 +5730,7 @@
               4
             ]
           ],
+          "rule": "ra-heavy",
           "note": "Sukūn after a ḍammah."
         },
         {
@@ -5725,6 +5741,7 @@
               1
             ]
           ],
+          "rule": "ra-heavy",
           "note": "Sukūn after a fatḥah."
         },
         {
@@ -5735,6 +5752,7 @@
               1
             ]
           ],
+          "rule": "ra-heavy",
           "note": "Sukūn after a fatḥah."
         },
         {
@@ -5744,7 +5762,8 @@
               9,
               2
             ]
-          ]
+          ],
+          "rule": "heavy-letters"
         },
         {
           "at": [
@@ -5753,7 +5772,8 @@
               0,
               1
             ]
-          ]
+          ],
+          "rule": "heavy-letters"
         },
         {
           "at": [
@@ -5762,7 +5782,8 @@
               3,
               0
             ]
-          ]
+          ],
+          "rule": "heavy-letters"
         },
         {
           "at": [
@@ -5771,7 +5792,8 @@
               4,
               1
             ]
-          ]
+          ],
+          "rule": "heavy-letters"
         },
         {
           "at": [
@@ -5781,6 +5803,7 @@
               2
             ]
           ],
+          "rule": "alif-heavy",
           "optional": true,
           "note": "It copies the ḍād before it: heavy too."
         },
@@ -5791,7 +5814,8 @@
               5,
               2
             ]
-          ]
+          ],
+          "rule": "heavy-letters"
         },
         {
           "at": [
@@ -5800,7 +5824,8 @@
               10,
               2
             ]
-          ]
+          ],
+          "rule": "heavy-letters"
         },
         {
           "at": [
@@ -5809,7 +5834,8 @@
               11,
               0
             ]
-          ]
+          ],
+          "rule": "heavy-letters"
         }
       ],
       "answer": {

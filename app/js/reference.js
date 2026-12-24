@@ -171,7 +171,20 @@ export function createReference(api) {
       else for (const t of data.trees) { const section = el('section', undefined, 'reference-list'); section.append(button(t.title, () => openTree(t))); text(section, family(t.family)); const chapters = data.families.find(f => f.id === t.family)?.chapters || []; text(section, `Ch ${chapters.join(', ')}`, 'meta'); area.append(section); }
     }
   }
-  return { render, openRule, ruleLinks, linkText, showExample, chapterRules: n => data.rules.filter(r => r.chapter === n), set(raw, course, allItems) {
+  /** A rule's how-to on the page itself (step 33): the steps, the check, the first practice line and the recitation. */
+  function showHow(parent, id) {
+    const r = rule(id); if (!r) return;
+    const deep = cleanDeep(r.deep), box = el('section', undefined, 'howto practice-how');
+    if (deep) {
+      box.append(el('h3', 'How to do it')); const ol = el('ol'); for (const t of deep.steps) { const li = el('li'); rich(li, t); ol.append(li); } box.append(ol);
+      box.append(el('h4', 'Check yourself')); textBlock(box, deep.check);
+      if (deep.practice[0]) { box.append(el('h4', 'Try it aloud first')); textBlock(box, deep.practice[0]); }
+    } else { box.append(el('h3', 'When it applies')); text(box, r.when); text(box, r.sound); }
+    box.append(el('h4', 'Example')); showExample(box, r.example, true);
+    box.append(button('The whole rule', () => openRule(r.id)));
+    parent.append(box);
+  }
+  return { render, openRule, ruleLinks, linkText, showExample, showHow, ruleName: id => rule(id)?.name ?? id, chapterRules: n => data.rules.filter(r => r.chapter === n), set(raw, course, allItems) {
     items = new Map(allItems.map(i => [i.id, i])); data = cleanReference(raw, course, items); treeState = null; tab = 'Rules';
     return data.rules.length + data.terms.length + data.trees.length > 0;
   } };

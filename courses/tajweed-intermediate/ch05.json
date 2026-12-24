@@ -3651,6 +3651,9 @@
     },
     {
       "id": "ch05-e022",
+      "rules": [
+        "madd-natural"
+      ],
       "task": "Task 1",
       "kind": "recite",
       "prompt": {
@@ -3701,6 +3704,13 @@
         "Disconnected Madd (optional), 4 or 2 counts",
         "Madd Lāzim, 6 counts",
         "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
       ],
       "targets": [
         {
@@ -3832,6 +3842,9 @@
     },
     {
       "id": "ch05-e023",
+      "rules": [
+        "madd-lin"
+      ],
       "task": "Task 3",
       "kind": "choice",
       "prompt": {
@@ -3921,6 +3934,10 @@
     },
     {
       "id": "ch05-e024",
+      "rules": [
+        "madd-lin",
+        "madd-temporary"
+      ],
       "task": "Task 3",
       "kind": "recite",
       "prompt": {
@@ -3971,6 +3988,13 @@
         "Disconnected Madd (optional), 4 or 2 counts",
         "Madd Lāzim, 6 counts",
         "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
       ],
       "targets": [
         {
@@ -4034,6 +4058,13 @@
         "Madd Lāzim, 6 counts",
         "Temporary Madd (when stopping), 2, 4 or 6 counts"
       ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
+      ],
       "targets": [
         {
           "at": [
@@ -4086,6 +4117,14 @@
         "Madd Lāzim, 6 counts",
         "Temporary Madd (when stopping), 2, 4 or 6 counts",
         "2 counts if you stop on it, dropped if you read on"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary",
+        "oval-zero"
       ],
       "targets": [
         {
@@ -4149,6 +4188,13 @@
         "Disconnected Madd (optional), 4 or 2 counts",
         "Madd Lāzim, 6 counts",
         "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
       ],
       "targets": [
         {
@@ -4230,6 +4276,13 @@
         "Madd Lāzim, 6 counts",
         "Temporary Madd (when stopping), 2, 4 or 6 counts"
       ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
+      ],
       "targets": [
         {
           "at": [
@@ -4292,6 +4345,13 @@
         "Disconnected Madd (optional), 4 or 2 counts",
         "Madd Lāzim, 6 counts",
         "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
       ],
       "targets": [
         {
@@ -4431,6 +4491,13 @@
         "Disconnected Madd (optional), 4 or 2 counts",
         "Temporary Madd (when stopping), 2, 4 or 6 counts",
         "Madd of a līn letter (when stopping on the word), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-temporary",
+        "madd-lin"
       ],
       "targets": [
         {

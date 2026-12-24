@@ -1,0 +1,4049 @@
+{
+  "items": [
+    {
+      "id": "ch05-p001",
+      "rules": [
+        "madd-natural",
+        "madd-temporary"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each Madd letter and say which Madd it is.",
+        "ar": ""
+      },
+      "how": [
+        "First find the Madd letters, as in Task 1.",
+        "Look at what comes right after it. A hamzah in the same word: Connected. A hamzah in the next word: Disconnected. A shaddah or fixed sukūn: Lāzim.",
+        "Nothing of these: Natural. But if you stop on the word and only one letter follows, it becomes Temporary."
+      ],
+      "labels": [
+        "Natural Madd, 2 counts",
+        "Connected Madd, 5 counts",
+        "Disconnected Madd (optional), 4 or 2 counts",
+        "Madd Lāzim, 6 counts",
+        "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
+      ],
+      "passages": [
+        {
+          "quran": "114:1",
+          "ar": "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              3
+            ]
+          ],
+          "label": 4,
+          "note": "The letter before the last one: you stop at the end of the āyah."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 114:1, rules on pp. 44-48, 57-58"
+    },
+    {
+      "id": "ch05-p002",
+      "rules": [
+        "madd-natural",
+        "madd-disconnected"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each Madd letter and say which Madd it is.",
+        "ar": ""
+      },
+      "how": [
+        "First find the Madd letters, as in Task 1.",
+        "Look at what comes right after it. A hamzah in the same word: Connected. A hamzah in the next word: Disconnected. A shaddah or fixed sukūn: Lāzim.",
+        "Nothing of these: Natural. But if you stop on the word and only one letter follows, it becomes Temporary."
+      ],
+      "labels": [
+        "Natural Madd, 2 counts",
+        "Connected Madd, 5 counts",
+        "Disconnected Madd (optional), 4 or 2 counts",
+        "Madd Lāzim, 6 counts",
+        "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
+      ],
+      "passages": [
+        {
+          "quran": "111:1",
+          "ar": "تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": 2,
+          "note": "The word ends in the Madd letter and the next word starts with a hamzah."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 111:1, rules on pp. 44-48, 53-55"
+    },
+    {
+      "id": "ch05-p003",
+      "rules": [
+        "madd-natural",
+        "madd-connected"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each Madd letter and say which Madd it is.",
+        "ar": ""
+      },
+      "how": [
+        "First find the Madd letters, as in Task 1.",
+        "Look at what comes right after it. A hamzah in the same word: Connected. A hamzah in the next word: Disconnected. A shaddah or fixed sukūn: Lāzim.",
+        "Nothing of these: Natural. But if you stop on the word and only one letter follows, it becomes Temporary."
+      ],
+      "labels": [
+        "Natural Madd, 2 counts",
+        "Connected Madd, 5 counts",
+        "Disconnected Madd (optional), 4 or 2 counts",
+        "Madd Lāzim, 6 counts",
+        "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
+      ],
+      "passages": [
+        {
+          "quran": "110:1",
+          "ar": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "A hamzah follows in the same word."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "The long aa after the lām of Allah's name: this text does not write it."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 110:1, rules on pp. 44-48, 53-54"
+    },
+    {
+      "id": "ch05-p004",
+      "rules": [
+        "madd-natural",
+        "madd-disconnected",
+        "madd-temporary"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each Madd letter and say which Madd it is.",
+        "ar": ""
+      },
+      "how": [
+        "First find the Madd letters, as in Task 1.",
+        "Look at what comes right after it. A hamzah in the same word: Connected. A hamzah in the next word: Disconnected. A shaddah or fixed sukūn: Lāzim.",
+        "Nothing of these: Natural. But if you stop on the word and only one letter follows, it becomes Temporary."
+      ],
+      "labels": [
+        "Natural Madd, 2 counts",
+        "Connected Madd, 5 counts",
+        "Disconnected Madd (optional), 4 or 2 counts",
+        "Madd Lāzim, 6 counts",
+        "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
+      ],
+      "passages": [
+        {
+          "quran": "109:1",
+          "ar": "قُلْ يَٰٓأَيُّهَا ٱلْكَٰفِرُونَ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "label": 2,
+          "note": "Written together but two words, and the second starts with a hamzah."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          "label": 4,
+          "note": "The letter before the last one: you stop at the end of the āyah."
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              4
+            ]
+          ],
+          "note": "Before Hamzat al-Waṣl this letter is dropped when you read on (Chapter 13)."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 109:1, rules on pp. 44-48, 53-55, 57-58"
+    },
+    {
+      "id": "ch05-p005",
+      "rules": [
+        "madd-natural",
+        "madd-disconnected"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each Madd letter and say which Madd it is.",
+        "ar": ""
+      },
+      "how": [
+        "First find the Madd letters, as in Task 1.",
+        "Look at what comes right after it. A hamzah in the same word: Connected. A hamzah in the next word: Disconnected. A shaddah or fixed sukūn: Lāzim.",
+        "Nothing of these: Natural. But if you stop on the word and only one letter follows, it becomes Temporary."
+      ],
+      "labels": [
+        "Natural Madd, 2 counts",
+        "Connected Madd, 5 counts",
+        "Disconnected Madd (optional), 4 or 2 counts",
+        "Madd Lāzim, 6 counts",
+        "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
+      ],
+      "passages": [
+        {
+          "quran": "108:1",
+          "ar": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "label": 2,
+          "note": "The word ends in the Madd letter and the next word starts with a hamzah."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              4
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "note": "A līn letter: no Madd while you read on."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "note": "Not the letter before the last one: no Madd, even where you stop (p. 60)."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 108:1, rules on pp. 44-48, 53-55"
+    },
+    {
+      "id": "ch05-p006",
+      "rules": [
+        "madd-natural",
+        "madd-lazim"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each Madd letter and say which Madd it is.",
+        "ar": ""
+      },
+      "how": [
+        "First find the Madd letters, as in Task 1.",
+        "Look at what comes right after it. A hamzah in the same word: Connected. A hamzah in the next word: Disconnected. A shaddah or fixed sukūn: Lāzim.",
+        "Nothing of these: Natural. But if you stop on the word and only one letter follows, it becomes Temporary."
+      ],
+      "labels": [
+        "Natural Madd, 2 counts",
+        "Connected Madd, 5 counts",
+        "Disconnected Madd (optional), 4 or 2 counts",
+        "Madd Lāzim, 6 counts",
+        "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
+      ],
+      "passages": [
+        {
+          "quran": "93:7",
+          "ar": "وَوَجَدَكَ ضَآلًّا فَهَدَىٰ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 3,
+          "note": "A shaddah or a fixed sukūn follows in the same word."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "note": "After tanwīn fatḥ this alif is not read while you read on."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 93:7, rules on pp. 44-48, 56-57"
+    },
+    {
+      "id": "ch05-p007",
+      "rules": [
+        "madd-natural",
+        "madd-connected"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each Madd letter and say which Madd it is.",
+        "ar": ""
+      },
+      "how": [
+        "First find the Madd letters, as in Task 1.",
+        "Look at what comes right after it. A hamzah in the same word: Connected. A hamzah in the next word: Disconnected. A shaddah or fixed sukūn: Lāzim.",
+        "Nothing of these: Natural. But if you stop on the word and only one letter follows, it becomes Temporary."
+      ],
+      "labels": [
+        "Natural Madd, 2 counts",
+        "Connected Madd, 5 counts",
+        "Disconnected Madd (optional), 4 or 2 counts",
+        "Madd Lāzim, 6 counts",
+        "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
+      ],
+      "passages": [
+        {
+          "quran": "92:20",
+          "ar": "إِلَّا ٱبْتِغَآءَ وَجْهِ رَبِّهِ ٱلْأَعْلَىٰ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              4
+            ]
+          ],
+          "label": 1,
+          "note": "A hamzah follows in the same word."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "note": "Before Hamzat al-Waṣl this letter is dropped when you read on (Chapter 13)."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 92:20, rules on pp. 44-48, 53-54"
+    },
+    {
+      "id": "ch05-p008",
+      "rules": [
+        "madd-natural",
+        "madd-lazim",
+        "madd-temporary"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each Madd letter and say which Madd it is.",
+        "ar": ""
+      },
+      "how": [
+        "First find the Madd letters, as in Task 1.",
+        "Look at what comes right after it. A hamzah in the same word: Connected. A hamzah in the next word: Disconnected. A shaddah or fixed sukūn: Lāzim.",
+        "Nothing of these: Natural. But if you stop on the word and only one letter follows, it becomes Temporary."
+      ],
+      "labels": [
+        "Natural Madd, 2 counts",
+        "Connected Madd, 5 counts",
+        "Disconnected Madd (optional), 4 or 2 counts",
+        "Madd Lāzim, 6 counts",
+        "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
+      ],
+      "passages": [
+        {
+          "quran": "89:18",
+          "ar": "وَلَا تَحَٰٓضُّونَ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 3,
+          "note": "A shaddah or a fixed sukūn follows in the same word."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "label": 4,
+          "note": "The letter before the last one: you stop at the end of the āyah."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 89:18, rules on pp. 44-48, 56-57, 57-58"
+    },
+    {
+      "id": "ch05-p009",
+      "rules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each Madd letter and say which Madd it is.",
+        "ar": ""
+      },
+      "how": [
+        "First find the Madd letters, as in Task 1.",
+        "Look at what comes right after it. A hamzah in the same word: Connected. A hamzah in the next word: Disconnected. A shaddah or fixed sukūn: Lāzim.",
+        "Nothing of these: Natural. But if you stop on the word and only one letter follows, it becomes Temporary."
+      ],
+      "labels": [
+        "Natural Madd, 2 counts",
+        "Connected Madd, 5 counts",
+        "Disconnected Madd (optional), 4 or 2 counts",
+        "Madd Lāzim, 6 counts",
+        "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
+      ],
+      "passages": [
+        {
+          "quran": "83:32",
+          "ar": "وَإِذَا رَأَوْهُمْ قَالُوٓا۟ إِنَّ هَٰٓؤُلَآءِ لَضَآلُّونَ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "label": 2,
+          "note": "The word ends in the Madd letter and the next word starts with a hamzah."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              0
+            ]
+          ],
+          "label": 2,
+          "note": "Written together but two words, and the second starts with a hamzah."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              3
+            ]
+          ],
+          "label": 1,
+          "note": "A hamzah follows in the same word."
+        },
+        {
+          "at": [
+            [
+              0,
+              5,
+              2
+            ]
+          ],
+          "label": 3,
+          "note": "A shaddah or a fixed sukūn follows in the same word."
+        },
+        {
+          "at": [
+            [
+              0,
+              5,
+              4
+            ]
+          ],
+          "label": 4,
+          "note": "The letter before the last one: you stop at the end of the āyah."
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "note": "A līn letter: no Madd while you read on."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 83:32, rules on pp. 44-48, 53-54, 53-55, 56-57, 57-58"
+    },
+    {
+      "id": "ch05-p010",
+      "rules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-lazim"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each Madd letter and say which Madd it is.",
+        "ar": ""
+      },
+      "how": [
+        "First find the Madd letters, as in Task 1.",
+        "Look at what comes right after it. A hamzah in the same word: Connected. A hamzah in the next word: Disconnected. A shaddah or fixed sukūn: Lāzim.",
+        "Nothing of these: Natural. But if you stop on the word and only one letter follows, it becomes Temporary."
+      ],
+      "labels": [
+        "Natural Madd, 2 counts",
+        "Connected Madd, 5 counts",
+        "Disconnected Madd (optional), 4 or 2 counts",
+        "Madd Lāzim, 6 counts",
+        "Temporary Madd (when stopping), 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "madd-natural",
+        "madd-connected",
+        "madd-disconnected",
+        "madd-lazim",
+        "madd-temporary"
+      ],
+      "passages": [
+        {
+          "quran": "80:33",
+          "ar": "فَإِذَا جَآءَتِ ٱلصَّآخَّةُ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "label": 0,
+          "note": "A Madd letter with no hamzah, shaddah or sukūn after it."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "A hamzah follows in the same word."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "label": 3,
+          "note": "A shaddah or a fixed sukūn follows in the same word."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 80:33, rules on pp. 44-48, 53-54, 56-57"
+    },
+    {
+      "id": "ch05-p011",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each līn letter and say whether it gets a Madd.",
+        "ar": ""
+      },
+      "how": [
+        "A līn letter is only ever wāw or yāʾ.",
+        "It carries a sukūn, and the letter before it has a fatḥah: aw or ay.",
+        "Reading on it gets no Madd. If it is the letter before last where you stop, you may stretch it."
+      ],
+      "labels": [
+        "Līn letter, no Madd",
+        "Līn letter with Madd when you stop, 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "lin-no-madd",
+        "madd-lin"
+      ],
+      "passages": [
+        {
+          "quran": "110:2",
+          "ar": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "label": 0,
+          "note": "Wāw or yāʾ with a sukūn after a fatḥah, read on: no Madd."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 110:2, rule on pp. 44, 60"
+    },
+    {
+      "id": "ch05-p012",
+      "rules": [
+        "madd-lin"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each līn letter and say whether it gets a Madd.",
+        "ar": ""
+      },
+      "how": [
+        "A līn letter is only ever wāw or yāʾ.",
+        "It carries a sukūn, and the letter before it has a fatḥah: aw or ay.",
+        "Reading on it gets no Madd. If it is the letter before last where you stop, you may stretch it."
+      ],
+      "labels": [
+        "Līn letter, no Madd",
+        "Līn letter with Madd when you stop, 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "lin-no-madd",
+        "madd-lin"
+      ],
+      "passages": [
+        {
+          "quran": "106:3",
+          "ar": "فَلْيَعْبُدُوا۟ رَبَّ هَٰذَا ٱلْبَيْتِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              3,
+              3
+            ]
+          ],
+          "label": 1,
+          "note": "The līn letter before the last letter, where you stop."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 106:3, rule on p. 60"
+    },
+    {
+      "id": "ch05-p013",
+      "rules": [
+        "lin-no-madd",
+        "madd-lin"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each līn letter and say whether it gets a Madd.",
+        "ar": ""
+      },
+      "how": [
+        "A līn letter is only ever wāw or yāʾ.",
+        "It carries a sukūn, and the letter before it has a fatḥah: aw or ay.",
+        "Reading on it gets no Madd. If it is the letter before last where you stop, you may stretch it."
+      ],
+      "labels": [
+        "Līn letter, no Madd",
+        "Līn letter with Madd when you stop, 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "lin-no-madd",
+        "madd-lin"
+      ],
+      "passages": [
+        {
+          "quran": "90:8",
+          "ar": "أَلَمْ نَجْعَل لَّهُۥ عَيْنَيْنِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "Not the letter before the last one: no Madd, even where you stop (p. 60)."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              3
+            ]
+          ],
+          "label": 1,
+          "note": "The līn letter before the last letter, where you stop."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 90:8, rules on pp. 44, 60"
+    },
+    {
+      "id": "ch05-p014",
+      "rules": [
+        "lin-no-madd",
+        "madd-lin"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each līn letter and say whether it gets a Madd.",
+        "ar": ""
+      },
+      "how": [
+        "A līn letter is only ever wāw or yāʾ.",
+        "It carries a sukūn, and the letter before it has a fatḥah: aw or ay.",
+        "Reading on it gets no Madd. If it is the letter before last where you stop, you may stretch it."
+      ],
+      "labels": [
+        "Līn letter, no Madd",
+        "Līn letter with Madd when you stop, 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "lin-no-madd",
+        "madd-lin"
+      ],
+      "passages": [
+        {
+          "quran": "55:17",
+          "ar": "رَبُّ ٱلْمَشْرِقَيْنِ وَرَبُّ ٱلْمَغْرِبَيْنِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              6
+            ]
+          ],
+          "label": 0,
+          "note": "Wāw or yāʾ with a sukūn after a fatḥah, read on: no Madd."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              6
+            ]
+          ],
+          "label": 1,
+          "note": "The līn letter before the last letter, where you stop."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 55:17, rules on pp. 44, 60"
+    },
+    {
+      "id": "ch05-p015",
+      "rules": [
+        "lin-no-madd",
+        "madd-lin"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find each līn letter and say whether it gets a Madd.",
+        "ar": ""
+      },
+      "how": [
+        "A līn letter is only ever wāw or yāʾ.",
+        "It carries a sukūn, and the letter before it has a fatḥah: aw or ay.",
+        "Reading on it gets no Madd. If it is the letter before last where you stop, you may stretch it."
+      ],
+      "labels": [
+        "Līn letter, no Madd",
+        "Līn letter with Madd when you stop, 2, 4 or 6 counts"
+      ],
+      "labelRules": [
+        "lin-no-madd",
+        "madd-lin"
+      ],
+      "passages": [
+        {
+          "quran": "90:10",
+          "ar": "وَهَدَيْنَٰهُ ٱلنَّجْدَيْنِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "label": 0,
+          "note": "Wāw or yāʾ with a sukūn after a fatḥah, read on: no Madd."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          "label": 1,
+          "note": "The līn letter before the last letter, where you stop."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 90:10, rules on pp. 44, 60"
+    },
+    {
+      "id": "ch06-p001",
+      "rules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find every hamzah in this āyah and say which kind it is.",
+        "ar": ""
+      },
+      "how": [
+        "Look for ٱ: Hamzat al-Waṣl. Look for the sign ء, alone or on a carrier letter: Hamzat al-Qaṭʿ.",
+        "A word can hold both, or two of the same: read each word to its end."
+      ],
+      "labels": [
+        "Hamzat al-Qaṭʿ",
+        "Hamzat al-Waṣl"
+      ],
+      "labelRules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
+      "passages": [
+        {
+          "quran": "113:1",
+          "ar": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "label": 0,
+          "note": "A hamzah sign: always pronounced."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "label": 1,
+          "note": "The alif with a small ṣād: not pronounced here, because you read on into it."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 113:1, rules on pp. 66-67, 67-68"
+    },
+    {
+      "id": "ch06-p002",
+      "rules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find every hamzah in this āyah and say which kind it is.",
+        "ar": ""
+      },
+      "how": [
+        "Look for ٱ: Hamzat al-Waṣl. Look for the sign ء, alone or on a carrier letter: Hamzat al-Qaṭʿ.",
+        "A word can hold both, or two of the same: read each word to its end."
+      ],
+      "labels": [
+        "Hamzat al-Qaṭʿ",
+        "Hamzat al-Waṣl"
+      ],
+      "labelRules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
+      "passages": [
+        {
+          "quran": "111:4",
+          "ar": "وَٱمْرَأَتُهُۥ حَمَّالَةَ ٱلْحَطَبِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "The alif with a small ṣād: not pronounced here, because you read on into it."
+        },
+        {
+          "at": [
+            [
+              0,
+              0,
+              4
+            ]
+          ],
+          "label": 0,
+          "note": "A hamzah sign: always pronounced."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              0
+            ]
+          ],
+          "label": 1,
+          "note": "The alif with a small ṣād: not pronounced here, because you read on into it."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 111:4, rules on pp. 66-67, 67-68"
+    },
+    {
+      "id": "ch06-p003",
+      "rules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find every hamzah in this āyah and say which kind it is.",
+        "ar": ""
+      },
+      "how": [
+        "Look for ٱ: Hamzat al-Waṣl. Look for the sign ء, alone or on a carrier letter: Hamzat al-Qaṭʿ.",
+        "A word can hold both, or two of the same: read each word to its end."
+      ],
+      "labels": [
+        "Hamzat al-Qaṭʿ",
+        "Hamzat al-Waṣl"
+      ],
+      "labelRules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
+      "passages": [
+        {
+          "quran": "108:3",
+          "ar": "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "label": 0,
+          "note": "A hamzah sign: always pronounced."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "label": 0,
+          "note": "A hamzah sign: always pronounced."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "label": 1,
+          "note": "The alif with a small ṣād: not pronounced here, because you read on into it."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A hamzah sign: always pronounced."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 108:3, rules on pp. 66-67, 67-68"
+    },
+    {
+      "id": "ch06-p004",
+      "rules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find every hamzah in this āyah and say which kind it is.",
+        "ar": ""
+      },
+      "how": [
+        "Look for ٱ: Hamzat al-Waṣl. Look for the sign ء, alone or on a carrier letter: Hamzat al-Qaṭʿ.",
+        "A word can hold both, or two of the same: read each word to its end."
+      ],
+      "labels": [
+        "Hamzat al-Qaṭʿ",
+        "Hamzat al-Waṣl"
+      ],
+      "labelRules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
+      "passages": [
+        {
+          "quran": "105:1",
+          "ar": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَٰبِ ٱلْفِيلِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "label": 0,
+          "note": "A hamzah sign: always pronounced."
+        },
+        {
+          "at": [
+            [
+              0,
+              5,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "A hamzah sign: always pronounced."
+        },
+        {
+          "at": [
+            [
+              0,
+              6,
+              0
+            ]
+          ],
+          "label": 1,
+          "note": "The alif with a small ṣād: not pronounced here, because you read on into it."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 105:1, rules on pp. 66-67, 67-68"
+    },
+    {
+      "id": "ch07-p001",
+      "rules": [
+        "lam-shamsiyyah",
+        "lam-qamariyyah"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find the lām of \"al\" in this āyah and say whether it is a Sun Lām or a Moon Lām.",
+        "ar": ""
+      },
+      "how": [
+        "Look at the lām itself: a sukūn sign on it means it is read (Moon Lām); no sign on it means it is silent (Sun Lām).",
+        "Check with the next letter: a shaddah on it confirms Sun Lām."
+      ],
+      "labels": [
+        "Sun Lām",
+        "Moon Lām"
+      ],
+      "labelRules": [
+        "lam-shamsiyyah",
+        "lam-qamariyyah"
+      ],
+      "passages": [
+        {
+          "quran": "114:6",
+          "ar": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "A sukūn on the lām: it is pronounced."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "No sukūn on the lām and a shaddah on the next letter: the lām is silent."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 114:6, rules on pp. 76-78, 77-79"
+    },
+    {
+      "id": "ch07-p002",
+      "rules": [
+        "lam-shamsiyyah",
+        "lam-qamariyyah"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find the lām of \"al\" in this āyah and say whether it is a Sun Lām or a Moon Lām.",
+        "ar": ""
+      },
+      "how": [
+        "Look at the lām itself: a sukūn sign on it means it is read (Moon Lām); no sign on it means it is silent (Sun Lām).",
+        "Check with the next letter: a shaddah on it confirms Sun Lām."
+      ],
+      "labels": [
+        "Sun Lām",
+        "Moon Lām"
+      ],
+      "labelRules": [
+        "lam-shamsiyyah",
+        "lam-qamariyyah"
+      ],
+      "passages": [
+        {
+          "quran": "113:4",
+          "ar": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "No sukūn on the lām and a shaddah on the next letter: the lām is silent."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "A sukūn on the lām: it is pronounced."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 113:4, rules on pp. 76-78, 77-79"
+    },
+    {
+      "id": "ch07-p003",
+      "rules": [
+        "lam-shamsiyyah",
+        "lam-qamariyyah"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find the lām of \"al\" in this āyah and say whether it is a Sun Lām or a Moon Lām.",
+        "ar": ""
+      },
+      "how": [
+        "Look at the lām itself: a sukūn sign on it means it is read (Moon Lām); no sign on it means it is silent (Sun Lām).",
+        "Check with the next letter: a shaddah on it confirms Sun Lām."
+      ],
+      "labels": [
+        "Sun Lām",
+        "Moon Lām"
+      ],
+      "labelRules": [
+        "lam-shamsiyyah",
+        "lam-qamariyyah"
+      ],
+      "passages": [
+        {
+          "quran": "101:4",
+          "ar": "يَوْمَ يَكُونُ ٱلنَّاسُ كَٱلْفَرَاشِ ٱلْمَبْثُوثِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "No sukūn on the lām and a shaddah on the next letter: the lām is silent."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "label": 1,
+          "note": "A sukūn on the lām: it is pronounced."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "A sukūn on the lām: it is pronounced."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 101:4, rules on pp. 76-78, 77-79"
+    },
+    {
+      "id": "ch07-p004",
+      "rules": [
+        "lam-shamsiyyah",
+        "lam-qamariyyah"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find the lām of \"al\" in this āyah and say whether it is a Sun Lām or a Moon Lām.",
+        "ar": ""
+      },
+      "how": [
+        "Look at the lām itself: a sukūn sign on it means it is read (Moon Lām); no sign on it means it is silent (Sun Lām).",
+        "Check with the next letter: a shaddah on it confirms Sun Lām."
+      ],
+      "labels": [
+        "Sun Lām",
+        "Moon Lām"
+      ],
+      "labelRules": [
+        "lam-shamsiyyah",
+        "lam-qamariyyah"
+      ],
+      "passages": [
+        {
+          "quran": "92:3",
+          "ar": "وَمَا خَلَقَ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "No sukūn on the lām and a shaddah on the next letter: the lām is silent."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "label": 1,
+          "note": "A sukūn on the lām: it is pronounced."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 92:3, rules on pp. 76-78, 77-79"
+    },
+    {
+      "id": "ch07-p005",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find the lām you pronounce in Allah's name and say whether it is heavy or light.",
+        "ar": ""
+      },
+      "how": [
+        "Find Allah's name, also after a prefix.",
+        "Look at the vowel just before the lām you pronounce.",
+        "Fatḥah or ḍammah before it, or you start on the Name: heavy. Kasrah before it: light."
+      ],
+      "labels": [
+        "Heavy lām",
+        "Light lām"
+      ],
+      "labelRules": [
+        "lam-allah-heavy",
+        "lam-allah-light"
+      ],
+      "passages": [
+        {
+          "quran": "104:6",
+          "ar": "نَارُ ٱللَّهِ ٱلْمُوقَدَةُ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A ḍammah comes before it."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 104:6, rule on pp. 80-81"
+    },
+    {
+      "id": "ch07-p006",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find the lām you pronounce in Allah's name and say whether it is heavy or light.",
+        "ar": ""
+      },
+      "how": [
+        "Find Allah's name, also after a prefix.",
+        "Look at the vowel just before the lām you pronounce.",
+        "Fatḥah or ḍammah before it, or you start on the Name: heavy. Kasrah before it: light."
+      ],
+      "labels": [
+        "Heavy lām",
+        "Light lām"
+      ],
+      "labelRules": [
+        "lam-allah-heavy",
+        "lam-allah-light"
+      ],
+      "passages": [
+        {
+          "quran": "98:2",
+          "ar": "رَسُولٌ مِّنَ ٱللَّهِ يَتْلُوا۟ صُحُفًا مُّطَهَّرَةً",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A fatḥah comes before it."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 98:2, rule on pp. 80-81"
+    },
+    {
+      "id": "ch07-p007",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find the lām you pronounce in Allah's name and say whether it is heavy or light.",
+        "ar": ""
+      },
+      "how": [
+        "Find Allah's name, also after a prefix.",
+        "Look at the vowel just before the lām you pronounce.",
+        "Fatḥah or ḍammah before it, or you start on the Name: heavy. Kasrah before it: light."
+      ],
+      "labels": [
+        "Heavy lām",
+        "Light lām"
+      ],
+      "labelRules": [
+        "lam-allah-heavy",
+        "lam-allah-light"
+      ],
+      "passages": [
+        {
+          "quran": "71:13",
+          "ar": "مَّا لَكُمْ لَا تَرْجُونَ لِلَّهِ وَقَارًا",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              4,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "A kasrah comes before it."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 71:13, rule on pp. 81-82"
+    },
+    {
+      "id": "ch07-p008",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find the lām you pronounce in Allah's name and say whether it is heavy or light.",
+        "ar": ""
+      },
+      "how": [
+        "Find Allah's name, also after a prefix.",
+        "Look at the vowel just before the lām you pronounce.",
+        "Fatḥah or ḍammah before it, or you start on the Name: heavy. Kasrah before it: light."
+      ],
+      "labels": [
+        "Heavy lām",
+        "Light lām"
+      ],
+      "labelRules": [
+        "lam-allah-heavy",
+        "lam-allah-light"
+      ],
+      "passages": [
+        {
+          "quran": "69:33",
+          "ar": "إِنَّهُۥ كَانَ لَا يُؤْمِنُ بِٱللَّهِ ٱلْعَظِيمِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              4,
+              3
+            ]
+          ],
+          "label": 1,
+          "note": "A kasrah comes before it."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 69:33, rule on pp. 81-82"
+    },
+    {
+      "id": "ch07-p009",
+      "rules": [
+        "lam-allah-heavy",
+        "lam-allah-light"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find the lām you pronounce in Allah's name and say whether it is heavy or light.",
+        "ar": ""
+      },
+      "how": [
+        "Find Allah's name, also after a prefix.",
+        "Look at the vowel just before the lām you pronounce.",
+        "Fatḥah or ḍammah before it, or you start on the Name: heavy. Kasrah before it: light."
+      ],
+      "labels": [
+        "Heavy lām",
+        "Light lām"
+      ],
+      "labelRules": [
+        "lam-allah-heavy",
+        "lam-allah-light"
+      ],
+      "passages": [
+        {
+          "quran": "72:18",
+          "ar": "وَأَنَّ ٱلْمَسَٰجِدَ لِلَّهِ فَلَا تَدْعُوا۟ مَعَ ٱللَّهِ أَحَدًا",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "A kasrah comes before it."
+        },
+        {
+          "at": [
+            [
+              0,
+              6,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A fatḥah comes before it."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 72:18, rules on pp. 80-81, 81-82"
+    },
+    {
+      "id": "ch07-p010",
+      "rules": [
+        "lam-allah-heavy",
+        "lam-allah-light"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find the lām you pronounce in Allah's name and say whether it is heavy or light.",
+        "ar": ""
+      },
+      "how": [
+        "Find Allah's name, also after a prefix.",
+        "Look at the vowel just before the lām you pronounce.",
+        "Fatḥah or ḍammah before it, or you start on the Name: heavy. Kasrah before it: light."
+      ],
+      "labels": [
+        "Heavy lām",
+        "Light lām"
+      ],
+      "labelRules": [
+        "lam-allah-heavy",
+        "lam-allah-light"
+      ],
+      "passages": [
+        {
+          "quran": "2:244",
+          "ar": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ سَمِيعٌ عَلِيمٌ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "label": 1,
+          "note": "A kasrah comes before it."
+        },
+        {
+          "at": [
+            [
+              0,
+              6,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A fatḥah comes before it."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 2:244, rules on pp. 80-81, 81-82"
+    },
+    {
+      "id": "ch08-p001",
+      "rules": [
+        "izhar",
+        "ikhfa"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
+      "passages": [
+        {
+          "quran": "113:3",
+          "ar": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "label": 4,
+          "note": "The letter that follows is not a throat letter and not one of ي ن م و ل ر ب."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "label": 0,
+          "note": "A throat letter follows."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 113:3, rules on pp. 89-90, 96-98"
+    },
+    {
+      "id": "ch08-p002",
+      "rules": [
+        "izhar",
+        "idgham-ghunnah"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
+      "passages": [
+        {
+          "quran": "102:8",
+          "ar": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          "label": 1,
+          "note": "Nūn with a shaddah: a nūn sākinah and a second nūn (p. 93)."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              4
+            ]
+          ],
+          "label": 0,
+          "note": "A throat letter follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              2
+            ]
+          ],
+          "label": 1,
+          "note": "Nūn with a shaddah: a nūn sākinah and a second nūn (p. 93)."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 102:8, rules on pp. 89-90, 91-93"
+    },
+    {
+      "id": "ch08-p003",
+      "rules": [
+        "idgham-ghunnah",
+        "idgham-no-ghunnah"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
+      "passages": [
+        {
+          "quran": "99:6",
+          "ar": "يَوْمَئِذٍ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًا لِّيُرَوْا۟ أَعْمَٰلَهُمْ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              4
+            ]
+          ],
+          "label": 1,
+          "note": "One of ي ن م و follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "label": 1,
+          "note": "Nūn with a shaddah: a nūn sākinah and a second nūn (p. 93)."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          "label": 2,
+          "note": "ل or ر follows."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 99:6, rules on pp. 91-93, 93"
+    },
+    {
+      "id": "ch08-p004",
+      "rules": [
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
+      "passages": [
+        {
+          "quran": "96:15",
+          "ar": "كَلَّا لَئِن لَّمْ يَنتَهِ لَنَسْفَعًۢا بِٱلنَّاصِيَةِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": 2,
+          "note": "ل or ر follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "label": 4,
+          "note": "The letter that follows is not a throat letter and not one of ي ن م و ل ر ب."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              4
+            ],
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "label": 3,
+          "note": "ب follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              5,
+              3
+            ]
+          ],
+          "label": 1,
+          "note": "Nūn with a shaddah: a nūn sākinah and a second nūn (p. 93)."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 96:15, rules on pp. 91-93, 93, 94-95, 96-98"
+    },
+    {
+      "id": "ch08-p005",
+      "rules": [
+        "izhar",
+        "idgham-ghunnah",
+        "ikhfa"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
+      "passages": [
+        {
+          "quran": "92:19",
+          "ar": "وَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعْمَةٍ تُجْزَىٰٓ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "label": 0,
+          "note": "A throat letter follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "label": 4,
+          "note": "The letter that follows is not a throat letter and not one of ي ن م و ل ر ب."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              4,
+              0
+            ]
+          ],
+          "label": 1,
+          "note": "One of ي ن م و follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              3
+            ]
+          ],
+          "label": 4,
+          "note": "The letter that follows is not a throat letter and not one of ي ن م و ل ر ب."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 92:19, rules on pp. 89-90, 91-93, 96-98"
+    },
+    {
+      "id": "ch08-p006",
+      "rules": [
+        "iqlab",
+        "ikhfa"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
+      "passages": [
+        {
+          "quran": "90:2",
+          "ar": "وَأَنتَ حِلٌّۢ بِهَٰذَا ٱلْبَلَدِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "label": 4,
+          "note": "The letter that follows is not a throat letter and not one of ي ن م و ل ر ب."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 3,
+          "note": "ب follows."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 90:2, rules on pp. 94-95, 96-98"
+    },
+    {
+      "id": "ch08-p007",
+      "rules": [
+        "idgham-ghunnah",
+        "idgham-no-ghunnah"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
+      "passages": [
+        {
+          "quran": "84:14",
+          "ar": "إِنَّهُۥ ظَنَّ أَن لَّن يَحُورَ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "Nūn with a shaddah: a nūn sākinah and a second nūn (p. 93)."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "Nūn with a shaddah: a nūn sākinah and a second nūn (p. 93)."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "label": 2,
+          "note": "ل or ر follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "One of ي ن م و follows."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 84:14, rules on pp. 91-93, 93"
+    },
+    {
+      "id": "ch08-p008",
+      "rules": [
+        "idgham-ghunnah",
+        "idgham-no-ghunnah"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
+      "passages": [
+        {
+          "quran": "83:15",
+          "ar": "كَلَّآ إِنَّهُمْ عَن رَّبِّهِمْ يَوْمَئِذٍ لَّمَحْجُوبُونَ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "Nūn with a shaddah: a nūn sākinah and a second nūn (p. 93)."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "label": 2,
+          "note": "ل or ر follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              4
+            ]
+          ],
+          "label": 2,
+          "note": "ل or ر follows."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 83:15, rules on pp. 91-93, 93"
+    },
+    {
+      "id": "ch08-p009",
+      "rules": [
+        "iqlab",
+        "ikhfa"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
+      "passages": [
+        {
+          "quran": "81:9",
+          "ar": "بِأَىِّ ذَنۢبٍ قُتِلَتْ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 3,
+          "note": "ب follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": 4,
+          "note": "The letter that follows is not a throat letter and not one of ي ن م و ل ر ب."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 81:9, rules on pp. 94-95, 96-98"
+    },
+    {
+      "id": "ch08-p010",
+      "rules": [
+        "izhar",
+        "ikhfa"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
+      "passages": [
+        {
+          "quran": "80:10",
+          "ar": "فَأَنتَ عَنْهُ تَلَهَّىٰ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "label": 4,
+          "note": "The letter that follows is not a throat letter and not one of ي ن م و ل ر ب."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "A throat letter follows."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 80:10, rules on pp. 89-90, 96-98"
+    },
+    {
+      "id": "ch08-p011",
+      "rules": [
+        "iqlab",
+        "ikhfa"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-ghunnah",
+        "idgham-no-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
+      "passages": [
+        {
+          "quran": "75:13",
+          "ar": "يُنَبَّؤُا۟ ٱلْإِنسَٰنُ يَوْمَئِذٍۭ بِمَا قَدَّمَ وَأَخَّرَ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "label": 4,
+          "note": "The letter that follows is not a throat letter and not one of ي ن م و ل ر ب."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              4
+            ]
+          ],
+          "label": 3,
+          "note": "ب follows."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 75:13, rules on pp. 94-95, 96-98"
+    },
+    {
+      "id": "ch09-p001",
+      "rules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find each Mīm Sākinah in this āyah and choose its case.",
+        "ar": ""
+      },
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
+      "passages": [
+        {
+          "quran": "96:14",
+          "ar": "أَلَمْ يَعْلَم بِأَنَّ ٱللَّهَ يَرَىٰ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "The letter that follows is neither ب nor م."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "label": 1,
+          "note": "ب follows."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 96:14, rules on pp. 105-106, 108"
+    },
+    {
+      "id": "ch09-p002",
+      "rules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find each Mīm Sākinah in this āyah and choose its case.",
+        "ar": ""
+      },
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
+      "passages": [
+        {
+          "quran": "91:14",
+          "ar": "فَكَذَّبُوهُ فَعَقَرُوهَا فَدَمْدَمَ عَلَيْهِمْ رَبُّهُم بِذَنۢبِهِمْ فَسَوَّىٰهَا",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "The letter that follows is neither ب nor م."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "label": 0,
+          "note": "The letter that follows is neither ب nor م."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              3
+            ]
+          ],
+          "label": 1,
+          "note": "ب follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              5,
+              5
+            ]
+          ],
+          "label": 0,
+          "note": "The letter that follows is neither ب nor م."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 91:14, rules on pp. 105-106, 108"
+    },
+    {
+      "id": "ch09-p003",
+      "rules": [
+        "izhar-shafawi",
+        "idgham-shafawi"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find each Mīm Sākinah in this āyah and choose its case.",
+        "ar": ""
+      },
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
+      "passages": [
+        {
+          "quran": "77:20",
+          "ar": "أَلَمْ نَخْلُقكُّم مِّن مَّآءٍ مَّهِينٍ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "The letter that follows is neither ب nor م."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              2,
+              0
+            ]
+          ],
+          "label": 2,
+          "note": "م follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "label": 2,
+          "optional": true,
+          "note": "A mīm with a shaddah: two mīms merged (p. 107). Not asked here."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              0
+            ]
+          ],
+          "label": 2,
+          "optional": true,
+          "note": "A mīm with a shaddah: two mīms merged (p. 107). Not asked here."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 77:20, rules on pp. 106-107, 108"
+    },
+    {
+      "id": "ch09-p004",
+      "rules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find each Mīm Sākinah in this āyah and choose its case.",
+        "ar": ""
+      },
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
+      "passages": [
+        {
+          "quran": "70:33",
+          "ar": "وَٱلَّذِينَ هُم بِشَهَٰدَٰتِهِمْ قَآئِمُونَ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "ب follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              6
+            ]
+          ],
+          "label": 0,
+          "note": "The letter that follows is neither ب nor م."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 70:33, rules on pp. 105-106, 108"
+    },
+    {
+      "id": "ch09-p005",
+      "rules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find each Mīm Sākinah in this āyah and choose its case.",
+        "ar": ""
+      },
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
+      "passages": [
+        {
+          "quran": "68:40",
+          "ar": "سَلْهُمْ أَيُّهُم بِذَٰلِكَ زَعِيمٌ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "label": 0,
+          "note": "The letter that follows is neither ب nor م."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "label": 1,
+          "note": "ب follows."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 68:40, rules on pp. 105-106, 108"
+    },
+    {
+      "id": "ch09-p006",
+      "rules": [
+        "izhar-shafawi",
+        "idgham-shafawi"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find each Mīm Sākinah in this āyah and choose its case.",
+        "ar": ""
+      },
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
+      "passages": [
+        {
+          "quran": "56:58",
+          "ar": "أَفَرَءَيْتُم مَّا تُمْنُونَ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "label": 2,
+          "note": "م follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "The letter that follows is neither ب nor م."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 56:58, rules on pp. 106-107, 108"
+    },
+    {
+      "id": "ch09-p007",
+      "rules": [
+        "izhar-shafawi",
+        "idgham-shafawi"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find each Mīm Sākinah in this āyah and choose its case.",
+        "ar": ""
+      },
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
+      "passages": [
+        {
+          "quran": "52:40",
+          "ar": "أَمْ تَسْـَٔلُهُمْ أَجْرًا فَهُم مِّن مَّغْرَمٍ مُّثْقَلُونَ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "The letter that follows is neither ب nor م."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          "label": 0,
+          "note": "The letter that follows is neither ب nor م."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              0,
+              4,
+              0
+            ]
+          ],
+          "label": 2,
+          "note": "م follows."
+        },
+        {
+          "at": [
+            [
+              0,
+              5,
+              0
+            ]
+          ],
+          "label": 2,
+          "optional": true,
+          "note": "A mīm with a shaddah: two mīms merged (p. 107). Not asked here."
+        },
+        {
+          "at": [
+            [
+              0,
+              6,
+              0
+            ]
+          ],
+          "label": 2,
+          "optional": true,
+          "note": "A mīm with a shaddah: two mīms merged (p. 107). Not asked here."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 52:40, rules on pp. 106-107, 108"
+    },
+    {
+      "id": "ch09-p008",
+      "rules": [
+        "izhar-shafawi",
+        "idgham-shafawi"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Find each Mīm Sākinah in this āyah and choose its case.",
+        "ar": ""
+      },
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
+      "passages": [
+        {
+          "quran": "43:37",
+          "ar": "وَإِنَّهُمْ لَيَصُدُّونَهُمْ عَنِ ٱلسَّبِيلِ وَيَحْسَبُونَ أَنَّهُم مُّهْتَدُونَ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              4
+            ]
+          ],
+          "label": 0,
+          "note": "The letter that follows is neither ب nor م."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              7
+            ]
+          ],
+          "label": 0,
+          "note": "The letter that follows is neither ب nor م."
+        },
+        {
+          "at": [
+            [
+              0,
+              5,
+              3
+            ],
+            [
+              0,
+              6,
+              0
+            ]
+          ],
+          "label": 2,
+          "note": "م follows."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 43:37, rules on pp. 106-107, 108"
+    },
+    {
+      "id": "ch09-p009",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath. Mark every nūn or mīm that takes ghunnah because of its shaddah.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn or a mīm with a shaddah, anywhere in a word: start, middle or end.",
+        "Each one is held with ghunnah for two counts."
+      ],
+      "passages": [
+        {
+          "quran": "114:4",
+          "ar": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              3,
+              3
+            ]
+          ],
+          "note": "A shaddah on it: held with ghunnah."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 114:4, rule on p. 107"
+    },
+    {
+      "id": "ch09-p010",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath. Mark every nūn or mīm that takes ghunnah because of its shaddah.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn or a mīm with a shaddah, anywhere in a word: start, middle or end.",
+        "Each one is held with ghunnah for two counts."
+      ],
+      "passages": [
+        {
+          "quran": "111:5",
+          "ar": "فِى جِيدِهَا حَبْلٌ مِّن مَّسَدٍۭ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "note": "A shaddah on it: held with ghunnah."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              0
+            ]
+          ],
+          "note": "A shaddah on it: held with ghunnah."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 111:5, rule on p. 107"
+    },
+    {
+      "id": "ch09-p011",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath. Mark every nūn or mīm that takes ghunnah because of its shaddah.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn or a mīm with a shaddah, anywhere in a word: start, middle or end.",
+        "Each one is held with ghunnah for two counts."
+      ],
+      "passages": [
+        {
+          "quran": "105:5",
+          "ar": "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍۭ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              2,
+              0
+            ]
+          ],
+          "note": "A shaddah on it: held with ghunnah."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 105:5, rule on p. 107"
+    },
+    {
+      "id": "ch09-p012",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath. Mark every nūn or mīm that takes ghunnah because of its shaddah.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn or a mīm with a shaddah, anywhere in a word: start, middle or end.",
+        "Each one is held with ghunnah for two counts."
+      ],
+      "passages": [
+        {
+          "quran": "104:3",
+          "ar": "يَحْسَبُ أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "note": "A shaddah on it: held with ghunnah."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 104:3, rule on p. 107"
+    },
+    {
+      "id": "ch10-p001",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Mark each Qalqalah and say which kind it is.",
+        "ar": ""
+      },
+      "how": [
+        "Look only for the five letters ق ط ب ج د.",
+        "A written sukūn on one of them, and you read on: Minor Qalqalah, also at the end of a word.",
+        "The last letter of the āyah, where you stop: Major Qalqalah.",
+        "With its own vowel, and not the last letter where you stop: no Qalqalah."
+      ],
+      "labels": [
+        "Minor Qalqalah",
+        "Major Qalqalah"
+      ],
+      "labelRules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "passages": [
+        {
+          "quran": "112:3",
+          "ar": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A written sukūn on a Qalqalah letter that you read on from."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              3
+            ]
+          ],
+          "label": 1,
+          "note": "The last letter, where you stop."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 112:3, rules on p. 117"
+    },
+    {
+      "id": "ch10-p002",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Mark each Qalqalah and say which kind it is.",
+        "ar": ""
+      },
+      "how": [
+        "Look only for the five letters ق ط ب ج د.",
+        "A written sukūn on one of them, and you read on: Minor Qalqalah, also at the end of a word.",
+        "The last letter of the āyah, where you stop: Major Qalqalah.",
+        "With its own vowel, and not the last letter where you stop: no Qalqalah."
+      ],
+      "labels": [
+        "Minor Qalqalah",
+        "Major Qalqalah"
+      ],
+      "labelRules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "passages": [
+        {
+          "quran": "96:1",
+          "ar": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "A written sukūn on a Qalqalah letter that you read on from."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              2
+            ]
+          ],
+          "label": 1,
+          "note": "The last letter, where you stop."
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "note": "It has its own vowel: no Qalqalah."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "note": "It has its own vowel: no Qalqalah."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 96:1, rules on p. 117"
+    },
+    {
+      "id": "ch10-p003",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Mark each Qalqalah and say which kind it is.",
+        "ar": ""
+      },
+      "how": [
+        "Look only for the five letters ق ط ب ج د.",
+        "A written sukūn on one of them, and you read on: Minor Qalqalah, also at the end of a word.",
+        "The last letter of the āyah, where you stop: Major Qalqalah.",
+        "With its own vowel, and not the last letter where you stop: no Qalqalah."
+      ],
+      "labels": [
+        "Minor Qalqalah",
+        "Major Qalqalah"
+      ],
+      "labelRules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "passages": [
+        {
+          "quran": "90:1",
+          "ar": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "A written sukūn on a Qalqalah letter that you read on from."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "label": 1,
+          "note": "The last letter, where you stop."
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              2,
+              0
+            ]
+          ],
+          "note": "It has its own vowel: no Qalqalah."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "note": "It has its own vowel: no Qalqalah."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 90:1, rules on p. 117"
+    },
+    {
+      "id": "ch10-p004",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Mark each Qalqalah and say which kind it is.",
+        "ar": ""
+      },
+      "how": [
+        "Look only for the five letters ق ط ب ج د.",
+        "A written sukūn on one of them, and you read on: Minor Qalqalah, also at the end of a word.",
+        "The last letter of the āyah, where you stop: Major Qalqalah.",
+        "With its own vowel, and not the last letter where you stop: no Qalqalah."
+      ],
+      "labels": [
+        "Minor Qalqalah",
+        "Major Qalqalah"
+      ],
+      "labelRules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "passages": [
+        {
+          "quran": "89:8",
+          "ar": "ٱلَّتِى لَمْ يُخْلَقْ مِثْلُهَا فِى ٱلْبِلَٰدِ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "label": 0,
+          "note": "A written sukūn on a Qalqalah letter that you read on from."
+        },
+        {
+          "at": [
+            [
+              0,
+              5,
+              4
+            ]
+          ],
+          "label": 1,
+          "note": "The last letter, where you stop."
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              5,
+              2
+            ]
+          ],
+          "note": "It has its own vowel: no Qalqalah."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 89:8, rules on p. 117"
+    },
+    {
+      "id": "ch12-p001",
+      "rules": [
+        "ra-heavy",
+        "ra-light"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find every rāʾ and say whether it is heavy or light.",
+        "ar": ""
+      },
+      "how": [
+        "Look at the rāʾ itself first, unless you stop on it: kasrah makes it light, fatḥah or ḍammah heavy.",
+        "With a sukūn after a fatḥah, a ḍammah or Hamzat al-Waṣl it is heavy.",
+        "With a sukūn after an original kasrah it is light, unless a heavy letter follows it in the same word.",
+        "With tanwīn fatḥ you stop on a long alif: the rāʾ keeps its fatḥah and stays heavy.",
+        "If the rāʾ is the last sound when you stop: a kasrah or a yāʾ with no vowel before it makes it light, a fatḥah or ḍammah heavy.",
+        "If another sākin letter, not yāʾ, comes before it when you stop, look one letter further back."
+      ],
+      "labels": [
+        "Heavy (Tafkhīm state)",
+        "Light (Tarqīq state)"
+      ],
+      "labelRules": [
+        "ra-heavy",
+        "ra-light"
+      ],
+      "passages": [
+        {
+          "quran": "97:3",
+          "ar": "لَيْلَةُ ٱلْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              4
+            ]
+          ],
+          "label": 1,
+          "note": "It has a kasrah."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "It has a ḍammah."
+        },
+        {
+          "at": [
+            [
+              0,
+              5,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "Stopping on it: a sākin letter before it and a fatḥah before that."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 97:3, rules on pp. 139-140"
+    },
+    {
+      "id": "ch12-p002",
+      "rules": [
+        "ra-heavy",
+        "ra-light"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find every rāʾ and say whether it is heavy or light.",
+        "ar": ""
+      },
+      "how": [
+        "Look at the rāʾ itself first, unless you stop on it: kasrah makes it light, fatḥah or ḍammah heavy.",
+        "With a sukūn after a fatḥah, a ḍammah or Hamzat al-Waṣl it is heavy.",
+        "With a sukūn after an original kasrah it is light, unless a heavy letter follows it in the same word.",
+        "With tanwīn fatḥ you stop on a long alif: the rāʾ keeps its fatḥah and stays heavy.",
+        "If the rāʾ is the last sound when you stop: a kasrah or a yāʾ with no vowel before it makes it light, a fatḥah or ḍammah heavy.",
+        "If another sākin letter, not yāʾ, comes before it when you stop, look one letter further back."
+      ],
+      "labels": [
+        "Heavy (Tafkhīm state)",
+        "Light (Tarqīq state)"
+      ],
+      "labelRules": [
+        "ra-heavy",
+        "ra-light"
+      ],
+      "passages": [
+        {
+          "quran": "87:9",
+          "ar": "فَذَكِّرْ إِن نَّفَعَتِ ٱلذِّكْرَىٰ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "label": 1,
+          "note": "A sukūn on it after a kasrah in the same word, and no heavy letter after it."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "label": 0,
+          "note": "It has a fatḥah."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 87:9, rules on pp. 139-140"
+    },
+    {
+      "id": "ch12-p003",
+      "rules": [
+        "ra-heavy",
+        "ra-light"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find every rāʾ and say whether it is heavy or light.",
+        "ar": ""
+      },
+      "how": [
+        "Look at the rāʾ itself first, unless you stop on it: kasrah makes it light, fatḥah or ḍammah heavy.",
+        "With a sukūn after a fatḥah, a ḍammah or Hamzat al-Waṣl it is heavy.",
+        "With a sukūn after an original kasrah it is light, unless a heavy letter follows it in the same word.",
+        "With tanwīn fatḥ you stop on a long alif: the rāʾ keeps its fatḥah and stays heavy.",
+        "If the rāʾ is the last sound when you stop: a kasrah or a yāʾ with no vowel before it makes it light, a fatḥah or ḍammah heavy.",
+        "If another sākin letter, not yāʾ, comes before it when you stop, look one letter further back."
+      ],
+      "labels": [
+        "Heavy (Tafkhīm state)",
+        "Light (Tarqīq state)"
+      ],
+      "labelRules": [
+        "ra-heavy",
+        "ra-light"
+      ],
+      "passages": [
+        {
+          "quran": "76:16",
+          "ar": "قَوَارِيرَا۟ مِن فِضَّةٍ قَدَّرُوهَا تَقْدِيرًا",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "label": 1,
+          "note": "It has a kasrah."
+        },
+        {
+          "at": [
+            [
+              0,
+              0,
+              5
+            ]
+          ],
+          "label": 0,
+          "note": "It has a fatḥah."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "It has a ḍammah."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              4
+            ]
+          ],
+          "label": 0,
+          "note": "It has a fatḥah, also when you stop on the word."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 76:16, rules on pp. 139-140"
+    },
+    {
+      "id": "ch12-p004",
+      "rules": [
+        "ra-heavy",
+        "ra-light"
+      ],
+      "kind": "tap",
+      "prompt": {
+        "en": "Read this āyah in one breath and stop at its end. Find every rāʾ and say whether it is heavy or light.",
+        "ar": ""
+      },
+      "how": [
+        "Look at the rāʾ itself first, unless you stop on it: kasrah makes it light, fatḥah or ḍammah heavy.",
+        "With a sukūn after a fatḥah, a ḍammah or Hamzat al-Waṣl it is heavy.",
+        "With a sukūn after an original kasrah it is light, unless a heavy letter follows it in the same word.",
+        "With tanwīn fatḥ you stop on a long alif: the rāʾ keeps its fatḥah and stays heavy.",
+        "If the rāʾ is the last sound when you stop: a kasrah or a yāʾ with no vowel before it makes it light, a fatḥah or ḍammah heavy.",
+        "If another sākin letter, not yāʾ, comes before it when you stop, look one letter further back."
+      ],
+      "labels": [
+        "Heavy (Tafkhīm state)",
+        "Light (Tarqīq state)"
+      ],
+      "labelRules": [
+        "ra-heavy",
+        "ra-light"
+      ],
+      "passages": [
+        {
+          "quran": "54:27",
+          "ar": "إِنَّا مُرْسِلُوا۟ ٱلنَّاقَةِ فِتْنَةً لَّهُمْ فَٱرْتَقِبْهُمْ وَٱصْطَبِرْ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "A sukūn on it after a ḍammah."
+        },
+        {
+          "at": [
+            [
+              0,
+              5,
+              2
+            ]
+          ],
+          "label": 0,
+          "note": "A sukūn on it after Hamzat al-Waṣl."
+        },
+        {
+          "at": [
+            [
+              0,
+              6,
+              5
+            ]
+          ],
+          "label": 1,
+          "note": "Stopping on it: the letter before it has a kasrah."
+        }
+      ],
+      "source": "Extra -- beyond the book: Qurʾān 54:27, rules on pp. 139-140"
+    }
+  ]
+}

@@ -3276,6 +3276,12 @@
         "sawāʾan or sawāʾun: the tanwīn is pronounced",
         "sawāh: the ending becomes h"
       ],
+      "labelRules": [
+        "stop-tanwin-fath",
+        "stop-sukun",
+        null,
+        "ta-marbutah"
+      ],
       "targets": [
         {
           "at": [
@@ -3307,6 +3313,10 @@
     },
     {
       "id": "ch03-e005",
+      "rules": [
+        "izhar",
+        "idgham-no-ghunnah"
+      ],
       "task": "Task 3",
       "kind": "tap",
       "prompt": {
@@ -3336,6 +3346,12 @@
         "The tanwīn merges into the next lām: sawāʾal-lis-sāʾilīn",
         "No vowel: sawāʾ",
         "A long alif: sawāʾā"
+      ],
+      "labelRules": [
+        "izhar",
+        "idgham-no-ghunnah",
+        "stop-sukun",
+        "stop-tanwin-fath"
       ],
       "targets": [
         {

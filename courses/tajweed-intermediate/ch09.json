@@ -3239,6 +3239,10 @@
     },
     {
       "id": "ch09-e005",
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
       "task": "Task 1.5",
       "kind": "choice",
       "prompt": {
@@ -3322,6 +3326,11 @@
         "b: Ikhfāʾ",
         "c: Idghām"
       ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
       "targets": [
         {
           "at": [
@@ -3378,6 +3387,11 @@
         "b: Ikhfāʾ",
         "c: Idghām"
       ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
       "targets": [
         {
           "at": [
@@ -3423,6 +3437,11 @@
         "a: Iẓhār",
         "b: Ikhfāʾ",
         "c: Idghām"
+      ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
       ],
       "targets": [
         {
@@ -3482,6 +3501,11 @@
         "b: Ikhfāʾ",
         "c: Idghām"
       ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
       "targets": [
         {
           "at": [
@@ -3539,6 +3563,11 @@
         "a: Iẓhār",
         "b: Ikhfāʾ",
         "c: Idghām"
+      ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
       ],
       "targets": [
         {
@@ -3598,6 +3627,11 @@
         "b: Ikhfāʾ",
         "c: Idghām"
       ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
       "targets": [
         {
           "at": [
@@ -3649,6 +3683,11 @@
         "a: Iẓhār",
         "b: Ikhfāʾ",
         "c: Idghām"
+      ],
+      "labelRules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
       ],
       "targets": [
         {
