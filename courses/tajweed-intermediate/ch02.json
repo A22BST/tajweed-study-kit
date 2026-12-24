@@ -4371,6 +4371,11 @@
       "answer": {
         "en": "1-b: better keep going (Ṣila)."
       },
+      "how": [
+        "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
+        "The sign is a short form of an Arabic phrase. Which letters do you recognise in it, and what does the full phrase say?",
+        "Still unsure? Leave out the actions you can already match to another sign, and choose from what is left."
+      ],
       "source": "p. 29; key p. 176",
       "step": 1
     },
@@ -4436,6 +4441,11 @@
       "answer": {
         "en": "2-f: don't end here (lā)."
       },
+      "how": [
+        "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
+        "It is a small Arabic word. What does that word mean in English?",
+        "Still unsure? Leave out the actions you can already match to another sign, and choose from what is left."
+      ],
       "source": "p. 29; key p. 176",
       "step": 1
     },
@@ -4498,6 +4508,11 @@
       "answer": {
         "en": "3-g: do nothing (ḥizb quarter)."
       },
+      "how": [
+        "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
+        "Look at where it stands: on a word, or by itself between two words? Then ask whether your voice has to change there at all.",
+        "Still unsure? Leave out the actions you can already match to another sign, and choose from what is left."
+      ],
       "source": "p. 29; key p. 176",
       "step": 1
     },
@@ -4563,6 +4578,11 @@
       "answer": {
         "en": "4-h: pronounce mīm (Iqlāb)."
       },
+      "how": [
+        "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
+        "Look at which letter carries it: a nūn or a tanwīn. Which letter does the small sign look like? Do not mix it up with the similar sign that stands after a whole word.",
+        "Still unsure? Leave out the actions you can already match to another sign, and choose from what is left."
+      ],
       "source": "p. 29; key p. 176",
       "step": 1
     },
@@ -4628,6 +4648,11 @@
       "answer": {
         "en": "5-k: stop / keep on reading (Jīm)."
       },
+      "how": [
+        "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
+        "It is a small letter, the first letter of an Arabic word. Which word is it, and does that word order you or leave you free?",
+        "Still unsure? Leave out the actions you can already match to another sign, and choose from what is left."
+      ],
       "source": "p. 29; key p. 176",
       "step": 1
     },
@@ -4693,6 +4718,11 @@
       "answer": {
         "en": "6-m: do not pronounce (silent letter)."
       },
+      "how": [
+        "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
+        "Say قَالُوا۟ slowly. Which letter carries the sign, and do you hear that letter?",
+        "Still unsure? Leave out the actions you can already match to another sign, and choose from what is left."
+      ],
       "source": "p. 29; key p. 176",
       "step": 1
     },
@@ -4755,6 +4785,11 @@
       "answer": {
         "en": "7-l: sukūn (sukūn)."
       },
+      "how": [
+        "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
+        "Say مِنْ. Is there a vowel on the last letter?",
+        "Still unsure? Leave out the actions you can already match to another sign, and choose from what is left."
+      ],
       "source": "p. 29; key p. 176",
       "step": 1
     },
@@ -4820,6 +4855,11 @@
       "answer": {
         "en": "8-a: better stop (Qila)."
       },
+      "how": [
+        "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
+        "The sign is a short form of an Arabic phrase. Compare it with the sign in question 1: which letter is different, and what does that change?",
+        "Still unsure? Leave out the actions you can already match to another sign, and choose from what is left."
+      ],
       "source": "p. 29; key p. 176",
       "step": 1
     },
@@ -4885,6 +4925,11 @@
       "answer": {
         "en": "9-n: pronounce yāʾ (small yāʾ)."
       },
+      "how": [
+        "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
+        "Say مِّثْلِهِۦ and read on to the next word. What do you hear after the hāʾ?",
+        "Still unsure? Leave out the actions you can already match to another sign, and choose from what is left."
+      ],
       "source": "p. 29; key p. 176",
       "step": 1
     },
@@ -4950,6 +4995,11 @@
       "answer": {
         "en": "10-e: momentary pause (Saktah)."
       },
+      "how": [
+        "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
+        "Think of مَنْ ۜ رَاقٍ. What does your voice do between the two words, and do you take a breath?",
+        "Still unsure? Leave out the actions you can already match to another sign, and choose from what is left."
+      ],
       "source": "p. 29; key p. 176",
       "step": 1
     },
@@ -5015,6 +5065,11 @@
       "answer": {
         "en": "11-c: you must stop (Lāzim)."
       },
+      "how": [
+        "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
+        "It is a small letter, the first letter of an Arabic word. Which word is it, and how strong is it? Do not mix it up with the similar sign on a nūn or tanwīn.",
+        "Still unsure? Leave out the actions you can already match to another sign, and choose from what is left."
+      ],
       "source": "p. 29; key p. 176",
       "step": 1
     },
@@ -5080,6 +5135,11 @@
       "answer": {
         "en": "12-d: stop at either (Mutaʿāniq)."
       },
+      "how": [
+        "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
+        "The sign always comes in a pair. What does having two of them close together let you do?",
+        "Still unsure? Leave out the actions you can already match to another sign, and choose from what is left."
+      ],
       "source": "p. 29; key p. 176",
       "step": 1
     },
@@ -5095,6 +5155,13 @@
           "quran": "2:33",
           "ar": "قَالَ يَٰٓـَٔادَمُ أَنۢبِئْهُم بِأَسْمَآئِهِمْ ۖ فَلَمَّآ أَنۢبَأَهُم بِأَسْمَآئِهِمْ قَالَ أَلَمْ أَقُل لَّكُمْ إِنِّىٓ أَعْلَمُ غَيْبَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَأَعْلَمُ مَا تُبْدُونَ وَمَا كُنتُمْ تَكْتُمُونَ"
         }
+      ],
+      "how": [
+        "Before you recite, go through the text and find every symbol. Say aloud what each one asks of you.",
+        "Choose where you will breathe, so that you do not run out in the middle of a sentence.",
+        "Listen to the reciter once and follow with your finger. Notice what happens at each symbol.",
+        "Record yourself, then play yours and the reciter one after the other. Check one thing at a time: the stops, then the last sound of each word you stop on.",
+        "Mark yourself honestly: if you missed a symbol, choose Practise again."
       ],
       "source": "p. 30",
       "step": 4
@@ -5116,6 +5183,13 @@
           "ar": "۞ أَتَأْمُرُونَ ٱلنَّاسَ بِٱلْبِرِّ وَتَنسَوْنَ أَنفُسَكُمْ وَأَنتُمْ تَتْلُونَ ٱلْكِتَٰبَ ۚ أَفَلَا تَعْقِلُونَ"
         }
       ],
+      "how": [
+        "Before you recite, go through the text and find every symbol. Say aloud what each one asks of you.",
+        "Choose where you will breathe, so that you do not run out in the middle of a sentence.",
+        "Listen to the reciter once and follow with your finger. Notice what happens at each symbol.",
+        "Record yourself, then play yours and the reciter one after the other. Check one thing at a time: the stops, then the last sound of each word you stop on.",
+        "Mark yourself honestly: if you missed a symbol, choose Practise again."
+      ],
       "source": "p. 30",
       "step": 4
     },
@@ -5132,6 +5206,13 @@
           "ar": "هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا ۖ وَأَجَلٌ مُّسَمًّى عِندَهُۥ ۖ ثُمَّ أَنتُمْ تَمْتَرُونَ"
         }
       ],
+      "how": [
+        "Before you recite, go through the text and find every symbol. Say aloud what each one asks of you.",
+        "Choose where you will breathe, so that you do not run out in the middle of a sentence.",
+        "Listen to the reciter once and follow with your finger. Notice what happens at each symbol.",
+        "Record yourself, then play yours and the reciter one after the other. Check one thing at a time: the stops, then the last sound of each word you stop on.",
+        "Mark yourself honestly: if you missed a symbol, choose Practise again."
+      ],
       "source": "p. 30",
       "step": 4
     },
@@ -5147,6 +5228,13 @@
           "quran": "6:70",
           "ar": "وَذَرِ ٱلَّذِينَ ٱتَّخَذُوا۟ دِينَهُمْ لَعِبًا وَلَهْوًا وَغَرَّتْهُمُ ٱلْحَيَوٰةُ ٱلدُّنْيَا ۚ وَذَكِّرْ بِهِۦٓ أَن تُبْسَلَ نَفْسٌۢ بِمَا كَسَبَتْ لَيْسَ لَهَا مِن دُونِ ٱللَّهِ وَلِىٌّ وَلَا شَفِيعٌ وَإِن تَعْدِلْ كُلَّ عَدْلٍ لَّا يُؤْخَذْ مِنْهَآ ۗ أُو۟لَٰٓئِكَ ٱلَّذِينَ أُبْسِلُوا۟ بِمَا كَسَبُوا۟ ۖ لَهُمْ شَرَابٌ مِّنْ حَمِيمٍ وَعَذَابٌ أَلِيمٌۢ بِمَا كَانُوا۟ يَكْفُرُونَ"
         }
+      ],
+      "how": [
+        "Before you recite, go through the text and find every symbol. Say aloud what each one asks of you.",
+        "Choose where you will breathe, so that you do not run out in the middle of a sentence.",
+        "Listen to the reciter once and follow with your finger. Notice what happens at each symbol.",
+        "Record yourself, then play yours and the reciter one after the other. Check one thing at a time: the stops, then the last sound of each word you stop on.",
+        "Mark yourself honestly: if you missed a symbol, choose Practise again."
       ],
       "source": "p. 30",
       "step": 4
@@ -5279,6 +5367,14 @@
           "quran": "67:30",
           "ar": "قُلْ أَرَءَيْتُمْ إِنْ أَصْبَحَ مَآؤُكُمْ غَوْرًا فَمَن يَأْتِيكُم بِمَآءٍ مَّعِينٍۭ"
         }
+      ],
+      "how": [
+        "Take the sūrah in parts of five or six āyāt.",
+        "Before you recite, go through the text and find every symbol. Say aloud what each one asks of you.",
+        "Choose where you will breathe, so that you do not run out in the middle of a sentence.",
+        "Listen to the reciter once and follow with your finger. Notice what happens at each symbol.",
+        "Record yourself, then play yours and the reciter one after the other. Check one thing at a time: the stops, then the last sound of each word you stop on.",
+        "Mark yourself honestly: if you missed a symbol, choose Practise again."
       ],
       "source": "p. 30",
       "step": 4
