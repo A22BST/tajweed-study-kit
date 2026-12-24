@@ -123,7 +123,7 @@
             "type": "callout",
             "tone": "tip",
             "title": "Iẓhār looks different",
-            "text": "In an Arabic Muṣḥaf, Iẓhār shows a **sukūn on the nūn** (نْ) and **stacked** tanwīn marks. A bare ن or staggered tanwīn = one of the other rules. A **small mīm** on the nūn or under kasratān = **Iqlāb**; do not confuse it with the mīm-shaped **mandatory stop** sign."
+            "text": "In an Arabic Muṣḥaf, Iẓhār shows a **sukūn on the nūn** (نْ) and **stacked** tanwīn marks. A bare ن or staggered tanwīn = one of the other rules. A **small mīm** on the nūn or next to the tanwīn = **Iqlāb**; do not confuse it with the mīm-shaped **mandatory stop** sign."
           }
         ]
       },
@@ -559,7 +559,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Below** the word: the small mīm replaces the lower tanwīn mark. Both tanwīns here are before ب -> Iqlāb."
+        "en": "**Below** the word, next to the tanwīn mark. Both tanwīns here are before ب -> Iqlāb."
       },
       "quran": "7:165",
       "translit": "bi-ʿadhābim baʾīsim bimā",
@@ -1608,7 +1608,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Iqlāb = a **small mīm** (م) sitting on the nūn / under kasratān. Mandatory stop = the **mīm-shaped stop sign** (مـ) above the line after a word. Do not mix them up."
+        "en": "Iqlāb = a **small mīm** (م) on the nūn or next to the tanwīn (below the word for kasratān). Mandatory stop = the **mīm-shaped stop sign** (مـ) above the line after a word. Do not mix them up."
       },
       "tags": [
         "iqlab",
@@ -1815,7 +1815,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "A small mīm on the nūn / under kasratān = Iqlāb. The mandatory stop is a different mīm-shaped sign after the word.",
+      "explanation": "A small mīm on the nūn or next to the tanwīn = Iqlāb. The mandatory stop is a different mīm-shaped sign after the word.",
       "tags": [
         "symbol"
       ],
@@ -1901,7 +1901,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "A small mīm on the nūn, or below a tanwīn kasrah, is the Iqlāb sign; the mīm-shaped stop sign stands after a word.",
+      "explanation": "A small mīm on the nūn, or next to a tanwīn (below the word for kasratān), is the Iqlāb sign; the mīm-shaped stop sign stands after a word.",
       "step": 1,
       "tags": [
         "symbol"

@@ -403,7 +403,7 @@
       ],
       "front": {
         "ar": "مَٰلِكِ",
-        "en": "What is the small sign after the mīm?"
+        "en": "What is the small upright sign above the mīm?"
       },
       "back": {
         "ar": "",
@@ -447,11 +447,11 @@
       ],
       "front": {
         "ar": "إِۦلَٰفِهِمْ",
-        "en": "What is the small sign under the hamzah?"
+        "en": "What is the small sign after the hamzah?"
       },
       "back": {
         "ar": "",
-        "en": "**Small yāʾ**: an Uthmānī Madd-letter symbol -> long ī, 2 counts (ʾīlāfihim). The small alif after the lām is a Madd letter too."
+        "en": "**Small yāʾ**: an Uthmānī Madd-letter symbol -> long ī, 2 counts (ʾīlāfihim). The small alif above the lām is a Madd letter too."
       },
       "quran": "106:2",
       "translit": "ʾīlāfihim",
@@ -1696,7 +1696,7 @@
         "madd-natural"
       ],
       "prompt": {
-        "en": "What does the small sign after the mīm stand for?",
+        "en": "What does the small upright sign above the mīm stand for?",
         "ar": "مَٰلِكِ"
       },
       "quran": "1:4",
@@ -2605,7 +2605,7 @@
       "quran": "1:4",
       "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
       "word": "مَٰلِكِ",
-      "prompt": "What is the small alif after the mīm in the highlighted word?",
+      "prompt": "What is the small alif above the mīm in the highlighted word?",
       "options": [
         {
           "en": "Madd letter: Natural Madd, 2 counts"
@@ -2689,7 +2689,7 @@
       "quran": "106:2",
       "ar": "إِۦلَٰفِهِمْ رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ",
       "word": "إِۦلَٰفِهِمْ",
-      "prompt": "What is the small yāʾ under the hamzah in the highlighted word?",
+      "prompt": "What is the small yāʾ after the hamzah in the highlighted word?",
       "options": [
         {
           "en": "Madd letter: Natural Madd, 2 counts"
@@ -2745,7 +2745,7 @@
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "صِرَٰطَ",
-      "prompt": "What is the small alif after the rāʾ in the highlighted word?",
+      "prompt": "What is the small alif above the rāʾ in the highlighted word?",
       "options": [
         {
           "en": "Madd letter: Natural Madd, 4 counts"

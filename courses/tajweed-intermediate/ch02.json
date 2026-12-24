@@ -687,7 +687,7 @@
       ],
       "front": {
         "ar": "ـۢ",
-        "en": "A small mīm on top of a nūn or a tanwīn. Meaning?"
+        "en": "A small mīm above a nūn or next to a tanwīn. Meaning?"
       },
       "back": {
         "ar": "",
@@ -3033,7 +3033,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The small mīm on the tanwīn. Plain tanwīn has no mīm; the mīm-shaped stop sign is Lāzim.",
+      "explanation": "The small mīm next to the tanwīn. Plain tanwīn has no mīm; the mīm-shaped stop sign is Lāzim.",
       "step": 2,
       "tags": [
         "symbol"
@@ -3758,7 +3758,7 @@
       "quran": "6:36",
       "ar": "۞ إِنَّمَا يَسْتَجِيبُ ٱلَّذِينَ يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ يَبْعَثُهُمُ ٱللَّهُ ثُمَّ إِلَيْهِ يُرْجَعُونَ",
       "word": "يَسْمَعُونَ ۘ",
-      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
           "en": "Better stop, then continue (Qila)"
@@ -3786,7 +3786,7 @@
       "quran": "10:65",
       "ar": "وَلَا يَحْزُنكَ قَوْلُهُمْ ۘ إِنَّ ٱلْعِزَّةَ لِلَّهِ جَمِيعًا ۚ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
       "word": "قَوْلُهُمْ ۘ",
-      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
           "en": "You must stop (Lāzim)"
@@ -3814,7 +3814,7 @@
       "quran": "2:2",
       "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
       "word": "رَيْبَ ۛ",
-      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
           "en": "You must stop (Lāzim)"
@@ -3842,7 +3842,7 @@
       "quran": "5:26",
       "ar": "قَالَ فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ ۛ أَرْبَعِينَ سَنَةً ۛ يَتِيهُونَ فِى ٱلْأَرْضِ ۚ فَلَا تَأْسَ عَلَى ٱلْقَوْمِ ٱلْفَٰسِقِينَ",
       "word": "عَلَيْهِمْ ۛ",
-      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
           "en": "Stop or continue, equally good (Jīm)"
@@ -3870,7 +3870,7 @@
       "quran": "5:9",
       "ar": "وَعَدَ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ ۙ لَهُم مَّغْفِرَةٌ وَأَجْرٌ عَظِيمٌ",
       "word": "ٱلصَّٰلِحَٰتِ ۙ",
-      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
           "en": "You must stop (Lāzim)"
@@ -3898,7 +3898,7 @@
       "quran": "104:4",
       "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ",
       "word": "كَلَّا ۖ",
-      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
           "en": "Better keep going (Ṣila)"
@@ -3926,7 +3926,7 @@
       "quran": "6:2",
       "ar": "هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا ۖ وَأَجَلٌ مُّسَمًّى عِندَهُۥ ۖ ثُمَّ أَنتُمْ تَمْتَرُونَ",
       "word": "أَجَلًا ۖ",
-      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
           "en": "Better stop, then continue (Qila)"
@@ -3954,7 +3954,7 @@
       "quran": "2:87",
       "ar": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَٰبَ وَقَفَّيْنَا مِنۢ بَعْدِهِۦ بِٱلرُّسُلِ ۖ وَءَاتَيْنَا عِيسَى ٱبْنَ مَرْيَمَ ٱلْبَيِّنَٰتِ وَأَيَّدْنَٰهُ بِرُوحِ ٱلْقُدُسِ ۗ أَفَكُلَّمَا جَآءَكُمْ رَسُولٌۢ بِمَا لَا تَهْوَىٰٓ أَنفُسُكُمُ ٱسْتَكْبَرْتُمْ فَفَرِيقًا كَذَّبْتُمْ وَفَرِيقًا تَقْتُلُونَ",
       "word": "ٱلْقُدُسِ ۗ",
-      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
           "en": "Better keep going (Ṣila)"
@@ -3982,7 +3982,7 @@
       "quran": "110:3",
       "ar": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
       "word": "وَٱسْتَغْفِرْهُ ۚ",
-      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
           "en": "Better stop, then continue (Qila)"
@@ -4010,7 +4010,7 @@
       "quran": "6:70",
       "ar": "وَذَرِ ٱلَّذِينَ ٱتَّخَذُوا۟ دِينَهُمْ لَعِبًا وَلَهْوًا وَغَرَّتْهُمُ ٱلْحَيَوٰةُ ٱلدُّنْيَا ۚ وَذَكِّرْ بِهِۦٓ أَن تُبْسَلَ نَفْسٌۢ بِمَا",
       "word": "ٱلدُّنْيَا ۚ",
-      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
           "en": "Stop or continue, equally good (Jīm)"
@@ -4038,7 +4038,7 @@
       "quran": "18:1",
       "ar": "ٱلْحَمْدُ لِلَّهِ ٱلَّذِىٓ أَنزَلَ عَلَىٰ عَبْدِهِ ٱلْكِتَٰبَ وَلَمْ يَجْعَل لَّهُۥ عِوَجَا ۜ",
       "word": "عِوَجَا ۜ",
-      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
           "en": "You must stop (Lāzim)"
@@ -4066,7 +4066,7 @@
       "quran": "83:14",
       "ar": "كَلَّا ۖ بَلْ ۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا۟ يَكْسِبُونَ",
       "word": "بَلْ ۜ",
-      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
           "en": "Better stop, then continue (Qila)"
@@ -4150,7 +4150,7 @@
       "quran": "2:207",
       "ar": "وَمِنَ ٱلنَّاسِ مَن يَشْرِى نَفْسَهُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ ۗ وَٱللَّهُ رَءُوفٌۢ بِٱلْعِبَادِ",
       "word": "رَءُوفٌۢ",
-      "prompt": "Reading on without stopping, what does the small mīm on the tanwīn of the highlighted word tell you?",
+      "prompt": "Reading on without stopping, what does the small mīm next to the tanwīn of the highlighted word tell you?",
       "options": [
         {
           "en": "Pronounce the tanwīn as mīm (raʾūfum)"
@@ -4178,7 +4178,7 @@
       "quran": "7:206",
       "ar": "إِنَّ ٱلَّذِينَ عِندَ رَبِّكَ لَا يَسْتَكْبِرُونَ عَنْ عِبَادَتِهِۦ وَيُسَبِّحُونَهُۥ وَلَهُۥ يَسْجُدُونَ ۩",
       "word": "يَسْجُدُونَ ۩",
-      "prompt": "What does the sign on the highlighted word tell you to do?",
+      "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
           "en": "Do nothing (new ḥizb quarter)"
@@ -4231,7 +4231,7 @@
       "quran": "2:2",
       "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
       "word": "فِيهِ ۛ",
-      "prompt": "You have already stopped at رَيْبَ ۛ. What do you do at the sign on the highlighted word?",
+      "prompt": "You have already stopped at رَيْبَ ۛ. What do you do at the sign at the end of the highlighted word?",
       "options": [
         {
           "en": "Read on without stopping"

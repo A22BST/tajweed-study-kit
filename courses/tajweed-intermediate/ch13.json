@@ -369,7 +369,7 @@
       ],
       "front": {
         "ar": "بًۨ",
-        "en": "Small nūn on top of a tanwīn (Urdu/Turkish Muṣḥaf)"
+        "en": "Small nūn written with a tanwīn (Urdu/Turkish Muṣḥaf)"
       },
       "back": {
         "ar": "",
@@ -2259,7 +2259,7 @@
         "sakinain-tanwin-kasrah"
       ],
       "prompt": {
-        "en": "Urdu/Turkish Muṣḥaf: a small nūn on top of a tanwīn. How do you read it?",
+        "en": "Urdu/Turkish Muṣḥaf: a small nūn written with a tanwīn. How do you read it?",
         "ar": "بًۨ"
       },
       "options": [

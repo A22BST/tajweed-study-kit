@@ -4457,7 +4457,7 @@
       "quran": "2:9",
       "ar": "يُخَٰدِعُونَ ٱللَّهَ وَٱلَّذِينَ ءَامَنُوا۟ وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
       "word": "يُخَٰدِعُونَ",
-      "prompt": "Is the (small) alif after the khāʾ (خ) in the highlighted word heavy or light?",
+      "prompt": "Is the small alif above the khāʾ (خ) in the highlighted word heavy or light?",
       "options": [
         {
           "en": "Light -- alif is a light letter by origin"
@@ -4849,7 +4849,7 @@
       "quran": "2:9",
       "ar": "يُخَٰدِعُونَ ٱللَّهَ وَٱلَّذِينَ ءَامَنُوا۟ وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
       "word": "يُخَٰدِعُونَ",
-      "prompt": "Is the alif after the خ heavy or light?",
+      "prompt": "Is the small alif above the خ heavy or light?",
       "options": [
         {
           "en": "Light -- خ is a throat letter, like ح"
@@ -5186,7 +5186,7 @@
       "quran": "1:2",
       "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
       "word": "ٱلْعَٰلَمِينَ",
-      "prompt": "Is the alif after the ع heavy or light?",
+      "prompt": "Is the small alif above the ع heavy or light?",
       "options": [
         {
           "en": "Heavy -- ع is a deep throat letter"
@@ -5214,7 +5214,7 @@
       "quran": "23:5",
       "ar": "وَٱلَّذِينَ هُمْ لِفُرُوجِهِمْ حَٰفِظُونَ",
       "word": "حَٰفِظُونَ",
-      "prompt": "Is the alif after the ح heavy or light?",
+      "prompt": "Is the small alif above the ح heavy or light?",
       "options": [
         {
           "en": "Heavy -- the heavy ظ later in the word makes it heavy"
@@ -5355,7 +5355,7 @@
       "quran": "1:6",
       "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
       "word": "ٱلصِّرَٰطَ",
-      "prompt": "Is the alif after the rāʾ heavy or light?",
+      "prompt": "Is the small alif above the rāʾ heavy or light?",
       "options": [
         {
           "en": "Heavy -- the rāʾ has fatḥah, so it is heavy and the alif follows it"
@@ -5530,7 +5530,7 @@
           ],
           "rule": "alif-light",
           "label": 1,
-          "name": "The alif after the ʿayn",
+          "name": "The small alif above the ʿayn",
           "note": "Light (ا). In the print the colour sits on the lām-alif shape; the row is labelled ا."
         },
         {
