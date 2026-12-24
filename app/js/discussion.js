@@ -1,6 +1,6 @@
 // Discussion (homework): the book's DISCUSSION tasks chapter by chapter, and the recite task type.
 // Recordings live only in this module's memory and are dropped as soon as the task is left.
-import { discussionState, discussionStatus, clearTask, restartDiscussion, homeworkSummary } from './logic.js';
+import { discussionState, discussionStatus, clearTask, restartDiscussion, homeworkSummary, answersText, describeResponse, saveQuestion } from './logic.js';
 import { playlist } from './audio.js';
 
 export const day = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
@@ -105,17 +105,20 @@ export function createDiscussion(ctx) {
     rec.seen = true;
     const prompt = el('div', undefined, 'quiz-prompt'); textBlock(prompt, item.prompt.en); textBlock(prompt, item.note, 'subtle'); area.append(prompt);
     if (ctx.audioOk && item.passages.length > 1) area.append(playButton('Play all', `all:${item.id}`, () => passageList(item)));
-    const list = el('div', undefined, 'passages');
+    const list = el('div', undefined, 'passages'); let shown = list;
     for (const p of item.passages) {
       const box = el('div', undefined, 'passage'); box.append(el('p', `Qurʾān ${p.quran}`, 'meta')); ayah(box, p.ar, p.part);
       const r = ctx.recite(p); if (r) box.append(r);
       list.append(box);
     }
-    area.append(list, recorderPanel(item));
+    // "Which āyah is it?": the learner finds it first, then opens it.
+    if (item.reveal) { shown = el('details', undefined, 'how'); shown.append(el('summary', item.reveal), list); }
+    area.append(shown, recorderPanel(item));
     if (item.answer) {
       const box = el('div'), show = button(item.notInKey ? 'Show the answer' : "Show the key's answer", () => { show.remove(); ctx.answerKey(box, item); });
       box.append(show); area.append(box);
     } else textBlock(area, 'The answer key gives no answer for this: mark yourself.', 'subtle');
+    if (hooks.reason) area.append(hooks.reason);
     const marks = el('div', undefined, 'actions marks');
     for (const [name, ok] of [['Good', true], ['Practise again', false]]) marks.append(button(name, () => { hooks.answer(ok); hooks.next(); }, ok ? 'good' : 'again'));
     area.append(marks); textBlock(area, item.source, 'meta'); ctx.ruleLinks(area, item);
@@ -125,7 +128,7 @@ export function createDiscussion(ctx) {
   async function copy(text, target, status) {
     try { await navigator.clipboard.writeText(text); status.textContent = 'Copied. Paste it into a message to your teacher.'; }
     catch {
-      const range = document.createRange(); range.selectNodeContents(target);
+      target.hidden = false; const range = document.createRange(); range.selectNodeContents(target);
       getSelection().removeAllRanges(); getSelection().addRange(range);
       status.textContent = 'Copying is not available here. The text is selected: copy it by hand.';
     }
@@ -154,6 +157,65 @@ export function createDiscussion(ctx) {
     paint(); wrap.append(toggle, panel); return wrap;
   }
 
+  // ---- my answers: everything answered in one chapter, to go through with a teacher ----
+  const filters = [['all', 'All answers'], ['wrong', 'Wrong or missed'], ['asked', 'With my question']];
+  function renderReview(area, data) {
+    const n = data.chapter, state = discussionState(ctx.progress(), n), byId = new Map(data.exercises.map(x => [x.id, x]));
+    area.append(button('Back to the list', close, 'back'), el('h2', `Chapter ${n} · My answers`));
+    textBlock(area, 'Your latest answer to every question, for you and your teacher. Write a question under any of them.', 'subtle');
+    const row = el('div', undefined, 'actions review-filters');
+    for (const [id, name] of filters) { const b = button(name, () => { view.filter = id; ctx.fresh(); }); b.setAttribute('aria-pressed', String((view.filter || 'all') === id)); row.append(b); }
+    const status = el('p', undefined, 'subtle'), out = el('pre', undefined, 'summary-text'); status.setAttribute('role', 'status'); out.hidden = true;
+    const text = () => answersText({ chapter: n, title: ctx.title(n), discussion: data.discussion, exercises: data.exercises, state: discussionState(ctx.progress(), n), onlyWrong: view.filter === 'wrong' });
+    const send = el('div', undefined, 'actions');
+    if (navigator.share) send.append(button('Share as text', async () => { try { await navigator.share({ text: text() }); } catch (e) { if (e?.name !== 'AbortError') { out.textContent = text(); await copy(out.textContent, out, status); } } }));
+    send.append(button('Copy as text', () => { out.textContent = text(); copy(out.textContent, out, status); }));
+    area.append(row, send, status, out);
+    let count = 0;
+    for (const task of data.discussion.tasks) {
+      const box = el('section', undefined, 'review-task');
+      task.items.forEach((id, i) => {
+        const item = byId.get(id), saved = state.responses?.[id], old = !saved && id in state.answers, r = saved?.last, asked = state.questions?.[id];
+        const wrong = r ? !r.ok : state.answers[id] === false;
+        if (!item || (!saved && !old && !asked) || (view.filter === 'wrong' && !wrong) || (view.filter === 'asked' && !asked)) return;
+        count++;
+        const card = el('article', undefined, 'review-item'); card.dataset.id = id;
+        card.append(el('p', `No. ${i + 1} · ${item.kind === 'self' || item.kind === 'recite' ? 'marked by me: ' : ''}${old && state.answers[id] === null ? 'answered' : wrong ? 'not right' : 'right'}${r ? ` · ${day(r.at)}` : ''}${r?.hints ? ` · ${r.hints} ${r.hints === 1 ? 'hint' : 'hints'} used` : ''}`, wrong ? 'review-state wrong' : 'review-state'));
+        textBlock(card, item.prompt.en, 'review-question');
+        if (item.prompt.ar) { if (item.highlight) ayah(card, item.prompt.ar, item.highlight, item.occurrence); else textBlock(card, item.prompt.ar); }
+        if (item.passages && item.kind !== 'tap') textBlock(card, `Qurʾān ${[...new Set(item.passages.map(p => p.quran))].join(', ')}`, 'meta');
+        if (!saved) textBlock(card, 'You answered this before the app kept answers, so only the result is known.', 'subtle');
+        else {
+          answered(card, item, r);
+          if (saved.first.at !== r.at && JSON.stringify([saved.first.marks, saved.first.picks, saved.first.text]) !== JSON.stringify([r.marks, r.picks, r.text])) {
+            const first = el('details'); first.append(el('summary', `My first answer (${saved.first.ok ? 'right' : 'not right'}, ${day(saved.first.at)})`));
+            first.addEventListener('toggle', () => { if (first.open && first.children.length === 1) answered(first, item, saved.first); }); card.append(first);
+          }
+        }
+        const key = el('details'); key.append(el('summary', item.notInKey ? 'The answer' : 'The answer key')); ctx.answerKey(key, item); card.append(key);
+        const label = el('label', 'My question for my teacher'), input = el('textarea'); input.rows = 1; input.maxLength = 500; input.value = asked || '';
+        input.oninput = () => { saveQuestion(ctx.progress(), n, id, input.value); ctx.save(); }; label.append(input); card.append(label);
+        box.append(card);
+      });
+      if (box.children.length) { box.prepend(el('h3', `${task.task}, p. ${task.page}`)); area.append(box); }
+    }
+    if (!count) textBlock(area, view.filter === 'asked' ? 'You have not written any question yet.' : view.filter === 'wrong' ? 'Nothing wrong or missed.' : 'Nothing answered yet.');
+  }
+  function answered(card, item, r) {
+    if (item.kind === 'tap') { ctx.tap().review(card, item, new Map(r.marks || [])); wrote(card, r); return; }
+    const d = describeResponse(item, { ...r, ...(item.kind !== 'self' && { text: undefined }) });
+    textBlock(card, 'My answer:', 'review-label');
+    if (item.options) for (const i of r.picks || []) optionLine(card, item.options[i], [item.correct].flat().includes(i) || r.ok);
+    else d.mine.forEach(x => textBlock(card, x));
+    if (item.options && !r.ok) { textBlock(card, 'Right answer:', 'review-label'); [item.correct].flat().forEach(i => optionLine(card, item.options[i], true)); }
+    if (item.kind !== 'self') wrote(card, r);
+  }
+  function wrote(card, r) { if (r.text) { textBlock(card, 'I wrote:', 'review-label'); card.append(el('p', r.text)); } }
+  function optionLine(card, option, right) {
+    if (!option) return;
+    const box = el('div', undefined, right ? 'review-option right' : 'review-option wrong'); textBlock(box, option.en); textBlock(box, option.ar); card.append(box);
+  }
+
   // ---- task list and runner ----
   const open = (chapter, task) => { view = { chapter, task }; ctx.fresh(); document.getElementById('study').scrollIntoView(); };
   const close = () => { view = null; ctx.fresh(); document.getElementById('study').scrollIntoView(); };
@@ -164,7 +226,9 @@ export function createDiscussion(ctx) {
     box.append(el('h2', `Chapter ${n} Discussion, ${data.discussion.pages}`));
     box.append(el('p', chapterLine(s), s.complete ? 'chapter-state complete' : 'chapter-state'));
     if (s.optional) box.append(el('p', challengeLine(s), 'subtle'));
-    if (s.started || s.first) box.append(summaryPanel(data));
+    if (s.started || s.first) {
+      box.append(button('My answers', () => { view = { chapter: n, review: true }; ctx.fresh(); document.getElementById('study').scrollIntoView(); }, 'my-answers'), summaryPanel(data));
+    }
     s.tasks.forEach((t, i) => {
       const row = button('', () => open(n, i), t.done ? 'task-row done' : 'task-row');
       row.append(el('strong', t.task), el('span', `p. ${t.page}${t.optional ? ' · optional' : ''}`, 'meta'), el('span', t.instruction),
@@ -191,7 +255,8 @@ export function createDiscussion(ctx) {
       const current = view;
       ctx.renderItem(area, item, {
         heading: task.task,
-        answer: ok => { current.current = item.id; ctx.answer(n, data.discussion, item, ok); },
+        answer: (ok, response) => { current.current = item.id; ctx.answer(n, data.discussion, item, ok, response); },
+        update: (ok, response) => ctx.update(n, item, ok, response),
         next: () => { current.current = null; ctx.fresh(); document.getElementById('study').scrollIntoView(); }
       });
       return;
@@ -211,6 +276,7 @@ export function createDiscussion(ctx) {
     render(area) {
       if (view) {
         const data = ctx.scope().find(c => c.chapter === view.chapter);
+        if (view.review && data?.discussion) { renderReview(area, data); return; }
         if (data?.discussion?.tasks[view.task]) { renderTask(area, data); return; }
         view = null;
       }

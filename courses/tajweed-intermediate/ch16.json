@@ -907,6 +907,111 @@
       "source": "p. 173"
     },
     {
+      "id": "ch16-c037",
+      "rules": [
+        "imalah"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Imālah: what do your jaw and tongue do on the rāʾ?",
+        "ar": "مَجْر۪ىٰهَا"
+      },
+      "back": {
+        "en": "The jaw closes partway from **a** toward **i**, and the back of the tongue stays low so the rāʾ is **light**.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: About Tajweed, What is needed for Hafs part 3; Buruj Academy (Khalid Al-Nahas), Tajweed Hafs",
+      "quran": "11:41"
+    },
+    {
+      "id": "ch16-c038",
+      "rules": [
+        "tashil"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Tas-hīl: how hard do you close the throat on the second hamzah?",
+        "ar": "ءَا۬عْجَمِىٌّ"
+      },
+      "back": {
+        "en": "Only **lightly**: same place as a hamzah with less force, gliding toward alif.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: About Tajweed Q&A, pronouncing tashil; Buruj Academy (Khalid Al-Nahas), Tajweed Hafs",
+      "quran": "41:44"
+    },
+    {
+      "id": "ch16-c039",
+      "rules": [
+        "ishmam"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Which of your senses would catch ishmām in this word?",
+        "ar": "تَأْمَ۫نَّا"
+      },
+      "back": {
+        "en": "**Sight**: the lips round silently during the ghunnah.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 171",
+      "quran": "12:11"
+    },
+    {
+      "id": "ch16-c040",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Stop on this word. How does it end?",
+        "ar": "وَيَسْتَحْىِۦ"
+      },
+      "back": {
+        "en": "With a long **ī** of 2 counts after the written yāʾ: wa yastaḥyī.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 172",
+      "quran": "28:4"
+    },
+    {
+      "id": "ch16-c041",
+      "rules": [
+        "final-hamzah-seat"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Stop on this word. What ends your sound?",
+        "ar": "ٱلْمَلَؤُا۟"
+      },
+      "back": {
+        "en": "A **closed hamzah**: al-malaʾ. The wāw and alif are silent.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 173",
+      "quran": "27:29"
+    },
+    {
       "id": "ch16-c005",
       "rules": [
         "imalah"
@@ -1045,6 +1150,26 @@
         "special"
       ],
       "source": "p. 171"
+    },
+    {
+      "id": "ch16-c042",
+      "rules": [
+        "al-ism"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Is there another accepted way to start at ٱلِٱسْمُ?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Yes**: many also allow starting from the lām, lismu. The book teaches alismu.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: About Tajweed Q&A, al-ismu; SurahQuran, Rulings of the connecting hamzah"
     }
   ],
   "quiz": [
@@ -1693,6 +1818,64 @@
       "source": "p. 173"
     },
     {
+      "id": "ch16-q030",
+      "rules": [
+        "ishmam"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "What do your lips do in this word, and is it heard?",
+        "ar": "تَأْمَ۫نَّا"
+      },
+      "options": [
+        {
+          "en": "Round during the ghunnah, silently"
+        },
+        {
+          "en": "Round and add a short u sound"
+        },
+        {
+          "en": "Stay closed through the nūn"
+        },
+        {
+          "en": "Spread as for a short i, adding its sound"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ishmām is only a lip shape. A u sound would add a vowel that is not there.",
+      "source": "p. 171",
+      "quran": "12:11"
+    },
+    {
+      "id": "ch16-q031",
+      "rules": [
+        "final-hamzah-seat"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "You read on past this word. What vowel sound follows the lām?",
+        "ar": "ٱلْمَلَؤُا۟"
+      },
+      "options": [
+        {
+          "en": "A short a, then hamzah with u"
+        },
+        {
+          "en": "A long ū with no hamzah at all"
+        },
+        {
+          "en": "A long ā and then a wāw"
+        },
+        {
+          "en": "A short u, then a long ū"
+        }
+      ],
+      "correct": 0,
+      "explanation": "malaʾu: the hamzah takes its ḍammah; the wāw is only its seat.",
+      "source": "p. 173",
+      "quran": "27:29"
+    },
+    {
       "id": "ch16-q013",
       "rules": [
         "yastahyi"
@@ -1859,6 +2042,122 @@
         "symbol"
       ],
       "source": "p. 171"
+    },
+    {
+      "id": "ch16-q032",
+      "rules": [
+        "imalah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "A friend reads مَجْر۪ىٰهَا with a clear long ī. What went wrong?",
+        "ar": "مَجْر۪ىٰهَا"
+      },
+      "options": [
+        {
+          "en": "The vowel leaned all the way; it belongs in between"
+        },
+        {
+          "en": "The rāʾ should have been read heavy, as the usual rule says"
+        },
+        {
+          "en": "It should have been a plain ā"
+        },
+        {
+          "en": "A saktah was needed after the rāʾ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Imālah sits between alif and yāʾ. A plain ā is the opposite error, and the rāʾ is light.",
+      "source": "p. 170",
+      "quran": "11:41"
+    },
+    {
+      "id": "ch16-q033",
+      "rules": [
+        "tashil"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "How many firm throat catches should be heard in ءَا۬عْجَمِىٌّ?",
+        "ar": "ءَا۬عْجَمِىٌّ"
+      },
+      "options": [
+        {
+          "en": "One, on the first hamzah"
+        },
+        {
+          "en": "Two, one on each hamzah"
+        },
+        {
+          "en": "None at all"
+        },
+        {
+          "en": "One, on the second hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Only the second hamzah is eased; the first stays a normal hamzah.",
+      "source": "p. 171",
+      "quran": "41:44"
+    },
+    {
+      "id": "ch16-q034",
+      "rules": [
+        "ituni"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "You start at this word. A friend says iʾtūnī. What should it be?",
+        "ar": "ٱئْتُونِى"
+      },
+      "options": [
+        {
+          "en": "ītūnī, with a long ī and no second catch"
+        },
+        {
+          "en": "ʾtūnī, with a sākin hamzah first"
+        },
+        {
+          "en": "atūnī, with a short a"
+        },
+        {
+          "en": "iʾtūnī is already right when you start here"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Two hamzahs are never both said. ʾtūnī is only for joining from the word before.",
+      "source": "p. 173",
+      "quran": "46:4"
+    },
+    {
+      "id": "ch16-q035",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "You stop on وَيَسْتَحْىِۦ. A friend ends it at wa yastaḥ. What is missing?",
+        "ar": "وَيَسْتَحْىِۦ"
+      },
+      "options": [
+        {
+          "en": "Both yāʾ sounds: yī must be heard"
+        },
+        {
+          "en": "Only a kasrah on the ḥāʾ"
+        },
+        {
+          "en": "A final hāʾ with sukūn, added after the ḥāʾ"
+        },
+        {
+          "en": "A ghunnah of 2 counts"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The yāʾ and the small yāʾ are both said on a stop: wa yastaḥyī.",
+      "source": "p. 172",
+      "quran": "28:4"
     }
   ],
   "spot": [

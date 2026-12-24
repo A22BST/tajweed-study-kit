@@ -1038,6 +1038,70 @@
       "source": "p. 157"
     },
     {
+      "id": "ch14-c045",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Where do the 6 counts go when you say this letter?",
+        "ar": "قٓ"
+      },
+      "back": {
+        "en": "On the **ā** of qāf; only after that do you close on the fāʾ.",
+        "ar": ""
+      },
+      "translit": "qāf",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 157",
+      "quran": "50:1"
+    },
+    {
+      "id": "ch14-c046",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Count these two names.",
+        "ar": "طه",
+        "plain": true
+      },
+      "back": {
+        "en": "**ṭā** 2, **hā** 2. No hamzah at the end of either.",
+        "ar": ""
+      },
+      "translit": "ṭā hā",
+      "tags": [
+        "how-to"
+      ],
+      "source": "pp. 156-157",
+      "quran": "20:1"
+    },
+    {
+      "id": "ch14-c047",
+      "rules": [
+        "disjointed-alif"
+      ],
+      "step": 3,
+      "front": {
+        "en": "What does your lower lip do at the end of the first name?",
+        "ar": "الٓمٓ"
+      },
+      "back": {
+        "en": "It touches the upper teeth for the **f** of alif, and you move straight on: no stretching.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 158",
+      "quran": "31:1"
+    },
+    {
       "id": "ch14-c016",
       "rules": [
         "disjointed-six"
@@ -1163,6 +1227,46 @@
         "linking"
       ],
       "source": "p. 160"
+    },
+    {
+      "id": "ch14-c048",
+      "rules": [
+        "disjointed-alimran-mim"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Do other teachers also allow 6 counts on the joined mīm of Āl ʿImrān?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Yes**: many allow 6 or 2 when joining and prefer 6. The book teaches 2.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: Al-Marsafi, Hidayat al-Qari (IslamWeb library); Al-Rawdah al-Nadiyyah, commentary on al-Jazariyyah (Shamela)"
+    },
+    {
+      "id": "ch14-c049",
+      "rules": [
+        "disjointed-nun-waw"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Ḥafṣ by the common Shāṭibiyyah path: how is the nūn of يسٓ joined to the wāw?",
+        "ar": ""
+      },
+      "back": {
+        "en": "With **iẓhār**, a clear nūn. The book says idghām may also be applied, depending on the path.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: SurahQuran, Idgham of the silent nun; Madrasatel Quran, How to recite Surah Yaseen"
     }
   ],
   "quiz": [
@@ -1949,6 +2053,64 @@
       "source": "p. 157"
     },
     {
+      "id": "ch14-q035",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Which letter name here gets only 2 counts?",
+        "ar": "الٓمٓر"
+      },
+      "options": [
+        {
+          "en": "rā"
+        },
+        {
+          "en": "alif"
+        },
+        {
+          "en": "lām"
+        },
+        {
+          "en": "mīm"
+        }
+      ],
+      "correct": 0,
+      "explanation": "rā is in the natural-madd group. lām and mīm take 6, and alif has no madd at all.",
+      "source": "pp. 156-158",
+      "quran": "13:1"
+    },
+    {
+      "id": "ch14-q036",
+      "rules": [
+        "disjointed-alimran-mim"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "You join these two. What do you hear between mīm and the lām of Allāh?",
+        "ar": "الٓمٓ ٱللَّهُ"
+      },
+      "options": [
+        {
+          "en": "A fatḥah on mīm and no hamzah"
+        },
+        {
+          "en": "A sukūn on mīm, then a hamzah"
+        },
+        {
+          "en": "A ghunnah of 2 counts on a merged lām"
+        },
+        {
+          "en": "A short pause without breath"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Mīm takes fatḥah and the joining hamzah drops. Keeping the hamzah means you did not join.",
+      "source": "p. 159",
+      "quran": "3:1-2"
+    },
+    {
       "id": "ch14-q020",
       "rules": [
         "disjointed-alimran-mim"
@@ -2059,6 +2221,35 @@
       "correct": 0,
       "explanation": "Nūn sākinah before و: Iẓhār (more common) or Idghām, depending on the Ṭarīq.",
       "source": "p. 160"
+    },
+    {
+      "id": "ch14-q037",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "A friend says ḥāʾ mīm, snapping the throat shut after ḥā. What is the fix?",
+        "ar": "حمٓ"
+      },
+      "options": [
+        {
+          "en": "End ḥā on the long vowel, with no hamzah"
+        },
+        {
+          "en": "Stretch ḥā to 6 counts"
+        },
+        {
+          "en": "Change the ḥ of ḥā into a soft, deep hāʾ"
+        },
+        {
+          "en": "Merge ḥā into the mīm with ghunnah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "As a disjointed letter it is ḥā, not the alphabet name ḥāʾ. Its length stays 2.",
+      "source": "p. 156",
+      "quran": "44:1"
     }
   ],
   "spot": [

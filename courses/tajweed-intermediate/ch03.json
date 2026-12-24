@@ -834,6 +834,46 @@
       "source": "pp. 39-40"
     },
     {
+      "id": "ch03-c054",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Your breath is running out mid-phrase. What do you do first?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Finish the word**, stop on it, breathe, then go back 2-3 words. Never cut a word in half.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 35"
+    },
+    {
+      "id": "ch03-c055",
+      "rules": [
+        "discontinue"
+      ],
+      "step": 2,
+      "front": {
+        "en": "When should you choose where to end your recitation?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Before you get there**: look ahead for a complete sentence with no لا.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 37"
+    },
+    {
       "id": "ch03-c010",
       "rules": [
         "start",
@@ -1266,6 +1306,111 @@
       ],
       "step": 3,
       "source": "p. 176"
+    },
+    {
+      "id": "ch03-c056",
+      "rules": [
+        "start"
+      ],
+      "step": 3,
+      "front": {
+        "en": "You want to begin at this āyah. What warns you not to?",
+        "ar": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+      },
+      "back": {
+        "en": "It opens with a **kasrah case ending**, so it leans on the āyah before. Start earlier.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 33",
+      "quran": "1:3"
+    },
+    {
+      "id": "ch03-c057",
+      "rules": [
+        "stop-sukun"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Stop on the last word. What do you hear at the end?",
+        "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"
+      },
+      "back": {
+        "en": "A clean **n** with no vowel: nastaʿīn. The ḍammah is gone.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 37",
+      "quran": "1:5"
+    },
+    {
+      "id": "ch03-c058",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "step": 3,
+      "front": {
+        "en": "You stop here. What does your tongue NOT do?",
+        "ar": "مِهَٰدًا"
+      },
+      "back": {
+        "en": "It does not touch the gum for an n: say **mihādā**, a long ā of 2 counts.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "pp. 37-38",
+      "quran": "78:6"
+    },
+    {
+      "id": "ch03-c059",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "step": 3,
+      "front": {
+        "en": "How do you make the last sound when you stop?",
+        "ar": "ٱلْقَارِعَةُ"
+      },
+      "back": {
+        "en": "A soft **h** from the bottom of the throat with a little breath: al-qāriʿah.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 38",
+      "quran": "101:1"
+    },
+    {
+      "id": "ch03-c060",
+      "rules": [
+        "resume"
+      ],
+      "step": 3,
+      "front": {
+        "en": "You stopped at the ج sign. Where do you pick up?",
+        "ar": "رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ"
+      },
+      "back": {
+        "en": "With the word **right after the sign**, repeating nothing.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 34",
+      "quran": "110:3"
     },
     {
       "id": "ch03-c019",
@@ -2245,6 +2390,35 @@
       "source": "p. 176"
     },
     {
+      "id": "ch03-q038",
+      "rules": [
+        "stop-sukun"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "You stop on the last word. What is right?",
+        "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ"
+      },
+      "options": [
+        {
+          "en": "aḥad, with no vowel after the dāl"
+        },
+        {
+          "en": "aḥadun, keeping the tanwīn"
+        },
+        {
+          "en": "aḥadū, lengthening the ḍammah into ū"
+        },
+        {
+          "en": "aḥa, leaving out the dāl"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The tanwīn ḍamm drops to sukūn. The letter stays; only its ending goes.",
+      "source": "p. 37",
+      "quran": "112:1"
+    },
+    {
       "id": "ch03-q012",
       "rules": [
         "stop-and-continue"
@@ -2411,6 +2585,63 @@
       "explanation": "Answer key: starting at ءَامَنَّا takes the words out of their context -- they were said by a certain group.",
       "step": 4,
       "source": "p. 176"
+    },
+    {
+      "id": "ch03-q039",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "A friend stops here and says bināʾ, ending on a sākin hamzah. What is missing?",
+        "ar": "بِنَآءً"
+      },
+      "options": [
+        {
+          "en": "The long ā after the hamzah"
+        },
+        {
+          "en": "An h sound after the hamzah"
+        },
+        {
+          "en": "The n of the tanwīn"
+        },
+        {
+          "en": "A saktah before the word"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanwīn fatḥ stops as ā even with no written alif. h belongs to tāʾ marbūṭah.",
+      "source": "pp. 37-38",
+      "quran": "2:22"
+    },
+    {
+      "id": "ch03-q040",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "You must break off in a long sentence and you do not know Arabic. Which plan is safe?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Finish the word, breathe, repeat 2-3 words"
+        },
+        {
+          "en": "Finish the word, breathe, go on from the next one"
+        },
+        {
+          "en": "Cut off mid-word and restart that word"
+        },
+        {
+          "en": "End the recitation at that word"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Going on from the next word is stop & continue, only for those who follow the meaning.",
+      "source": "pp. 34-35"
     }
   ],
   "spot": [
@@ -2933,6 +3164,10 @@
         "en": "Many learners pause at عَلَيْهِمْ and then resume at غَيْرِ. Is this a sound stop/resume?",
         "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"
       },
+      "how": [
+        "Read the āyah aloud with the stop, then start again at the next word.",
+        "Ask two things: is the meaning complete where you stopped, and can an Arabic sentence start with the word you start at? Look at its last vowel."
+      ],
       "quran": "1:7",
       "highlight": "غَيْرِ",
       "options": [
@@ -2948,6 +3183,7 @@
         "en": "Not the best practice: starting at غَيْرِ means starting a sentence with a word that has kasrah, which cannot happen in Arabic. Better not to stop and recite the last āyah in one go.",
         "ar": ""
       },
+      "why": "Why? Why not?",
       "source": "p. 41; key p. 176",
       "step": 3
     },
@@ -2957,167 +3193,177 @@
         "stop-and-repeat"
       ],
       "task": "Task 2",
-      "kind": "choice",
+      "kind": "tap",
       "prompt": {
-        "en": "If you have to apply stop & repeat in this āyah, after which word should you avoid starting?",
-        "ar": "وَإِذَا لَقُوا۟ ٱلَّذِينَ ءَامَنُوا۟ قَالُوٓا۟ ءَامَنَّا وَإِذَا خَلَا بَعْضُهُمْ إِلَىٰ بَعْضٍ قَالُوٓا۟ أَتُحَدِّثُونَهُم بِمَا فَتَحَ ٱللَّهُ عَلَيْكُمْ لِيُحَآجُّوكُم بِهِۦ عِندَ رَبِّكُمْ ۚ أَفَلَا تَعْقِلُونَ"
+        "en": "If you have to apply the stop & repeat technique when reading this āyah, which words will you avoid starting after?",
+        "ar": ""
       },
-      "quran": "2:76",
-      "options": [
+      "how": [
+        "Read the āyah for its meaning: who is speaking, and to whom?",
+        "Find the words that introduce speech (\"they said\"). What comes after them belongs to them.",
+        "Ask of each word: if I start right after it, does it sound as if I am saying this myself, or is the sentence cut in half? That is the word to avoid."
+      ],
+      "passages": [
         {
-          "ar": "ءَامَنُوا۟"
-        },
-        {
-          "ar": "قَالُوٓا۟"
-        },
-        {
-          "ar": "بَعْضٍ"
-        },
-        {
-          "ar": "رَبِّكُمْ"
+          "quran": "2:76",
+          "ar": "وَإِذَا لَقُوا۟ ٱلَّذِينَ ءَامَنُوا۟ قَالُوٓا۟ ءَامَنَّا وَإِذَا خَلَا بَعْضُهُمْ إِلَىٰ بَعْضٍ قَالُوٓا۟ أَتُحَدِّثُونَهُم بِمَا فَتَحَ ٱللَّهُ عَلَيْكُمْ لِيُحَآجُّوكُم بِهِۦ عِندَ رَبِّكُمْ ۚ أَفَلَا تَعْقِلُونَ"
         }
       ],
-      "correct": 1,
+      "unit": "word",
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              4
+            ]
+          ],
+          "note": "Starting at the next word cuts the speech off from the people who said it."
+        },
+        {
+          "at": [
+            [
+              0,
+              11
+            ]
+          ],
+          "optional": true,
+          "note": "The same reason: what follows is what they said. The key names the first one."
+        }
+      ],
       "answer": {
         "en": "After قَالُوٓا۟: starting at ءَامَنَّا would take the words out of their context -- they were said by a certain group of people.",
         "ar": ""
       },
+      "why": "Why?",
       "source": "p. 41; key p. 176",
       "step": 3
     },
     {
       "id": "ch03-e003",
       "rules": [
-        "stop-tanwin-fath"
-      ],
-      "task": "Task 3",
-      "kind": "choice",
-      "prompt": {
-        "en": "If you must stop at the highlighted word, how would you pronounce it?",
-        "ar": "وَجَعَلَ فِيهَا رَوَٰسِىَ مِن فَوْقِهَا وَبَٰرَكَ فِيهَا وَقَدَّرَ فِيهَآ أَقْوَٰتَهَا فِىٓ أَرْبَعَةِ أَيَّامٍ سَوَآءً لِّلسَّآئِلِينَ"
-      },
-      "quran": "41:10",
-      "highlight": "سَوَآءً",
-      "options": [
-        {
-          "en": "sawāʾā"
-        },
-        {
-          "en": "sawāʾ"
-        },
-        {
-          "en": "sawāʾan"
-        },
-        {
-          "en": "sawāh"
-        }
-      ],
-      "correct": 0,
-      "answer": {
-        "en": "It ends with tanwīn fatḥ, so when stopping you must add an alif after the hamzah: sawāʾā (سَوَآءَا).",
-        "ar": ""
-      },
-      "source": "p. 41; key p. 176",
-      "step": 3
-    },
-    {
-      "id": "ch03-e004",
-      "rules": [
+        "stop-tanwin-fath",
         "stop-sukun"
       ],
       "task": "Task 3",
-      "kind": "choice",
+      "kind": "tap",
       "prompt": {
-        "en": "If you must stop at the highlighted word, how would you pronounce it?",
-        "ar": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ"
-      },
-      "quran": "26:136",
-      "highlight": "سَوَآءٌ",
-      "options": [
-        {
-          "en": "sawāʾ"
-        },
-        {
-          "en": "sawāʾā"
-        },
-        {
-          "en": "sawāʾun"
-        },
-        {
-          "en": "sawāh"
-        }
-      ],
-      "correct": 0,
-      "answer": {
-        "en": "No tanwīn fatḥ, so no addition is needed: pronounce it without the tanwīn -- sawāʾ.",
+        "en": "If you must stop at the highlighted words, how would you pronounce them?",
         "ar": ""
       },
-      "source": "p. 42; key p. 176",
+      "how": [
+        "Look at the very last sign of the word: which tanwīn is it?",
+        "Tanwīn fatḥ (ً) at a stop becomes a long alif. Tanwīn ḍamm (ٌ) and tanwīn kasr (ٍ) are dropped and the letter gets a sukūn.",
+        "Only tāʾ marbūṭah becomes h at a stop."
+      ],
+      "passages": [
+        {
+          "quran": "41:10",
+          "ar": "وَجَعَلَ فِيهَا رَوَٰسِىَ مِن فَوْقِهَا وَبَٰرَكَ فِيهَا وَقَدَّرَ فِيهَآ أَقْوَٰتَهَا فِىٓ أَرْبَعَةِ أَيَّامٍ سَوَآءً لِّلسَّآئِلِينَ",
+          "end": true
+        },
+        {
+          "quran": "26:136",
+          "ar": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ",
+          "end": true
+        }
+      ],
+      "unit": "word",
+      "given": true,
+      "labels": [
+        "sawāʾā: a long alif is added after the hamzah",
+        "sawāʾ: the tanwīn is dropped, nothing is added",
+        "sawāʾan or sawāʾun: the tanwīn is pronounced",
+        "sawāh: the ending becomes h"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              13
+            ]
+          ],
+          "label": 0,
+          "note": "Tanwīn fatḥ: at a stop it becomes a long alif."
+        },
+        {
+          "at": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": 1,
+          "note": "Tanwīn ḍamm: at a stop it is simply dropped."
+        }
+      ],
+      "answer": {
+        "en": "First word: it ends with tanwīn fatḥ, so when stopping you must add an alif after the hamzah: sawāʾā (سَوَآءَا). Second word: no tanwīn fatḥ, so no addition is needed: sawāʾ.",
+        "ar": ""
+      },
+      "source": "pp. 41-42; key p. 176",
       "step": 4
     },
     {
       "id": "ch03-e005",
       "task": "Task 3",
-      "kind": "choice",
+      "kind": "tap",
       "prompt": {
-        "en": "And if you link the highlighted word to what comes after it, how would you pronounce its ending?",
-        "ar": "وَجَعَلَ فِيهَا رَوَٰسِىَ مِن فَوْقِهَا وَبَٰرَكَ فِيهَا وَقَدَّرَ فِيهَآ أَقْوَٰتَهَا فِىٓ أَرْبَعَةِ أَيَّامٍ سَوَآءً لِّلسَّآئِلِينَ"
+        "en": "And if you link the highlighted words to what comes after them, how would you pronounce their ending?",
+        "ar": ""
       },
-      "quran": "41:10",
-      "highlight": "سَوَآءً",
-      "options": [
+      "how": [
+        "When you link, nothing is dropped: the tanwīn is read as a vowel plus a nūn sound.",
+        "Then look at the first letter of the next word. Does the nūn sound stay clear before it, or does it merge into it?"
+      ],
+      "passages": [
         {
-          "en": "With its tanwīn, merged into the lām: sawāʾal-lis-sāʾilīn"
+          "quran": "41:10",
+          "ar": "وَجَعَلَ فِيهَا رَوَٰسِىَ مِن فَوْقِهَا وَبَٰرَكَ فِيهَا وَقَدَّرَ فِيهَآ أَقْوَٰتَهَا فِىٓ أَرْبَعَةِ أَيَّامٍ سَوَآءً لِّلسَّآئِلِينَ",
+          "end": true
         },
         {
-          "en": "With a long alif: sawāʾā"
-        },
-        {
-          "en": "With no vowel: sawāʾ"
-        },
-        {
-          "en": "As sawāh"
+          "quran": "26:136",
+          "ar": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ",
+          "end": true
         }
       ],
-      "correct": 0,
+      "unit": "word",
+      "given": true,
+      "labels": [
+        "The tanwīn is pronounced clearly: sawāʾun",
+        "The tanwīn merges into the next lām: sawāʾal-lis-sāʾilīn",
+        "No vowel: sawāʾ",
+        "A long alif: sawāʾā"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              13
+            ]
+          ],
+          "label": 1,
+          "note": "The nūn sound of the tanwīn meets lām: it merges without ghunnah (p. 93)."
+        },
+        {
+          "at": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "The tanwīn meets ʿayn, a throat letter: it is pronounced clearly."
+        }
+      ],
       "answer": {
-        "en": "Keep on reading and the tanwīn is pronounced; its nūn sound then merges into the lām that follows, without ghunnah (Chapter 8, p. 93): sawāʾal-lis-sāʾilīn.",
+        "en": "Keep on reading and the tanwīn is pronounced. First word: its nūn sound merges into the lām that follows, without ghunnah (Chapter 8, p. 93): sawāʾal-lis-sāʾilīn. Second word: sawāʾun.",
         "ar": ""
       },
       "notInKey": "pp. 37-38, 93",
-      "source": "p. 42",
-      "step": 4
-    },
-    {
-      "id": "ch03-e006",
-      "task": "Task 3",
-      "kind": "choice",
-      "prompt": {
-        "en": "And if you link the highlighted word to what comes after it, how would you pronounce its ending?",
-        "ar": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ"
-      },
-      "quran": "26:136",
-      "highlight": "سَوَآءٌ",
-      "options": [
-        {
-          "en": "With its tanwīn: sawāʾun"
-        },
-        {
-          "en": "With no vowel: sawāʾ"
-        },
-        {
-          "en": "With a long alif: sawāʾā"
-        },
-        {
-          "en": "As sawāh"
-        }
-      ],
-      "correct": 0,
-      "answer": {
-        "en": "Keep on reading and the tanwīn is pronounced: sawāʾun.",
-        "ar": ""
-      },
-      "notInKey": "p. 37",
       "source": "p. 42",
       "step": 4
     },
@@ -3128,6 +3374,12 @@
       "prompt": {
         "en": "Recite this āyah of Sūrah Al-Māʾidah, applying the proper stop and resume techniques."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "5:6",
@@ -3142,17 +3394,24 @@
       "task": "Challenge",
       "kind": "recite",
       "prompt": {
-        "en": "Sūrah Al-Baqarah has the longest āyah in the Qurʾān. Recite all of it, applying the symbols and the stop and resume techniques."
+        "en": "Sūrah Al-Baqarah has the longest āyah in the Qurʾān. Which āyah is it? Recite all of it, applying the symbols and the stop and resume techniques."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "2:282",
           "ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰٓ أَجَلٍ مُّسَمًّى فَٱكْتُبُوهُ ۚ وَلْيَكْتُب بَّيْنَكُمْ كَاتِبٌۢ بِٱلْعَدْلِ ۚ وَلَا يَأْبَ كَاتِبٌ أَن يَكْتُبَ كَمَا عَلَّمَهُ ٱللَّهُ ۚ فَلْيَكْتُبْ وَلْيُمْلِلِ ٱلَّذِى عَلَيْهِ ٱلْحَقُّ وَلْيَتَّقِ ٱللَّهَ رَبَّهُۥ وَلَا يَبْخَسْ مِنْهُ شَيْـًٔا ۚ فَإِن كَانَ ٱلَّذِى عَلَيْهِ ٱلْحَقُّ سَفِيهًا أَوْ ضَعِيفًا أَوْ لَا يَسْتَطِيعُ أَن يُمِلَّ هُوَ فَلْيُمْلِلْ وَلِيُّهُۥ بِٱلْعَدْلِ ۚ وَٱسْتَشْهِدُوا۟ شَهِيدَيْنِ مِن رِّجَالِكُمْ ۖ فَإِن لَّمْ يَكُونَا رَجُلَيْنِ فَرَجُلٌ وَٱمْرَأَتَانِ مِمَّن تَرْضَوْنَ مِنَ ٱلشُّهَدَآءِ أَن تَضِلَّ إِحْدَىٰهُمَا فَتُذَكِّرَ إِحْدَىٰهُمَا ٱلْأُخْرَىٰ ۚ وَلَا يَأْبَ ٱلشُّهَدَآءُ إِذَا مَا دُعُوا۟ ۚ وَلَا تَسْـَٔمُوٓا۟ أَن تَكْتُبُوهُ صَغِيرًا أَوْ كَبِيرًا إِلَىٰٓ أَجَلِهِۦ ۚ ذَٰلِكُمْ أَقْسَطُ عِندَ ٱللَّهِ وَأَقْوَمُ لِلشَّهَٰدَةِ وَأَدْنَىٰٓ أَلَّا تَرْتَابُوٓا۟ ۖ إِلَّآ أَن تَكُونَ تِجَٰرَةً حَاضِرَةً تُدِيرُونَهَا بَيْنَكُمْ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَلَّا تَكْتُبُوهَا ۗ وَأَشْهِدُوٓا۟ إِذَا تَبَايَعْتُمْ ۚ وَلَا يُضَآرَّ كَاتِبٌ وَلَا شَهِيدٌ ۚ وَإِن تَفْعَلُوا۟ فَإِنَّهُۥ فُسُوقٌۢ بِكُمْ ۗ وَٱتَّقُوا۟ ٱللَّهَ ۖ وَيُعَلِّمُكُمُ ٱللَّهُ ۗ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌ"
         }
       ],
-      "note": "Which āyah is it? Al-Baqarah 282: the longest by letters when counted in the Qurʾān text (the answer key does not name it).",
+      "note": "Say or look up the number first, then show the āyah.",
       "source": "p. 42",
-      "step": 4
+      "step": 4,
+      "reveal": "Show the āyah (Al-Baqarah 282: the longest by letters; the answer key does not name it)"
     }
   ],
   "discussion": {
@@ -3170,7 +3429,7 @@
       {
         "task": "Task 2",
         "page": 41,
-        "instruction": "Stop and repeat: which words should you avoid starting after?",
+        "instruction": "Stop and repeat: which word should you avoid starting after?",
         "optional": false,
         "items": [
           "ch03-e002"
@@ -3183,9 +3442,7 @@
         "optional": false,
         "items": [
           "ch03-e003",
-          "ch03-e004",
-          "ch03-e005",
-          "ch03-e006"
+          "ch03-e005"
         ]
       },
       {

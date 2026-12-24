@@ -575,6 +575,27 @@
       "source": "p. 46"
     },
     {
+      "id": "ch04-c061",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 1,
+      "front": {
+        "en": "What does your mouth do for each of the three long vowels?",
+        "ar": "ا و ي",
+        "plain": true
+      },
+      "back": {
+        "en": "**Alif:** mouth open. **Wāw:** lips rounded. **Yāʾ:** jaw lowered. Hold the shape for both counts.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: About Tajweed, The empty space in the throat and mouth; Rania Habib, Avoid Mistakes in Recitation"
+    },
+    {
       "id": "ch04-c014",
       "rules": [
         "madd-natural",
@@ -686,6 +707,48 @@
       ],
       "step": 2,
       "source": "p. 176"
+    },
+    {
+      "id": "ch04-c063",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "step": 2,
+      "front": {
+        "en": "How do you move through this līn letter while reading on?",
+        "ar": "كَيْفَ"
+      },
+      "back": {
+        "en": "Short fatḥah, then straight into a soft yāʾ. No counts, and not a flat 'ē'.",
+        "ar": ""
+      },
+      "translit": "kayfa",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: About Tajweed, Leen letters; Umm Muhammad, An Introduction to Tajweed (Saheeh International)",
+      "quran": "105:1"
+    },
+    {
+      "id": "ch04-c064",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "step": 2,
+      "front": {
+        "en": "What do your lips do on the wāw here?",
+        "ar": "كُفُوًا"
+      },
+      "back": {
+        "en": "They round and release into the fatḥah: a **w** consonant (kufu-wan), with no stretching, although ḍammah comes before it.",
+        "ar": ""
+      },
+      "translit": "kufuwan",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 48",
+      "quran": "112:4"
     },
     {
       "id": "ch04-c038",
@@ -1550,6 +1613,27 @@
       ],
       "step": 4,
       "source": "p. 176"
+    },
+    {
+      "id": "ch04-c062",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Count this long vowel: how do you time it?",
+        "ar": "قِيلَ"
+      },
+      "back": {
+        "en": "**2 counts** on the yāʾ: two finger movements, twice as long as the short a after the lām.",
+        "ar": ""
+      },
+      "translit": "qīla",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 46",
+      "quran": "2:11"
     }
   ],
   "quiz": [
@@ -1721,6 +1805,64 @@
       "source": "p. 46"
     },
     {
+      "id": "ch04-q033",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "A friend reads this as 'kēfa', one flat long vowel. What should they do?",
+        "ar": "كَيْفَ"
+      },
+      "options": [
+        {
+          "en": "Keep the flat vowel but give it 4 counts"
+        },
+        {
+          "en": "Say a short fatḥah, then a yāʾ"
+        },
+        {
+          "en": "Stretch the fatḥah to 2 counts before the yāʾ"
+        },
+        {
+          "en": "Make the yāʾ heavy"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Līn is a glide: a, then y. Adding counts or stretching the fatḥah makes it sound even more like a madd.",
+      "source": "Extra -- beyond the book: About Tajweed, Leen letters; Umm Muhammad, An Introduction to Tajweed (Saheeh International)",
+      "quran": "105:1"
+    },
+    {
+      "id": "ch04-q034",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Which wāw in this pair of words is stretched when you read on?",
+        "ar": "لَّهُۥ كُفُوًا"
+      },
+      "options": [
+        {
+          "en": "The wāw inside the second word"
+        },
+        {
+          "en": "Both of them"
+        },
+        {
+          "en": "Neither one, both are consonants"
+        },
+        {
+          "en": "The first word's small wāw"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The small wāw after the hāʾ is a madd letter symbol (2 counts). The wāw of kufuwan carries a fatḥah, so it is a consonant.",
+      "source": "p. 48",
+      "quran": "112:4"
+    },
+    {
       "id": "ch04-q027",
       "rules": [
         "madd-natural"
@@ -1800,6 +1942,34 @@
       "explanation": "Finger counting helps but differs between people, and seconds are only estimates; listening to a shaikh is the best practice.",
       "step": 2,
       "source": "p. 46"
+    },
+    {
+      "id": "ch04-q031",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "You pinch your nose while holding a long ū and the sound changes. What went wrong?",
+        "ar": "بُو"
+      },
+      "options": [
+        {
+          "en": "The count was too short for this vowel"
+        },
+        {
+          "en": "The sound went through the nose"
+        },
+        {
+          "en": "The lips were rounded much too tightly"
+        },
+        {
+          "en": "It needed 4 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "A madd letter comes out through the mouth. Pinching the nose changes nothing when it is right; length cannot be tested this way.",
+      "source": "Extra -- beyond the book: About Tajweed, The empty space in the throat and mouth; Buruj Academy, Ghunnah (nose-pinch test)"
     },
     {
       "id": "ch04-q004",
@@ -2396,6 +2566,34 @@
       "explanation": "Task 1: Madd letters have sukūn without a symbol; līn letters may be extended in one case (Chapter 5); words like يَهْدِى end with a Madd letter.",
       "step": 4,
       "source": "p. 176"
+    },
+    {
+      "id": "ch04-q032",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "You switch from slow to faster reading. What happens to the natural madd?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "It stays exactly one second"
+        },
+        {
+          "en": "It becomes 1 count"
+        },
+        {
+          "en": "It gets shorter in seconds but stays 2 counts"
+        },
+        {
+          "en": "It stays long while the short vowels speed up"
+        }
+      ],
+      "correct": 2,
+      "explanation": "A count is as long as your own short vowel, so it follows your speed. Seconds are only an estimate.",
+      "source": "p. 46"
     }
   ],
   "spot": [
@@ -2945,6 +3143,11 @@
         "en": "True or false? The letters alif, wāw and yāʾ can both function as Madd letters and līn letters.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2958,6 +3161,7 @@
         "en": "False -- only wāw and yāʾ can function as both; alif can only function as a Madd letter.",
         "ar": ""
       },
+      "why": "If it is false, write the sentence correctly",
       "source": "p. 49; key p. 176",
       "step": 1
     },
@@ -2972,6 +3176,11 @@
         "en": "True or false? It is not possible to end a word with a Madd letter.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "quran": "2:142",
       "options": [
         {
@@ -2986,6 +3195,7 @@
         "en": "False -- a word can end with a Madd letter: يَهْدِى ends with a Madd letter extended for 2 counts.",
         "ar": "يَهْدِى"
       },
+      "why": "If it is false, write the sentence correctly",
       "source": "p. 49; key p. 176",
       "step": 2
     },
@@ -3000,6 +3210,11 @@
         "en": "True or false? Līn letters may be extended in some cases.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -3013,6 +3228,7 @@
         "en": "True -- further explained in Chapter 5.",
         "ar": ""
       },
+      "why": "If it is false, write the sentence correctly",
       "source": "p. 49; key p. 176",
       "step": 1
     },
@@ -3027,6 +3243,11 @@
         "en": "True or false? Every case of alif is a case of Natural Madd.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -3040,6 +3261,7 @@
         "en": "True -- every single alif is extended at least 2 counts.",
         "ar": ""
       },
+      "why": "If it is false, write the sentence correctly",
       "source": "p. 49; key p. 176",
       "step": 2
     },
@@ -3054,6 +3276,11 @@
         "en": "True or false? Sometimes Madd letters will not be extended as Natural Madd.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -3067,6 +3294,7 @@
         "en": "False -- if it is a Madd letter, it is elongated at least 2 counts.",
         "ar": ""
       },
+      "why": "If it is false, write the sentence correctly",
       "source": "p. 49; key p. 176",
       "step": 2
     },
@@ -3081,6 +3309,11 @@
         "en": "True or false? Madd letters must have a sukūn symbol on them.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -3094,6 +3327,7 @@
         "en": "False -- Madd letters have sukūn, but without any symbol.",
         "ar": ""
       },
+      "why": "If it is false, write the sentence correctly",
       "source": "p. 49; key p. 176",
       "step": 1
     },
@@ -3108,6 +3342,11 @@
         "en": "True or false? Natural Madd is a mandatory Madd of exactly 2 counts.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -3121,6 +3360,7 @@
         "en": "True.",
         "ar": ""
       },
+      "why": "If it is false, write the sentence correctly",
       "source": "p. 49; key p. 176",
       "step": 1
     },
@@ -3136,6 +3376,11 @@
         "en": "True or false? The word shown does not contain Natural Madd.",
         "ar": "هُوَ"
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "quran": "9:31",
       "options": [
         {
@@ -3150,6 +3395,7 @@
         "en": "False -- it contains Natural Madd when you stop at it (extend the wāw 2 counts); if you keep reading, there is no Madd.",
         "ar": ""
       },
+      "why": "If it is false, write the sentence correctly",
       "source": "p. 49; key p. 176",
       "step": 4
     },
@@ -3159,304 +3405,298 @@
         "madd-natural"
       ],
       "task": "Task 2.1",
-      "kind": "self",
+      "kind": "tap",
       "prompt": {
-        "en": "Sūrat al-Māʿūn (with the basmalah): how many cases of Natural Madd can you find in this sūrah?",
+        "en": "Sūrat al-Māʿūn: how many cases of Natural Madd can you find in this sūrah? Find every one.",
         "ar": ""
       },
+      "how": [
+        "Go through the sūrah word by word and stop at every ا, و, ي (or ى) and every small alif.",
+        "Test the letter before it. Alif: a fatḥah before it. Wāw: no vowel on it and a ḍammah before it. Yāʾ: no vowel on it and a kasrah before it. If it fits, it is a Madd letter.",
+        "Look at what comes after it: a hamzah there makes it another kind of Madd (Chapter 5), not Natural Madd.",
+        "A word can hold two cases: check each word to its end. A wāw or yāʾ with its own vowel or after a fatḥah is not a Madd letter.",
+        "Then count what you marked. You may use the hint to see in which āyah something is left."
+      ],
+      "passages": [
+        {
+          "quran": "1:1",
+          "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "basmalah": true
+        },
+        {
+          "quran": "107:1",
+          "ar": "أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ",
+          "end": true
+        },
+        {
+          "quran": "107:2",
+          "ar": "فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ",
+          "end": true
+        },
+        {
+          "quran": "107:3",
+          "ar": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ",
+          "end": true
+        },
+        {
+          "quran": "107:4",
+          "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+          "end": true
+        },
+        {
+          "quran": "107:5",
+          "ar": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
+          "end": true
+        },
+        {
+          "quran": "107:6",
+          "ar": "ٱلَّذِينَ هُمْ يُرَآءُونَ",
+          "end": true
+        },
+        {
+          "quran": "107:7",
+          "ar": "وَيَمْنَعُونَ ٱلْمَاعُونَ",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "note": "The long aa after the lām of the Honored Name; no small alif is written in this text."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              4
+            ]
+          ],
+          "note": "The small alif."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              1,
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              1,
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              2,
+              0,
+              1
+            ]
+          ],
+          "note": "The small alif."
+        },
+        {
+          "at": [
+            [
+              2,
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              2,
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              3,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              3,
+              2,
+              2
+            ]
+          ],
+          "note": "The small alif on the ى."
+        },
+        {
+          "at": [
+            [
+              3,
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              3,
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              4,
+              1,
+              5
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              5,
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              5,
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              5,
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              5,
+              4,
+              3
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              6,
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              6,
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              7,
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              7,
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              7,
+              1,
+              5
+            ]
+          ]
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              6,
+              2,
+              2
+            ]
+          ],
+          "note": "A hamzah comes right after this alif, so it is Secondary Madd (Chapter 5). The key does not count it here."
+        },
+        {
+          "at": [
+            [
+              1,
+              0,
+              3
+            ]
+          ],
+          "note": "Yāʾ sākinah after a fatḥah: a līn letter, not a Madd letter."
+        },
+        {
+          "at": [
+            [
+              4,
+              0,
+              2
+            ]
+          ],
+          "note": "Yāʾ sākinah after a fatḥah: a līn letter, not a Madd letter."
+        }
+      ],
       "answer": {
         "en": "22 cases. Basmalah 3; āyah 1: 2; āyah 2: 3; āyah 3: 4; āyah 4: 1; āyah 5: 4 (two in sāhūna); āyah 6: 2; āyah 7: 3 (two in al-māʿūna).",
-        "ar": ""
-      },
-      "source": "p. 49; key p. 176",
-      "step": 3
-    },
-    {
-      "id": "ch04-e010",
-      "rules": [
-        "madd-natural"
-      ],
-      "task": "Task 2.1",
-      "kind": "multi",
-      "prompt": {
-        "en": "Sūrat al-Māʿūn, the basmalah: which words contain Natural Madd?",
-        "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
-      },
-      "quran": "1:1",
-      "options": [
-        {
-          "ar": "بِسْمِ"
-        },
-        {
-          "ar": "ٱللَّهِ"
-        },
-        {
-          "ar": "ٱلرَّحْمَٰنِ"
-        },
-        {
-          "ar": "ٱلرَّحِيمِ"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        3
-      ],
-      "answer": {
-        "en": "3 cases: ʾAllāh (the alif after the lām), ar-Raḥmān, ar-Raḥīm.",
-        "ar": ""
-      },
-      "source": "p. 49; key p. 176",
-      "step": 3
-    },
-    {
-      "id": "ch04-e011",
-      "rules": [
-        "madd-natural"
-      ],
-      "task": "Task 2.1",
-      "kind": "multi",
-      "prompt": {
-        "en": "Sūrat al-Māʿūn, āyah 1: which words contain Natural Madd?",
-        "ar": "أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ"
-      },
-      "quran": "107:1",
-      "options": [
-        {
-          "ar": "أَرَءَيْتَ"
-        },
-        {
-          "ar": "ٱلَّذِى"
-        },
-        {
-          "ar": "يُكَذِّبُ"
-        },
-        {
-          "ar": "بِٱلدِّينِ"
-        }
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "answer": {
-        "en": "2 cases: alladhī, bid-dīni. The yāʾ of ʾaraʾayta is a līn letter.",
-        "ar": ""
-      },
-      "source": "p. 49; key p. 176",
-      "step": 3
-    },
-    {
-      "id": "ch04-e012",
-      "rules": [
-        "madd-natural"
-      ],
-      "task": "Task 2.1",
-      "kind": "multi",
-      "prompt": {
-        "en": "Sūrat al-Māʿūn, āyah 2: which words contain Natural Madd?",
-        "ar": "فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ"
-      },
-      "quran": "107:2",
-      "options": [
-        {
-          "ar": "فَذَٰلِكَ"
-        },
-        {
-          "ar": "ٱلَّذِى"
-        },
-        {
-          "ar": "يَدُعُّ"
-        },
-        {
-          "ar": "ٱلْيَتِيمَ"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        3
-      ],
-      "answer": {
-        "en": "3 cases: fadhālika, alladhī, al-yatīma.",
-        "ar": ""
-      },
-      "source": "p. 49; key p. 176",
-      "step": 3
-    },
-    {
-      "id": "ch04-e013",
-      "rules": [
-        "madd-natural"
-      ],
-      "task": "Task 2.1",
-      "kind": "multi",
-      "prompt": {
-        "en": "Sūrat al-Māʿūn, āyah 3: which words contain Natural Madd?",
-        "ar": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ"
-      },
-      "quran": "107:3",
-      "options": [
-        {
-          "ar": "وَلَا"
-        },
-        {
-          "ar": "يَحُضُّ"
-        },
-        {
-          "ar": "عَلَىٰ"
-        },
-        {
-          "ar": "طَعَامِ"
-        },
-        {
-          "ar": "ٱلْمِسْكِينِ"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        3,
-        4
-      ],
-      "answer": {
-        "en": "4 cases: walā, ʿalā, ṭaʿāmi, al-miskīni.",
-        "ar": ""
-      },
-      "source": "p. 49; key p. 176",
-      "step": 3
-    },
-    {
-      "id": "ch04-e014",
-      "rules": [
-        "madd-natural"
-      ],
-      "task": "Task 2.1",
-      "kind": "multi",
-      "prompt": {
-        "en": "Sūrat al-Māʿūn, āyah 4: which words contain Natural Madd?",
-        "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ"
-      },
-      "quran": "107:4",
-      "options": [
-        {
-          "ar": "فَوَيْلٌ"
-        },
-        {
-          "ar": "لِّلْمُصَلِّينَ"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "answer": {
-        "en": "1 case: lil-muṣallīna. The yāʾ of fawaylun is a līn letter.",
-        "ar": ""
-      },
-      "source": "p. 49; key p. 176",
-      "step": 3
-    },
-    {
-      "id": "ch04-e015",
-      "rules": [
-        "madd-natural"
-      ],
-      "task": "Task 2.1",
-      "kind": "multi",
-      "prompt": {
-        "en": "Sūrat al-Māʿūn, āyah 5: which words contain Natural Madd?",
-        "ar": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ"
-      },
-      "quran": "107:5",
-      "options": [
-        {
-          "ar": "ٱلَّذِينَ"
-        },
-        {
-          "ar": "هُمْ"
-        },
-        {
-          "ar": "عَن"
-        },
-        {
-          "ar": "صَلَاتِهِمْ"
-        },
-        {
-          "ar": "سَاهُونَ"
-        }
-      ],
-      "correct": [
-        0,
-        3,
-        4
-      ],
-      "answer": {
-        "en": "4 cases: alladhīna, ṣalātihim, and two in sāhūna (sā and hū).",
-        "ar": ""
-      },
-      "source": "p. 49; key p. 176",
-      "step": 3
-    },
-    {
-      "id": "ch04-e016",
-      "rules": [
-        "madd-natural"
-      ],
-      "task": "Task 2.1",
-      "kind": "multi",
-      "prompt": {
-        "en": "Sūrat al-Māʿūn, āyah 6: which words contain Natural Madd?",
-        "ar": "ٱلَّذِينَ هُمْ يُرَآءُونَ"
-      },
-      "quran": "107:6",
-      "options": [
-        {
-          "ar": "ٱلَّذِينَ"
-        },
-        {
-          "ar": "هُمْ"
-        },
-        {
-          "ar": "يُرَآءُونَ"
-        }
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "answer": {
-        "en": "2 cases: alladhīna and the wāw of yurāʾūna (the key circles the wāw only).",
-        "ar": ""
-      },
-      "source": "p. 49; key p. 176",
-      "step": 3
-    },
-    {
-      "id": "ch04-e017",
-      "rules": [
-        "madd-natural"
-      ],
-      "task": "Task 2.1",
-      "kind": "multi",
-      "prompt": {
-        "en": "Sūrat al-Māʿūn, āyah 7: which words contain Natural Madd?",
-        "ar": "وَيَمْنَعُونَ ٱلْمَاعُونَ"
-      },
-      "quran": "107:7",
-      "options": [
-        {
-          "ar": "وَيَمْنَعُونَ"
-        },
-        {
-          "ar": "ٱلْمَاعُونَ"
-        }
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "answer": {
-        "en": "3 cases: the wāw of wayamnaʿūna, and two in al-māʿūna (mā and ʿū).",
         "ar": ""
       },
       "source": "p. 49; key p. 176",
@@ -3468,80 +3708,79 @@
         "lin-no-madd"
       ],
       "task": "Task 2.2",
-      "kind": "multi",
+      "kind": "tap",
       "prompt": {
-        "en": "Sūrat al-Māʿūn: find the two instances of līn letters. (Every word of the sūrah with a written wāw or yāʾ is listed.)",
+        "en": "Now find two instances of līn letters in the sūrah.",
         "ar": ""
       },
-      "options": [
+      "how": [
+        "A līn letter is only ever wāw or yāʾ.",
+        "It carries a sukūn, and the letter before it has a fatḥah: aw or ay.",
+        "So look only at wāw and yāʾ with a visible sukūn sign, and check the vowel before."
+      ],
+      "passages": [
         {
-          "ar": "أَرَءَيْتَ",
-          "quran": "107:1"
+          "quran": "1:1",
+          "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "basmalah": true
         },
         {
-          "ar": "ٱلَّذِى",
-          "quran": "107:1"
+          "quran": "107:1",
+          "ar": "أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ",
+          "end": true
         },
         {
-          "ar": "يُكَذِّبُ",
-          "quran": "107:1"
+          "quran": "107:2",
+          "ar": "فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ",
+          "end": true
         },
         {
-          "ar": "بِٱلدِّينِ",
-          "quran": "107:1"
+          "quran": "107:3",
+          "ar": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ",
+          "end": true
         },
         {
-          "ar": "يَدُعُّ",
-          "quran": "107:2"
+          "quran": "107:4",
+          "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+          "end": true
         },
         {
-          "ar": "ٱلْيَتِيمَ",
-          "quran": "107:2"
+          "quran": "107:5",
+          "ar": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
+          "end": true
         },
         {
-          "ar": "وَلَا",
-          "quran": "107:3"
+          "quran": "107:6",
+          "ar": "ٱلَّذِينَ هُمْ يُرَآءُونَ",
+          "end": true
         },
         {
-          "ar": "يَحُضُّ",
-          "quran": "107:3"
-        },
-        {
-          "ar": "ٱلْمِسْكِينِ",
-          "quran": "107:3"
-        },
-        {
-          "ar": "فَوَيْلٌ",
-          "quran": "107:4"
-        },
-        {
-          "ar": "لِّلْمُصَلِّينَ",
-          "quran": "107:4"
-        },
-        {
-          "ar": "ٱلَّذِينَ",
-          "quran": "107:5"
-        },
-        {
-          "ar": "سَاهُونَ",
-          "quran": "107:5"
-        },
-        {
-          "ar": "يُرَآءُونَ",
-          "quran": "107:6"
-        },
-        {
-          "ar": "وَيَمْنَعُونَ",
-          "quran": "107:7"
-        },
-        {
-          "ar": "ٱلْمَاعُونَ",
-          "quran": "107:7"
+          "quran": "107:7",
+          "ar": "وَيَمْنَعُونَ ٱلْمَاعُونَ",
+          "end": true
         }
       ],
-      "correct": [
-        0,
-        9
+      "targets": [
+        {
+          "at": [
+            [
+              1,
+              0,
+              3
+            ]
+          ],
+          "note": "Yāʾ sākinah after a fatḥah."
+        },
+        {
+          "at": [
+            [
+              4,
+              0,
+              2
+            ]
+          ],
+          "note": "Yāʾ sākinah after a fatḥah."
+        }
       ],
       "answer": {
         "en": "ʾaraʾayta and fawaylun: yāʾ sākinah after fatḥah.",
@@ -3556,70 +3795,195 @@
         "madd-natural"
       ],
       "task": "Task 3",
-      "kind": "multi",
+      "kind": "tap",
       "prompt": {
-        "en": "Which of the following contains a Madd letter?",
+        "en": "Which of the following contains a Madd letter? Mark the Madd letter in each word that has one.",
         "ar": ""
       },
-      "options": [
+      "how": [
+        "In each word look for ا, و, ي and the small versions of them.",
+        "Is it without a vowel, with the matching vowel before it (fatḥah for alif, ḍammah for wāw, kasrah for yāʾ)? Then it is a Madd letter.",
+        "Leave the word alone if the wāw or yāʾ has a vowel, a shaddah, or a fatḥah before it."
+      ],
+      "passages": [
         {
-          "ar": "حَتَّىٰ",
-          "quran": "97:5"
+          "quran": "97:5",
+          "ar": "حَتَّىٰ"
         },
         {
-          "ar": "قَالُوا۟",
-          "quran": "2:32"
+          "quran": "2:32",
+          "ar": "قَالُوا۟"
         },
         {
-          "ar": "فَأَمَّا",
-          "quran": "101:6"
+          "quran": "101:6",
+          "ar": "فَأَمَّا"
         },
         {
-          "ar": "قُوَّةٍ",
-          "quran": "8:60"
+          "quran": "8:60",
+          "ar": "قُوَّةٍ"
         },
         {
-          "ar": "عَالِيَةٍ",
-          "quran": "69:22"
+          "quran": "69:22",
+          "ar": "عَالِيَةٍ"
         },
         {
-          "ar": "جُوعٍ",
-          "quran": "106:4"
+          "quran": "106:4",
+          "ar": "جُوعٍ"
         },
         {
-          "ar": "إِۦلَٰفِهِمْ",
-          "quran": "106:2"
+          "quran": "106:2",
+          "ar": "إِۦلَٰفِهِمْ"
         },
         {
-          "ar": "فَكَيْفَ",
-          "quran": "73:17"
+          "quran": "73:17",
+          "ar": "فَكَيْفَ"
         },
         {
-          "ar": "لَيْلَةِ",
-          "quran": "97:1"
+          "quran": "97:1",
+          "ar": "لَيْلَةِ"
         },
         {
-          "ar": "يَلْوُۥنَ",
-          "quran": "3:78"
+          "quran": "3:78",
+          "ar": "يَلْوُۥنَ"
         },
         {
-          "ar": "فَعَّالٌ",
-          "quran": "85:16"
+          "quran": "85:16",
+          "ar": "فَعَّالٌ"
         },
         {
-          "ar": "ٱلْقَوْمَ",
-          "quran": "2:258"
+          "quran": "2:258",
+          "ar": "ٱلْقَوْمَ"
         }
       ],
-      "correct": [
-        0,
-        1,
-        2,
-        4,
-        5,
-        6,
-        9,
-        10
+      "layout": "words",
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              3
+            ]
+          ],
+          "note": "Two Madd letters here, the alif and the wāw; one is enough."
+        },
+        {
+          "at": [
+            [
+              2,
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              4,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              5,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              6,
+              0,
+              1
+            ],
+            [
+              6,
+              0,
+              2
+            ]
+          ],
+          "note": "Two: the small yāʾ and the small alif; one is enough."
+        },
+        {
+          "at": [
+            [
+              9,
+              0,
+              3
+            ]
+          ],
+          "note": "The small wāw. The full wāw before it has its own ḍammah."
+        },
+        {
+          "at": [
+            [
+              10,
+              0,
+              2
+            ]
+          ]
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              3,
+              0,
+              1
+            ]
+          ],
+          "note": "This wāw has a shaddah and a vowel: a consonant."
+        },
+        {
+          "at": [
+            [
+              7,
+              0,
+              2
+            ]
+          ],
+          "note": "A līn letter: fatḥah before it."
+        },
+        {
+          "at": [
+            [
+              8,
+              0,
+              1
+            ]
+          ],
+          "note": "A līn letter: fatḥah before it."
+        },
+        {
+          "at": [
+            [
+              11,
+              0,
+              3
+            ]
+          ],
+          "note": "A līn letter: fatḥah before it."
+        }
       ],
       "answer": {
         "en": "ḥattā, qālū, faʾammā, ʿāliyatin, jūʿin, ʾīlāfihim, yalwūna, faʿʿālun. Not quwwatin (wāw with shaddah) or fakayfa, laylati, al-qawma (līn letters).",
@@ -3634,67 +3998,125 @@
         "lin-no-madd"
       ],
       "task": "Task 4",
-      "kind": "multi",
+      "kind": "tap",
       "prompt": {
-        "en": "Which of the following contains a līn letter?",
+        "en": "Which of the following contains a līn letter? Mark the līn letter in each word that has one.",
         "ar": ""
       },
-      "options": [
+      "how": [
+        "Look only at wāw and yāʾ.",
+        "A līn letter has a sukūn and a fatḥah before it (aw, ay).",
+        "With a ḍammah or kasrah before it, it is a Madd letter; with a vowel or shaddah on it, it is a consonant."
+      ],
+      "passages": [
         {
-          "ar": "ٱلْغَىِّ",
-          "quran": "2:256"
+          "quran": "2:256",
+          "ar": "ٱلْغَىِّ"
         },
         {
-          "ar": "قَالُوا۟",
-          "quran": "2:32"
+          "quran": "2:32",
+          "ar": "قَالُوا۟"
         },
         {
-          "ar": "شَىْءٍ",
-          "quran": "7:145"
+          "quran": "7:145",
+          "ar": "شَىْءٍ"
         },
         {
-          "ar": "يَٰمُوسَىٰ",
-          "quran": "20:17"
+          "quran": "20:17",
+          "ar": "يَٰمُوسَىٰ"
         },
         {
-          "ar": "إِلَيْهِ",
-          "quran": "2:156"
+          "quran": "2:156",
+          "ar": "إِلَيْهِ"
         },
         {
-          "ar": "غَضْبَٰنَ",
-          "quran": "7:150"
+          "quran": "7:150",
+          "ar": "غَضْبَٰنَ"
         },
         {
-          "ar": "مَّوْعِظَةً",
-          "quran": "7:145"
+          "quran": "7:145",
+          "ar": "مَّوْعِظَةً"
         },
         {
-          "ar": "فَكَيْفَ",
-          "quran": "73:17"
+          "quran": "73:17",
+          "ar": "فَكَيْفَ"
         },
         {
-          "ar": "سَأُو۟رِيكُمْ",
-          "quran": "7:145"
+          "quran": "7:145",
+          "ar": "سَأُو۟رِيكُمْ"
         },
         {
-          "ar": "قَالَ",
-          "quran": "7:144"
+          "quran": "7:144",
+          "ar": "قَالَ"
         },
         {
-          "ar": "ٱصْطَفَيْتُكَ",
-          "quran": "7:144"
+          "quran": "7:144",
+          "ar": "ٱصْطَفَيْتُكَ"
         },
         {
-          "ar": "يُؤْمِنُوا۟",
-          "quran": "2:75"
+          "quran": "2:75",
+          "ar": "يُؤْمِنُوا۟"
         }
       ],
-      "correct": [
-        2,
-        4,
-        6,
-        7,
-        10
+      "layout": "words",
+      "targets": [
+        {
+          "at": [
+            [
+              2,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              4,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              6,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              7,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              10,
+              0,
+              4
+            ]
+          ]
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "note": "This yāʾ has a shaddah and a vowel, so it is not sākinah."
+        }
       ],
       "answer": {
         "en": "shayʾin, ʾilayhi, mawʿiẓatan, fakayfa, iṣṭafaytuka. Not al-ghayyi (yāʾ with shaddah); the others have Madd letters.",
@@ -3726,18 +4148,10 @@
       {
         "task": "Task 2",
         "page": 49,
-        "instruction": "Sūrah Al-Māʿūn: count the Natural Madd and find two līn letters.",
+        "instruction": "Sūrah Al-Māʿūn: find every Natural Madd, then two līn letters.",
         "optional": false,
         "items": [
           "ch04-e009",
-          "ch04-e010",
-          "ch04-e011",
-          "ch04-e012",
-          "ch04-e013",
-          "ch04-e014",
-          "ch04-e015",
-          "ch04-e016",
-          "ch04-e017",
           "ch04-e018"
         ]
       },

@@ -1071,6 +1071,91 @@
       "step": 3
     },
     {
+      "id": "ch13-c044",
+      "rules": [
+        "sakinain-same-word",
+        "madd-lazim"
+      ],
+      "step": 3,
+      "front": {
+        "en": "How do you handle the alif and the بّ?",
+        "ar": "دَآبَّةٍ"
+      },
+      "back": {
+        "en": "Both are in one word: change nothing. Hold the alif **6 counts**, then close on the doubled ب.",
+        "ar": ""
+      },
+      "quran": "24:45",
+      "translit": "dābbatin",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 148"
+    },
+    {
+      "id": "ch13-c045",
+      "rules": [
+        "sakinain-prevented"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Joined: do you add anything here?",
+        "ar": "قُلِ ٱدْعُوا۟"
+      },
+      "back": {
+        "en": "No. The kasrah on the lām is already printed: read **qulid-ʿū** and leave out the hamzah.",
+        "ar": ""
+      },
+      "quran": "17:110",
+      "translit": "qulidʿū",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 149"
+    },
+    {
+      "id": "ch13-c046",
+      "rules": [
+        "sakinain-tanwin-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Build the joined sound.",
+        "ar": "مَثَلًا ٱلْقَوْمُ"
+      },
+      "back": {
+        "en": "mathalan + i: **mathalanil-qawmu**. Keep the n of the tanwīn and give it kasrah.",
+        "ar": ""
+      },
+      "quran": "7:177",
+      "translit": "mathalanil qawmu",
+      "tags": [
+        "how-to"
+      ],
+      "source": "pp. 149-150"
+    },
+    {
+      "id": "ch13-c047",
+      "rules": [
+        "sakinain-drop-madd"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Join, then stop: what happens to the alif of the first word?",
+        "ar": "ذَاقَا ٱلشَّجَرَةَ"
+      },
+      "back": {
+        "en": "Joined: dropped, **dhāqash-shajarah**. Stopping on the first word: it is back, 2 counts.",
+        "ar": ""
+      },
+      "quran": "7:22",
+      "translit": "dhāqā, dhāqash shajarata",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 150"
+    },
+    {
       "id": "ch13-c013",
       "rules": [
         "sakinain-same-word"
@@ -1886,6 +1971,122 @@
       "step": 3
     },
     {
+      "id": "ch13-q034",
+      "rules": [
+        "sakinain-prevented"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "You join these. What do you add yourself?",
+        "ar": "قُلِ ٱدْعُوا۟"
+      },
+      "quran": "17:110",
+      "options": [
+        {
+          "en": "A nūn with a short kasrah"
+        },
+        {
+          "en": "A hamzah before the dāl"
+        },
+        {
+          "en": "Nothing beyond the print"
+        },
+        {
+          "en": "A long fatḥah on the lām"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The kasrah on the lām is printed, so the two sākins never meet. A nūn is only added after tanwīn.",
+      "source": "p. 149"
+    },
+    {
+      "id": "ch13-q035",
+      "rules": [
+        "sakinain-tanwin-kasrah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "How is this read joined?",
+        "ar": "مَثَلًا ٱلْقَوْمُ"
+      },
+      "quran": "7:177",
+      "options": [
+        {
+          "en": "mathalal-qawmu"
+        },
+        {
+          "en": "mathalā l-qawmu"
+        },
+        {
+          "en": "mathalan al-qawmu"
+        },
+        {
+          "en": "mathalanil-qawmu"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The tanwīn's nūn stays and takes kasrah. It is not dropped like a Madd letter, and the hamzah is not said.",
+      "source": "pp. 149-150"
+    },
+    {
+      "id": "ch13-q037",
+      "rules": [
+        "sakinain-drop-madd"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "How is this read joined?",
+        "ar": "قَالُوا۟ ٱلْـَٰٔنَ"
+      },
+      "quran": "2:71",
+      "options": [
+        {
+          "en": "qālū l-ʾāna"
+        },
+        {
+          "en": "qālul-ʾāna"
+        },
+        {
+          "en": "qālunil-ʾāna"
+        },
+        {
+          "en": "qālal-ʾāna"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Drop the Madd wāw and keep the ḍammah short. The hamzah after the lām is a real one and is still said.",
+      "source": "p. 150"
+    },
+    {
+      "id": "ch13-q038",
+      "rules": [
+        "sakinain-tanwin-kasrah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Which extra sound do you make between these two words?",
+        "ar": "خَيْرًا ٱلْوَصِيَّةُ"
+      },
+      "quran": "2:180",
+      "options": [
+        {
+          "en": "a short kasrah with no n"
+        },
+        {
+          "en": "a nasal hum of 2 counts"
+        },
+        {
+          "en": "an n with kasrah"
+        },
+        {
+          "en": "a hamzah with fatḥah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "khayrani-l-waṣiyyatu: the tanwīn is a nūn sākinah, and it takes kasrah before Hamzat al-Waṣl.",
+      "source": "pp. 149-150"
+    },
+    {
       "id": "ch13-q007",
       "rules": [
         "sakinain-same-word"
@@ -2079,6 +2280,65 @@
         "symbol"
       ],
       "source": "pp. 149-150"
+    },
+    {
+      "id": "ch13-q033",
+      "rules": [
+        "sakinain-same-word",
+        "madd-lazim"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "A friend reads this with a short a: 'dabbatin'. What should be done?",
+        "ar": "دَآبَّةٍ"
+      },
+      "quran": "24:45",
+      "options": [
+        {
+          "en": "Keep it short: two sākins met"
+        },
+        {
+          "en": "Hold the alif 6 counts"
+        },
+        {
+          "en": "Add a kasrah before the بّ"
+        },
+        {
+          "en": "Hold the alif 2 counts"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Madd letter and shaddah in one word: nothing is dropped, and the Madd Lāzim is 6 counts.",
+      "source": "p. 148"
+    },
+    {
+      "id": "ch13-q036",
+      "rules": [
+        "sakinain-drop-madd"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "A friend joins these and holds the alif of the first word 2 counts. How should it sound?",
+        "ar": "ذَاقَا ٱلشَّجَرَةَ"
+      },
+      "quran": "7:22",
+      "options": [
+        {
+          "en": "dhāqash-shajarata"
+        },
+        {
+          "en": "dhāqāsh-shajarata"
+        },
+        {
+          "en": "dhāqanish-shajarata"
+        },
+        {
+          "en": "dhāqā ʾash-shajarata"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The final alif is dropped before Hamzat al-Waṣl. A nūn with kasrah belongs to tanwīn only.",
+      "source": "p. 150"
     }
   ],
   "spot": [
@@ -2655,6 +2915,11 @@
         "en": "True or false: Iltiqāʾ As-Sākinain must always be avoided.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2682,6 +2947,11 @@
         "en": "True or false: Iltiqāʾ As-Sākinain is a secondary tajweed rule that can be skipped.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "answer": {
         "en": "The key says True. The chapter (pp. 149-150) says the two-word cases must be prevented (add a kasrah to the tanwīn, drop the Madd letter), which reads as False. Mark yourself right if you answered as the key or as the chapter, and remember the chapter's rule."
       },
@@ -2699,6 +2969,11 @@
         "en": "True or false: when a long vowel is followed by Hamzat al-Waṣl, it always triggers Iltiqāʾ As-Sākinain.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2724,6 +2999,11 @@
       "prompt": {
         "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
       },
+      "how": [
+        "Find where the first word ends in a sukūn or a long vowel and the next one starts with ٱ.",
+        "A long vowel there is dropped; a tanwīn or a sākin letter gets a vowel.",
+        "Listen to the reciter for that one join, then record it."
+      ],
       "answer": {
         "en": "Key: qālul-lāhumma: the Madd wāw of qālū is dropped (and Hamzat al-Waṣl with it)."
       },
@@ -2747,6 +3027,11 @@
       "prompt": {
         "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
       },
+      "how": [
+        "Find where the first word ends in a sukūn or a long vowel and the next one starts with ٱ.",
+        "A long vowel there is dropped; a tanwīn or a sākin letter gets a vowel.",
+        "Listen to the reciter for that one join, then record it."
+      ],
       "answer": {
         "en": "Key: afil-lāhi: the Madd yāʾ of fī is dropped."
       },
@@ -2770,6 +3055,11 @@
       "prompt": {
         "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
       },
+      "how": [
+        "Find where the first word ends in a sukūn or a long vowel and the next one starts with ٱ.",
+        "A long vowel there is dropped; a tanwīn or a sākin letter gets a vowel.",
+        "Listen to the reciter for that one join, then record it."
+      ],
       "answer": {
         "en": "Key: no case of Iltiqāʾ As-Sākinain (the yāʾ already carries a kasrah; read as written)."
       },
@@ -2793,6 +3083,11 @@
       "prompt": {
         "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
       },
+      "how": [
+        "Find where the first word ends in a sukūn or a long vowel and the next one starts with ٱ.",
+        "A long vowel there is dropped; a tanwīn or a sākin letter gets a vowel.",
+        "Listen to the reciter for that one join, then record it."
+      ],
       "answer": {
         "en": "Key: wa ʿamiluṣ-ṣāliḥāti: the Madd wāw of ʿamilū is dropped."
       },
@@ -2816,6 +3111,11 @@
       "prompt": {
         "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
       },
+      "how": [
+        "Find where the first word ends in a sukūn or a long vowel and the next one starts with ٱ.",
+        "A long vowel there is dropped; a tanwīn or a sākin letter gets a vowel.",
+        "Listen to the reciter for that one join, then record it."
+      ],
       "answer": {
         "en": "Key: fil-ḥuṭamah: the Madd yāʾ of fī is dropped."
       },
@@ -2836,6 +3136,11 @@
         "en": "If you stop at the end of āyah 16, how do you recite its last word and then the first word of āyah 17?",
         "ar": "إِذْ نَادَىٰهُ رَبُّهُۥ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى ۝ ٱذْهَبْ إِلَىٰ فِرْعَوْنَ"
       },
+      "how": [
+        "Treat it as two joins: the end of the first word, and the start of the second.",
+        "Stopping: what does tanwīn fatḥ become? Starting: look at the third letter of the verb.",
+        "Reading on: two letters without a vowel meet. How is that prevented?"
+      ],
       "options": [
         {
           "en": "ṭuwā, then start idhhab with a kasrah"
@@ -2867,6 +3172,11 @@
         "en": "If you do not stop between the two āyāt, how do you recite from the last word of āyah 16 into āyah 17?",
         "ar": "إِذْ نَادَىٰهُ رَبُّهُۥ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى ۝ ٱذْهَبْ إِلَىٰ فِرْعَوْنَ"
       },
+      "how": [
+        "Treat it as two joins: the end of the first word, and the start of the second.",
+        "Stopping: what does tanwīn fatḥ become? Starting: look at the third letter of the verb.",
+        "Reading on: two letters without a vowel meet. How is that prevented?"
+      ],
       "options": [
         {
           "en": "ṭuwanidh-hab: the tanwīn nūn takes a kasrah"
@@ -2891,12 +3201,37 @@
       "step": 3
     },
     {
+      "id": "ch13-e013",
+      "task": "Challenge 1",
+      "kind": "self",
+      "prompt": {
+        "en": "Explain your choices.",
+        "ar": "إِذْ نَادَىٰهُ رَبُّهُۥ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى ۝ ٱذْهَبْ إِلَىٰ فِرْعَوْنَ"
+      },
+      "how": [
+        "Treat it as two joins: the end of the first word, and the start of the second.",
+        "Stopping: what does tanwīn fatḥ become? Starting: look at the third letter of the verb.",
+        "Reading on: two letters without a vowel meet. How is that prevented?"
+      ],
+      "answer": {
+        "en": "Stopping: tanwīn fatḥ becomes a long alif (p. 38), and the verb then starts with Hamzat al-Waṣl; its third letter has a fatḥah, so it takes a kasrah (p. 69). Reading on: the nūn of the tanwīn is sākinah and the next letter is sākin too, which is Iltiqāʾ as-Sākinain; the tanwīn gets a kasrah to separate them (pp. 149-150).",
+        "ar": ""
+      },
+      "notInKey": "pp. 38, 69, 149-150",
+      "source": "p. 154",
+      "step": 4
+    },
+    {
       "id": "ch13-e011",
       "task": "Challenge 2",
       "kind": "recite",
       "prompt": {
         "en": "Recite this excerpt while stopping only at the word بِٱلْغَيْبِ."
       },
+      "how": [
+        "Read the two āyāt once for each family of rules: Madd, Nūn and Mīm Sākinah, Qalqalah, Lām.",
+        "Write the word next to each rule you name."
+      ],
       "passages": [
         {
           "quran": "19:61",
@@ -2919,6 +3254,10 @@
         "en": "List 3 different tajweed rules you have learned that you can find in these two āyāt.",
         "ar": "جَنَّٰتِ عَدْنٍ ٱلَّتِى وَعَدَ ٱلرَّحْمَٰنُ عِبَادَهُۥ بِٱلْغَيْبِ ۚ إِنَّهُۥ كَانَ وَعْدُهُۥ مَأْتِيًّا ۝ لَّا يَسْمَعُونَ فِيهَا لَغْوًا إِلَّا سَلَٰمًا ۖ"
       },
+      "how": [
+        "Read the two āyāt once for each family of rules: Madd, Nūn and Mīm Sākinah, Qalqalah, Lām.",
+        "Write the word next to each rule you name."
+      ],
       "answer": {
         "en": "Examples (any three correct ones count): Qalqalah on the dāl in عَدْنٍ; Qalqalah on the bāʾ when you stop at بِٱلْغَيْبِ; ghunnah on the nūn with shaddah in إِنَّهُۥ; Sun Lām in ٱلرَّحْمَٰنُ; Moon Lām in بِٱلْغَيْبِ.",
         "ar": ""
@@ -2962,7 +3301,8 @@
         "optional": true,
         "items": [
           "ch13-e009",
-          "ch13-e010"
+          "ch13-e010",
+          "ch13-e013"
         ]
       },
       {

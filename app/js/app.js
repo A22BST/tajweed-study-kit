@@ -3,7 +3,8 @@ import { createDiscussion } from './discussion.js';
 import { createChapterTest, testLine } from './chapter-test.js';
 import { createPrepare, preparedDay } from './prepare.js';
 import { createLookalike } from './lookalike.js';
-import { buildDaily, migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES, answerDiscussion, seedDiscussion, stampDiscussion, seedFirstTry } from './logic.js';
+import { createTap } from './tap.js';
+import { buildDaily, migrateProgress, emptyProgress, inScope, shuffle, record, orderCards, orderFlashcards, orderQuiz, isNew, displayArabic, signShift, validateProgress, mergeProgress, recordScores, normalizeProgress, splitWord, cardStats, chapterOf, STEP_NAMES, answerDiscussion, seedDiscussion, stampDiscussion, seedFirstTry, pruneMistakes, isRightAnswer, wordLetters, saveResponse } from './logic.js';
 import { parseRef, validClip, clipKey, refUrls, chapterUrls, canPlayMp3, cachedSet, allCached, usage, downloadUrls, removeUrls, createPlayer } from './audio.js';
 const $ = id => document.getElementById(id);
 const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
@@ -12,7 +13,7 @@ const root = new URL(new URLSearchParams(location.search).get('root') || '../cou
 root.pathname = root.pathname.replace(/\/?$/, '/');
 if (root.origin !== location.origin) throw new Error('Content root must be on this site.');
 const outRoot = new URL('../out/', root);
-let sheetChapter, reference, discussion, chapterTest, prepare, lookalike, ruleFilter = null;
+let sheetChapter, reference, discussion, chapterTest, prepare, lookalike, tap, ruleFilter = null;
 let course, chapters = [], progress = emptyProgress(), mode = 'cards', queue = [], pos = 0, flipped = false, answered = false, score = 0, missed = [], results = [], voice;
 let noTts = false; // items with a verse use the recitation button, never the device voice
 let prefs = read('tsk:selection') || {}, loadGeneration = 0;
@@ -321,7 +322,7 @@ function missedEntry(li, item) {
   } else if (type === 'e') {
     textBlock(li, `Chapter ${chapterOf(item)} · ${item.task}`, 'meta'); bilingual(li, { en: item.prompt.en });
     if (item.prompt.ar) ayah(li, item.prompt.ar, item.highlight, item.occurrence);
-    if (item.kind === 'recite') textBlock(li, `Qurʾān ${item.passages.map(p => p.quran).join(', ')}`, 'meta');
+    if (item.passages) textBlock(li, `Qurʾān ${[...new Set(item.passages.map(p => p.quran))].join(', ')}`, 'meta');
     answerKey(li, item);
   } else {
     bilingual(li, item.prompt); textBlock(li, 'Correct answer:'); bilingual(li, item.options[item.correct], { terms: true }); textBlock(li, item.explanation, undefined, { terms: true }); textBlock(li, item.source, 'meta');
@@ -358,30 +359,57 @@ function exerciseFeedback(area, item, correct, next) {
 function renderItem(area, item, hooks = { answer: ok => tally(item, ok), next: advance }) {
   // Inside a task runner the heading already names the task; only a finer label (Task 2.3) is worth repeating.
   const label = item.task === hooks.heading ? null : `Chapter ${chapterOf(item)} · ${item.task}`;
-  noTts = Boolean(item.quran) || item.kind === 'recite';
+  noTts = Boolean(item.quran || item.passages);
   textBlock(area, label, 'meta');
+  if (item.why && item.kind !== 'self') hooks = withReason(item, hooks);
+  if (item.kind === 'tap') { guide(area, item); tap.render(area, item, { ...hooks, answer: (ok, r) => { if (!answered) hooks.answer(ok, r); } }); area.append(...(hooks.reason ? [hooks.reason] : [])); return; }
+  guide(area, item);
   if (item.kind !== 'recite') { renderExercise(area, item, hooks); return; }
   discussion.renderRecite(area, item, hooks);
 }
+// How to tackle this question: the steps, folded away until they are wanted. It is help, never part of the book's question.
+function guide(area, item) {
+  if (!item.how) return;
+  const box = el('details', undefined, 'how'), list = el('ol'); box.append(el('summary', 'How to do this'), list);
+  for (const step of item.how) { const li = el('li'); textBlock(li, step, undefined, { terms: true }); list.append(li); }
+  area.append(box);
+}
+// The book also asks for a reason or a correction ("Why? Why not?"): a text box whose words are saved with the answer. It never
+// changes right or wrong. Words added after the answer is shown are kept too, in the latest answer.
+function withReason(item, hooks) {
+  const label = el('label', `${item.why} (kept with your answer, to go through with your teacher)`, 'own-label'), own = el('textarea', undefined, 'own-answer');
+  own.rows = 3; own.maxLength = 2000; own.value = drafts.get(item.id) || ''; own.oninput = () => drafts.set(item.id, own.value); label.append(own);
+  let last = null;
+  const add = response => { const text = own.value.trim(); return { ...response, ...(text && { text }) }; };
+  return { ...hooks, reason: label,
+    answer: (ok, response) => { last = { ok, response }; hooks.answer(ok, add(response)); },
+    update: (ok, response) => { last = { ok, response }; hooks.update?.(ok, add(response)); },
+    next: () => { if (last && own.value.trim()) hooks.update?.(last.ok, add(last.response)); drafts.delete(item.id); hooks.next(); } };
+}
+const drafts = new Map(); // written answers not yet handed in, so that a redraw does not lose them
 function renderExercise(area, item, hooks) {
+  if (item.passages) tap.context(area, item);
   const prompt = el('div', undefined, 'quiz-prompt'); textBlock(prompt, item.prompt.en);
   if (item.prompt.ar) { if (item.highlight) ayah(prompt, item.prompt.ar, item.highlight, item.occurrence); else textBlock(prompt, item.prompt.ar); }
   const r = recite(item); if (r) prompt.append(r); area.append(prompt);
   if (item.kind === 'self') {
-    const box = el('div');
+    const box = el('div'), label = el('label', 'Your answer (kept on this device, to go through with your teacher)', 'own-label'), own = el('textarea', undefined, 'own-answer');
+    own.rows = 4; own.maxLength = 2000; own.value = drafts.get(item.id) || ''; own.oninput = () => drafts.set(item.id, own.value); label.append(own); box.append(label);
     const show = button(item.notInKey ? 'Show the answer' : "Show the key's answer", () => {
       show.remove(); answerKey(box, item);
       const actions = el('div', undefined, 'actions');
-      for (const [name, ok] of [['I had it right', true], ['I missed it', false]]) actions.append(button(name, () => { hooks.answer(ok); hooks.next(); }, ok ? 'good' : 'again'));
+      for (const [name, ok] of [['I had it right', true], ['I missed it', false]]) actions.append(button(name, () => { drafts.delete(item.id); hooks.answer(ok, own.value.trim() ? { text: own.value.trim() } : {}); hooks.next(); }, ok ? 'good' : 'again'));
       box.append(actions);
     }, 'primary');
     box.append(show); area.append(box); return;
   }
+  if (hooks.reason) area.append(hooks.reason);
   const options = el('div', undefined, 'options'), buttons = [];
   const chosen = new Set(), multi = item.kind === 'multi', right = new Set(multi ? item.correct : [item.correct]);
   const finish = () => {
-    const ok = chosen.size === right.size && [...chosen].every(i => right.has(i));
-    hooks.answer(ok);
+    const ok = isRightAnswer(item, [...chosen]);
+    if (ok && multi) { right.clear(); chosen.forEach(i => right.add(i)); } // one of the accepted sets
+    hooks.answer(ok, { picks: [...chosen].sort((a, b) => a - b) });
     buttons.forEach((b, i) => {
       b.disabled = true;
       const note = right.has(i) ? (chosen.has(i) ? 'Right, chosen' : 'Right, missed') : chosen.has(i) ? 'Wrong, chosen' : '';
@@ -454,7 +482,7 @@ async function loadCourse(id) {
     }));
     if (generation !== loadGeneration) return;
     chapters = results.filter(Boolean);
-    { const seeded = seedDiscussion(progress, chapters); progress = seeded.progress; const first = seedFirstTry(progress); if (seeded.changed || first) write(key(), progress); }
+    { const seeded = seedDiscussion(progress, chapters); progress = seeded.progress; const first = seedFirstTry(progress), pruned = pruneMistakes(progress, chapters); if (seeded.changed || first || pruned) write(key(), progress); }
     const hasReference = reference.set(optionalReference, course, chapters.flatMap(c => ['cards','quiz','spot','exercises'].flatMap(k => c[k] || [])));
     document.querySelector('[data-mode=rules]').hidden = !hasReference;
     if (!hasReference && mode === 'rules') mode = 'cards';
@@ -478,11 +506,20 @@ function validChapter(data,n) {
   const spot = x => item(x,'s') && str(x.quran) && str(x.ar) && str(x.word) && occ(x) && splitWord(x.ar,x.word,x.occurrence ?? 1) && str(x.prompt) && typeof x.explanation === 'string'
     && Array.isArray(x.options) && x.options.length >= 2 && x.options.every(o => o && str(o.en)) && index(x.correct,x.options.length);
   const exercise = x => {
-    if (!item(x,'e') || !str(x.task) || !bilingual(x.prompt) || !['choice','multi','self','recite'].includes(x.kind) || !occ(x)) return false;
+    if (!item(x,'e') || !str(x.task) || !bilingual(x.prompt) || !['choice','multi','self','recite','tap'].includes(x.kind) || !occ(x)) return false;
     if (x.answer !== undefined ? !bilingual(x.answer) : x.kind !== 'recite') return false;
-    if (x.kind === 'recite') return Array.isArray(x.passages) && x.passages.length > 0
-      && x.passages.every(p => p && str(p.quran) && parseRef(p.quran) && str(p.ar) && (p.part === undefined || splitWord(p.ar, p.part, 1)))
-      && (x.takes === undefined || (Array.isArray(x.takes) && x.takes.every(str)));
+    const passages = Array.isArray(x.passages) && x.passages.length > 0
+      && x.passages.every(p => p && str(p.quran) && parseRef(p.quran) && str(p.ar) && (p.part === undefined || splitWord(p.ar, p.part, 1)));
+    if (x.kind === 'recite') return passages && (x.takes === undefined || (Array.isArray(x.takes) && x.takes.every(str)));
+    if (x.passages !== undefined && !passages) return false;
+    if (x.kind === 'tap') {
+      const place = k => Array.isArray(k) && k.length === (x.unit === 'word' ? 2 : 3) && k.every(Number.isInteger)
+        && x.passages[k[0]]?.ar.split(' ')[k[1]] !== undefined && (x.unit === 'word' || wordLetters(x.passages[k[0]].ar.split(' ')[k[1]])[k[2]]);
+      const label = v => x.labels === undefined ? v === undefined : v === undefined || [v].flat().every(i => index(i, x.labels.length));
+      return passages && Array.isArray(x.targets) && x.targets.every(t => t && Array.isArray(t.at) && t.at.length && t.at.every(place) && label(t.label))
+        && (x.labels === undefined || (Array.isArray(x.labels) && x.labels.length > 1 && x.labels.every(str)))
+        && (x.traps === undefined || (Array.isArray(x.traps) && x.traps.every(t => t && Array.isArray(t.at) && t.at.every(place) && str(t.note))));
+    }
     if (x.highlight !== undefined && !(str(x.highlight) && str(x.prompt.ar) && splitWord(x.prompt.ar,x.highlight,x.occurrence ?? 1))) return false;
     if (x.kind === 'self') return true;
     if (!Array.isArray(x.options) || x.options.length < 2 || !x.options.every(bilingual)) return false;
@@ -505,10 +542,13 @@ reference = createReference({ el, button, textBlock, rich, ayah, recite, render,
   showRules: () => { mode = 'rules'; render(); },
   practiseCards: r => { document.querySelectorAll('dialog[open]').forEach(d => d.close()); ruleFilter = r; mode = 'cards'; start(); }
 });
+tap = createTap({ el, button, textBlock, rich, player, audioOk, recite, partOf, answerKey });
 discussion = createDiscussion({ el, button, textBlock, ayah, player, audioOk, recite, partOf, renderItem, answerKey,
   ruleLinks: (parent, item) => reference.ruleLinks(parent, item),
   scope, progress: () => progress, save, title: n => course.chapters.find(c => c.n === n)?.title, fresh: () => { answered = false; render(); },
-  answer: (n, meta, item, correct) => { answered = true; record(progress, item.id, correct); answerDiscussion(progress, n, meta, item.id, correct); save(); }
+  tap: () => tap,
+  answer: (n, meta, item, correct, response) => { answered = true; record(progress, item.id, correct); answerDiscussion(progress, n, meta, item.id, correct); saveResponse(progress, n, item.id, correct, response); save(); },
+  update: (n, item, correct, response) => { saveResponse(progress, n, item.id, correct, response); save(); }
 });
 chapterTest = createChapterTest({ el, button, textBlock, rich, ayah, recite, answerKey, shuffle,
   ruleLinks: (parent, item) => reference.ruleLinks(parent, item),
@@ -550,7 +590,7 @@ $('import').onchange = async () => {
     const replace = $('import-method').value === 'replace';
     if (!confirm(`${replace ? 'Replace' : 'Merge'} progress for ${course.title}?`)) return;
     const incoming = seedDiscussion(migrateProgress(normalizeProgress(data.progress), idmap).progress, chapters).progress;
-    seedFirstTry(incoming);
+    seedFirstTry(incoming); pruneMistakes(incoming, chapters);
     progress = stampDiscussion(replace ? incoming : mergeProgress(progress,incoming), chapters); save(); start(); $('backup-status').textContent = 'Progress imported.';
   } catch(e) { $('backup-status').textContent = `Import failed: ${e.message}`; }
   finally { $('import').value = ''; }

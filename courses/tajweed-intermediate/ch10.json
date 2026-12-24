@@ -634,6 +634,27 @@
       "source": "p. 118"
     },
     {
+      "id": "ch10-c046",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Test yourself: say these two. What must differ?",
+        "ar": "أَبْ ، أَبَ"
+      },
+      "back": {
+        "en": "أَبْ ends in a short release and silence. أَبَ has a real **a** after it. If they sound alike, you added a vowel.",
+        "ar": ""
+      },
+      "translit": "ʾab, ʾaba",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 115"
+    },
+    {
       "id": "ch10-c014",
       "rules": [
         "qalqalah-minor",
@@ -977,6 +998,48 @@
       "source": "p. 120"
     },
     {
+      "id": "ch10-c044",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "front": {
+        "en": "You stop here. What do your lips do?",
+        "ar": "وَتَبَّ"
+      },
+      "back": {
+        "en": "Close firmly, stay closed a moment on the doubled **bb**, then open once with a clear bounce. No vowel after it.",
+        "ar": ""
+      },
+      "quran": "111:1",
+      "translit": "wa tabb",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 117"
+    },
+    {
+      "id": "ch10-c045",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Your jaw and tongue on the دْ?",
+        "ar": "يَدْخُلُونَ"
+      },
+      "back": {
+        "en": "The tongue tip closes and releases at once, then goes to خ. The jaw does not open for a vowel: **yad-khulūna**, not yada-khulūna.",
+        "ar": ""
+      },
+      "quran": "110:2",
+      "translit": "yadkhulūna",
+      "tags": [
+        "how-to"
+      ],
+      "source": "pp. 115-118"
+    },
+    {
       "id": "ch10-c030",
       "rules": [
         "qalqalah-none"
@@ -1121,6 +1184,27 @@
         "caution"
       ],
       "source": "p. 118"
+    },
+    {
+      "id": "ch10-c047",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 4,
+      "front": {
+        "en": "You read on. Which letters here bounce?",
+        "ar": "لَآ أَعْبُدُ"
+      },
+      "back": {
+        "en": "**None**: ع is not one of the five, and ب and د have vowels. Stop after it and the د gets Major Qalqalah.",
+        "ar": ""
+      },
+      "quran": "109:2",
+      "translit": "lā ʾaʿbudu",
+      "tags": [
+        "how-to"
+      ],
+      "source": "pp. 117-118"
     }
   ],
   "quiz": [
@@ -1207,26 +1291,27 @@
       ],
       "step": 1,
       "prompt": {
-        "en": "How many degrees of Qalqalah does the book teach?",
-        "ar": ""
+        "en": "Two friends bounce the ق here: one stops on the word, one reads on. Who is right?",
+        "ar": "بِٱلْحَقِّ"
       },
+      "quran": "50:19",
       "options": [
         {
-          "en": "Two (Major and Minor)"
+          "en": "Only the one who stops"
         },
         {
-          "en": "One"
+          "en": "Only the one who reads on"
         },
         {
-          "en": "Three"
+          "en": "Both"
         },
         {
-          "en": "Five, one per letter"
+          "en": "Neither"
         }
       ],
       "correct": 0,
-      "explanation": "Major and Minor, depending on where the letter comes and whether you stop (key, Task 1.3).",
-      "source": "p. 117"
+      "explanation": "Stopping gives the ق a sukūn (Major). Reading on, it keeps its kasrah, so there is no Qalqalah.",
+      "source": "p. 118"
     },
     {
       "id": "ch10-q004",
@@ -1327,6 +1412,35 @@
       "correct": 0,
       "explanation": "A muffled sound with no audible difference means the sound is not released enough.",
       "source": "p. 116"
+    },
+    {
+      "id": "ch10-q036",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "You stop on the last word. Where is the trapped sound released?",
+        "ar": "ٱللَّهُ ٱلصَّمَدُ"
+      },
+      "quran": "112:2",
+      "options": [
+        {
+          "en": "At the closed lips"
+        },
+        {
+          "en": "At the back of the tongue"
+        },
+        {
+          "en": "Inside the nose"
+        },
+        {
+          "en": "At the tip of the tongue"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The word ends in د, which is made with the tongue tip. The lips are the place of ب, and the back of the tongue that of ق.",
+      "source": "p. 115"
     },
     {
       "id": "ch10-q007",
@@ -1808,6 +1922,64 @@
       "source": "p. 178"
     },
     {
+      "id": "ch10-q034",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "What do you do on the طْ?",
+        "ar": "أَطْعَمَهُم"
+      },
+      "quran": "106:4",
+      "options": [
+        {
+          "en": "Release it, then add a short a"
+        },
+        {
+          "en": "Release briefly, no vowel"
+        },
+        {
+          "en": "Hold it with a long nasal hum"
+        },
+        {
+          "en": "Leave it closed, as it is mid-word"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Original sukūn means Minor Qalqalah: a light release, no vowel, then straight to ع. A closed, unreleased letter is the missed-Qalqalah mistake.",
+      "source": "pp. 115-117"
+    },
+    {
+      "id": "ch10-q035",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "You stop on the last word. What changes compared with reading on?",
+        "ar": "ٱلْبُرُوجِ"
+      },
+      "quran": "85:1",
+      "options": [
+        {
+          "en": "The ج keeps its kasrah and bounces"
+        },
+        {
+          "en": "The ج is silent with no release"
+        },
+        {
+          "en": "The ج loses its kasrah and bounces"
+        },
+        {
+          "en": "The ب bounces instead of the ج"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Stopping gives the ج a temporary sukūn, so it gets Major Qalqalah. A vowelled letter never bounces, and ب here has ḍammah.",
+      "source": "pp. 116-117"
+    },
+    {
       "id": "ch10-q017",
       "rules": [
         "qalqalah-none"
@@ -1995,6 +2167,62 @@
       "correct": 0,
       "explanation": "Answer key Task 1.2: false; sukūn alone is not enough, it must be one of the five letters.",
       "source": "p. 178"
+    },
+    {
+      "id": "ch10-q033",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "A friend reads this word as 'ḥabilun'. What went wrong?",
+        "ar": "حَبْلٌ"
+      },
+      "quran": "111:5",
+      "options": [
+        {
+          "en": "The بْ got a vowel"
+        },
+        {
+          "en": "The بْ got no bounce at all"
+        },
+        {
+          "en": "The بْ got a Major bounce"
+        }
+      ],
+      "correct": 0,
+      "explanation": "بْ has sukūn. Its release must be short, with no vowel after it. A stronger bounce would not create a new syllable.",
+      "source": "pp. 117-118"
+    },
+    {
+      "id": "ch10-q037",
+      "rules": [
+        "qalqalah-none",
+        "qalqalah-major"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "A friend reads on into the next words and bounces the final ب here. What is wrong?",
+        "ar": "لَهَبٍ"
+      },
+      "quran": "111:3",
+      "options": [
+        {
+          "en": "The ب has a vowel here"
+        },
+        {
+          "en": "ب is not one of the five letters"
+        },
+        {
+          "en": "It should be a stronger bounce"
+        },
+        {
+          "en": "Only the first letter may bounce"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Reading on, the word keeps its tanwīn, so the ب is vowelled: no Qalqalah. Stop on it and it bounces.",
+      "source": "p. 118"
     }
   ],
   "spot": [
@@ -2513,6 +2741,11 @@
         "en": "True or false: There are only two types of sukūn.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2540,6 +2773,11 @@
         "en": "True or false: Qalqalah is always applied on letters with sukūn.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2568,6 +2806,11 @@
         "en": "True or false: There is one degree of Qalqalah when applied on a letter.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2592,6 +2835,11 @@
         "en": "True or false: Qalqalah is a state between real sukūn and temporary sukūn.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2619,6 +2867,11 @@
         "en": "True or false: Applying Qalqalah on a non-Qalqalah letter is a clear mistake.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2636,297 +2889,46 @@
       "step": 1
     },
     {
-      "id": "ch10-e006",
-      "rules": [
-        "qalqalah-none"
-      ],
-      "task": "Task 3.1",
-      "kind": "choice",
-      "quran": "78:36",
-      "prompt": {
-        "en": "Does this āyah contain Qalqalah? Why, or why not?",
-        "ar": "جَزَآءً مِّن رَّبِّكَ عَطَآءً حِسَابًا"
-      },
-      "options": [
-        {
-          "en": "Yes"
-        },
-        {
-          "en": "No"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "No Qalqalah can be found in this āyah: the Qalqalah letters in it do not have sukūn on them.",
-        "ar": ""
-      },
-      "source": "p. 121; key p. 178",
-      "step": 3
-    },
-    {
-      "id": "ch10-e007",
-      "rules": [
-        "qalqalah-none"
-      ],
-      "task": "Task 4.1",
-      "kind": "choice",
-      "quran": "78:31-32",
-      "prompt": {
-        "en": "Do these āyāt (an-Nabaʾ 31-32) contain (possible) Qalqalah?",
-        "ar": "إِنَّ لِلْمُتَّقِينَ مَفَازًا حَدَآئِقَ وَأَعْنَٰبًا"
-      },
-      "options": [
-        {
-          "en": "Yes"
-        },
-        {
-          "en": "No"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "No Qalqalah.",
-        "ar": ""
-      },
-      "source": "p. 122; key p. 178",
-      "step": 3
-    },
-    {
-      "id": "ch10-e008",
-      "rules": [
-        "qalqalah-minor"
-      ],
-      "task": "Task 4.2",
-      "kind": "multi",
-      "quran": "40:34",
-      "prompt": {
-        "en": "Which words of this āyah contain (possible) Qalqalah? Count Qalqalah that occurs only if you stop at the word.",
-        "ar": "حَتَّىٰٓ إِذَا هَلَكَ قُلْتُمْ لَن يَبْعَثَ ٱللَّهُ مِنۢ بَعْدِهِۦ رَسُولًا"
-      },
-      "options": [
-        {
-          "ar": "حَتَّىٰٓ"
-        },
-        {
-          "ar": "إِذَا"
-        },
-        {
-          "ar": "هَلَكَ"
-        },
-        {
-          "ar": "قُلْتُمْ"
-        },
-        {
-          "ar": "لَن"
-        },
-        {
-          "ar": "يَبْعَثَ"
-        },
-        {
-          "ar": "ٱللَّهُ"
-        },
-        {
-          "ar": "مِنۢ"
-        },
-        {
-          "ar": "بَعْدِهِۦ"
-        },
-        {
-          "ar": "رَسُولًا"
-        }
-      ],
-      "correct": [
-        5
-      ],
-      "answer": {
-        "en": "Qalqalah in يَبْعَثَ.",
-        "ar": ""
-      },
-      "source": "p. 122; key p. 178",
-      "step": 3
-    },
-    {
-      "id": "ch10-e009",
-      "rules": [
-        "qalqalah-major"
-      ],
-      "task": "Task 4.3",
-      "kind": "multi",
-      "quran": "48:17",
-      "prompt": {
-        "en": "Which words of this āyah contain (possible) Qalqalah? Count Qalqalah that occurs only if you stop at the word.",
-        "ar": "لَّيْسَ عَلَى ٱلْأَعْمَىٰ حَرَجٌ وَلَا عَلَى ٱلْأَعْرَجِ حَرَجٌ"
-      },
-      "options": [
-        {
-          "ar": "لَّيْسَ"
-        },
-        {
-          "ar": "عَلَى"
-        },
-        {
-          "ar": "ٱلْأَعْمَىٰ"
-        },
-        {
-          "ar": "حَرَجٌ"
-        },
-        {
-          "ar": "وَلَا"
-        },
-        {
-          "ar": "ٱلْأَعْرَجِ"
-        }
-      ],
-      "correct": [
-        3,
-        5
-      ],
-      "answer": {
-        "en": "Qalqalah in حَرَجٌ - ٱلْأَعْرَجِ - حَرَجٌ (ONLY if you stopped at these words).",
-        "ar": ""
-      },
-      "source": "p. 122; key p. 178",
-      "step": 3
-    },
-    {
-      "id": "ch10-e010",
-      "rules": [
-        "qalqalah-major"
-      ],
-      "task": "Task 4.4",
-      "kind": "multi",
-      "quran": "40:75",
-      "prompt": {
-        "en": "Which words of this āyah contain (possible) Qalqalah? Count Qalqalah that occurs only if you stop at the word.",
-        "ar": "ذَٰلِكُم بِمَا كُنتُمْ تَفْرَحُونَ فِى ٱلْأَرْضِ بِغَيْرِ ٱلْحَقِّ"
-      },
-      "options": [
-        {
-          "ar": "ذَٰلِكُم"
-        },
-        {
-          "ar": "بِمَا"
-        },
-        {
-          "ar": "كُنتُمْ"
-        },
-        {
-          "ar": "تَفْرَحُونَ"
-        },
-        {
-          "ar": "فِى"
-        },
-        {
-          "ar": "ٱلْأَرْضِ"
-        },
-        {
-          "ar": "بِغَيْرِ"
-        },
-        {
-          "ar": "ٱلْحَقِّ"
-        }
-      ],
-      "correct": [
-        7
-      ],
-      "answer": {
-        "en": "Qalqalah in ٱلْحَقِّ (ONLY in case of stopping).",
-        "ar": ""
-      },
-      "source": "p. 122; key p. 178",
-      "step": 3
-    },
-    {
-      "id": "ch10-e011",
-      "rules": [
-        "qalqalah-major"
-      ],
-      "task": "Task 4.5",
-      "kind": "multi",
-      "quran": "22:27",
-      "prompt": {
-        "en": "Which words of this āyah contain (possible) Qalqalah? Count Qalqalah that occurs only if you stop at the word.",
-        "ar": "وَأَذِّن فِى ٱلنَّاسِ بِٱلْحَجِّ يَأْتُوكَ رِجَالًا وَعَلَىٰ كُلِّ ضَامِرٍ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍ"
-      },
-      "options": [
-        {
-          "ar": "وَأَذِّن"
-        },
-        {
-          "ar": "فِى"
-        },
-        {
-          "ar": "ٱلنَّاسِ"
-        },
-        {
-          "ar": "بِٱلْحَجِّ"
-        },
-        {
-          "ar": "يَأْتُوكَ"
-        },
-        {
-          "ar": "رِجَالًا"
-        },
-        {
-          "ar": "وَعَلَىٰ"
-        },
-        {
-          "ar": "كُلِّ"
-        },
-        {
-          "ar": "ضَامِرٍ"
-        },
-        {
-          "ar": "يَأْتِينَ"
-        },
-        {
-          "ar": "مِن"
-        },
-        {
-          "ar": "فَجٍّ"
-        },
-        {
-          "ar": "عَمِيقٍ"
-        }
-      ],
-      "correct": [
-        3,
-        11,
-        12
-      ],
-      "answer": {
-        "en": "Qalqalah in عَمِيقٍ - فَجٍّ - بِٱلْحَجِّ (ONLY in case of stopping).",
-        "ar": ""
-      },
-      "source": "p. 122; key p. 178",
-      "step": 3
-    },
-    {
       "id": "ch10-e012",
       "task": "Task 2",
-      "kind": "multi",
+      "kind": "tap",
       "prompt": {
-        "en": "This āyah contains two instances of Qalqalah: which words hold them?",
-        "ar": "وَمَن يُعَظِّمْ شَعَٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقْوَى ٱلْقُلُوبِ"
+        "en": "This āyah contains two instances of Qalqalah. Find them.",
+        "ar": ""
       },
-      "quran": "22:32",
-      "options": [
+      "how": [
+        "Look only for the five letters ق ط ب ج د.",
+        "Does the letter carry a sukūn? Then there is Qalqalah.",
+        "Is it the last letter of a word? Then Qalqalah is possible: it appears if you stop on that word.",
+        "In the middle of a word with its own vowel: no Qalqalah."
+      ],
+      "passages": [
         {
-          "ar": "يُعَظِّمْ"
-        },
-        {
-          "ar": "شَعَٰٓئِرَ"
-        },
-        {
-          "ar": "تَقْوَى"
-        },
-        {
-          "ar": "ٱلْقُلُوبِ"
+          "quran": "22:32",
+          "ar": "وَمَن يُعَظِّمْ شَعَٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقْوَى ٱلْقُلُوبِ"
         }
       ],
-      "correct": [
-        2,
-        3
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              6,
+              1
+            ]
+          ],
+          "note": "Original sukūn."
+        },
+        {
+          "at": [
+            [
+              0,
+              7,
+              5
+            ]
+          ],
+          "note": "Temporary sukūn, when you stop."
+        }
       ],
       "answer": {
         "en": "The qāf with sukūn in the first of the last two words, and the final bāʾ of the last word when you stop on it. (The printed key answers Hūd 11:62 here, not this āyah.)",
@@ -2944,6 +2946,10 @@
         "en": "One of the two cases of Qalqalah can be dropped. Which one, and when?",
         "ar": "وَمَن يُعَظِّمْ شَعَٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقْوَى ٱلْقُلُوبِ"
       },
+      "how": [
+        "Read the last two words once stopping, once reading on into the next āyah.",
+        "Which letter keeps its sukūn in both readings, and which one gets a vowel back?"
+      ],
       "quran": "22:32",
       "options": [
         {
@@ -2969,6 +2975,39 @@
       "step": 3
     },
     {
+      "id": "ch10-e006",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "task": "Task 3.1",
+      "kind": "choice",
+      "how": [
+        "First search for ق ط ب ج د and look at the sign on each.",
+        "For the other rules look at every tanwīn, every nūn without a vowel and every long vowel, and at what follows."
+      ],
+      "quran": "78:36",
+      "prompt": {
+        "en": "Does this āyah contain Qalqalah? Why, or why not?",
+        "ar": "جَزَآءً مِّن رَّبِّكَ عَطَآءً حِسَابًا"
+      },
+      "options": [
+        {
+          "en": "Yes"
+        },
+        {
+          "en": "No"
+        }
+      ],
+      "correct": 1,
+      "answer": {
+        "en": "No Qalqalah can be found in this āyah: the Qalqalah letters in it do not have sukūn on them.",
+        "ar": ""
+      },
+      "why": "Why? Why not?",
+      "source": "p. 121; key p. 178",
+      "step": 3
+    },
+    {
       "id": "ch10-e014",
       "task": "Task 3.2",
       "kind": "self",
@@ -2976,6 +3015,10 @@
         "en": "Mention two Tajweed rules you have studied that you can find in this āyah.",
         "ar": "جَزَآءً مِّن رَّبِّكَ عَطَآءً حِسَابًا"
       },
+      "how": [
+        "First search for ق ط ب ج د and look at the sign on each.",
+        "For the other rules look at every tanwīn, every nūn without a vowel and every long vowel, and at what follows."
+      ],
       "quran": "78:36",
       "answer": {
         "en": "The key says answers differ. Any two of these count: Idghām with ghunnah (tanwīn before م); Idghām without ghunnah (nūn before ر); Iẓhār (tanwīn before ح); the connected (mandatory) Madd in the two words ending in hamzah.",
@@ -2986,12 +3029,308 @@
       "step": 4
     },
     {
+      "id": "ch10-e007",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "task": "Task 4",
+      "kind": "tap",
+      "prompt": {
+        "en": "Does this contain (possible) Qalqalah? Mark each Qalqalah letter, also those that only sound if you stop at the word.",
+        "ar": ""
+      },
+      "how": [
+        "Look only for the five letters ق ط ب ج د.",
+        "Does the letter carry a sukūn? Then there is Qalqalah.",
+        "Is it the last letter of a word? Then Qalqalah is possible: it appears if you stop on that word.",
+        "In the middle of a word with its own vowel: no Qalqalah."
+      ],
+      "passages": [
+        {
+          "quran": "78:31",
+          "ar": "إِنَّ لِلْمُتَّقِينَ مَفَازًا",
+          "end": true
+        },
+        {
+          "quran": "78:32",
+          "ar": "حَدَآئِقَ وَأَعْنَٰبًا",
+          "end": true
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              1,
+              0,
+              4
+            ]
+          ],
+          "optional": true,
+          "note": "Only if you stopped on this word, in the middle of the āyah. The key answers: no Qalqalah."
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              4
+            ]
+          ],
+          "note": "This qāf has its own kasrah."
+        },
+        {
+          "at": [
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "note": "This dāl has its own fatḥah."
+        }
+      ],
+      "answer": {
+        "en": "No Qalqalah.",
+        "ar": ""
+      },
+      "source": "p. 122; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch10-e008",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "task": "Task 4",
+      "kind": "tap",
+      "prompt": {
+        "en": "Does this contain (possible) Qalqalah? Mark each Qalqalah letter, also those that only sound if you stop at the word.",
+        "ar": ""
+      },
+      "how": [
+        "Look only for the five letters ق ط ب ج د.",
+        "Does the letter carry a sukūn? Then there is Qalqalah.",
+        "Is it the last letter of a word? Then Qalqalah is possible: it appears if you stop on that word.",
+        "In the middle of a word with its own vowel: no Qalqalah."
+      ],
+      "passages": [
+        {
+          "quran": "40:34",
+          "ar": "حَتَّىٰٓ إِذَا هَلَكَ قُلْتُمْ لَن يَبْعَثَ ٱللَّهُ مِنۢ بَعْدِهِۦ رَسُولًا"
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              5,
+              1
+            ]
+          ]
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "note": "This qāf has its own ḍammah."
+        }
+      ],
+      "answer": {
+        "en": "Qalqalah in يَبْعَثَ.",
+        "ar": ""
+      },
+      "source": "p. 122; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch10-e009",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "task": "Task 4",
+      "kind": "tap",
+      "prompt": {
+        "en": "Does this contain (possible) Qalqalah? Mark each Qalqalah letter, also those that only sound if you stop at the word.",
+        "ar": ""
+      },
+      "how": [
+        "Look only for the five letters ق ط ب ج د.",
+        "Does the letter carry a sukūn? Then there is Qalqalah.",
+        "Is it the last letter of a word? Then Qalqalah is possible: it appears if you stop on that word.",
+        "In the middle of a word with its own vowel: no Qalqalah."
+      ],
+      "passages": [
+        {
+          "quran": "48:17",
+          "ar": "لَّيْسَ عَلَى ٱلْأَعْمَىٰ حَرَجٌ وَلَا عَلَى ٱلْأَعْرَجِ حَرَجٌ"
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "note": "Only if you stop here."
+        },
+        {
+          "at": [
+            [
+              0,
+              6,
+              5
+            ]
+          ],
+          "note": "Only if you stop here."
+        },
+        {
+          "at": [
+            [
+              0,
+              7,
+              2
+            ]
+          ],
+          "note": "Only if you stop here."
+        }
+      ],
+      "answer": {
+        "en": "Qalqalah in حَرَجٌ - ٱلْأَعْرَجِ - حَرَجٌ (ONLY if you stopped at these words).",
+        "ar": ""
+      },
+      "source": "p. 122; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch10-e010",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "task": "Task 4",
+      "kind": "tap",
+      "prompt": {
+        "en": "Does this contain (possible) Qalqalah? Mark each Qalqalah letter, also those that only sound if you stop at the word.",
+        "ar": ""
+      },
+      "how": [
+        "Look only for the five letters ق ط ب ج د.",
+        "Does the letter carry a sukūn? Then there is Qalqalah.",
+        "Is it the last letter of a word? Then Qalqalah is possible: it appears if you stop on that word.",
+        "In the middle of a word with its own vowel: no Qalqalah."
+      ],
+      "passages": [
+        {
+          "quran": "40:75",
+          "ar": "ذَٰلِكُم بِمَا كُنتُمْ تَفْرَحُونَ فِى ٱلْأَرْضِ بِغَيْرِ ٱلْحَقِّ"
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              7,
+              3
+            ]
+          ],
+          "note": "Only if you stop here."
+        }
+      ],
+      "answer": {
+        "en": "Qalqalah in ٱلْحَقِّ (ONLY in case of stopping).",
+        "ar": ""
+      },
+      "source": "p. 122; key p. 178",
+      "step": 3
+    },
+    {
+      "id": "ch10-e011",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "task": "Task 4",
+      "kind": "tap",
+      "prompt": {
+        "en": "Does this contain (possible) Qalqalah? Mark each Qalqalah letter, also those that only sound if you stop at the word.",
+        "ar": ""
+      },
+      "how": [
+        "Look only for the five letters ق ط ب ج د.",
+        "Does the letter carry a sukūn? Then there is Qalqalah.",
+        "Is it the last letter of a word? Then Qalqalah is possible: it appears if you stop on that word.",
+        "In the middle of a word with its own vowel: no Qalqalah."
+      ],
+      "passages": [
+        {
+          "quran": "22:27",
+          "ar": "وَأَذِّن فِى ٱلنَّاسِ بِٱلْحَجِّ يَأْتُوكَ رِجَالًا وَعَلَىٰ كُلِّ ضَامِرٍ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍ"
+        }
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "note": "Only if you stop here."
+        },
+        {
+          "at": [
+            [
+              0,
+              12,
+              1
+            ]
+          ],
+          "note": "Only if you stop here."
+        },
+        {
+          "at": [
+            [
+              0,
+              13,
+              3
+            ]
+          ],
+          "note": "Only if you stop here."
+        }
+      ],
+      "answer": {
+        "en": "Qalqalah in عَمِيقٍ - فَجٍّ - بِٱلْحَجِّ (ONLY in case of stopping).",
+        "ar": ""
+      },
+      "source": "p. 122; key p. 178",
+      "step": 3
+    },
+    {
       "id": "ch10-e015",
       "task": "Challenge",
       "kind": "recite",
       "prompt": {
         "en": "Recite Sūrah At-Ṭāriq, then listen to the reciter and compare your Qalqalah."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "86:1",

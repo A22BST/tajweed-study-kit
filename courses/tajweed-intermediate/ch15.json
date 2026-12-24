@@ -617,6 +617,26 @@
       "source": "p. 168"
     },
     {
+      "id": "ch15-c039",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Before stopping on a bare final ى, which mark do you check?",
+        "ar": ""
+      },
+      "back": {
+        "en": "The vowel **before** it: fatḥah gives ā, kasrah gives ī.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 167"
+    },
+    {
       "id": "ch15-c009",
       "rules": [
         "final-ha"
@@ -894,6 +914,90 @@
       ],
       "step": 3,
       "source": "p. 168"
+    },
+    {
+      "id": "ch15-c040",
+      "rules": [
+        "final-ha"
+      ],
+      "step": 3,
+      "front": {
+        "en": "You stop here. Where is the last sound made, and how does it feel?",
+        "ar": "فِيهِ"
+      },
+      "back": {
+        "en": "**Deepest part of the throat**, with breath flowing: a soft h.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: SurahQuran, Articulation points; SurahQuran, Letter exits and qualities",
+      "quran": "2:2"
+    },
+    {
+      "id": "ch15-c041",
+      "rules": [
+        "final-ta"
+      ],
+      "step": 3,
+      "front": {
+        "en": "You stop on رَحْمَتِ. What is the last sound?",
+        "ar": "رَحْمَتِ"
+      },
+      "back": {
+        "en": "**t**, released with a little breath and no vowel: raḥmat.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 166",
+      "quran": "19:2"
+    },
+    {
+      "id": "ch15-c042",
+      "rules": [
+        "ya-with-haraka"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Is the final yāʾ heard? How can you tell?",
+        "ar": "وَمَحْيَاىَ"
+      },
+      "back": {
+        "en": "**Yes**: it has a fatḥah, so it is a real yāʾ: wa maḥyāya.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 167",
+      "quran": "6:162"
+    },
+    {
+      "id": "ch15-c043",
+      "rules": [
+        "alif-maqsurah-dagger"
+      ],
+      "step": 3,
+      "front": {
+        "en": "You stop on the last word. What does the tongue do?",
+        "ar": "فَتَرْضَىٰٓ"
+      },
+      "back": {
+        "en": "It stays low for a long **ā** (fatarḍā); it does not rise for a yāʾ.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 168",
+      "quran": "93:5"
     },
     {
       "id": "ch15-c008",
@@ -1599,6 +1703,35 @@
       "source": "p. 168"
     },
     {
+      "id": "ch15-q024",
+      "rules": [
+        "final-ta"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "You stop on the second word. How does it end?",
+        "ar": "ذِكْرُ رَحْمَتِ"
+      },
+      "options": [
+        {
+          "en": "t, with no vowel"
+        },
+        {
+          "en": "h, as for tāʾ marbūṭah"
+        },
+        {
+          "en": "ti, keeping the kasrah"
+        },
+        {
+          "en": "ā, with an added alif"
+        }
+      ],
+      "correct": 0,
+      "explanation": "It is written with an open ت, so the t stays even though the word has ة elsewhere.",
+      "source": "p. 166",
+      "quran": "19:2"
+    },
+    {
       "id": "ch15-q004",
       "prompt": {
         "en": "The first letter of the alphabet, أ, is strictly speaking..."
@@ -1707,6 +1840,121 @@
       "explanation": "No sākin follows, and yāʾ after kasrah is a Madd letter: elongate it 2 counts.",
       "step": 4,
       "source": "p. 168"
+    },
+    {
+      "id": "ch15-q025",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Stopping here, a friend says al-qāriʿat. Which ending is right?",
+        "ar": "ٱلْقَارِعَةُ"
+      },
+      "options": [
+        {
+          "en": "A soft h"
+        },
+        {
+          "en": "A light t with breath"
+        },
+        {
+          "en": "A long ā"
+        },
+        {
+          "en": "A bare ʿayn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Two dots on a final tāʾ marbūṭah: h on a stop, t only when joining.",
+      "source": "p. 165",
+      "quran": "101:1"
+    },
+    {
+      "id": "ch15-q026",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Joining these words, what comes between the rāʾ and the nūn?",
+        "ar": "وَتَرَى ٱلنَّاسَ"
+      },
+      "options": [
+        {
+          "en": "A short a, then a merged nūn"
+        },
+        {
+          "en": "A long ā, then a hamzah before the lām"
+        },
+        {
+          "en": "A yāʾ with sukūn, then a clear lām"
+        },
+        {
+          "en": "A long ī, then a doubled nūn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The bare ى drops before a sākin, and the lām of the article merges into nūn: wa-tara n-nāsa.",
+      "source": "pp. 167-168",
+      "quran": "22:2"
+    },
+    {
+      "id": "ch15-q027",
+      "rules": [
+        "ya-with-haraka"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Which check tells you a final ى is a real yāʾ?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "It carries a vowel, shaddah or tanwīn"
+        },
+        {
+          "en": "It has no mark on it at all"
+        },
+        {
+          "en": "It carries a small upright alif above it"
+        },
+        {
+          "en": "The letter before it has fatḥah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Any tashkīl makes it a normal yāʾ. A dagger alif means ā, and a bare one can drop.",
+      "source": "p. 167"
+    },
+    {
+      "id": "ch15-q028",
+      "rules": [
+        "alif-maqsurah-dagger"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "A friend reads the last word as ʾilī, stretching a yāʾ. What did they miss?",
+        "ar": "إِلَىٰ"
+      },
+      "options": [
+        {
+          "en": "The dagger alif, which means ā"
+        },
+        {
+          "en": "The two dots, which mean t"
+        },
+        {
+          "en": "A silent round zero on the yāʾ"
+        },
+        {
+          "en": "A shaddah on the lām"
+        }
+      ],
+      "correct": 0,
+      "explanation": "With a dagger alif the ى is only the seat of a long ā. It has no dots.",
+      "source": "pp. 167-168",
+      "quran": "22:67"
     }
   ],
   "spot": [

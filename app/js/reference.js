@@ -11,6 +11,13 @@ export function matchesTerm(term, query) {
   const q = query.trim();
   return !q || [term.term, term.meaning, ...(term.match || []), term.translit ?? ''].some(s => foldTerm(s).includes(foldTerm(q))) || foldArabic(term.ar).includes(foldArabic(q));
 }
+/** The how-to deep dive of a rule (rules.json `deep`), or null when it is absent or damaged. */
+export function cleanDeep(v) {
+  const texts = a => Array.isArray(a) && a.length > 0 && a.every(str);
+  if (!object(v) || !texts(v.steps) || !str(v.check) || !texts(v.practice) || !Array.isArray(v.mistakes) || !v.mistakes.every(m => object(m) && str(m.wrong) && str(m.fix))) return null;
+  return { steps: v.steps, check: v.check, practice: v.practice, mistakes: v.mistakes, differs: str(v.differs) ? v.differs : '',
+    sources: (Array.isArray(v.sources) ? v.sources : []).filter(s => object(s) && str(s.name) && str(s.url) && /^https?:\/\//.test(s.url)) };
+}
 export function cleanReference(raw, course, items) {
   const chapter = n => Number.isInteger(n) && course.chapters.some(c => c.n === n);
   const example = e => object(e) && str(e.ar) && ['translit', 'note'].every(k => e[k] === undefined || typeof e[k] === 'string')
@@ -63,13 +70,26 @@ export function createReference(api) {
     const item = items.get(e.item), ownAr = item?.front?.ar ?? item?.prompt?.ar ?? item?.ar;
     const r = recite({ id: useItem && e.ar === ownAr ? e.item : undefined, quran: e.quran, ar: e.ar }); if (r) parent.append(r);
   }
+  function fold(parent, title, fill) { const box = el('details', undefined, 'how'); box.append(el('summary', title)); fill(box); parent.append(box); }
+  function howTo(d, deep) {
+    const numbered = (parent, items) => { const ol = el('ol'); for (const t of items) { const li = el('li'); rich(li, t); ol.append(li); } parent.append(ol); };
+    const box = el('section', undefined, 'howto'); box.append(el('h3', 'How to do it')); numbered(box, deep.steps);
+    box.append(el('h4', 'Check yourself')); textBlock(box, deep.check); d.append(box);
+    fold(d, 'Practise it, from sound to verse', b => numbered(b, deep.practice));
+  }
   function openRule(id) {
     const r = rule(id); if (!r) return;
     dialog(r.name, d => {
       text(d, r.ar); text(d, r.translit, 'translit'); text(d, `${family(r.family)} · Chapter ${r.chapter}`, 'meta');
       for (const [label, value] of [['What it is', r.what], ['When it applies', r.when], ['How it sounds', r.sound]]) { d.append(el('h3', label)); text(d, value); }
       d.append(el('h3', 'Example')); showExample(d, r.example, true);
-      d.append(el('h3', 'Common mistake')); text(d, r.mistake); text(d, `Book ${r.source}`, 'meta');
+      const deep = cleanDeep(r.deep);
+      if (deep) howTo(d, deep);
+      d.append(el('h3', 'Common mistake')); text(d, r.mistake);
+      if (deep?.mistakes.length) fold(d, 'More mistakes and how to fix them', box => { const ul = el('ul'); for (const m of deep.mistakes) { const li = el('li'); textBlock(li, m.wrong, 'mistake-wrong'); textBlock(li, `Fix: ${m.fix}`); ul.append(li); } box.append(ul); });
+      if (deep?.differs) fold(d, 'Where other teachers differ', box => { textBlock(box, deep.differs); textBlock(box, 'The cards and questions follow your book. Ask your teacher if you want to read it another way.', 'meta'); });
+      text(d, `Book ${r.source}`, 'meta');
+      if (deep?.sources.length) fold(d, `Sources for the how-to (${deep.sources.length})`, box => { const ul = el('ul'); for (const s of deep.sources) { const li = el('li'), a = el('a', s.name); a.href = s.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; li.append(a); ul.append(li); } box.append(ul); });
       const cards = api.allCards().filter(c => c.rules?.includes(r.id));
       if (cards.length) d.append(button(`Practise this rule's flashcards (${cards.length})`, () => { d.close(); api.practiseCards(r); }, 'primary'));
       for (const t of data.trees.filter(t => leaves(t).includes(r.id))) d.append(button(`Open decision tree: ${t.title}`, () => { d.close(); openTree(t); }));

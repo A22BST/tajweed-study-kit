@@ -92,10 +92,11 @@ export function buildTest(data, random = Math.random, size = TEST_SIZE) {
   while (picked.length < size && queues.some(q => q.length)) for (const q of queues) if (q.length && picked.length < size) picked.push(q.shift());
   return shuffle(picked, random);
 }
-/** picks = chosen option indexes. A multi item needs exactly the right set. */
+/** picks = chosen option indexes. A multi item needs exactly the right set, or one of its `accept` sets (where the printed key
+ * and the chapter disagree, both answers count). */
 export function isRightAnswer(item, picks) {
   const right = Array.isArray(item.correct) ? item.correct : [item.correct];
-  return picks.length === right.length && right.every(i => picks.includes(i));
+  return [right, ...(item.accept || [])].some(set => picks.length === set.length && set.every(i => picks.includes(i)));
 }
 /** Records a finished test: every answer counts as in the quiz (wrong ones go to Mistakes) and the chapter's last and best test score. */
 export function finishTest(progress, items, picks, at = Date.now()) {
@@ -161,6 +162,110 @@ export function splitLetter(word, letter) {
   const joinsAfter = dual.test(letter) && ![undefined, '\u0621'].includes((after.match(base) || [])[0]);
   const zwj = '\u200D', l = joinsBefore ? zwj : '', r = joinsAfter ? zwj : '';
   return [before && before + l, l + hit[0] + r, after && r + after];
+}
+/** The letters of one written word: each base letter with its signs. start/end = offsets in the word; show = the letter with
+ * zero-width joiners, so that it keeps the shape it has inside the word when it stands alone on a button. */
+export function wordLetters(word) {
+  const list = [...word.matchAll(/\P{M}\p{M}*/gu)].map(m => ({ text: m[0], start: m.index, end: m.index + m[0].length }));
+  const dual = /^[\u0626\u0628\u062A-\u062E\u0633-\u063A\u0640-\u0647\u0649\u064A]/, joins = /^[\u0622-\u063A\u0640-\u064A\u0671]/;
+  return list.map((x, i) => ({ ...x, show: (i && dual.test(list[i - 1].text) && joins.test(x.text) ? '\u200D' : '') + x.text + (dual.test(x.text) && list[i + 1] && joins.test(list[i + 1].text) ? '\u200D' : '') }));
+}
+/** Tap questions. A place is [passage, word, letter] or, for whole words, [passage, word]; as a key "p.w.l" / "p.w". */
+export const tapKey = place => place.join('.');
+/** marks = Map(key -> label index | true). A target is met by any one of its places (with a right label, where there are labels).
+ * Optional targets never count for or against. Every other mark is an extra. states = Map(key -> right | missed | wrong | also). */
+export function gradeTap(item, marks) {
+  const states = new Map(), extras = [], used = new Set();
+  let found = 0, total = 0, bad = 0;
+  const fits = (t, v) => t.label === undefined || !item.labels || [t.label].flat().includes(v);
+  for (const t of item.targets) {
+    const keys = t.at.map(tapKey), hit = keys.filter(k => marks.has(k)); hit.forEach(k => used.add(k));
+    const right = hit.filter(k => fits(t, marks.get(k))), wrong = hit.filter(k => !right.includes(k));
+    if (!t.optional) { total++; if (right.length && !wrong.length) found++; }
+    if (wrong.length) bad++;
+    right.forEach(k => states.set(k, t.optional ? 'also' : 'right')); wrong.forEach(k => states.set(k, 'wrong'));
+    if (!hit.length && !t.optional) states.set(keys[0], 'missed');
+  }
+  const missed = new Set([...states].filter(([, s]) => s === 'missed').map(([k]) => k));
+  for (const key of marks.keys()) if (!used.has(key)) {
+    const [p, w, l] = key.split('.').map(Number), trap = (item.traps || []).find(t => t.at.some(k => tapKey(k) === key));
+    const near = l !== undefined && [l - 1, l + 1].some(n => missed.has(`${p}.${w}.${n}`));
+    states.set(key, 'wrong'); extras.push({ key, near, note: trap?.note });
+  }
+  return { ok: found === total && !bad && !extras.length, found, total, extras, states };
+}
+/** A hint for the marks so far. Level 1 says how much is left and where, later ones point at one word (key "p.w"). */
+export function tapHint(item, marks, level) {
+  const g = gradeTap(item, marks), wrong = [...g.states].filter(([, s]) => s === 'wrong').map(([k]) => k);
+  const word = key => key.split('.').slice(0, 2).join('.');
+  if (item.given) {
+    const open = g.total - g.found - wrong.length;
+    if (level === 1 || !wrong.length) return { text: wrong.length ? `${wrong.length} of your answers so far ${wrong.length === 1 ? 'is' : 'are'} not right.` : open > 0 ? 'Everything you have answered so far is right.' : 'All your answers are right.' };
+    return { text: 'Look at this one again.', word: word(wrong[0]) };
+  }
+  const missed = [...g.states].filter(([, s]) => s === 'missed').map(([k]) => k);
+  if (!missed.length && !wrong.length) return { text: g.total ? 'You have them all, and nothing extra.' : 'There is nothing to mark here.' };
+  if (level === 1) {
+    const per = new Map(); missed.forEach(k => { const ref = item.passages[Number(k.split('.')[0])].quran; per.set(ref, (per.get(ref) || 0) + 1); });
+    const places = item.layout === 'words' ? '' : ` (${[...per].map(([ref, n]) => `${ref}: ${n}`).join(', ')})`;
+    return { text: [missed.length && `Still to find: ${missed.length}${places}.`, wrong.length && `${wrong.length} of your marks ${wrong.length === 1 ? 'is' : 'are'} not right.`].filter(Boolean).join(' ') };
+  }
+  const missing = missed.length > 0;
+  return { text: missing ? 'There is one in this word.' : 'Look at this mark again.', word: word(missing ? missed[0] : wrong[0]) };
+}
+/** What the learner answered, kept to talk about with a teacher: responses[id] = { first, last }, each { at, ok, picks | marks | text, hints? }.
+ * Unlike `answers` it survives "Do it again". */
+export function saveResponse(progress, n, id, ok, response = {}, now = Date.now()) {
+  const state = (progress.discussion ??= {})[n] ??= { answers: {}, attempt: 1, firstTry: {} }, entry = { at: now, ok, ...response };
+  const have = (state.responses ??= {})[id];
+  state.responses[id] = { first: have?.first || entry, last: entry };
+  return progress;
+}
+/** The learner's own question for the teacher at one item; an empty one is removed. */
+export function saveQuestion(progress, n, id, text) {
+  const state = (progress.discussion ??= {})[n] ??= { answers: {}, attempt: 1, firstTry: {} }, value = text.trim().slice(0, 500);
+  if (value) (state.questions ??= {})[id] = value; else if (state.questions) delete state.questions[id];
+  return progress;
+}
+const plainText = s => String(s || '').replace(/\*\*/g, '').trim();
+const optionText = (item, i) => plainText([item.options[i]?.en, item.options[i]?.ar && displayArabic(item.options[i].ar)].filter(Boolean).join(' '));
+/** One saved answer in words: { mine: [lines], right: [lines] }. */
+export function describeResponse(item, r) {
+  if (r.text && item.kind !== 'self') { const d = describeResponse(item, { ...r, text: undefined }); return { ...d, mine: [...d.mine, `I wrote: ${r.text}`] }; }
+  if (item.kind === 'choice' || item.kind === 'multi') return { mine: (r.picks || []).map(i => optionText(item, i)), right: r.ok ? [] : [item.correct].flat().map(i => optionText(item, i)) };
+  if (item.kind === 'self') return { mine: [r.text || '(answered aloud, nothing written)', r.ok ? 'I marked it: right' : 'I marked it: missed'], right: [] };
+  if (item.kind === 'recite') return { mine: [r.ok ? 'Recited, I marked it: good' : 'Recited, I marked it: practise again'], right: [] };
+  const marks = new Map(r.marks || []), g = gradeTap(item, marks), lines = { right: [], missed: [], wrong: [], also: [] };
+  for (const [key, s] of g.states) {
+    const [p, w, l] = key.split('.').map(Number), word = item.passages[p]?.ar.split(' ')[w]; if (!word) continue;
+    const t = item.targets.find(x => x.at.some(k => tapKey(k) === key)), v = marks.get(key);
+    const is = item.labels && t?.label !== undefined ? [t.label].flat().map(i => plainText(item.labels[i])).join(' / ') : '';
+    const place = displayArabic(word) + (l === undefined ? '' : ` (${displayArabic(wordLetters(word)[l].text)})`);
+    lines[s].push(place + (s === 'wrong' && Number.isInteger(v) && item.labels ? `: I chose ${plainText(item.labels[v])}${is ? `, it is ${is}` : ''}` : is ? `: ${is}` : ''));
+  }
+  const mine = [`${g.found} of ${g.total} right`]; if (lines.right.length) mine.push(`Right: ${lines.right.join('; ')}`); if (lines.wrong.length) mine.push(`Wrong: ${lines.wrong.join('; ')}`);
+  return { mine, right: lines.missed.length ? [`Missed: ${lines.missed.join('; ')}`] : [] };
+}
+/** All saved answers of one chapter as plain text for the teacher. */
+export function answersText({ chapter, title, discussion, exercises, state, onlyWrong = false }) {
+  const out = [`Tajweed homework answers: Chapter ${chapter}${title ? `, ${title}` : ''}`, `DISCUSSION, book ${discussion.pages}`], byId = new Map(exercises.map(x => [x.id, x]));
+  for (const t of discussion.tasks) t.items.forEach((id, i) => {
+    const item = byId.get(id), r = state.responses?.[id]?.last, q = state.questions?.[id];
+    if (!item || (!r && !q) || (onlyWrong && r?.ok && !q)) return;
+    out.push('', `${t.task}, no. ${i + 1}: ${plainText(item.prompt.en)}${item.prompt.ar ? ` ${displayArabic(item.prompt.ar).replace(/\*\*/g, '')}` : ''}`);
+    if (r) { const d = describeResponse(item, r); out.push(...d.mine.map((x, k) => (k ? `  ${x}` : `My answer: ${x}`)), ...d.right.map(x => `Right answer: ${x}`)); if (r.hints) out.push(`Hints used: ${r.hints}`); }
+    if (q) out.push(`My question: ${q}`);
+  });
+  return out.join('\n');
+}
+/** Discussion items that no longer exist (the book's questions are now one item each): their old mistakes can never be reviewed. */
+export function pruneMistakes(progress, chapters) {
+  let changed = false;
+  for (const c of chapters) {
+    const live = new Set((c.exercises || []).map(x => x.id)), prefix = `ch${String(c.chapter).padStart(2, '0')}-e`;
+    for (const id of Object.keys(progress.mistakes)) if (id.startsWith(prefix) && !live.has(id)) { delete progress.mistakes[id]; changed = true; }
+  }
+  return changed;
 }
 /** progress.prepared[chapter] = when its preparation was last finished. */
 export function markPrepared(progress, n, at = Date.now()) {
@@ -245,14 +350,14 @@ export function seedFirstTry(progress) {
   return changed;
 }
 const dayOf = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
-/** Step 25: the plain-text homework summary of one chapter. No personal data. Only choice and multi items are checked by the
+/** Step 25: the plain-text homework summary of one chapter. No personal data. Only choice, multi and tap items are checked by the
  * app, so only they count as "right first time"; recite and self items are reported as self-marked. */
 export function homeworkSummary({ chapter, title, discussion, exercises, state, note = '' }) {
   const s = discussionStatus(discussion, state), firstTry = state.firstTry || {};
   const kind = new Map(exercises.map(x => [x.id, x.kind]));
   const tried = id => id in state.answers || id in firstTry;
   const all = s.tasks.flatMap(t => t.items.map((id, i) => ({ id, no: i + 1, task: t.task, optional: Boolean(t.optional), kind: kind.get(id) })));
-  const checkable = x => x.kind === 'choice' || x.kind === 'multi';
+  const checkable = x => ['choice', 'multi', 'tap'].includes(x.kind);
   const main = all.filter(x => !x.optional);
   const lines = [`Tajweed homework: Chapter ${chapter}${title ? `, ${title}` : ''}`, `DISCUSSION, book ${discussion.pages}`,
     s.complete || s.first ? `Completed${s.first ? ` ${dayOf(s.first)}` : ''}` : `In progress, ${s.requiredDone} of ${s.required} tasks`];
@@ -309,7 +414,11 @@ function mergeDiscussion(a = {}, b = {}) {
       firstTry = { ...x.firstTry };
       for (const [id, v] of Object.entries(y.firstTry || {})) firstTry[id] = !(id in firstTry) ? v : firstTry[id] === false || v === false ? false : firstTry[id] === null || v === null ? null : true;
     }
-    out[n] = { answers, attempt: Math.max(x.attempt, y.attempt), ...(first.length && { first: Math.min(...first) }), ...(last.length && { last: Math.max(...last) }),
+    const responses = { ...x.responses };
+    for (const [id, r] of Object.entries(y.responses || {})) { const h = responses[id]; responses[id] = !h ? r : { first: r.first.at < h.first.at ? r.first : h.first, last: r.last.at > h.last.at ? r.last : h.last }; }
+    const questions = { ...x.questions };
+    for (const [id, q] of Object.entries(y.questions || {})) questions[id] = !questions[id] || questions[id].includes(q) ? questions[id] || q : q.includes(questions[id]) ? q : `${questions[id]} / ${q}`.slice(0, 500);
+    out[n] = { ...(Object.keys(responses).length && { responses }), ...(Object.keys(questions).length && { questions }), answers, attempt: Math.max(x.attempt, y.attempt), ...(first.length && { first: Math.min(...first) }), ...(last.length && { last: Math.max(...last) }),
       ...(firstTry && { firstTry }), ...((x.noFirst || y.noFirst) && { noFirst: true }) };
   }
   return out;
@@ -349,6 +458,10 @@ export function validateProgress(p) {
       && Object.entries(s.answers).every(([k, v]) => /^ch\d{2}-e\d{3}$/.test(k) && (v === true || v === false || v === null))
       && ['first', 'last'].every(k => s[k] === undefined || Number.isFinite(s[k]))
       && (s.noFirst === undefined || typeof s.noFirst === 'boolean')
+      && (s.questions === undefined || (object(s.questions) && Object.entries(s.questions).every(([k, v]) => /^ch\d{2}-e\d{3}$/.test(k) && typeof v === 'string')))
+      && (s.responses === undefined || (object(s.responses) && Object.entries(s.responses).every(([k, v]) => /^ch\d{2}-e\d{3}$/.test(k) && object(v) && [v.first, v.last].every(r => object(r)
+        && Number.isFinite(r.at) && typeof r.ok === 'boolean' && (r.text === undefined || typeof r.text === 'string') && (r.picks === undefined || (Array.isArray(r.picks) && r.picks.every(Number.isInteger)))
+        && (r.marks === undefined || (Array.isArray(r.marks) && r.marks.every(m => Array.isArray(m) && /^\d+\.\d+(\.\d+)?$/.test(m[0]) && (m[1] === true || Number.isInteger(m[1])))))))))
       && (s.firstTry === undefined || (object(s.firstTry) && Object.entries(s.firstTry).every(([k, v]) => /^ch\d{2}-e\d{3}$/.test(k) && (v === true || v === false || v === null)))))));
 }
 export function mergeProgress(a, b) {

@@ -852,6 +852,103 @@
       "source": "p. 97"
     },
     {
+      "id": "ch08-c062",
+      "rules": [
+        "izhar"
+      ],
+      "step": 2,
+      "front": {
+        "en": "How long is the nasal sound on the nūn before a throat letter?",
+        "ar": "مِّنْ خَوْفٍۭ"
+      },
+      "back": {
+        "en": "Only the **natural, short** sound of an n. Then go straight to the خ.",
+        "ar": ""
+      },
+      "quran": "106:4",
+      "translit": "min khawfin",
+      "tags": [
+        "how-to"
+      ],
+      "source": "pp. 89-90"
+    },
+    {
+      "id": "ch08-c063",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 2,
+      "front": {
+        "en": "How can you test that your ghunnah really comes from the nose?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Pinch your nose** while holding it: the sound is cut off.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: About Tajweed, Ranks of the ghunnah; Ghāyat al-Murīd"
+    },
+    {
+      "id": "ch08-c064",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Before ل or ر: what does your nose do?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Nothing extra.** No hum: go from the vowel straight into a doubled ل or ر.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 93"
+    },
+    {
+      "id": "ch08-c065",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Iqlāb: the order of your actions?",
+        "ar": ""
+      },
+      "back": {
+        "en": "No n. **Lips meet gently** -> hum 2 counts -> open into ب.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 95"
+    },
+    {
+      "id": "ch08-c066",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Ikhfāʾ: where is your tongue tip during the hum?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Not on the n place.** It stays off while the mouth is shaped for the next letter.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: Ghāyat al-Murīd; Hidāyat al-Qārī"
+    },
+    {
       "id": "ch08-c009",
       "rules": [
         "izhar"
@@ -1563,6 +1660,26 @@
         "summary"
       ],
       "source": "pp. 99-100"
+    },
+    {
+      "id": "ch08-c067",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 4,
+      "front": {
+        "en": "A friend says **kūntum** instead of kuntum. What happened?",
+        "ar": "كُنتُمْ"
+      },
+      "back": {
+        "en": "The ḍammah was stretched into a wāw before the hum. Keep the vowel short and start the ghunnah at once.",
+        "ar": ""
+      },
+      "quran": "2:23",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: Hidāyat al-Qārī; al-Balushi, lesson on nūn and mīm mistakes"
     }
   ],
   "quiz": [
@@ -2714,6 +2831,151 @@
       "source": "p. 90"
     },
     {
+      "id": "ch08-q045",
+      "rules": [
+        "izhar"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "How do you read the nūn in this word?",
+        "ar": "وَٱنْحَرْ"
+      },
+      "quran": "108:2",
+      "options": [
+        {
+          "en": "A 2-count hum, then ḥ at the throat"
+        },
+        {
+          "en": "Clear short n, then ḥ"
+        },
+        {
+          "en": "No n at all, only a doubled, strong ḥ"
+        },
+        {
+          "en": "Lips closed on an m, then open for ḥ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ح is a throat letter: Iẓhār, inside one word. No hum is held.",
+      "source": "p. 89"
+    },
+    {
+      "id": "ch08-q047",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "You read on. What do you hear between these two words?",
+        "ar": "خَيْرًا يَرَهُۥ"
+      },
+      "quran": "99:7",
+      "options": [
+        {
+          "en": "A doubled y with a 2-count hum"
+        },
+        {
+          "en": "A clear short n, then a single y"
+        },
+        {
+          "en": "A doubled y with no hum at all in it"
+        },
+        {
+          "en": "An m humming for 2 counts, then y"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanwīn before ي: Idghām with ghunnah, khayray-yarah.",
+      "source": "pp. 91-92"
+    },
+    {
+      "id": "ch08-q049",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "How do you read these two words when joining?",
+        "ar": "غَفُورٌ رَّحِيمٌ"
+      },
+      "quran": "2:173",
+      "options": [
+        {
+          "en": "ghafūrun raḥīm"
+        },
+        {
+          "en": "ghafūrur raḥīm, no hum"
+        },
+        {
+          "en": "ghafūrur raḥīm, 2-count hum"
+        },
+        {
+          "en": "ghafūrum raḥīm"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanwīn before ر merges fully, with no ghunnah.",
+      "source": "p. 93"
+    },
+    {
+      "id": "ch08-q051",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "What do your lips do between the two words?",
+        "ar": "سَمِيعٌۢ بَصِيرٌ"
+      },
+      "quran": "22:61",
+      "options": [
+        {
+          "en": "Stay open while the tongue tip says n"
+        },
+        {
+          "en": "Press hard, with no sound from the nose"
+        },
+        {
+          "en": "Meet softly, hum, then open"
+        },
+        {
+          "en": "Round forward, then close hard for the b"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanwīn before ب: a real mīm with ghunnah. Do not squeeze the lips.",
+      "source": "p. 95"
+    },
+    {
+      "id": "ch08-q053",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Full or thin hum before the next letter here?",
+        "ar": "مِن صَلْصَٰلٍ"
+      },
+      "quran": "15:26",
+      "options": [
+        {
+          "en": "Thin, because nūn is light"
+        },
+        {
+          "en": "Full, because ṣād is heavy"
+        },
+        {
+          "en": "No hum: the nūn is clear"
+        },
+        {
+          "en": "No hum: the nūn merges"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ص is heavy, so the Ikhfāʾ ghunnah is heavy.",
+      "source": "p. 98"
+    },
+    {
       "id": "ch08-q019",
       "rules": [
         "izhar"
@@ -2826,6 +3088,151 @@
       "correct": 0,
       "explanation": "Before ك and ق, Ikhfāʾ is closer to Iẓhār in performance: no gap between back of the tongue and soft palate.",
       "source": "p. 98"
+    },
+    {
+      "id": "ch08-q046",
+      "rules": [
+        "izhar"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "A friend reads this as **ʾanaʿamta**. What went wrong?",
+        "ar": "أَنْعَمْتَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "The nūn was merged into the ʿayn"
+        },
+        {
+          "en": "The ghunnah was held far too long"
+        },
+        {
+          "en": "The nūn was bounced into a vowel"
+        },
+        {
+          "en": "The nūn was turned into a mīm"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The nūn keeps a still sukūn. It is clear, but it is not bounced like a Qalqalah letter.",
+      "source": "Extra -- beyond the book: Fatḥ Rabb al-Bariyyah, commentary on al-Jazariyyah; al-Balushi, lesson on nūn and mīm mistakes"
+    },
+    {
+      "id": "ch08-q048",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "You join the first two verses of Sūrat Yā-Sīn, in the common path of Ḥafṣ (ash-Shāṭibiyyah). What happens to the nūn at the end of the letter name sīn?",
+        "ar": "يسٓ"
+      },
+      "quran": "36:1",
+      "options": [
+        {
+          "en": "It merges into the wāw with ghunnah"
+        },
+        {
+          "en": "It merges into the wāw without ghunnah"
+        },
+        {
+          "en": "It turns into a mīm"
+        },
+        {
+          "en": "It is said clearly before the wāw"
+        }
+      ],
+      "correct": 3,
+      "explanation": "An exception: the nūn stays clear although و follows. The book (chapter 14) says idghām may also be applied, depending on the path.",
+      "source": "Extra -- beyond the book: Hidāyat al-Qārī; About Tajweed, Exceptions to idghaam"
+    },
+    {
+      "id": "ch08-q050",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Pinching your nose changes the sound of your doubled lām here. What does that tell you?",
+        "ar": "مِّن لَّدُنْهُ"
+      },
+      "quran": "18:2",
+      "options": [
+        {
+          "en": "You applied the rule exactly right"
+        },
+        {
+          "en": "Your ghunnah is shorter than 2 counts"
+        },
+        {
+          "en": "You should have said a clear n first"
+        },
+        {
+          "en": "You added a ghunnah"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Idghām into ل has no ghunnah, so closing the nose should change nothing on the lām.",
+      "source": "Extra -- beyond the book: Hidāyat al-Qārī; About Tajweed, Ranks of the ghunnah"
+    },
+    {
+      "id": "ch08-q052",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "A friend reads this word as **ʾanbiʾhum** with the tongue tip on the gum. Which rule was missed?",
+        "ar": "أَنۢبِئْهُم"
+      },
+      "quran": "2:33",
+      "options": [
+        {
+          "en": "Iqlāb"
+        },
+        {
+          "en": "Iẓhār"
+        },
+        {
+          "en": "Ikhfāʾ"
+        },
+        {
+          "en": "Idghām without ghunnah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nūn before ب turns into a mīm, even inside one word.",
+      "source": "pp. 94-95"
+    },
+    {
+      "id": "ch08-q054",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "You hear a clear n with a long hum before the shīn. What is the fix?",
+        "ar": "مِن شَرِّ"
+      },
+      "quran": "113:2",
+      "options": [
+        {
+          "en": "Hold the same hum for even longer"
+        },
+        {
+          "en": "Double the shīn after the hum"
+        },
+        {
+          "en": "Keep the tip off the gum"
+        },
+        {
+          "en": "Close the lips firmly during the hum"
+        }
+      ],
+      "correct": 2,
+      "explanation": "A tongue left on the n place gives Iẓhār with ghunnah, not Ikhfāʾ.",
+      "source": "Extra -- beyond the book: Ghāyat al-Murīd; Hidāyat al-Qārī"
     }
   ],
   "spot": [
@@ -3367,36 +3774,62 @@
     {
       "id": "ch08-e001",
       "task": "Task 1.1",
-      "kind": "multi",
-      "quran": "20:97",
+      "kind": "tap",
       "prompt": {
-        "en": "Identify every Nūn Sākinah in this āyah: select each word that has one.",
-        "ar": "وَإِنَّ لَكَ مَوْعِدًا لَّن تُخْلَفَهُۥ"
+        "en": "Identify every Nūn Sākinah in this āyah.",
+        "ar": ""
       },
-      "options": [
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "A nūn with its own single vowel does not count."
+      ],
+      "passages": [
         {
-          "ar": "وَإِنَّ"
-        },
-        {
-          "ar": "لَكَ"
-        },
-        {
-          "ar": "مَوْعِدًا"
-        },
-        {
-          "ar": "لَّن"
-        },
-        {
-          "ar": "تُخْلَفَهُۥ"
+          "quran": "20:97",
+          "ar": "وَإِنَّ لَكَ مَوْعِدًا لَّن تُخْلَفَهُۥ"
         }
       ],
-      "correct": [
-        0,
-        2,
-        3
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "note": "Nūn with shaddah = nūn sākinah + nūn."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ]
+          ],
+          "note": "Tanwīn."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              1
+            ]
+          ]
+        }
       ],
       "answer": {
-        "en": "Key circles 3: وَإِنَّ (nūn with shaddah = nūn sākinah + nūn, p. 93), مَوْعِدًا (tanwīn), لَّن."
+        "en": "Key circles 3: وَإِنَّ (nūn with shaddah = nūn sākinah + nūn, p. 93), مَوْعِدًا (tanwīn), لَّن.",
+        "ar": ""
       },
       "source": "p. 101; key p. 177",
       "step": 1
@@ -3404,35 +3837,47 @@
     {
       "id": "ch08-e002",
       "task": "Task 1.2",
-      "kind": "multi",
-      "quran": "8:26",
+      "kind": "tap",
       "prompt": {
-        "en": "Identify every Nūn Sākinah in this āyah: select each word that has one.",
-        "ar": "وَٱذْكُرُوٓا۟ إِذْ أَنتُمْ قَلِيلٌ مُّسْتَضْعَفُونَ"
+        "en": "Identify every Nūn Sākinah in this āyah.",
+        "ar": ""
       },
-      "options": [
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "A nūn with its own single vowel does not count."
+      ],
+      "passages": [
         {
-          "ar": "وَٱذْكُرُوٓا۟"
-        },
-        {
-          "ar": "إِذْ"
-        },
-        {
-          "ar": "أَنتُمْ"
-        },
-        {
-          "ar": "قَلِيلٌ"
-        },
-        {
-          "ar": "مُّسْتَضْعَفُونَ"
+          "quran": "8:26",
+          "ar": "وَٱذْكُرُوٓا۟ إِذْ أَنتُمْ قَلِيلٌ مُّسْتَضْعَفُونَ"
         }
       ],
-      "correct": [
-        2,
-        3
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              3
+            ]
+          ],
+          "note": "Tanwīn."
+        }
       ],
       "answer": {
-        "en": "Key circles 2: أَنتُمْ (nūn sākinah), قَلِيلٌ (tanwīn)."
+        "en": "Key circles 2: أَنتُمْ (nūn sākinah), قَلِيلٌ (tanwīn).",
+        "ar": ""
       },
       "source": "p. 101; key p. 177",
       "step": 1
@@ -3440,46 +3885,50 @@
     {
       "id": "ch08-e003",
       "task": "Task 1.3",
-      "kind": "multi",
-      "quran": "8:39",
+      "kind": "tap",
       "prompt": {
-        "en": "Identify every Nūn Sākinah in this āyah: select each word that has one.",
-        "ar": "وَقَٰتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌ وَيَكُونَ ٱلدِّينُ كُلُّهُۥ لِلَّهِ"
+        "en": "Identify every Nūn Sākinah in this āyah.",
+        "ar": ""
       },
-      "options": [
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "A nūn with its own single vowel does not count."
+      ],
+      "passages": [
         {
-          "ar": "وَقَٰتِلُوهُمْ"
-        },
-        {
-          "ar": "حَتَّىٰ"
-        },
-        {
-          "ar": "لَا"
-        },
-        {
-          "ar": "تَكُونَ"
-        },
-        {
-          "ar": "فِتْنَةٌ"
-        },
-        {
-          "ar": "وَيَكُونَ"
-        },
-        {
-          "ar": "ٱلدِّينُ"
-        },
-        {
-          "ar": "كُلُّهُۥ"
-        },
-        {
-          "ar": "لِلَّهِ"
+          "quran": "8:39",
+          "ar": "وَقَٰتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌ وَيَكُونَ ٱلدِّينُ كُلُّهُۥ لِلَّهِ"
         }
       ],
-      "correct": [
-        4
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              4,
+              3
+            ]
+          ],
+          "note": "Tanwīn."
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              4,
+              2
+            ]
+          ],
+          "note": "This nūn has its own fatḥah."
+        }
       ],
       "answer": {
-        "en": "Key circles 1: فِتْنَةٌ (tanwīn)."
+        "en": "Key circles 1: فِتْنَةٌ (tanwīn).",
+        "ar": ""
       },
       "source": "p. 101; key p. 177",
       "step": 1
@@ -3487,50 +3936,89 @@
     {
       "id": "ch08-e004",
       "task": "Task 1.4",
-      "kind": "multi",
-      "quran": "8:58",
+      "kind": "tap",
       "prompt": {
-        "en": "Identify every Nūn Sākinah in this āyah, stopping at its last word: select each word that has one.",
-        "ar": "وَإِمَّا تَخَافَنَّ مِن قَوْمٍ خِيَانَةً فَٱنۢبِذْ إِلَيْهِمْ عَلَىٰ سَوَآءٍ"
+        "en": "Identify every Nūn Sākinah in this āyah.",
+        "ar": ""
       },
-      "options": [
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "A nūn with its own single vowel does not count."
+      ],
+      "passages": [
         {
-          "ar": "وَإِمَّا"
-        },
-        {
-          "ar": "تَخَافَنَّ"
-        },
-        {
-          "ar": "مِن"
-        },
-        {
-          "ar": "قَوْمٍ"
-        },
-        {
-          "ar": "خِيَانَةً"
-        },
-        {
-          "ar": "فَٱنۢبِذْ"
-        },
-        {
-          "ar": "إِلَيْهِمْ"
-        },
-        {
-          "ar": "عَلَىٰ"
-        },
-        {
-          "ar": "سَوَآءٍ"
+          "quran": "8:58",
+          "ar": "وَإِمَّا تَخَافَنَّ مِن قَوْمٍ خِيَانَةً فَٱنۢبِذْ إِلَيْهِمْ عَلَىٰ سَوَآءٍ"
         }
       ],
-      "correct": [
-        1,
-        2,
-        3,
-        4,
-        5
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              4
+            ]
+          ],
+          "note": "Nūn with shaddah."
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "optional": true,
+          "note": "A nūn sākinah too (p. 88); the key does not circle it."
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "note": "Tanwīn."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              4
+            ]
+          ],
+          "note": "Tanwīn."
+        },
+        {
+          "at": [
+            [
+              0,
+              5,
+              2
+            ]
+          ]
+        },
+        {
+          "at": [
+            [
+              0,
+              8,
+              3
+            ]
+          ],
+          "optional": true,
+          "note": "Tanwīn, but the excerpt ends here: at a stop it is dropped. The key does not circle it."
+        }
       ],
       "answer": {
-        "en": "تَخَافَنَّ (nūn with shaddah), مِن, قَوْمٍ, خِيَانَةً (tanwīn), فَٱنۢبِذْ. The key circles four of these but not مِن, which is also a nūn sākinah (bare ن, p. 88). سَوَآءٍ ends the excerpt: at a stop its tanwīn is dropped, and the key does not circle it."
+        "en": "تَخَافَنَّ (nūn with shaddah), مِن, قَوْمٍ, خِيَانَةً (tanwīn), فَٱنۢبِذْ. The key circles four of these but not مِن, which is also a nūn sākinah (bare ن, p. 88). سَوَآءٍ ends the excerpt: at a stop its tanwīn is dropped, and the key does not circle it.",
+        "ar": ""
       },
       "source": "p. 101; key p. 177",
       "step": 1
@@ -3548,6 +4036,10 @@
         "en": "Match the correct set of letters to the rule: Idghām. (There is one option too many.)",
         "ar": ""
       },
+      "how": [
+        "Say the rule aloud, then list its letters from memory before you look at the options.",
+        "Match the sets you are sure of first. One set belongs to no rule."
+      ],
       "options": [
         {
           "en": "a",
@@ -3597,6 +4089,10 @@
         "en": "Match the correct set of letters to the rule: Ikhfāʾ. (There is one option too many.)",
         "ar": ""
       },
+      "how": [
+        "Say the rule aloud, then list its letters from memory before you look at the options.",
+        "Match the sets you are sure of first. One set belongs to no rule."
+      ],
       "options": [
         {
           "en": "a",
@@ -3646,6 +4142,10 @@
         "en": "Match the correct set of letters to the rule: Iẓhār. (There is one option too many.)",
         "ar": ""
       },
+      "how": [
+        "Say the rule aloud, then list its letters from memory before you look at the options.",
+        "Match the sets you are sure of first. One set belongs to no rule."
+      ],
       "options": [
         {
           "en": "a",
@@ -3695,6 +4195,10 @@
         "en": "Match the correct set of letters to the rule: Idghām with ghunnah. (There is one option too many.)",
         "ar": ""
       },
+      "how": [
+        "Say the rule aloud, then list its letters from memory before you look at the options.",
+        "Match the sets you are sure of first. One set belongs to no rule."
+      ],
       "options": [
         {
           "en": "a",
@@ -3744,6 +4248,10 @@
         "en": "Match the correct set of letters to the rule: Idghām without ghunnah. (There is one option too many.)",
         "ar": ""
       },
+      "how": [
+        "Say the rule aloud, then list its letters from memory before you look at the options.",
+        "Match the sets you are sure of first. One set belongs to no rule."
+      ],
       "options": [
         {
           "en": "a",
@@ -3793,6 +4301,10 @@
         "en": "Match the correct set of letters to the rule: Iqlāb. (There is one option too many.)",
         "ar": ""
       },
+      "how": [
+        "Say the rule aloud, then list its letters from memory before you look at the options.",
+        "Match the sets you are sure of first. One set belongs to no rule."
+      ],
       "options": [
         {
           "en": "a",
@@ -3837,481 +4349,47 @@
         "ghunnah-mushaddad"
       ],
       "task": "Task 3.1",
-      "kind": "choice",
-      "quran": "26:220",
+      "kind": "tap",
       "prompt": {
-        "en": "Which case of Nūn Sākinah applies to the nūn with shaddah in the highlighted word?",
-        "ar": "إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ"
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
       },
-      "highlight": "إِنَّهُۥ",
-      "options": [
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "passages": [
         {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
+          "quran": "26:220",
+          "ar": "إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ"
         }
       ],
-      "correct": 1,
-      "answer": {
-        "en": "Idghām with ghunnah (nūn with shaddah)."
-      },
-      "source": "p. 102; key p. 177",
-      "step": 3
-    },
-    {
-      "id": "ch08-e012",
-      "rules": [
-        "idgham-ghunnah"
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
       ],
-      "task": "Task 3.2",
-      "kind": "choice",
-      "quran": "6:37",
-      "prompt": {
-        "en": "Which case of Nūn Sākinah applies to the tanwīn of the highlighted word (reading on)?",
-        "ar": "وَقَالُوا۟ لَوْلَا نُزِّلَ عَلَيْهِ ءَايَةٌ مِّن رَّبِّهِۦ"
-      },
-      "highlight": "ءَايَةٌ",
-      "options": [
+      "targets": [
         {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
+          "at": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "label": 1
         }
       ],
-      "correct": 1,
       "answer": {
-        "en": "Idghām with ghunnah (tanwīn before م). The key lists only this word; the nūn of مِّن before ر is Idghām without ghunnah (p. 93)."
-      },
-      "source": "p. 102; key p. 177",
-      "step": 3
-    },
-    {
-      "id": "ch08-e013",
-      "rules": [
-        "idgham-ghunnah",
-        "ghunnah-mushaddad"
-      ],
-      "task": "Task 3.3",
-      "kind": "choice",
-      "quran": "61:4",
-      "prompt": {
-        "en": "Which case of Nūn Sākinah applies to the nūn with shaddah in the highlighted word?",
-        "ar": "كَأَنَّهُم بُنْيَٰنٌ مَّرْصُوصٌ"
-      },
-      "highlight": "كَأَنَّهُم",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Idghām with ghunnah (nūn with shaddah)."
-      },
-      "source": "p. 102; key p. 177",
-      "step": 3
-    },
-    {
-      "id": "ch08-e014",
-      "rules": [
-        "izhar"
-      ],
-      "task": "Task 3.3",
-      "kind": "choice",
-      "quran": "61:4",
-      "prompt": {
-        "en": "Which case of Nūn Sākinah applies to the nūn sākinah inside the highlighted word (the nūn before ي)?",
-        "ar": "كَأَنَّهُم بُنْيَٰنٌ مَّرْصُوصٌ"
-      },
-      "highlight": "بُنْيَٰنٌ",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
-        }
-      ],
-      "correct": 0,
-      "answer": {
-        "en": "Iẓhār (one of the four exception words, p. 94)."
-      },
-      "source": "p. 102; key p. 177",
-      "step": 4
-    },
-    {
-      "id": "ch08-e015",
-      "rules": [
-        "ikhfa"
-      ],
-      "task": "Task 3.4",
-      "kind": "choice",
-      "quran": "28:34",
-      "prompt": {
-        "en": "Which case of Nūn Sākinah applies to the tanwīn of the highlighted word (reading on)?",
-        "ar": "وَأَخِى هَٰرُونُ هُوَ أَفْصَحُ مِنِّى لِسَانًا فَأَرْسِلْهُ مَعِىَ رِدْءًا يُصَدِّقُنِىٓ"
-      },
-      "highlight": "لِسَانًا",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
-        }
-      ],
-      "correct": 4,
-      "answer": {
-        "en": "Ikhfāʾ (tanwīn before ف)."
-      },
-      "source": "p. 102; key p. 177",
-      "step": 3
-    },
-    {
-      "id": "ch08-e016",
-      "rules": [
-        "idgham-ghunnah"
-      ],
-      "task": "Task 3.4",
-      "kind": "choice",
-      "quran": "28:34",
-      "prompt": {
-        "en": "Which case of Nūn Sākinah applies to the tanwīn of the highlighted word (reading on)?",
-        "ar": "وَأَخِى هَٰرُونُ هُوَ أَفْصَحُ مِنِّى لِسَانًا فَأَرْسِلْهُ مَعِىَ رِدْءًا يُصَدِّقُنِىٓ"
-      },
-      "highlight": "رِدْءًا",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Idghām with ghunnah (tanwīn before ي)."
-      },
-      "source": "p. 102; key p. 177",
-      "step": 3
-    },
-    {
-      "id": "ch08-e017",
-      "rules": [
-        "idgham-ghunnah",
-        "ghunnah-mushaddad"
-      ],
-      "task": "Task 3.5",
-      "kind": "choice",
-      "quran": "28:38",
-      "prompt": {
-        "en": "Which case of Nūn Sākinah applies to the nūn with shaddah in the highlighted word?",
-        "ar": "وَإِنِّى لَأَظُنُّهُۥ مِنَ ٱلْكَٰذِبِينَ"
-      },
-      "highlight": "وَإِنِّى",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Idghām with ghunnah (nūn with shaddah)."
-      },
-      "source": "p. 102; key p. 177",
-      "step": 3
-    },
-    {
-      "id": "ch08-e018",
-      "rules": [
-        "idgham-ghunnah",
-        "ghunnah-mushaddad"
-      ],
-      "task": "Task 3.5",
-      "kind": "choice",
-      "quran": "28:38",
-      "prompt": {
-        "en": "Which case of Nūn Sākinah applies to the nūn with shaddah in the highlighted word?",
-        "ar": "وَإِنِّى لَأَظُنُّهُۥ مِنَ ٱلْكَٰذِبِينَ"
-      },
-      "highlight": "لَأَظُنُّهُۥ",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Idghām with ghunnah (nūn with shaddah)."
-      },
-      "source": "p. 102; key p. 177",
-      "step": 3
-    },
-    {
-      "id": "ch08-e019",
-      "rules": [
-        "ikhfa"
-      ],
-      "task": "Task 3.6",
-      "kind": "choice",
-      "quran": "5:76",
-      "prompt": {
-        "en": "Which case of Nūn Sākinah applies to the nūn sākinah of the highlighted word?",
-        "ar": "قُلْ أَتَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَمْلِكُ لَكُمْ ضَرًّا وَلَا نَفْعًا"
-      },
-      "highlight": "مِن",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
-        }
-      ],
-      "correct": 4,
-      "answer": {
-        "en": "Ikhfāʾ (nūn sākinah before د)."
-      },
-      "source": "p. 102; key p. 177",
-      "step": 3
-    },
-    {
-      "id": "ch08-e020",
-      "rules": [
-        "idgham-ghunnah"
-      ],
-      "task": "Task 3.6",
-      "kind": "choice",
-      "quran": "5:76",
-      "prompt": {
-        "en": "Which case of Nūn Sākinah applies to the tanwīn of the highlighted word (reading on)?",
-        "ar": "قُلْ أَتَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَمْلِكُ لَكُمْ ضَرًّا وَلَا نَفْعًا"
-      },
-      "highlight": "ضَرًّا",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Idghām with ghunnah (tanwīn before و)."
-      },
-      "source": "p. 102; key p. 177",
-      "step": 3
-    },
-    {
-      "id": "ch08-e021",
-      "rules": [
-        "ikhfa"
-      ],
-      "task": "Task 3.7",
-      "kind": "choice",
-      "quran": "5:108",
-      "prompt": {
-        "en": "Which case of Nūn Sākinah applies to the nūn sākinah of the highlighted word?",
-        "ar": "أَوْ يَخَافُوٓا۟ أَن تُرَدَّ أَيْمَٰنٌۢ بَعْدَ أَيْمَٰنِهِمْ"
-      },
-      "highlight": "أَن",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
-        }
-      ],
-      "correct": 4,
-      "answer": {
-        "en": "Ikhfāʾ (nūn sākinah before ت)."
-      },
-      "source": "p. 102; key p. 177",
-      "step": 3
-    },
-    {
-      "id": "ch08-e022",
-      "rules": [
-        "iqlab"
-      ],
-      "task": "Task 3.7",
-      "kind": "choice",
-      "quran": "5:108",
-      "prompt": {
-        "en": "Which case of Nūn Sākinah applies to the tanwīn of the highlighted word (reading on)?",
-        "ar": "أَوْ يَخَافُوٓا۟ أَن تُرَدَّ أَيْمَٰنٌۢ بَعْدَ أَيْمَٰنِهِمْ"
-      },
-      "highlight": "أَيْمَٰنٌۢ",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
-        }
-      ],
-      "correct": 3,
-      "answer": {
-        "en": "Iqlāb (tanwīn before ب)."
-      },
-      "source": "p. 102; key p. 177",
-      "step": 3
-    },
-    {
-      "id": "ch08-e023",
-      "rules": [
-        "idgham-ghunnah",
-        "ghunnah-mushaddad"
-      ],
-      "task": "Task 3.8",
-      "kind": "choice",
-      "quran": "6:36",
-      "prompt": {
-        "en": "Which case of Nūn Sākinah applies to the nūn with shaddah in the highlighted word?",
-        "ar": "إِنَّمَا يَسْتَجِيبُ ٱلَّذِينَ يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ يَبْعَثُهُمُ ٱللَّهُ ثُمَّ إِلَيْهِ يُرْجَعُونَ"
-      },
-      "highlight": "إِنَّمَا",
-      "options": [
-        {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Idghām with ghunnah"
-        },
-        {
-          "en": "Idghām without ghunnah"
-        },
-        {
-          "en": "Iqlāb"
-        },
-        {
-          "en": "Ikhfāʾ"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Idghām with ghunnah (nūn with shaddah)."
+        "en": "Idghām with ghunnah (nūn with shaddah).",
+        "ar": ""
       },
       "source": "p. 102; key p. 177",
       "step": 3
@@ -4323,6 +4401,12 @@
       "prompt": {
         "en": "Now recite it, applying the Nūn Sākinah rule you chose."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "26:220",
@@ -4333,12 +4417,82 @@
       "step": 4
     },
     {
+      "id": "ch08-e012",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "task": "Task 3.2",
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "passages": [
+        {
+          "quran": "6:37",
+          "ar": "وَقَالُوا۟ لَوْلَا نُزِّلَ عَلَيْهِ ءَايَةٌ مِّن رَّبِّهِۦ"
+        }
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              4,
+              3
+            ]
+          ],
+          "label": 1,
+          "note": "Tanwīn before م."
+        },
+        {
+          "at": [
+            [
+              0,
+              5,
+              1
+            ]
+          ],
+          "label": 2,
+          "optional": true,
+          "note": "Nūn before ر (p. 93). The key does not list it."
+        }
+      ],
+      "answer": {
+        "en": "Idghām with ghunnah (tanwīn before م). The key lists only this word; the nūn of مِّن before ر is Idghām without ghunnah (p. 93).",
+        "ar": ""
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
       "id": "ch08-e025",
       "task": "Task 3.2",
       "kind": "recite",
       "prompt": {
         "en": "Now recite it, applying the Nūn Sākinah rule you chose."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "6:37",
@@ -4350,12 +4504,93 @@
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
     },
     {
+      "id": "ch08-e013",
+      "rules": [
+        "idgham-ghunnah",
+        "izhar"
+      ],
+      "task": "Task 3.3",
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "passages": [
+        {
+          "quran": "61:4",
+          "ar": "كَأَنَّهُم بُنْيَٰنٌ مَّرْصُوصٌ"
+        }
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "label": 1
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": 0,
+          "note": "Nūn before ي inside one word: one of the four exceptions (p. 94)."
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "label": 1,
+          "optional": true,
+          "note": "Tanwīn before م. The key does not list it."
+        }
+      ],
+      "answer": {
+        "en": "كَأَنَّهُم: Idghām with ghunnah (nūn with shaddah). بُنْيَٰنٌ: Iẓhār (one of the four exception words, p. 94).",
+        "ar": ""
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
       "id": "ch08-e026",
       "task": "Task 3.3",
       "kind": "recite",
       "prompt": {
         "en": "Now recite it, applying the Nūn Sākinah rule you chose."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "61:4",
@@ -4367,12 +4602,104 @@
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
     },
     {
+      "id": "ch08-e015",
+      "rules": [
+        "ikhfa",
+        "idgham-ghunnah"
+      ],
+      "task": "Task 3.4",
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "passages": [
+        {
+          "quran": "28:34",
+          "ar": "وَأَخِى هَٰرُونُ هُوَ أَفْصَحُ مِنِّى لِسَانًا فَأَرْسِلْهُ مَعِىَ رِدْءًا يُصَدِّقُنِىٓ"
+        }
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              4,
+              1
+            ]
+          ],
+          "label": 1,
+          "optional": true,
+          "note": "Nūn with shaddah. The key does not list it."
+        },
+        {
+          "at": [
+            [
+              0,
+              5,
+              3
+            ],
+            [
+              0,
+              5,
+              4
+            ]
+          ],
+          "label": 4,
+          "note": "Tanwīn before ف."
+        },
+        {
+          "at": [
+            [
+              0,
+              8,
+              2
+            ],
+            [
+              0,
+              8,
+              3
+            ]
+          ],
+          "label": 1,
+          "note": "Tanwīn before ي."
+        }
+      ],
+      "answer": {
+        "en": "لِسَانًا: Ikhfāʾ (tanwīn before ف). رِدْءًا: Idghām with ghunnah (tanwīn before ي).",
+        "ar": ""
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
       "id": "ch08-e027",
       "task": "Task 3.4",
       "kind": "recite",
       "prompt": {
         "en": "Now recite it, applying the Nūn Sākinah rule you chose."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "28:34",
@@ -4384,12 +4711,80 @@
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
     },
     {
+      "id": "ch08-e017",
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
+      "task": "Task 3.5",
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "passages": [
+        {
+          "quran": "28:38",
+          "ar": "وَإِنِّى لَأَظُنُّهُۥ مِنَ ٱلْكَٰذِبِينَ"
+        }
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "label": 1
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "label": 1
+        }
+      ],
+      "answer": {
+        "en": "وَإِنِّى and لَأَظُنُّهُۥ: Idghām with ghunnah (nūn with shaddah).",
+        "ar": ""
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
       "id": "ch08-e028",
       "task": "Task 3.5",
       "kind": "recite",
       "prompt": {
         "en": "Now recite it, applying the Nūn Sākinah rule you chose."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "28:38",
@@ -4401,12 +4796,104 @@
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
     },
     {
+      "id": "ch08-e019",
+      "rules": [
+        "ikhfa",
+        "idgham-ghunnah"
+      ],
+      "task": "Task 3.6",
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "passages": [
+        {
+          "quran": "5:76",
+          "ar": "قُلْ أَتَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَمْلِكُ لَكُمْ ضَرًّا وَلَا نَفْعًا"
+        }
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "label": 4,
+          "note": "Nūn before د."
+        },
+        {
+          "at": [
+            [
+              0,
+              9,
+              1
+            ],
+            [
+              0,
+              9,
+              2
+            ]
+          ],
+          "label": 1,
+          "note": "Tanwīn before و."
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              11,
+              2
+            ],
+            [
+              0,
+              11,
+              3
+            ]
+          ],
+          "note": "You stop here, so the tanwīn becomes a long alif: no nūn sound is left."
+        }
+      ],
+      "answer": {
+        "en": "مِن: Ikhfāʾ (nūn sākinah before د). ضَرًّا: Idghām with ghunnah (tanwīn before و).",
+        "ar": ""
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
       "id": "ch08-e029",
       "task": "Task 3.6",
       "kind": "recite",
       "prompt": {
         "en": "Now recite it, applying the Nūn Sākinah rule you chose."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "5:76",
@@ -4418,12 +4905,82 @@
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
     },
     {
+      "id": "ch08-e021",
+      "rules": [
+        "ikhfa",
+        "iqlab"
+      ],
+      "task": "Task 3.7",
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "passages": [
+        {
+          "quran": "5:108",
+          "ar": "أَوْ يَخَافُوٓا۟ أَن تُرَدَّ أَيْمَٰنٌۢ بَعْدَ أَيْمَٰنِهِمْ"
+        }
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "label": 4,
+          "note": "Nūn before ت."
+        },
+        {
+          "at": [
+            [
+              0,
+              4,
+              3
+            ]
+          ],
+          "label": 3,
+          "note": "Tanwīn before ب; the small م shows it."
+        }
+      ],
+      "answer": {
+        "en": "أَن: Ikhfāʾ (nūn sākinah before ت). أَيْمَٰنٌۢ: Iqlāb (tanwīn before ب).",
+        "ar": ""
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
       "id": "ch08-e030",
       "task": "Task 3.7",
       "kind": "recite",
       "prompt": {
         "en": "Now recite it, applying the Nūn Sākinah rule you chose."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "5:108",
@@ -4435,12 +4992,70 @@
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
     },
     {
+      "id": "ch08-e023",
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
+      "task": "Task 3.8",
+      "kind": "tap",
+      "prompt": {
+        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "ar": ""
+      },
+      "how": [
+        "Look for a nūn with a sukūn sign, or a nūn with no sign at all.",
+        "Look for tanwīn (ً ٌ ٍ): it hides a nūn sākinah in its sound.",
+        "A nūn with shaddah counts too: it is a nūn sākinah plus a second nūn (p. 93).",
+        "For each one, look at the letter right after it, in the same word or the next.",
+        "Throat letter (ء ه ع ح غ خ): Iẓhār. ي ن م و: Idghām with ghunnah. ل ر: Idghām without. ب: Iqlāb. The rest: Ikhfāʾ.",
+        "Careful: a few words keep the nūn clear although ي or و follows, because it is inside one word (p. 94)."
+      ],
+      "passages": [
+        {
+          "quran": "6:36",
+          "ar": "إِنَّمَا يَسْتَجِيبُ ٱلَّذِينَ يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ يَبْعَثُهُمُ ٱللَّهُ ثُمَّ إِلَيْهِ يُرْجَعُونَ"
+        }
+      ],
+      "labels": [
+        "Iẓhār",
+        "Idghām with ghunnah",
+        "Idghām without ghunnah",
+        "Iqlāb",
+        "Ikhfāʾ"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "label": 1
+        }
+      ],
+      "answer": {
+        "en": "Idghām with ghunnah (nūn with shaddah).",
+        "ar": ""
+      },
+      "source": "p. 102; key p. 177",
+      "step": 3
+    },
+    {
       "id": "ch08-e031",
       "task": "Task 3.8",
       "kind": "recite",
       "prompt": {
         "en": "Now recite it, applying the Nūn Sākinah rule you chose."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "6:36",
@@ -4482,86 +5097,25 @@
         ]
       },
       {
-        "task": "Task 3.1",
+        "task": "Task 3",
         "page": 102,
-        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
+        "instruction": "Which case of Nūn Sākinah applies? Then recite the āyah.",
         "optional": false,
         "items": [
           "ch08-e011",
-          "ch08-e024"
-        ]
-      },
-      {
-        "task": "Task 3.2",
-        "page": 102,
-        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
-        "optional": false,
-        "items": [
+          "ch08-e024",
           "ch08-e012",
-          "ch08-e025"
-        ]
-      },
-      {
-        "task": "Task 3.3",
-        "page": 102,
-        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
-        "optional": false,
-        "items": [
+          "ch08-e025",
           "ch08-e013",
-          "ch08-e014",
-          "ch08-e026"
-        ]
-      },
-      {
-        "task": "Task 3.4",
-        "page": 102,
-        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
-        "optional": false,
-        "items": [
+          "ch08-e026",
           "ch08-e015",
-          "ch08-e016",
-          "ch08-e027"
-        ]
-      },
-      {
-        "task": "Task 3.5",
-        "page": 102,
-        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
-        "optional": false,
-        "items": [
+          "ch08-e027",
           "ch08-e017",
-          "ch08-e018",
-          "ch08-e028"
-        ]
-      },
-      {
-        "task": "Task 3.6",
-        "page": 102,
-        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
-        "optional": false,
-        "items": [
+          "ch08-e028",
           "ch08-e019",
-          "ch08-e020",
-          "ch08-e029"
-        ]
-      },
-      {
-        "task": "Task 3.7",
-        "page": 102,
-        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
-        "optional": false,
-        "items": [
+          "ch08-e029",
           "ch08-e021",
-          "ch08-e022",
-          "ch08-e030"
-        ]
-      },
-      {
-        "task": "Task 3.8",
-        "page": 102,
-        "instruction": "Which Nūn Sākinah rule applies? Then recite the āyah.",
-        "optional": false,
-        "items": [
+          "ch08-e030",
           "ch08-e023",
           "ch08-e031"
         ]

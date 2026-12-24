@@ -1684,6 +1684,48 @@
       "source": "p. 21"
     },
     {
+      "id": "ch02-c077",
+      "rules": [
+        "saktah"
+      ],
+      "step": 3,
+      "front": {
+        "en": "What do your lungs do between these two words?",
+        "ar": "مَنْ ۜ رَاقٍ"
+      },
+      "back": {
+        "en": "**Nothing**: hold the breath for the short gap, then go on. The nūn stays clear; no merging into rāʾ.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 15",
+      "quran": "75:27"
+    },
+    {
+      "id": "ch02-c078",
+      "rules": [
+        "oval-zero"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Say it joined, then stopped. What changes at the end?",
+        "ar": "أَنَا۠"
+      },
+      "back": {
+        "en": "Joined: a short **a**. Stopped: a long **ā**.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 20",
+      "quran": "38:76"
+    },
+    {
       "id": "ch02-c003",
       "front": {
         "ar": "",
@@ -1856,6 +1898,26 @@
         "urdu"
       ],
       "source": "p. 26"
+    },
+    {
+      "id": "ch02-c079",
+      "rules": [
+        "sajdah"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Which prostration āyāt are obligatory in the Jaʿfarī (Shia) school?",
+        "ar": ""
+      },
+      "back": {
+        "en": "Four: **32:15, 41:37, 53:62, 96:19** (some lists give 41:38, where the Muṣḥaf prints ۩). The book treats the sajdah as sunnah (Ḥanafī: mandatory); follow your own authority.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: sistani.org, Islamic Laws, obligatory sajdah in the Qurʾān"
     }
   ],
   "quiz": [
@@ -3445,6 +3507,35 @@
       "source": "p. 21"
     },
     {
+      "id": "ch02-q061",
+      "rules": [
+        "small-waw"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "You join حَوْلَهُۥ to the next word. What do your lips do after the hāʾ?",
+        "ar": "حَوْلَهُۥ ذَهَبَ"
+      },
+      "options": [
+        {
+          "en": "Round and hold for a long ū"
+        },
+        {
+          "en": "Close for a mīm"
+        },
+        {
+          "en": "Stay spread for a long ī"
+        },
+        {
+          "en": "Nothing: the hāʾ takes sukūn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "The small wāw is read when joining. Sukūn on the hāʾ is what happens only if you stop.",
+      "source": "pp. 16-17",
+      "quran": "2:17"
+    },
+    {
       "id": "ch02-q055",
       "prompt": {
         "en": "Urdu/Turkish Muṣḥaf: what does this sign mean?",
@@ -3598,6 +3689,64 @@
         "symbol"
       ],
       "source": "p. 26"
+    },
+    {
+      "id": "ch02-q062",
+      "rules": [
+        "saktah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "You mean to make a saktah here. Which action would turn it into an ordinary stop?",
+        "ar": "مَنْ ۜ رَاقٍ"
+      },
+      "options": [
+        {
+          "en": "Taking a breath"
+        },
+        {
+          "en": "Cutting the sound briefly"
+        },
+        {
+          "en": "Keeping the nūn clear of the rāʾ"
+        },
+        {
+          "en": "Going on without repeating"
+        }
+      ],
+      "correct": 0,
+      "explanation": "A saktah is a short pause with the breath held. The other three are all part of doing it properly.",
+      "source": "p. 15",
+      "quran": "75:27"
+    },
+    {
+      "id": "ch02-q063",
+      "rules": [
+        "waqf-muanaqah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "A reader stopped at the first three-dot sign and also at the second. How should it be fixed?",
+        "ar": "لَا رَيْبَ ۛ فِيهِ ۛ"
+      },
+      "options": [
+        {
+          "en": "Keep one stop and read through the other sign"
+        },
+        {
+          "en": "Read through both signs, as stopping is banned at each"
+        },
+        {
+          "en": "Keep both stops but take a shorter breath"
+        },
+        {
+          "en": "Replace the second stop with a saktah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "You may stop at either one, not both. Neither sign bans stopping on its own.",
+      "source": "p. 12",
+      "quran": "2:2"
     }
   ],
   "spot": [

@@ -606,6 +606,27 @@
       "source": "p. 67"
     },
     {
+      "id": "ch06-c054",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 1,
+      "front": {
+        "en": "Two hamzahs in a row: what do you do here?",
+        "ar": "ءَأَنتُمْ"
+      },
+      "back": {
+        "en": "Say **both** fully: ʾa then ʾan, each with its own throat closure.",
+        "ar": ""
+      },
+      "translit": "ʾa-ʾantum",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: Rania Habib, Avoid Mistakes in Recitation; Learn Quran Tajweed, Throat letters",
+      "quran": "79:27"
+    },
+    {
       "id": "ch06-c005",
       "rules": [
         "hamzat-qat"
@@ -1267,6 +1288,110 @@
       "source": "p. 72"
     },
     {
+      "id": "ch06-c053",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 3,
+      "front": {
+        "en": "How do you say a sākin hamzah in the middle of a word?",
+        "ar": "بِئْسَ"
+      },
+      "back": {
+        "en": "Close the throat completely, stop for a moment, move on. No bounce, no long vowel.",
+        "ar": ""
+      },
+      "translit": "biʾsa",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: Rania Habib, Avoid Mistakes in Recitation; About Tajweed, Characteristics of the letters Part 3"
+    },
+    {
+      "id": "ch06-c055",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Reading on, how do you join these two words?",
+        "ar": "رَبِّكَ ٱلَّذِى"
+      },
+      "back": {
+        "en": "Go from the **a** of rabbika straight to the lām: rabbika-lladhī, with no throat catch.",
+        "ar": ""
+      },
+      "translit": "rabbika lladhī",
+      "tags": [
+        "how-to"
+      ],
+      "source": "pp. 67-68",
+      "quran": "96:1"
+    },
+    {
+      "id": "ch06-c056",
+      "rules": [
+        "wasl-start-fathah"
+      ],
+      "step": 3,
+      "front": {
+        "en": "You start at this word. What is your first sound?",
+        "ar": "ٱلْقَارِعَةُ"
+      },
+      "back": {
+        "en": "A hamzah with a short **a**: al-qāriʿah when you stop on it.",
+        "ar": ""
+      },
+      "translit": "al-qāriʿah",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 68",
+      "quran": "101:1"
+    },
+    {
+      "id": "ch06-c057",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "en": "If you have to start at this word, what do you say?",
+        "ar": "ٱضْرِب"
+      },
+      "back": {
+        "en": "**iḍrib**: third letter (rāʾ) has kasrah, so start with a short i.",
+        "ar": ""
+      },
+      "translit": "iḍrib",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 69",
+      "quran": "2:60"
+    },
+    {
+      "id": "ch06-c058",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "en": "You start at this word. How is the sākin hamzah said?",
+        "ar": "ٱئْتُونِى"
+      },
+      "back": {
+        "en": "As a long ī: **ʾītūnī**, one hamzah only. Joined to the word before, the sākin hamzah is said as a hamzah.",
+        "ar": ""
+      },
+      "translit": "ʾītūnī",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 173",
+      "quran": "46:4"
+    },
+    {
       "id": "ch06-c040",
       "rules": [
         "wasl-start-kasrah"
@@ -1364,7 +1489,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Kasrah** (اِئْتُونِي) -- one of the five exceptions, though the 3rd letter ت has ḍammah."
+        "en": "**Kasrah**, although the 3rd letter ت has ḍammah: one of the five exceptions. Said out loud at a start: **ʾītūnī**, the sākin hamzah becomes a long ī."
       },
       "quran": "46:4",
       "tags": [
@@ -1385,7 +1510,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Kasrah** (اِئْتُوا) -- exception verb; do not follow the ḍammah on ت."
+        "en": "**Kasrah**: exception verb; do not follow the ḍammah on ت. Said out loud at a start: **ʾītū**, the sākin hamzah becomes a long ī."
       },
       "quran": "20:64",
       "tags": [
@@ -1429,6 +1554,48 @@
         "remember"
       ],
       "source": "p. 70"
+    },
+    {
+      "id": "ch06-c059",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Shape your mouth: how do you start at this verb?",
+        "ar": "ٱعْبُدُوا۟"
+      },
+      "back": {
+        "en": "Round the lips: **uʿbudū**, short u, because the bāʾ (letter 3) has ḍammah.",
+        "ar": ""
+      },
+      "translit": "uʿbudū",
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 69",
+      "quran": "2:21"
+    },
+    {
+      "id": "ch06-c060",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "step": 4,
+      "front": {
+        "en": "You start at this verb. What happens to the sākin hamzah?",
+        "ar": "ٱؤْتُمِنَ"
+      },
+      "back": {
+        "en": "It is said as a long ū: **ʾūtumina**.",
+        "ar": ""
+      },
+      "translit": "ʾūtumina",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: Muslim Association of Canada, Tajweed Curriculum, ch. 2 Madd; Dalil al-Itqan, Hamzat al-Wasl",
+      "quran": "2:283"
     }
   ],
   "quiz": [
@@ -1490,6 +1657,35 @@
       "correct": 0,
       "explanation": "Never in the middle or at the end; most often in the article ٱلْ.",
       "source": "p. 67"
+    },
+    {
+      "id": "ch06-q038",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "You start at the first word and read on. Which ٱ is pronounced?",
+        "ar": "ٱقْرَأْ بِٱسْمِ"
+      },
+      "options": [
+        {
+          "en": "Both"
+        },
+        {
+          "en": "Only the second"
+        },
+        {
+          "en": "Only the first"
+        },
+        {
+          "en": "Neither"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The first is where you start; the second comes after a word (and the prefix بِ), so it drops.",
+      "source": "pp. 67-68",
+      "quran": "96:1"
     },
     {
       "id": "ch06-q030",
@@ -1579,6 +1775,64 @@
       "correct": 0,
       "explanation": "Always the 3rd letter, whatever the verb's length (p. 69).",
       "source": "p. 69"
+    },
+    {
+      "id": "ch06-q040",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "You must start at this verb. Which opening is right?",
+        "ar": "ٱرْجِعِىٓ"
+      },
+      "options": [
+        {
+          "en": "a-rjiʿī"
+        },
+        {
+          "en": "i-rjiʿī"
+        },
+        {
+          "en": "u-rjiʿī"
+        },
+        {
+          "en": "rjiʿī, with no vowel"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The third letter (jīm) has kasrah. A word cannot begin on the sākin rāʾ.",
+      "source": "p. 69",
+      "quran": "89:28"
+    },
+    {
+      "id": "ch06-q041",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "You must start at this verb. Which vowel, and why?",
+        "ar": "ٱتْلُ"
+      },
+      "options": [
+        {
+          "en": "Kasrah, because the word starts a command"
+        },
+        {
+          "en": "Fatḥah, because of the lām"
+        },
+        {
+          "en": "Ḍammah, because letter 3 has ḍammah"
+        },
+        {
+          "en": "Kasrah, because it is an exception verb"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ٱ is 1, tāʾ is 2, lām with ḍammah is 3. It is not one of the five exceptions.",
+      "source": "p. 69",
+      "quran": "29:45"
     },
     {
       "id": "ch06-q028",
@@ -2333,6 +2587,34 @@
       "source": "p. 67"
     },
     {
+      "id": "ch06-q037",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "A reader adds a bounce after the hamzah, like a qalqalah. Why is that wrong?",
+        "ar": "أَأْ"
+      },
+      "options": [
+        {
+          "en": "Hamzah is a soft letter that lets the breath flow on"
+        },
+        {
+          "en": "Hamzah is not a qalqalah letter"
+        },
+        {
+          "en": "Hamzah is only allowed to bounce when you stop on it"
+        },
+        {
+          "en": "Hamzah is made with the lips, which cannot bounce"
+        }
+      ],
+      "correct": 1,
+      "explanation": "The qalqalah letters are ق ط ب ج د. Hamzah is cut off cleanly.",
+      "source": "Extra -- beyond the book: About Tajweed, Characteristics of the letters Part 3; Rania Habib, Avoid Mistakes in Recitation"
+    },
+    {
       "id": "ch06-q026",
       "rules": [
         "wasl-start-kasrah"
@@ -2433,6 +2715,35 @@
       "correct": 0,
       "explanation": "The starting rules are not a licence to start there; use them when forced or when tested.",
       "source": "p. 70"
+    },
+    {
+      "id": "ch06-q039",
+      "rules": [
+        "wasl-start-fathah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "You start at this word. How does it open?",
+        "ar": "ٱلنَّاسُ"
+      },
+      "options": [
+        {
+          "en": "al-n..., sounding the lām clearly"
+        },
+        {
+          "en": "il-n..."
+        },
+        {
+          "en": "ul-n..."
+        },
+        {
+          "en": "an-n..., with a doubled nūn"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The article takes fatḥah, and before nūn the lām merges.",
+      "source": "p. 68",
+      "quran": "2:21"
     }
   ],
   "spot": [
@@ -2945,320 +3256,160 @@
     {
       "id": "ch06-e001",
       "rules": [
-        "hamzat-qat"
-      ],
-      "task": "Task 1.1",
-      "kind": "choice",
-      "prompt": {
-        "en": "Find and identify every hamzah in these āyāt (Al-Qiyāmah 75:26-30): which hamzah is in the highlighted word?",
-        "ar": "كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِىَ"
-      },
-      "highlight": "إِذَا",
-      "options": [
-        {
-          "en": "Hamzat al-Qaṭʿ with fatḥah"
-        },
-        {
-          "en": "Hamzat al-Qaṭʿ with kasrah"
-        },
-        {
-          "en": "Hamzat al-Waṣl"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Hamzat al-Qaṭʿ with kasrah.",
-        "ar": "إِذَا"
-      },
-      "quran": "75:26",
-      "source": "p. 73; key pp. 176-177",
-      "step": 3
-    },
-    {
-      "id": "ch06-e002",
-      "rules": [
+        "hamzat-qat",
         "hamzat-wasl"
       ],
       "task": "Task 1.1",
-      "kind": "choice",
+      "kind": "tap",
       "prompt": {
-        "en": "Find and identify every hamzah in these āyāt (Al-Qiyāmah 75:26-30): which hamzah is in the highlighted word?",
-        "ar": "كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِىَ"
+        "en": "Find and identify every hamzah in these āyāt.",
+        "ar": ""
       },
-      "highlight": "ٱلتَّرَاقِىَ",
-      "options": [
+      "how": [
+        "Look for the hamzah sign ء, alone or on أ, إ, ؤ, ئ: that is Hamzat al-Qaṭʿ, always pronounced. Its vowel sign gives the second half of the answer.",
+        "Look for ٱ, the alif with a small ṣād: that is Hamzat al-Waṣl, pronounced only when you start on it.",
+        "A plain ا without either sign is no hamzah: it is a long vowel.",
+        "Check the middle and end of words too, not only the beginning."
+      ],
+      "passages": [
         {
-          "en": "Hamzat al-Qaṭʿ with fatḥah"
+          "quran": "75:26",
+          "ar": "كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِىَ",
+          "end": true
         },
         {
-          "en": "Hamzat al-Qaṭʿ with kasrah"
+          "quran": "75:27",
+          "ar": "وَقِيلَ مَنْ ۜ رَاقٍ",
+          "end": true
         },
         {
-          "en": "Hamzat al-Waṣl"
+          "quran": "75:28",
+          "ar": "وَظَنَّ أَنَّهُ ٱلْفِرَاقُ",
+          "end": true
+        },
+        {
+          "quran": "75:29",
+          "ar": "وَٱلْتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ",
+          "end": true
+        },
+        {
+          "quran": "75:30",
+          "ar": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمَسَاقُ",
+          "end": true
         }
       ],
-      "correct": 2,
-      "answer": {
-        "en": "Hamzat al-Waṣl.",
-        "ar": "ٱلتَّرَاقِىَ"
-      },
-      "quran": "75:26",
-      "source": "p. 73; key pp. 176-177",
-      "step": 3
-    },
-    {
-      "id": "ch06-e003",
-      "rules": [
-        "hamzat-qat"
+      "labels": [
+        "Hamzat al-Qaṭʿ with fatḥah",
+        "Hamzat al-Qaṭʿ with kasrah",
+        "Hamzat al-Qaṭʿ with ḍammah",
+        "Hamzat al-Waṣl"
       ],
-      "task": "Task 1.1",
-      "kind": "choice",
-      "prompt": {
-        "en": "Find and identify every hamzah in these āyāt (Al-Qiyāmah 75:26-30): which hamzah is in the highlighted word?",
-        "ar": "وَظَنَّ أَنَّهُ ٱلْفِرَاقُ"
-      },
-      "highlight": "أَنَّهُ",
-      "options": [
+      "targets": [
         {
-          "en": "Hamzat al-Qaṭʿ with fatḥah"
+          "at": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "label": 1
         },
         {
-          "en": "Hamzat al-Qaṭʿ with kasrah"
+          "at": [
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "label": 3
         },
         {
-          "en": "Hamzat al-Waṣl"
+          "at": [
+            [
+              2,
+              1,
+              0
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              2,
+              2,
+              0
+            ]
+          ],
+          "label": 3
+        },
+        {
+          "at": [
+            [
+              3,
+              0,
+              1
+            ]
+          ],
+          "label": 3
+        },
+        {
+          "at": [
+            [
+              3,
+              1,
+              0
+            ]
+          ],
+          "label": 3
+        },
+        {
+          "at": [
+            [
+              3,
+              2,
+              1
+            ]
+          ],
+          "label": 3
+        },
+        {
+          "at": [
+            [
+              4,
+              0,
+              0
+            ]
+          ],
+          "label": 1
+        },
+        {
+          "at": [
+            [
+              4,
+              2,
+              3
+            ]
+          ],
+          "label": 1
+        },
+        {
+          "at": [
+            [
+              4,
+              3,
+              0
+            ]
+          ],
+          "label": 3
         }
       ],
-      "correct": 0,
       "answer": {
-        "en": "Hamzat al-Qaṭʿ with fatḥah.",
-        "ar": "أَنَّهُ"
+        "en": "Āyah 26: إِذَا Hamzat al-Qaṭʿ with kasrah, ٱلتَّرَاقِىَ Hamzat al-Waṣl. Āyah 28: أَنَّهُ al-Qaṭʿ with fatḥah, ٱلْفِرَاقُ al-Waṣl. Āyah 29: all three are al-Waṣl. Āyah 30: إِلَىٰ and يَوْمَئِذٍ al-Qaṭʿ with kasrah, ٱلْمَسَاقُ al-Waṣl.",
+        "ar": ""
       },
-      "quran": "75:28",
-      "source": "p. 73; key pp. 176-177",
-      "step": 3
-    },
-    {
-      "id": "ch06-e004",
-      "rules": [
-        "hamzat-wasl"
-      ],
-      "task": "Task 1.1",
-      "kind": "choice",
-      "prompt": {
-        "en": "Find and identify every hamzah in these āyāt (Al-Qiyāmah 75:26-30): which hamzah is in the highlighted word?",
-        "ar": "وَظَنَّ أَنَّهُ ٱلْفِرَاقُ"
-      },
-      "highlight": "ٱلْفِرَاقُ",
-      "options": [
-        {
-          "en": "Hamzat al-Qaṭʿ with fatḥah"
-        },
-        {
-          "en": "Hamzat al-Qaṭʿ with kasrah"
-        },
-        {
-          "en": "Hamzat al-Waṣl"
-        }
-      ],
-      "correct": 2,
-      "answer": {
-        "en": "Hamzat al-Waṣl.",
-        "ar": "ٱلْفِرَاقُ"
-      },
-      "quran": "75:28",
-      "source": "p. 73; key pp. 176-177",
-      "step": 3
-    },
-    {
-      "id": "ch06-e005",
-      "rules": [
-        "hamzat-wasl"
-      ],
-      "task": "Task 1.1",
-      "kind": "choice",
-      "prompt": {
-        "en": "Find and identify every hamzah in these āyāt (Al-Qiyāmah 75:26-30): which hamzah is in the highlighted word?",
-        "ar": "وَٱلْتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ"
-      },
-      "highlight": "وَٱلْتَفَّتِ",
-      "options": [
-        {
-          "en": "Hamzat al-Qaṭʿ with fatḥah"
-        },
-        {
-          "en": "Hamzat al-Qaṭʿ with kasrah"
-        },
-        {
-          "en": "Hamzat al-Waṣl"
-        }
-      ],
-      "correct": 2,
-      "answer": {
-        "en": "Hamzat al-Waṣl.",
-        "ar": "وَٱلْتَفَّتِ"
-      },
-      "quran": "75:29",
-      "source": "p. 73; key pp. 176-177",
-      "step": 3
-    },
-    {
-      "id": "ch06-e006",
-      "rules": [
-        "hamzat-wasl"
-      ],
-      "task": "Task 1.1",
-      "kind": "choice",
-      "prompt": {
-        "en": "Find and identify every hamzah in these āyāt (Al-Qiyāmah 75:26-30): which hamzah is in the highlighted word?",
-        "ar": "وَٱلْتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ"
-      },
-      "highlight": "ٱلسَّاقُ",
-      "options": [
-        {
-          "en": "Hamzat al-Qaṭʿ with fatḥah"
-        },
-        {
-          "en": "Hamzat al-Qaṭʿ with kasrah"
-        },
-        {
-          "en": "Hamzat al-Waṣl"
-        }
-      ],
-      "correct": 2,
-      "answer": {
-        "en": "Hamzat al-Waṣl.",
-        "ar": "ٱلسَّاقُ"
-      },
-      "quran": "75:29",
-      "source": "p. 73; key pp. 176-177",
-      "step": 3
-    },
-    {
-      "id": "ch06-e007",
-      "rules": [
-        "hamzat-wasl"
-      ],
-      "task": "Task 1.1",
-      "kind": "choice",
-      "prompt": {
-        "en": "Find and identify every hamzah in these āyāt (Al-Qiyāmah 75:26-30): which hamzah is in the highlighted word?",
-        "ar": "وَٱلْتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ"
-      },
-      "highlight": "بِٱلسَّاقِ",
-      "options": [
-        {
-          "en": "Hamzat al-Qaṭʿ with fatḥah"
-        },
-        {
-          "en": "Hamzat al-Qaṭʿ with kasrah"
-        },
-        {
-          "en": "Hamzat al-Waṣl"
-        }
-      ],
-      "correct": 2,
-      "answer": {
-        "en": "Hamzat al-Waṣl.",
-        "ar": "بِٱلسَّاقِ"
-      },
-      "quran": "75:29",
-      "source": "p. 73; key pp. 176-177",
-      "step": 3
-    },
-    {
-      "id": "ch06-e008",
-      "rules": [
-        "hamzat-qat"
-      ],
-      "task": "Task 1.1",
-      "kind": "choice",
-      "prompt": {
-        "en": "Find and identify every hamzah in these āyāt (Al-Qiyāmah 75:26-30): which hamzah is in the highlighted word?",
-        "ar": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمَسَاقُ"
-      },
-      "highlight": "إِلَىٰ",
-      "options": [
-        {
-          "en": "Hamzat al-Qaṭʿ with fatḥah"
-        },
-        {
-          "en": "Hamzat al-Qaṭʿ with kasrah"
-        },
-        {
-          "en": "Hamzat al-Waṣl"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Hamzat al-Qaṭʿ with kasrah.",
-        "ar": "إِلَىٰ"
-      },
-      "quran": "75:30",
-      "source": "p. 73; key pp. 176-177",
-      "step": 3
-    },
-    {
-      "id": "ch06-e009",
-      "rules": [
-        "hamzat-qat"
-      ],
-      "task": "Task 1.1",
-      "kind": "choice",
-      "prompt": {
-        "en": "Find and identify every hamzah in these āyāt (Al-Qiyāmah 75:26-30): which hamzah is in the highlighted word?",
-        "ar": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمَسَاقُ"
-      },
-      "highlight": "يَوْمَئِذٍ",
-      "options": [
-        {
-          "en": "Hamzat al-Qaṭʿ with fatḥah"
-        },
-        {
-          "en": "Hamzat al-Qaṭʿ with kasrah"
-        },
-        {
-          "en": "Hamzat al-Waṣl"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Hamzat al-Qaṭʿ with kasrah.",
-        "ar": "يَوْمَئِذٍ"
-      },
-      "quran": "75:30",
-      "source": "p. 73; key pp. 176-177",
-      "step": 3
-    },
-    {
-      "id": "ch06-e010",
-      "rules": [
-        "hamzat-wasl"
-      ],
-      "task": "Task 1.1",
-      "kind": "choice",
-      "prompt": {
-        "en": "Find and identify every hamzah in these āyāt (Al-Qiyāmah 75:26-30): which hamzah is in the highlighted word?",
-        "ar": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمَسَاقُ"
-      },
-      "highlight": "ٱلْمَسَاقُ",
-      "options": [
-        {
-          "en": "Hamzat al-Qaṭʿ with fatḥah"
-        },
-        {
-          "en": "Hamzat al-Qaṭʿ with kasrah"
-        },
-        {
-          "en": "Hamzat al-Waṣl"
-        }
-      ],
-      "correct": 2,
-      "answer": {
-        "en": "Hamzat al-Waṣl.",
-        "ar": "ٱلْمَسَاقُ"
-      },
-      "quran": "75:30",
       "source": "p. 73; key pp. 176-177",
       "step": 3
     },
@@ -3271,14 +3422,44 @@
       "kind": "self",
       "prompt": {
         "en": "What is the best way to recite āyah 27?",
-        "ar": "وَقِيلَ مَنْ ۜ رَاقٍ"
+        "ar": ""
       },
       "answer": {
         "en": "Pause at the symbol س (ۜ) without taking a breath, then continue to رَاقٍ."
       },
-      "quran": "75:27",
       "source": "p. 73; key p. 177",
-      "step": 3
+      "step": 3,
+      "passages": [
+        {
+          "quran": "75:26",
+          "ar": "كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِىَ",
+          "end": true
+        },
+        {
+          "quran": "75:27",
+          "ar": "وَقِيلَ مَنْ ۜ رَاقٍ",
+          "end": true
+        },
+        {
+          "quran": "75:28",
+          "ar": "وَظَنَّ أَنَّهُ ٱلْفِرَاقُ",
+          "end": true
+        },
+        {
+          "quran": "75:29",
+          "ar": "وَٱلْتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ",
+          "end": true
+        },
+        {
+          "quran": "75:30",
+          "ar": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمَسَاقُ",
+          "end": true
+        }
+      ],
+      "how": [
+        "Find the small sign between two words of āyah 27.",
+        "What does the small س over a gap ask you to do (Chapter 2)?"
+      ]
     },
     {
       "id": "ch06-e012",
@@ -3288,482 +3469,268 @@
       "task": "Task 1.3",
       "kind": "self",
       "prompt": {
-        "en": "Pronounce the highlighted word in two ways: when you stop on it, and when you keep on reading. What are the two ways?",
-        "ar": "كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِىَ"
+        "en": "We should pronounce the word ٱلتَّرَاقِىَ in two different ways, depending on whether we stop or keep on reading. What are these two ways?",
+        "ar": ""
       },
-      "highlight": "ٱلتَّرَاقِىَ",
       "answer": {
         "en": "Stopping: it ends with a Natural Madd of 2 ḥarakāt. Keeping on: no Madd at its end (the yāʾ is read with its fatḥah). See Chapter 4, Task 5."
       },
-      "quran": "75:26",
       "source": "p. 73; key p. 177",
-      "step": 4
+      "step": 4,
+      "passages": [
+        {
+          "quran": "75:26",
+          "ar": "كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِىَ",
+          "end": true,
+          "part": "ٱلتَّرَاقِىَ"
+        },
+        {
+          "quran": "75:27",
+          "ar": "وَقِيلَ مَنْ ۜ رَاقٍ",
+          "end": true
+        },
+        {
+          "quran": "75:28",
+          "ar": "وَظَنَّ أَنَّهُ ٱلْفِرَاقُ",
+          "end": true
+        },
+        {
+          "quran": "75:29",
+          "ar": "وَٱلْتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ",
+          "end": true
+        },
+        {
+          "quran": "75:30",
+          "ar": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمَسَاقُ",
+          "end": true
+        }
+      ],
+      "how": [
+        "Which letter is last, and which vowel does it have?",
+        "Take the vowel away, as at a stop: what is the yāʾ now, after a kasrah?"
+      ]
     },
     {
       "id": "ch06-e013",
       "rules": [
-        "hamzat-qat"
-      ],
-      "task": "Task 2",
-      "kind": "multi",
-      "prompt": {
-        "en": "Decide which words have Hamzat al-Qaṭʿ (select every word that contains one). Then pronounce them accordingly.",
-        "ar": ""
-      },
-      "options": [
-        {
-          "ar": "وَٱلصَّٰبِـُٔونَ",
-          "quran": "5:69"
-        },
-        {
-          "ar": "مَلَٰٓئِكَةٌ",
-          "quran": "17:95"
-        },
-        {
-          "ar": "ٱلْإِنجِيلَ",
-          "quran": "5:46"
-        },
-        {
-          "ar": "ٱلْـَٔاخِرِ",
-          "quran": "2:8"
-        },
-        {
-          "ar": "يُؤْفَكُونَ",
-          "quran": "5:75"
-        },
-        {
-          "ar": "أُو۟لَٰٓئِكَ",
-          "quran": "2:5"
-        },
-        {
-          "ar": "لَبِئْسَ",
-          "quran": "5:62"
-        },
-        {
-          "ar": "تَفْتَؤُا۟",
-          "quran": "12:85"
-        },
-        {
-          "ar": "أَخْطَأْنَا",
-          "quran": "2:286"
-        },
-        {
-          "ar": "بِٱلْمَعْرُوفِ",
-          "quran": "2:178"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
-      ],
-      "answer": {
-        "en": "Hamzat al-Qaṭʿ: every word except بِٱلْمَعْرُوفِ (aṣ-ṣābiʾūna, malāʾikah, al-injīl, al-ākhir, yuʾfakūna, ulāʾika, labiʾsa, taftaʾu, akhṭaʾnā)."
-      },
-      "source": "p. 73; key p. 177",
-      "step": 3
-    },
-    {
-      "id": "ch06-e014",
-      "rules": [
+        "hamzat-qat",
         "hamzat-wasl"
       ],
       "task": "Task 2",
-      "kind": "multi",
+      "kind": "tap",
       "prompt": {
-        "en": "Decide which words have Hamzat al-Waṣl (select every word that contains one). Then pronounce them accordingly.",
+        "en": "Decide whether these words have Hamzat al-Waṣl or Hamzat al-Qaṭʿ. Mark each hamzah and name it.",
         "ar": ""
       },
-      "options": [
+      "how": [
+        "Look for ٱ: Hamzat al-Waṣl. Look for the sign ء, alone or on a carrier letter: Hamzat al-Qaṭʿ.",
+        "A word can hold both, or two of the same: read each word to its end."
+      ],
+      "passages": [
         {
-          "ar": "وَٱلصَّٰبِـُٔونَ",
-          "quran": "5:69"
+          "quran": "5:69",
+          "ar": "ٱلصَّٰبِـُٔونَ"
         },
         {
-          "ar": "مَلَٰٓئِكَةٌ",
-          "quran": "17:95"
+          "quran": "17:95",
+          "ar": "مَلَٰٓئِكَة"
         },
         {
-          "ar": "ٱلْإِنجِيلَ",
-          "quran": "5:46"
+          "quran": "5:46",
+          "ar": "ٱلْإِنجِيلَ"
         },
         {
-          "ar": "ٱلْـَٔاخِرِ",
-          "quran": "2:8"
+          "quran": "2:8",
+          "ar": "ٱلْـَٔاخِرِ"
         },
         {
-          "ar": "يُؤْفَكُونَ",
-          "quran": "5:75"
+          "quran": "5:75",
+          "ar": "يُؤْفَكُونَ"
         },
         {
-          "ar": "أُو۟لَٰٓئِكَ",
-          "quran": "2:5"
+          "quran": "2:5",
+          "ar": "أُو۟لَٰٓئِكَ"
         },
         {
-          "ar": "لَبِئْسَ",
-          "quran": "5:62"
+          "quran": "5:62",
+          "ar": "لَبِئْسَ"
         },
         {
-          "ar": "تَفْتَؤُا۟",
-          "quran": "12:85"
+          "quran": "12:85",
+          "ar": "تَفْتَؤُا۟"
         },
         {
-          "ar": "أَخْطَأْنَا",
-          "quran": "2:286"
+          "quran": "2:286",
+          "ar": "أَخْطَأْنَا"
         },
         {
-          "ar": "بِٱلْمَعْرُوفِ",
-          "quran": "2:178"
+          "quran": "2:178",
+          "ar": "بِٱلْمَعْرُوفِ"
         }
       ],
-      "correct": [
-        0,
-        2,
-        3,
-        9
+      "layout": "words",
+      "labels": [
+        "Hamzat al-Qaṭʿ",
+        "Hamzat al-Waṣl"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "label": 1
+        },
+        {
+          "at": [
+            [
+              0,
+              0,
+              4
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "label": 1
+        },
+        {
+          "at": [
+            [
+              2,
+              0,
+              2
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "label": 1
+        },
+        {
+          "at": [
+            [
+              3,
+              0,
+              2
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              4,
+              0,
+              1
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              5,
+              0,
+              0
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              5,
+              0,
+              3
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              6,
+              0,
+              2
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              7,
+              0,
+              3
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              8,
+              0,
+              0
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              8,
+              0,
+              3
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              9,
+              0,
+              1
+            ]
+          ],
+          "label": 1
+        }
       ],
       "answer": {
-        "en": "Hamzat al-Waṣl: aṣ-ṣābiʾūna, al-injīl, al-ākhir, bil-maʿrūf (the ٱ of the article). Three of them also contain Hamzat al-Qaṭʿ."
+        "en": "Hamzat al-Waṣl: the ٱ of the article in aṣ-ṣābiʾūna, al-injīl, al-ākhir and bil-maʿrūf. Hamzat al-Qaṭʿ: every word except bil-maʿrūf (aṣ-ṣābiʾūna, malāʾikah, al-injīl, al-ākhir, yuʾfakūna, ulāʾika, labiʾsa, taftaʾu, akhṭaʾnā).",
+        "ar": ""
       },
       "source": "p. 73; key p. 177",
       "step": 3
-    },
-    {
-      "id": "ch06-e015",
-      "rules": [
-        "wasl-start-dammah"
-      ],
-      "task": "Task 3",
-      "kind": "choice",
-      "prompt": {
-        "en": "How can you start reciting at the highlighted word? Which vowel does its Hamzat al-Waṣl take? (The book labels the āyah Sūrah Hūd; it is Ṣād 38:42.)",
-        "ar": "ٱرْكُضْ بِرِجْلِكَ ۖ هَٰذَا مُغْتَسَلٌۢ بَارِدٌ وَشَرَابٌ"
-      },
-      "highlight": "ٱرْكُضْ",
-      "options": [
-        {
-          "en": "Fatḥah"
-        },
-        {
-          "en": "Kasrah"
-        },
-        {
-          "en": "Ḍammah"
-        }
-      ],
-      "correct": 2,
-      "answer": {
-        "en": "The word should start with ḍammah: urkuḍ (3rd letter كُ has ḍammah)."
-      },
-      "quran": "38:42",
-      "source": "p. 74; key p. 177",
-      "step": 3
-    },
-    {
-      "id": "ch06-e016",
-      "rules": [
-        "wasl-start-kasrah"
-      ],
-      "task": "Task 4",
-      "kind": "choice",
-      "prompt": {
-        "en": "Which short vowel should Hamzat al-Waṣl receive at the beginning of this verb?",
-        "ar": "ٱرْتَضَىٰ"
-      },
-      "options": [
-        {
-          "en": "Fatḥah"
-        },
-        {
-          "en": "Kasrah"
-        },
-        {
-          "en": "Ḍammah"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Kasrah: irtaḍā."
-      },
-      "quran": "72:27",
-      "source": "p. 74; key p. 177",
-      "step": 2
-    },
-    {
-      "id": "ch06-e017",
-      "rules": [
-        "wasl-start-dammah"
-      ],
-      "task": "Task 4",
-      "kind": "choice",
-      "prompt": {
-        "en": "Which short vowel should Hamzat al-Waṣl receive at the beginning of this verb? (Shown as in the book; in the Muṣḥaf it carries the prefix وَ, e.g. 2:152.)",
-        "ar": "ٱشْكُرُوا۟"
-      },
-      "options": [
-        {
-          "en": "Fatḥah"
-        },
-        {
-          "en": "Kasrah"
-        },
-        {
-          "en": "Ḍammah"
-        }
-      ],
-      "correct": 2,
-      "answer": {
-        "en": "Ḍammah: ushkurū."
-      },
-      "source": "p. 74; key p. 177",
-      "step": 2,
-      "quran": "2:152"
-    },
-    {
-      "id": "ch06-e018",
-      "rules": [
-        "wasl-start-kasrah"
-      ],
-      "task": "Task 4",
-      "kind": "choice",
-      "prompt": {
-        "en": "Which short vowel should Hamzat al-Waṣl receive at the beginning of this verb?",
-        "ar": "ٱشْمَأَزَّتْ"
-      },
-      "options": [
-        {
-          "en": "Fatḥah"
-        },
-        {
-          "en": "Kasrah"
-        },
-        {
-          "en": "Ḍammah"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Kasrah: ishmaʾazzat."
-      },
-      "quran": "39:45",
-      "source": "p. 74; key p. 177",
-      "step": 2
-    },
-    {
-      "id": "ch06-e019",
-      "rules": [
-        "wasl-start-kasrah"
-      ],
-      "task": "Task 4",
-      "kind": "choice",
-      "prompt": {
-        "en": "Which short vowel should Hamzat al-Waṣl receive at the beginning of this verb? (Shown as in the book; in the Muṣḥaf it carries the prefix وَ, e.g. 11:93.)",
-        "ar": "ٱرْتَقِبُوٓا۟"
-      },
-      "options": [
-        {
-          "en": "Fatḥah"
-        },
-        {
-          "en": "Kasrah"
-        },
-        {
-          "en": "Ḍammah"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Kasrah: irtaqibū."
-      },
-      "source": "p. 74; key p. 177",
-      "step": 2,
-      "quran": "11:93"
-    },
-    {
-      "id": "ch06-e020",
-      "rules": [
-        "wasl-start-kasrah"
-      ],
-      "task": "Task 4",
-      "kind": "choice",
-      "prompt": {
-        "en": "Which short vowel should Hamzat al-Waṣl receive at the beginning of this verb?",
-        "ar": "ٱرْكَب"
-      },
-      "options": [
-        {
-          "en": "Fatḥah"
-        },
-        {
-          "en": "Kasrah"
-        },
-        {
-          "en": "Ḍammah"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Kasrah: irkab."
-      },
-      "quran": "11:42",
-      "source": "p. 74; key p. 177",
-      "step": 2
-    },
-    {
-      "id": "ch06-e021",
-      "rules": [
-        "wasl-start-kasrah"
-      ],
-      "task": "Task 4",
-      "kind": "choice",
-      "prompt": {
-        "en": "Which short vowel should Hamzat al-Waṣl receive at the beginning of this verb?",
-        "ar": "ٱجْعَل"
-      },
-      "options": [
-        {
-          "en": "Fatḥah"
-        },
-        {
-          "en": "Kasrah"
-        },
-        {
-          "en": "Ḍammah"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Kasrah: ijʿal."
-      },
-      "quran": "3:41",
-      "source": "p. 74; key p. 177",
-      "step": 2
-    },
-    {
-      "id": "ch06-e022",
-      "rules": [
-        "wasl-start-dammah"
-      ],
-      "task": "Task 4",
-      "kind": "choice",
-      "prompt": {
-        "en": "Which short vowel should Hamzat al-Waṣl receive at the beginning of this verb?",
-        "ar": "ٱدْخُلُوا۟"
-      },
-      "options": [
-        {
-          "en": "Fatḥah"
-        },
-        {
-          "en": "Kasrah"
-        },
-        {
-          "en": "Ḍammah"
-        }
-      ],
-      "correct": 2,
-      "answer": {
-        "en": "Ḍammah: udkhulū."
-      },
-      "quran": "2:58",
-      "source": "p. 74; key p. 177",
-      "step": 2
-    },
-    {
-      "id": "ch06-e023",
-      "rules": [
-        "wasl-start-kasrah"
-      ],
-      "task": "Task 4",
-      "kind": "choice",
-      "prompt": {
-        "en": "Which short vowel should Hamzat al-Waṣl receive at the beginning of this verb?",
-        "ar": "ٱصْطَفَىٰهُ"
-      },
-      "options": [
-        {
-          "en": "Fatḥah"
-        },
-        {
-          "en": "Kasrah"
-        },
-        {
-          "en": "Ḍammah"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Kasrah: iṣṭafāhu."
-      },
-      "quran": "2:247",
-      "source": "p. 74; key p. 177",
-      "step": 2
-    },
-    {
-      "id": "ch06-e024",
-      "rules": [
-        "wasl-start-kasrah"
-      ],
-      "task": "Task 4",
-      "kind": "choice",
-      "prompt": {
-        "en": "Which short vowel should Hamzat al-Waṣl receive at the beginning of this verb?",
-        "ar": "ٱغْفِرْ"
-      },
-      "options": [
-        {
-          "en": "Fatḥah"
-        },
-        {
-          "en": "Kasrah"
-        },
-        {
-          "en": "Ḍammah"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Kasrah: ighfir."
-      },
-      "quran": "7:151",
-      "source": "p. 74; key p. 177",
-      "step": 2
-    },
-    {
-      "id": "ch06-e025",
-      "rules": [
-        "wasl-start-kasrah"
-      ],
-      "task": "Task 4",
-      "kind": "choice",
-      "prompt": {
-        "en": "Which short vowel should Hamzat al-Waṣl receive at the beginning of this verb?",
-        "ar": "ٱسْتَزَلَّهُمُ"
-      },
-      "options": [
-        {
-          "en": "Fatḥah"
-        },
-        {
-          "en": "Kasrah"
-        },
-        {
-          "en": "Ḍammah"
-        }
-      ],
-      "correct": 1,
-      "answer": {
-        "en": "Kasrah: istazallahum."
-      },
-      "quran": "3:155",
-      "source": "p. 74; key p. 177",
-      "step": 2
     },
     {
       "id": "ch06-e026",
@@ -3772,6 +3739,12 @@
       "prompt": {
         "en": "Now pronounce each of these words, giving its hamzah the right treatment."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "5:69",
@@ -3828,12 +3801,239 @@
       "step": 3
     },
     {
+      "id": "ch06-e015",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "task": "Task 3",
+      "kind": "choice",
+      "prompt": {
+        "en": "How can you start reciting at the highlighted word? Which vowel does its Hamzat al-Waṣl take? (The book labels the āyah Sūrah Hūd; it is Ṣād 38:42.)",
+        "ar": "ٱرْكُضْ بِرِجْلِكَ ۖ هَٰذَا مُغْتَسَلٌۢ بَارِدٌ وَشَرَابٌ"
+      },
+      "how": [
+        "The word starts with ٱ: when you start on it you need a vowel.",
+        "Look at the third letter of the verb and its vowel."
+      ],
+      "highlight": "ٱرْكُضْ",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        }
+      ],
+      "correct": 2,
+      "answer": {
+        "en": "The word should start with ḍammah: urkuḍ (3rd letter كُ has ḍammah)."
+      },
+      "quran": "38:42",
+      "source": "p. 74; key p. 177",
+      "step": 3
+    },
+    {
+      "id": "ch06-e016",
+      "rules": [
+        "wasl-start-kasrah",
+        "wasl-start-dammah"
+      ],
+      "task": "Task 4",
+      "kind": "tap",
+      "prompt": {
+        "en": "Which short vowel should Hamzat al-Waṣl receive at the beginning of these verbs?",
+        "ar": ""
+      },
+      "note": "Shown as in the book; in the Muṣḥaf two of them carry the prefix وَ.",
+      "how": [
+        "Count the letters from the ٱ and go to the third one.",
+        "Third letter with ḍammah: start with ḍammah. Third letter with fatḥah or kasrah: start with kasrah.",
+        "Fatḥah at the start is only for the article ٱلْ, and these are verbs."
+      ],
+      "passages": [
+        {
+          "quran": "72:27",
+          "ar": "ٱرْتَضَىٰ"
+        },
+        {
+          "quran": "2:152",
+          "ar": "ٱشْكُرُوا۟"
+        },
+        {
+          "quran": "39:45",
+          "ar": "ٱشْمَأَزَّتْ"
+        },
+        {
+          "quran": "11:93",
+          "ar": "ٱرْتَقِبُوٓا۟"
+        },
+        {
+          "quran": "11:42",
+          "ar": "ٱرْكَب"
+        },
+        {
+          "quran": "3:41",
+          "ar": "ٱجْعَل"
+        },
+        {
+          "quran": "2:58",
+          "ar": "ٱدْخُلُوا۟"
+        },
+        {
+          "quran": "2:247",
+          "ar": "ٱصْطَفَىٰهُ"
+        },
+        {
+          "quran": "7:151",
+          "ar": "ٱغْفِرْ"
+        },
+        {
+          "quran": "3:155",
+          "ar": "ٱسْتَزَلَّهُمُ"
+        }
+      ],
+      "layout": "words",
+      "given": true,
+      "labels": [
+        "Fatḥah",
+        "Kasrah",
+        "Ḍammah"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "label": 1,
+          "note": "Kasrah: irtaḍā."
+        },
+        {
+          "at": [
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "label": 2,
+          "note": "Ḍammah: ushkurū."
+        },
+        {
+          "at": [
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "label": 1,
+          "note": "Kasrah: ishmaʾazzat."
+        },
+        {
+          "at": [
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "label": 1,
+          "note": "Kasrah: irtaqibū."
+        },
+        {
+          "at": [
+            [
+              4,
+              0,
+              0
+            ]
+          ],
+          "label": 1,
+          "note": "Kasrah: irkab."
+        },
+        {
+          "at": [
+            [
+              5,
+              0,
+              0
+            ]
+          ],
+          "label": 1,
+          "note": "Kasrah: ijʿal."
+        },
+        {
+          "at": [
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "label": 2,
+          "note": "Ḍammah: udkhulū."
+        },
+        {
+          "at": [
+            [
+              7,
+              0,
+              0
+            ]
+          ],
+          "label": 1,
+          "note": "Kasrah: iṣṭafāhu."
+        },
+        {
+          "at": [
+            [
+              8,
+              0,
+              0
+            ]
+          ],
+          "label": 1,
+          "note": "Kasrah: ighfir."
+        },
+        {
+          "at": [
+            [
+              9,
+              0,
+              0
+            ]
+          ],
+          "label": 1,
+          "note": "Kasrah: istazallahum."
+        }
+      ],
+      "answer": {
+        "en": "Kasrah: irtaḍā. Ḍammah: ushkurū. Kasrah: ishmaʾazzat. Kasrah: irtaqibū. Kasrah: irkab. Kasrah: ijʿal. Ḍammah: udkhulū. Kasrah: iṣṭafāhu. Kasrah: ighfir. Kasrah: istazallahum.",
+        "ar": ""
+      },
+      "source": "p. 74; key p. 177",
+      "step": 2
+    },
+    {
       "id": "ch06-e027",
       "task": "Challenge",
       "kind": "recite",
       "prompt": {
         "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "35:42",
@@ -3848,6 +4048,7 @@
         "In one breath",
         "With pauses"
       ],
+      "why": "What changed in your recitation? Do you notice any differences from the reciter?",
       "source": "p. 74",
       "step": 4,
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
@@ -3859,6 +4060,12 @@
       "prompt": {
         "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "41:34",
@@ -3869,6 +4076,7 @@
         "In one breath",
         "With pauses"
       ],
+      "why": "What changed in your recitation? Do you notice any differences from the reciter?",
       "source": "p. 74",
       "step": 4,
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
@@ -3880,6 +4088,12 @@
       "prompt": {
         "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "46:4",
@@ -3890,6 +4104,7 @@
         "In one breath",
         "With pauses"
       ],
+      "why": "What changed in your recitation? Do you notice any differences from the reciter?",
       "source": "p. 74",
       "step": 4,
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
@@ -3901,6 +4116,12 @@
       "prompt": {
         "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "3:133",
@@ -3915,6 +4136,7 @@
         "In one breath",
         "With pauses"
       ],
+      "why": "What changed in your recitation? Do you notice any differences from the reciter?",
       "source": "p. 74",
       "step": 4,
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
@@ -3926,6 +4148,12 @@
       "prompt": {
         "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
       },
+      "how": [
+        "First read it slowly without the reciter and mark in your head where a rule applies.",
+        "Listen to the reciter once, following with your finger.",
+        "Record yourself, then play yours and the reciter one after the other. Listen for one thing at a time: length, then ghunnah, then the stops.",
+        "Mark yourself honestly: if one place was off, choose Practise again."
+      ],
       "passages": [
         {
           "quran": "17:13",
@@ -3940,6 +4168,7 @@
         "In one breath",
         "With pauses"
       ],
+      "why": "What changed in your recitation? Do you notice any differences from the reciter?",
       "source": "p. 74",
       "step": 4,
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
@@ -3955,15 +4184,6 @@
         "optional": false,
         "items": [
           "ch06-e001",
-          "ch06-e002",
-          "ch06-e003",
-          "ch06-e004",
-          "ch06-e005",
-          "ch06-e006",
-          "ch06-e007",
-          "ch06-e008",
-          "ch06-e009",
-          "ch06-e010",
           "ch06-e011",
           "ch06-e012"
         ]
@@ -3975,7 +4195,6 @@
         "optional": false,
         "items": [
           "ch06-e013",
-          "ch06-e014",
           "ch06-e026"
         ]
       },
@@ -3994,16 +4213,7 @@
         "instruction": "Which short vowel does Hamzat al-Waṣl get?",
         "optional": false,
         "items": [
-          "ch06-e016",
-          "ch06-e017",
-          "ch06-e018",
-          "ch06-e019",
-          "ch06-e020",
-          "ch06-e021",
-          "ch06-e022",
-          "ch06-e023",
-          "ch06-e024",
-          "ch06-e025"
+          "ch06-e016"
         ]
       },
       {

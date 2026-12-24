@@ -753,6 +753,63 @@
       "source": "p. 177"
     },
     {
+      "id": "ch09-c053",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "step": 2,
+      "front": {
+        "en": "You stop on a word ending in مّ or نّ. What stays and what goes?",
+        "ar": ""
+      },
+      "back": {
+        "en": "The **2-count ghunnah stays**; only the final vowel goes.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "p. 107"
+    },
+    {
+      "id": "ch09-c054",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Ikhfāʾ Shafawī: how many times do your lips close?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Once.** Close gently for the mīm, hum 2 counts, open into ب.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "pp. 105-106"
+    },
+    {
+      "id": "ch09-c055",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Two mīms meet. What do your lips and nose do?",
+        "ar": ""
+      },
+      "back": {
+        "en": "Lips close **once** and stay closed while the hum runs 2 counts.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "pp. 106-107"
+    },
+    {
       "id": "ch09-c013",
       "rules": [
         "ikhfa-shafawi"
@@ -1329,6 +1386,26 @@
         "discussion"
       ],
       "source": "p. 177"
+    },
+    {
+      "id": "ch09-c056",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Mīm sākinah before و or ف: what is the risk and the fix?",
+        "ar": "وَيَمُدُّهُمْ فِى طُغْيَٰنِهِمْ"
+      },
+      "back": {
+        "en": "The lips may only half close and hide the mīm. **Close them fully**, say a short clear m, then move on.",
+        "ar": ""
+      },
+      "quran": "2:15",
+      "tags": [
+        "how-to"
+      ],
+      "source": "Extra -- beyond the book: About Tajweed, Ith-haar shafawee; Hidāyat al-Qārī"
     }
   ],
   "quiz": [
@@ -2273,6 +2350,122 @@
       "source": "p. 178"
     },
     {
+      "id": "ch09-q038",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "What do you do on the first word?",
+        "ar": "عَمَّ"
+      },
+      "quran": "78:1",
+      "options": [
+        {
+          "en": "Close the lips and hum for 2 counts"
+        },
+        {
+          "en": "Say a short m and move on"
+        },
+        {
+          "en": "Tongue on the gum and hum for 2 counts"
+        },
+        {
+          "en": "Open the lips slightly and say a w"
+        }
+      ],
+      "correct": 0,
+      "explanation": "مّ takes a full ghunnah at the lips.",
+      "source": "p. 107"
+    },
+    {
+      "id": "ch09-q040",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "What do you do between the two words?",
+        "ar": "صَاحِبُكُم بِمَجْنُونٍ"
+      },
+      "quran": "81:22",
+      "options": [
+        {
+          "en": "Clear m, open, then close again for b"
+        },
+        {
+          "en": "Lips meet softly, hum, open for b"
+        },
+        {
+          "en": "Tongue on the gum and hum for 2 counts"
+        },
+        {
+          "en": "Merge into one doubled b with no hum"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Bare mīm before ب: Ikhfāʾ Shafawī.",
+      "source": "pp. 105-106"
+    },
+    {
+      "id": "ch09-q041",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "How do you say the mīms between these words?",
+        "ar": "أَطْعَمَهُم مِّن"
+      },
+      "quran": "106:4",
+      "options": [
+        {
+          "en": "Two separate closings, with no hum at all"
+        },
+        {
+          "en": "Lips left slightly apart for a 2-count hum"
+        },
+        {
+          "en": "One closing, released at once with no hum"
+        },
+        {
+          "en": "One closing with a 2-count hum"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Mīm sākinah before م: one doubled mīm with ghunnah.",
+      "source": "pp. 106-107"
+    },
+    {
+      "id": "ch09-q043",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "How is the mīm of the first word said?",
+        "ar": "أَلَمْ تَرَ"
+      },
+      "quran": "105:1",
+      "options": [
+        {
+          "en": "Clear, short, lips closed"
+        },
+        {
+          "en": "Hidden, with a 2-count hum before t"
+        },
+        {
+          "en": "Merged fully into a doubled, strong tāʾ"
+        },
+        {
+          "en": "Held for 2 counts with the lips closed"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ت is neither ب nor م: Iẓhār, with no extended ghunnah.",
+      "source": "p. 108"
+    },
+    {
       "id": "ch09-q016",
       "rules": [
         "ikhfa-shafawi",
@@ -2320,6 +2513,92 @@
       "correct": 2,
       "explanation": "Answer key Task 1.2: Iqlāb cannot be applied to mīm sākinah; nor is it divided like nūn into four rules.",
       "source": "p. 177"
+    },
+    {
+      "id": "ch09-q039",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "A learner hums on إِنَّ for about five counts. What should change?",
+        "ar": "إِنَّ"
+      },
+      "quran": "108:3",
+      "options": [
+        {
+          "en": "Drop the ghunnah completely and say n"
+        },
+        {
+          "en": "Turn the extra time into a long ā after"
+        },
+        {
+          "en": "Nothing: a longer ghunnah is always better"
+        },
+        {
+          "en": "Keep it to its set length"
+        }
+      ],
+      "correct": 3,
+      "explanation": "The ghunnah has its set length. Dragging it is a mistake.",
+      "source": "Extra -- beyond the book: Hidāyat al-Qārī; surahquran.com, ghunnah"
+    },
+    {
+      "id": "ch09-q042",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "A friend opens the lips between the two mīms. What went wrong?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Ikhfāʾ Shafawī was applied to the pair"
+        },
+        {
+          "en": "Nothing: it is the same rule, only faster"
+        },
+        {
+          "en": "It became two separate mīms"
+        },
+        {
+          "en": "The second mīm got a Qalqalah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Idghām means one closing for both mīms, with ghunnah.",
+      "source": "pp. 106-107"
+    },
+    {
+      "id": "ch09-q044",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "In a mirror your lips never fully meet on the mīm before the fāʾ. What is wrong?",
+        "ar": "وَيَمُدُّهُمْ فِى طُغْيَٰنِهِمْ"
+      },
+      "quran": "2:15",
+      "options": [
+        {
+          "en": "The mīm is being doubled"
+        },
+        {
+          "en": "The mīm is being hidden"
+        },
+        {
+          "en": "The ghunnah is too short"
+        },
+        {
+          "en": "Nothing: this is correct"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Before ف and و the mīm must be clear: close the lips completely.",
+      "source": "Extra -- beyond the book: About Tajweed, Ith-haar shafawee; Hidāyat al-Qārī"
     }
   ],
   "spot": [
@@ -2843,6 +3122,11 @@
         "en": "True or false: Mīm Sākinah will always require you to extend its ghunnah.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2867,6 +3151,11 @@
         "en": "True or false: Iẓhār and Iqlāb can be applied on Mīm Sākinah just like Nūn Sākinah.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2894,6 +3183,11 @@
         "en": "True or false: Ikhfāʾ of Mīm Sākinah requires leaving no gap between the lips.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2922,6 +3216,11 @@
         "en": "True or false: Mīm with shaddah is also a case of Mīm Sākinah.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2946,6 +3245,11 @@
         "en": "True or false: The length of the ghunnah of Mīm Sākinah depends on its position in the sentence.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2970,6 +3274,11 @@
         "en": "True or false: Mīm Sākinah cannot come at the beginning of a word.",
         "ar": ""
       },
+      "how": [
+        "Say the rule this statement is about in your own words before you look at the statement again.",
+        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
+      ],
       "options": [
         {
           "en": "True"
@@ -2991,29 +3300,54 @@
       "rules": [
         "izhar-shafawi"
       ],
-      "task": "Task 2.1",
-      "kind": "choice",
+      "task": "Task 2",
+      "kind": "tap",
       "prompt": {
         "en": "Choose the correct case of Mīm Sākinah in this āyah.",
-        "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ"
+        "ar": ""
       },
-      "options": [
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "passages": [
         {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
+          "quran": "6:40",
+          "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ"
         }
       ],
-      "correct": 0,
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              6
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "label": 0
+        }
+      ],
       "answer": {
         "en": "a -- Iẓhār (أَرَءَيْتَكُمْ before إ, أَتَىٰكُمْ before ع).",
         "ar": ""
       },
-      "quran": "6:40",
       "source": "p. 111; key p. 178",
       "step": 3
     },
@@ -3022,29 +3356,44 @@
       "rules": [
         "ikhfa-shafawi"
       ],
-      "task": "Task 2.2",
-      "kind": "choice",
+      "task": "Task 2",
+      "kind": "tap",
       "prompt": {
         "en": "Choose the correct case of Mīm Sākinah in this āyah.",
-        "ar": "وَمَآ أَنتُم بِمُعْجِزِينَ"
+        "ar": ""
       },
-      "options": [
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "passages": [
         {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
+          "quran": "6:134",
+          "ar": "وَمَآ أَنتُم بِمُعْجِزِينَ"
         }
       ],
-      "correct": 1,
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "label": 1
+        }
+      ],
       "answer": {
         "en": "b -- Ikhfāʾ (bare mīm of أَنتُم before ب).",
         "ar": ""
       },
-      "quran": "6:134",
       "source": "p. 111; key p. 178",
       "step": 3
     },
@@ -3053,30 +3402,56 @@
       "rules": [
         "ikhfa-shafawi"
       ],
-      "task": "Task 2.3",
-      "kind": "choice",
+      "task": "Task 2",
+      "kind": "tap",
       "prompt": {
-        "en": "Choose the correct case of Mīm Sākinah (highlighted word).",
-        "ar": "وَكُفْرِهِم بِـَٔايَٰتِ ٱللَّهِ وَقَتْلِهِمُ ٱلْأَنۢبِيَآءَ"
+        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "ar": ""
       },
-      "options": [
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "passages": [
         {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
+          "quran": "4:155",
+          "ar": "وَكُفْرِهِم بِـَٔايَٰتِ ٱللَّهِ وَقَتْلِهِمُ ٱلْأَنۢبِيَآءَ"
         }
       ],
-      "correct": 1,
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              5
+            ]
+          ],
+          "label": 1
+        }
+      ],
+      "traps": [
+        {
+          "at": [
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          "note": "This mīm has a ḍammah, so it is not sākinah."
+        }
+      ],
       "answer": {
         "en": "b -- Ikhfāʾ (وَكُفْرِهِم before ب; the mīm of وَقَتْلِهِمُ has ḍammah, so it is not sākinah).",
         "ar": ""
       },
-      "quran": "4:155",
-      "highlight": "وَكُفْرِهِم",
       "source": "p. 112; key p. 178",
       "step": 3
     },
@@ -3085,30 +3460,56 @@
       "rules": [
         "izhar-shafawi"
       ],
-      "task": "Task 2.4",
-      "kind": "choice",
+      "task": "Task 2",
+      "kind": "tap",
       "prompt": {
-        "en": "Choose the correct case of Mīm Sākinah (highlighted word).",
-        "ar": "وَإِن مِّنْ أَهْلِ ٱلْكِتَٰبِ إِلَّا لَيُؤْمِنَنَّ بِهِۦ قَبْلَ مَوْتِهِۦ ۖ وَيَوْمَ ٱلْقِيَٰمَةِ يَكُونُ عَلَيْهِمْ شَهِيدًا"
+        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "ar": ""
       },
-      "options": [
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "passages": [
         {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
+          "quran": "4:159",
+          "ar": "وَإِن مِّنْ أَهْلِ ٱلْكِتَٰبِ إِلَّا لَيُؤْمِنَنَّ بِهِۦ قَبْلَ مَوْتِهِۦ ۖ وَيَوْمَ ٱلْقِيَٰمَةِ يَكُونُ عَلَيْهِمْ شَهِيدًا"
         }
       ],
-      "correct": 0,
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              13,
+              4
+            ]
+          ],
+          "label": 0
+        },
+        {
+          "at": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "label": 2,
+          "optional": true,
+          "note": "Mīm with shaddah is Idghām by itself (p. 107). The key does not list it."
+        }
+      ],
       "answer": {
         "en": "a -- Iẓhār (mīm sākinah of عَلَيْهِمْ before ش). The book prints the āyah only up to مَوْتِهِۦ (no mīm sākinah there); the full āyah is shown so the key's answer has its word.",
         "ar": ""
       },
-      "quran": "4:159",
-      "highlight": "عَلَيْهِمْ",
       "source": "p. 112; key p. 178",
       "step": 3
     },
@@ -3117,30 +3518,56 @@
       "rules": [
         "ikhfa-shafawi"
       ],
-      "task": "Task 2.5",
-      "kind": "choice",
+      "task": "Task 2",
+      "kind": "tap",
       "prompt": {
-        "en": "Choose the correct case of Mīm Sākinah (highlighted word).",
-        "ar": "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ"
+        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "ar": ""
       },
-      "options": [
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "passages": [
         {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
+          "quran": "105:4",
+          "ar": "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ"
         }
       ],
-      "correct": 1,
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              0,
+              5
+            ]
+          ],
+          "label": 1
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              0
+            ]
+          ],
+          "label": 2,
+          "optional": true,
+          "note": "Mīm with shaddah is Idghām by itself (p. 107). The key does not list it."
+        }
+      ],
       "answer": {
         "en": "b -- Ikhfāʾ (تَرْمِيهِم before ب).",
         "ar": ""
       },
-      "quran": "105:4",
-      "highlight": "تَرْمِيهِم",
       "source": "p. 112; key p. 178",
       "step": 3
     },
@@ -3149,29 +3576,50 @@
       "rules": [
         "idgham-shafawi"
       ],
-      "task": "Task 2.6",
-      "kind": "choice",
+      "task": "Task 2",
+      "kind": "tap",
       "prompt": {
         "en": "Choose the correct case of Mīm Sākinah in this āyah.",
-        "ar": "هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ"
+        "ar": ""
       },
-      "options": [
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "passages": [
         {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
+          "quran": "11:61",
+          "ar": "هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ"
         }
       ],
-      "correct": 2,
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              2,
+              0
+            ]
+          ],
+          "label": 2,
+          "note": "The two mīms become one held mīm."
+        }
+      ],
       "answer": {
         "en": "c -- Idghām (mīm sākinah of أَنشَأَكُم before the mīm of مِّنَ).",
         "ar": ""
       },
-      "quran": "11:61",
       "source": "p. 112; key p. 178",
       "step": 3
     },
@@ -3180,30 +3628,56 @@
       "rules": [
         "ikhfa-shafawi"
       ],
-      "task": "Task 2.7",
-      "kind": "choice",
+      "task": "Task 2",
+      "kind": "tap",
       "prompt": {
-        "en": "Choose the correct case of Mīm Sākinah (highlighted word).",
-        "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ"
+        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "ar": ""
       },
-      "options": [
+      "how": [
+        "Find every mīm with a sukūn sign or with no sign.",
+        "Look at the letter that follows it, usually the first letter of the next word.",
+        "ب: Ikhfāʾ. م: Idghām. Any other letter: Iẓhār. A mīm with no sukūn sign is already a warning that it is not Iẓhār."
+      ],
+      "passages": [
         {
-          "en": "Iẓhār"
-        },
-        {
-          "en": "Ikhfāʾ"
-        },
-        {
-          "en": "Idghām"
+          "quran": "100:11",
+          "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ"
         }
       ],
-      "correct": 1,
+      "labels": [
+        "a: Iẓhār",
+        "b: Ikhfāʾ",
+        "c: Idghām"
+      ],
+      "targets": [
+        {
+          "at": [
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "label": 1
+        },
+        {
+          "at": [
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "label": 0,
+          "optional": true,
+          "note": "Before ي: Iẓhār. The key names the first one."
+        }
+      ],
       "answer": {
         "en": "b -- Ikhfāʾ (رَبَّهُم before ب). The mīm of بِهِمْ, before ي, is Iẓhār.",
         "ar": ""
       },
-      "quran": "100:11",
-      "highlight": "رَبَّهُم",
       "source": "p. 112; key p. 178",
       "step": 3
     },
@@ -3219,8 +3693,12 @@
         "en": "How many 'Mīm' should you pronounce in this āyah?",
         "ar": "وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ"
       },
+      "how": [
+        "Go word by word and count the letter mīm as it is written. A shaddah does not add one here.",
+        "Then say it slowly: which of them do you hold with ghunnah?"
+      ],
       "answer": {
-        "en": "There are 5 mīms following one another. (Written mīm letters: أُمَمٍ 2, مِّمَّن 2, مَّعَكَ 1; three carry shaddah, so the mīm is held with ghunnah through them.)",
+        "en": "There are **5** mīms following one another. (Written letters: أُمَمٍ 2, مِّمَّن 2, مَّعَكَ 1.) If you count sounds instead, with every shaddah as two and the tanwīn and nūn that turn into mīm, you get 8; the key counts 5.",
         "ar": ""
       },
       "quran": "11:48",

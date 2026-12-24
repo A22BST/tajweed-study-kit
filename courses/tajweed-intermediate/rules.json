@@ -146,7 +146,42 @@
         "translit": "fa waylul lil-muṣallīn",
         "note": "Āyah end: pause here (sunnah), even though the book prints لا above it; just do not end here."
       },
-      "source": "p. 11"
+      "source": "p. 11",
+      "deep": {
+        "steps": [
+          "As you near the āyah circle, save enough breath to finish the last word cleanly.",
+          "On the last word, drop its ending the way you do on any stop (usually to sukūn).",
+          "Cut the voice completely, then take a new breath.",
+          "Start the next āyah, meaning to carry on with your recitation."
+        ],
+        "check": "Record yourself: there should be a clean silence and a breath at each circle, and no leftover vowel on the last word.",
+        "practice": [
+          "Say أَحَدٌ and stop: aḥad, no ending vowel.",
+          "Recite قُلْ هُوَ ٱللَّهُ أَحَدٌ in one breath and stop fully.",
+          "Recite Sūrah Al-Ikhlāṣ, breathing only at the āyah circles.",
+          "Do the same with Al-Māʿūn, pausing (not ending) at āyah 4."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Running into the next āyah to save time.",
+            "fix": "Stop at the circle, even when the āyah is very short."
+          },
+          {
+            "wrong": "Stopping but keeping the last vowel.",
+            "fix": "Change the ending to its stopping form before you cut the voice."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed, Al-Waqf (the stop) 1",
+            "url": "https://abouttajweed.com/tajweed-rules/57-al-waqf-the-stop/77-al-waqf-the-stop-1"
+          },
+          {
+            "name": "Darul Uloom Abubakr, Tajweed for Beginners",
+            "url": "https://www.dua.org.za/sites/default/files/publications/A10%20-%20Tajweed%20For%20Beginners%20-%20Digital%20Copy.pdf"
+          }
+        ]
+      }
     },
     {
       "id": "waqf-lazim",
@@ -167,7 +202,31 @@
         "translit": "yasmaʿūn, wal-mawtā",
         "note": "Small mīm after يَسْمَعُونَ: stop, then start a new sentence."
       },
-      "source": "pp. 11-12"
+      "source": "pp. 11-12",
+      "deep": {
+        "steps": [
+          "Look ahead and spot the small mīm before you reach the word.",
+          "Give the word its stopping form.",
+          "Cut the voice and take a breath.",
+          "Carry on from the word after the sign, so a new sentence starts there."
+        ],
+        "check": "Someone listening hears a clear break at the sign, like two separate sentences.",
+        "practice": [
+          "Say يَسْمَعُونَ with a stop: yasmaʿūn.",
+          "Recite up to the sign in Al-Anʿām 36, breathe, then read the rest.",
+          "Do the same at قَوْلُهُمْ in Yūnus 65."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Sliding from the word straight into the next one.",
+            "fix": "Make a full stop with a breath; a tiny gap is not enough."
+          },
+          {
+            "wrong": "Treating it like the permissible-stop sign.",
+            "fix": "The small mīm is the only sign here that obliges you."
+          }
+        ]
+      }
     },
     {
       "id": "waqf-muanaqah",
@@ -188,7 +247,31 @@
         "translit": "lā rayb fīhi hudā",
         "note": "Three dots on رَيْبَ and on فِيهِ: stop at one of them only."
       },
-      "source": "p. 12"
+      "source": "p. 12",
+      "deep": {
+        "steps": [
+          "Notice both three-dot signs before you reach the first.",
+          "Decide which one you will stop at, while you still have breath.",
+          "Stop fully at that one only.",
+          "Read straight through the other one."
+        ],
+        "check": "Count your stops across the pair: the answer must be at most one.",
+        "practice": [
+          "Al-Baqarah 2: stop at رَيْبَ and read on through فِيهِ.",
+          "Read it again: pass رَيْبَ and stop at فِيهِ.",
+          "Try the pair in Al-Māʾidah 26 both ways."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Stopping at the first, then stopping again at the second.",
+            "fix": "After the first stop, keep going past the second sign."
+          },
+          {
+            "wrong": "Deciding only when you reach the second sign.",
+            "fix": "Look ahead and choose early."
+          }
+        ]
+      }
     },
     {
       "id": "la-no-end",
@@ -209,7 +292,30 @@
         "translit": "wa ʿamiluṣ-ṣāliḥāti lahum maghfiratun",
         "note": "لا after ٱلصَّٰلِحَٰتِ: the promise that follows completes the meaning, so do not end here."
       },
-      "source": "p. 13"
+      "source": "p. 13",
+      "deep": {
+        "steps": [
+          "Spot the small لا before you reach it.",
+          "If you have breath, read on.",
+          "At an āyah circle with لا, you may pause and breathe, then continue.",
+          "Never finish your recitation or bow for rukūʿ there."
+        ],
+        "check": "Ask yourself: if I closed the book here, would the meaning be complete? Under this sign it would not.",
+        "practice": [
+          "Read فَوَيْلٌ لِّلْمُصَلِّينَ, pause, and go straight on to āyah 5.",
+          "Read Al-Māʿūn from āyah 4 to the end as one linked thought."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Ending the recitation on a لا.",
+            "fix": "Read on until the sentence is complete, then end."
+          },
+          {
+            "wrong": "Thinking you may not even breathe at an āyah end with لا.",
+            "fix": "You may pause there; you may not end there."
+          }
+        ]
+      }
     },
     {
       "id": "sila",
@@ -230,7 +336,26 @@
         "translit": "kallā layunbadhanna",
         "note": "Ṣila after كَلَّا: the meaning does not change, but reading on is better."
       },
-      "source": "pp. 13-14"
+      "source": "pp. 13-14",
+      "deep": {
+        "steps": [
+          "Aim to carry your breath past the sign.",
+          "Keep the word’s vowel and join it to the next word.",
+          "If you must breathe, stop here in the stopping form.",
+          "Then continue from the next word, without repeating."
+        ],
+        "check": "When you read through, there is no gap and the vowel of the word is still heard.",
+        "practice": [
+          "Join كَلَّا to the next word without a gap.",
+          "Read هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا aiming not to stop at the sign."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Stopping there every time.",
+            "fix": "Keep reading unless you need the breath."
+          }
+        ]
+      }
     },
     {
       "id": "qila",
@@ -251,7 +376,30 @@
         "translit": "birūḥil-qudus, ʾafakullamā",
         "note": "Qila after ٱلْقُدُسِ: finish the first sentence before the new one."
       },
-      "source": "p. 14"
+      "source": "p. 14",
+      "deep": {
+        "steps": [
+          "See the sign early and plan to breathe there.",
+          "Give the word its stopping form and cut the voice.",
+          "Take a breath.",
+          "Start the new sentence from the next word."
+        ],
+        "check": "The part before the sign sounds like a finished sentence.",
+        "practice": [
+          "Stop on ٱلْقُدُسِ in Al-Baqarah 87, then start from أَفَكُلَّمَا.",
+          "Do the same wherever you meet this sign in your next page."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Reading through as if it were the better-to-continue sign.",
+            "fix": "This one leans to stopping."
+          },
+          {
+            "wrong": "Stopping but keeping the final vowel.",
+            "fix": "Use the stopping form."
+          }
+        ]
+      }
     },
     {
       "id": "waqf-jaiz",
@@ -272,7 +420,30 @@
         "translit": "wastaghfirhu ʾinnahū",
         "note": "Jīm after وَٱسْتَغْفِرْهُ: stop or go on, both equally good."
       },
-      "source": "p. 14"
+      "source": "p. 14",
+      "deep": {
+        "steps": [
+          "When you see the jīm, check your breath.",
+          "Plenty left: read through, keeping the word’s vowel.",
+          "Running low: stop in the stopping form and breathe.",
+          "After a stop, continue from the next word."
+        ],
+        "check": "Either way the sentence sounds natural and you never gasp later in the line.",
+        "practice": [
+          "Read فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا once stopping at the sign and once joining.",
+          "In one page, decide at each jīm by your breath."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Believing you must stop.",
+            "fix": "Both choices are equally good."
+          },
+          {
+            "wrong": "Half stopping: a breath while the vowel is kept.",
+            "fix": "Either stop properly or join properly."
+          }
+        ]
+      }
     },
     {
       "id": "saktah",
@@ -292,7 +463,44 @@
         "translit": "ʿiwajā",
         "note": "Small sīn after عِوَجَا: pause without a breath before qayyiman."
       },
-      "source": "p. 15"
+      "source": "p. 15",
+      "deep": {
+        "steps": [
+          "Spot the small sīn above the word before you get there.",
+          "Say the word without moving on to the next one.",
+          "Close off the sound for a short moment and hold your breath: do not breathe in or out.",
+          "Continue at once on the same breath.",
+          "At 18:1 the tanwīn fatḥ becomes a long ā before the pause."
+        ],
+        "check": "You hear a short silence but no breath. Put a hand on your chest: it should not rise during the gap.",
+        "practice": [
+          "Say مَنْ, pause, then رَاقٍ, on one breath.",
+          "Do the same with بَلْ and رَانَ: the lām stays clear.",
+          "Recite مَنۢ بَعَثَنَا مِن مَّرْقَدِنَا ۜ ۗ هَٰذَا مَا وَعَدَ ٱلرَّحْمَٰنُ وَصَدَقَ ٱلْمُرْسَلُونَ with the short pause after مَّرْقَدِنَا.",
+          "Join Al-Kahf 1 to 2 with ʿiwajā, pause, qayyiman."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Taking a breath in the gap.",
+            "fix": "That is a stop, not a saktah: keep the breath held."
+          },
+          {
+            "wrong": "Merging the nūn or lām across the sign in 75:27 or 83:14.",
+            "fix": "The pause keeps the letters apart, so say each clearly."
+          }
+        ],
+        "differs": "Some sources put the length at about two counts, others shorter, and some allow a full stop only at 18:1 and 36:52, not at 75:27 and 83:14.",
+        "sources": [
+          {
+            "name": "About Tajweed, The sakt",
+            "url": "https://abouttajweed.com/tajweed-rules/59-as-sakt-the-breathless-pause/84-the-sakt"
+          },
+          {
+            "name": "SurahQuran, As-Sakt",
+            "url": "https://surahquran.com/Tajweed/alsakt-en.html"
+          }
+        ]
+      }
     },
     {
       "id": "dagger-alif",
@@ -312,7 +520,25 @@
         "translit": "al-kitābu",
         "note": "Dagger alif on the tāʾ: a long ā."
       },
-      "source": "p. 16"
+      "source": "p. 16",
+      "deep": {
+        "steps": [
+          "Look for the small upright stroke above the letter.",
+          "Say the letter with fatḥah and keep the mouth open.",
+          "Hold it as a long ā, just like a written alif."
+        ],
+        "check": "Say the word with the sign and then without the length: the two must sound clearly different.",
+        "practice": [
+          "Say ٱلْكِتَٰبُ.",
+          "Read ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ keeping the long ā."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Reading it short.",
+            "fix": "Give it the same length as a full alif."
+          }
+        ]
+      }
     },
     {
       "id": "small-waw",
@@ -330,7 +556,30 @@
         "translit": "yalwūna",
         "note": "Small wāw inside the word: yalwūna, a long ū after the written wāw."
       },
-      "source": "pp. 16-17"
+      "source": "pp. 16-17",
+      "deep": {
+        "steps": [
+          "Check where the tiny wāw sits: inside a word, or after a final hāʾ.",
+          "Inside a word, always say a long ū.",
+          "After a final hāʾ, say it only if you join the next word.",
+          "If you stop on that word, drop it and give the hāʾ sukūn."
+        ],
+        "check": "Your lips make a round shape and hold it when joining; on a stop you hear only a soft h.",
+        "practice": [
+          "Say يَلْوُۥنَ and listen for two wāw sounds.",
+          "Join حَوْلَهُۥ to ذَهَبَ, then say حَوْلَهُۥ alone with a stop."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Saying the ū on a stop.",
+            "fix": "At a stop the hāʾ takes sukūn."
+          },
+          {
+            "wrong": "Skipping it inside a word.",
+            "fix": "Inside a word it is always heard."
+          }
+        ]
+      }
     },
     {
       "id": "small-ya",
@@ -349,7 +598,26 @@
         "translit": "mithlihī wadʿū",
         "note": "Small yāʾ between two words: read ī only when joining."
       },
-      "source": "p. 17"
+      "source": "p. 17",
+      "deep": {
+        "steps": [
+          "Find the tiny yāʾ and see whether it is inside a word or at its end.",
+          "Inside a word, always say a long ī.",
+          "At a word end after hāʾ, say it only when joining.",
+          "On a stop there, give the hāʾ sukūn and leave the ī out."
+        ],
+        "check": "Joining, you hear a long ī before the next word; stopping, the word ends in a plain h.",
+        "practice": [
+          "Say إِۦلَٰفِهِمْ with both long vowels.",
+          "Join مِّثْلِهِۦ to وَٱدْعُوا۟, then stop on مِّثْلِهِۦ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Leaving the ī out when joining.",
+            "fix": "Stretch it before moving on."
+          }
+        ]
+      }
     },
     {
       "id": "silent-letter",
@@ -368,7 +636,25 @@
         "translit": "yafraḥū bihā",
         "note": "Round zero on the final alif: never pronounced."
       },
-      "source": "p. 19"
+      "source": "p. 19",
+      "deep": {
+        "steps": [
+          "Look for the small round zero over a letter.",
+          "Skip that letter completely: no sound and no length from it.",
+          "Move from the letter before it straight to what follows, stopping or joining."
+        ],
+        "check": "Cover the marked letter with your finger and read: your sound should be exactly the same.",
+        "practice": [
+          "Say يَفْرَحُوا۟ with a stop: yafraḥū.",
+          "Read the table words on p. 19 one by one."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Stretching the marked alif.",
+            "fix": "It adds nothing; the length comes from other letters."
+          }
+        ]
+      }
     },
     {
       "id": "oval-zero",
@@ -387,7 +673,31 @@
         "translit": "qāla ʾana khayrun",
         "note": "Oval zero on the alif of أَنَا: dropped when reading on."
       },
-      "source": "p. 20"
+      "source": "p. 20",
+      "deep": {
+        "steps": [
+          "Look for the tall oval (not round) zero on a final alif.",
+          "Decide first: will I stop here or go on?",
+          "Going on: end the word on a short fatḥah.",
+          "Stopping: say the long ā of the alif."
+        ],
+        "check": "Say the word both ways: the joined one is short at the end, the stopped one is long.",
+        "practice": [
+          "Say أَنَا۠ alone with a stop.",
+          "Join أَنَا۠ خَيْرٌ with a short final a.",
+          "Stop on ٱلظُّنُونَا۠, then read it joined."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Stretching the ā while reading on.",
+            "fix": "Keep it short when joining."
+          },
+          {
+            "wrong": "Confusing it with the round zero.",
+            "fix": "Round: always silent. Oval: read on a stop."
+          }
+        ]
+      }
     },
     {
       "id": "sajdah",
@@ -407,7 +717,40 @@
         "translit": "yasjudūn",
         "note": "The sajdah sign closes the āyah: prostrate after reading it."
       },
-      "source": "p. 22"
+      "source": "p. 22",
+      "deep": {
+        "steps": [
+          "Notice the line over the trigger word so you are ready.",
+          "Recite to the end of the āyah that carries the ۩ sign.",
+          "Perform the prostration.",
+          "Then return to your recitation."
+        ],
+        "check": "You finished the whole āyah before going down.",
+        "practice": [
+          "Find the sign at the end of Al-Aʿrāf 206 and the line over its trigger word."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Prostrating at the lined word before the āyah ends.",
+            "fix": "Finish the āyah first."
+          },
+          {
+            "wrong": "Reading ۩ as a stop sign for meaning.",
+            "fix": "It calls for prostration."
+          }
+        ],
+        "differs": "In the Jaʿfarī (Shia) school the prostration is obligatory at four āyāt only: 32:15, 41:37 (some lists: 41:38), 53:62 and 96:19. Follow your own authority.",
+        "sources": [
+          {
+            "name": "Sayyid al-Sistani, Islamic Laws, obligatory sajdah in the Qurʾān",
+            "url": "https://www.sistani.org/english/book/48/2238/"
+          },
+          {
+            "name": "Al-Islam.org, which verses require an obligatory prostration",
+            "url": "https://al-islam.org/node/106505"
+          }
+        ]
+      }
     },
     {
       "id": "start",
@@ -426,7 +769,27 @@
         "translit": "fid-dunyā wal-ʾākhirati",
         "note": "Āyah 219 ends with لا: do not start at āyah 220."
       },
-      "source": "pp. 32-33"
+      "source": "pp. 32-33",
+      "deep": {
+        "steps": [
+          "Before you begin, find the nearest āyah beginning.",
+          "Look at the end of the āyah before it: a لا there means go further back.",
+          "Look at the first word: a kasrah case ending means it leans on what came before.",
+          "Start where the first words make sense on their own."
+        ],
+        "check": "Imagine a listener who heard nothing before: the opening words should not sound cut off.",
+        "practice": [
+          "Practise on Al-Fātiḥah: which āyāt begin with a kasrah case ending?",
+          "Check Ibrāhīm 1-2 and choose your starting point.",
+          "Check Al-Baqarah 219-220 and choose your starting point."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Opening the Muṣḥaf and starting at the top of the page.",
+            "fix": "Go back to a sound beginning first."
+          }
+        ]
+      }
     },
     {
       "id": "resume",
@@ -445,7 +808,26 @@
         "translit": "alladhīna hum ʿan",
         "note": "After a pause at the end of āyah 4 (with لا), resuming at āyah 5 is fine."
       },
-      "source": "p. 34"
+      "source": "p. 34",
+      "deep": {
+        "steps": [
+          "Remember where you stopped: āyah end, sign, or neither.",
+          "At an āyah end, start the next āyah.",
+          "At a stopping sign, start right after it.",
+          "Anywhere else, decide between continuing and repeating before you speak."
+        ],
+        "check": "The first phrase after your breath makes sense with what you read before.",
+        "practice": [
+          "Stop at each sign on one page and resume from the next word.",
+          "Pause at Al-Māʿūn 4 and resume at āyah 5."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Carrying on from wherever the breath ran out, without thinking.",
+            "fix": "Check the place; if unsure, repeat two or three words."
+          }
+        ]
+      }
     },
     {
       "id": "stop-and-continue",
@@ -464,7 +846,26 @@
         "translit": "tasuʾhum wa ʾin tuṣibkum",
         "note": "Stop after تَسُؤْهُمْ, continue from وَإِن: no sentence is split."
       },
-      "source": "p. 34"
+      "source": "p. 34",
+      "deep": {
+        "steps": [
+          "Understand the sentence first.",
+          "Choose a point where one complete sentence ends.",
+          "Stop in the stopping form and breathe.",
+          "Continue with the very next word."
+        ],
+        "check": "Translate each half on its own: both must still say something true and whole.",
+        "practice": [
+          "Stop after تَسُؤْهُمْ in Āl ʿImrān 120 and go on from وَإِن.",
+          "Explain to yourself why stopping and going on fails at عَلَيْهِمْ in Al-Baqarah 6."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Using it without knowing the meaning.",
+            "fix": "Use stop & repeat instead."
+          }
+        ]
+      }
     },
     {
       "id": "stop-and-repeat",
@@ -482,7 +883,41 @@
         "translit": "wal-fulkil-latī tajrī",
         "note": "Stopped at تَجْرِى: resume from وَٱلْفُلْكِ, two words back."
       },
-      "source": "p. 35"
+      "source": "p. 35",
+      "deep": {
+        "steps": [
+          "When breath runs short, finish the word you are on.",
+          "Stop on it in the stopping form and breathe.",
+          "Go back two or three words to a point that opens the phrase well.",
+          "Read through the word you stopped on and carry on."
+        ],
+        "check": "The repeated words plus what follows sound like one unbroken phrase.",
+        "practice": [
+          "In Al-Baqarah 164, stop on تَجْرِى and restart from وَٱلْفُلْكِ.",
+          "Pick any long āyah, stop at random once, and find the best word to restart from.",
+          "Do it in Āl ʿImrān 181, going back to قَالُوٓا۟."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Stopping in the middle of a word.",
+            "fix": "Always finish the word first."
+          },
+          {
+            "wrong": "Restarting right at a quoted statement.",
+            "fix": "Include the word \"said\" in what you repeat."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed, Al-Waqf (the stop) 1",
+            "url": "https://abouttajweed.com/tajweed-rules/57-al-waqf-the-stop/77-al-waqf-the-stop-1"
+          },
+          {
+            "name": "Darul Uloom Abubakr, Tajweed for Beginners",
+            "url": "https://www.dua.org.za/sites/default/files/publications/A10%20-%20Tajweed%20For%20Beginners%20-%20Digital%20Copy.pdf"
+          }
+        ]
+      }
     },
     {
       "id": "discontinue",
@@ -501,7 +936,26 @@
         "translit": "fa waylul lil-muṣallīn",
         "note": "Āyah end with لا: you may pause, but never end here."
       },
-      "source": "p. 37"
+      "source": "p. 37",
+      "deep": {
+        "steps": [
+          "A few lines before you finish, pick your ending place.",
+          "Choose a point where the topic or sentence is complete, never on a لا.",
+          "Stop on the last word in its stopping form.",
+          "Just stop; add no closing phrase as part of the recitation."
+        ],
+        "check": "Ask: would the last sentence satisfy a listener, or leave them waiting?",
+        "practice": [
+          "Pick the ending point in Al-Māʿūn.",
+          "On your next page, mark two good ending points before reading."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Ending wherever the time runs out.",
+            "fix": "Read on to the end of the sentence."
+          }
+        ]
+      }
     },
     {
       "id": "stop-sukun",
@@ -521,7 +975,43 @@
         "translit": "ar-rasūl",
         "note": "Stopping here: the kasrah becomes sukūn (ar-rasūl)."
       },
-      "source": "p. 37"
+      "source": "p. 37",
+      "deep": {
+        "steps": [
+          "Find the word you are stopping on, and only that word changes.",
+          "Say its last letter at its articulation point.",
+          "Give it no vowel and no n sound of tanwīn.",
+          "Cut the voice, then breathe."
+        ],
+        "check": "Record the word: after the last letter there should be silence, not a faint a, i or u.",
+        "practice": [
+          "Say أَحَدٌ with a stop: aḥad (with its bounce).",
+          "Say نَسْتَعِينُ with a stop: nastaʿīn.",
+          "Read ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ stopping on the last word.",
+          "Read قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ and stop on qāf."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Leaving a half vowel behind.",
+            "fix": "Close the letter cleanly."
+          },
+          {
+            "wrong": "Swallowing the last letter.",
+            "fix": "Drop the vowel, not the letter."
+          }
+        ],
+        "differs": "Other sources also teach two advanced ways of stopping: rawm (a faint part of a ḍammah or kasrah) and ishmām (rounding the lips silently after a ḍammah).",
+        "sources": [
+          {
+            "name": "SurahQuran, The three ways of stopping",
+            "url": "https://surahquran.com/Tajweed/rawam-ishmam-en.html"
+          },
+          {
+            "name": "Darul Uloom Abubakr, Tajweed for Beginners",
+            "url": "https://www.dua.org.za/sites/default/files/publications/A10%20-%20Tajweed%20For%20Beginners%20-%20Digital%20Copy.pdf"
+          }
+        ]
+      }
     },
     {
       "id": "stop-tanwin-fath",
@@ -539,7 +1029,41 @@
         "translit": "qarārā",
         "note": "Tanwīn fatḥ on a stop: a long ā."
       },
-      "source": "pp. 37-38"
+      "source": "pp. 37-38",
+      "deep": {
+        "steps": [
+          "Spot the two fatḥahs on the word you stop at.",
+          "Check it is not a tāʾ marbūṭah.",
+          "Say the letter with one fatḥah and leave out the n.",
+          "Hold the ā for 2 counts, then stop."
+        ],
+        "check": "Your tongue should not touch the gum at the end: if it does, you are still saying the n.",
+        "practice": [
+          "Say مِهَٰدًا: mihādā.",
+          "Read أَلَمْ نَجْعَلِ ٱلْأَرْضَ مِهَٰدًا with the stop.",
+          "Say بِنَآءً with a stop: bināʾā."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Stopping with a bare sukūn.",
+            "fix": "Keep the fatḥah and lengthen it into ā."
+          },
+          {
+            "wrong": "Stretching it far longer than a normal alif.",
+            "fix": "Two counts only."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Saheeh International, An Introduction to Tajweed",
+            "url": "https://dn760101.eu.archive.org/0/items/en-tajweed-sahih-international/en-tajweed-sahih-international.pdf"
+          },
+          {
+            "name": "At-Tahseen, Stopping (waqf) at end of words",
+            "url": "https://attahseen.blogspot.com/2023/05/stoping-waqf-at-end-of-words-tajweed.html"
+          }
+        ]
+      }
     },
     {
       "id": "ta-marbutah",
@@ -559,7 +1083,41 @@
         "translit": "wa raḥmah",
         "note": "ة on a stop: /h/, and no alif for the tanwīn fatḥ."
       },
-      "source": "p. 38"
+      "source": "p. 38",
+      "deep": {
+        "steps": [
+          "Look at the last letter: round with two dots.",
+          "Stopping: replace the t with a light h from the bottom of the throat, with sukūn.",
+          "Let a little breath out so the h is heard.",
+          "Joining: keep the t with its vowel."
+        ],
+        "check": "Hold your palm in front of your mouth: you should feel a soft breath on the stopped h.",
+        "practice": [
+          "Say ٱلْقَارِعَةُ with a stop: al-qāriʿah.",
+          "Say نَّاعِمَةٌ with a stop.",
+          "Read وُجُوهٌ يَوْمَئِذٍ نَّاعِمَةٌ once stopping and once joining to the next āyah."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Dropping the h so the word ends on a bare a.",
+            "fix": "Let the h be heard."
+          },
+          {
+            "wrong": "Adding ā because of its two fatḥahs.",
+            "fix": "No alif on tāʾ marbūṭah; just h."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Saheeh International, An Introduction to Tajweed",
+            "url": "https://dn760101.eu.archive.org/0/items/en-tajweed-sahih-international/en-tajweed-sahih-international.pdf"
+          },
+          {
+            "name": "At-Tahseen, Stopping (waqf) at end of words",
+            "url": "https://attahseen.blogspot.com/2023/05/stoping-waqf-at-end-of-words-tajweed.html"
+          }
+        ]
+      }
     },
     {
       "id": "madd-natural",
@@ -579,7 +1137,68 @@
         "translit": "yaqūlu",
         "note": "wāw with no vowel after ḍammah on the qāf: 2 counts"
       },
-      "source": "pp. 44-48"
+      "source": "pp. 44-48",
+      "deep": {
+        "steps": [
+          "Shape the mouth for the vowel: **alif** mouth open, **wāw** lips rounded, **yāʾ** jaw lowered.",
+          "Let the voice flow out through the mouth, not the nose.",
+          "Hold that one shape without moving until the count ends. An alif stays light or heavy like the letter before it.",
+          "Count **2**: one finger movement per count, the same length as بَ + بَ.",
+          "Keep your count tied to your reading speed: each count lasts as long as one short vowel of yours."
+        ],
+        "check": "Record بَ بَ then بَا: the long one must last as long as the two short ones together. Pinch your nose while holding the vowel: the sound should not change.",
+        "practice": [
+          "بَا بُو بِي: close two fingers, one per count, ten times each.",
+          "نُوحِيهَآ (11:49): three madds in one word, all exactly equal.",
+          "قِيلَ لَهُمْ (2:11): the long yāʾ is twice each short vowel around it.",
+          "Read al-Fātiḥah recorded. Compare every 2-count madd with the others, then with a qāriʾ you follow."
+        ],
+        "mistakes": [
+          {
+            "wrong": "The lips round while saying a long alif, so it drifts towards wāw.",
+            "fix": "Open the mouth and keep the lips out of it until the count ends."
+          },
+          {
+            "wrong": "The jaw stays up on a long yāʾ, so it sounds unclear.",
+            "fix": "Lower the jaw and keep it there for both counts."
+          },
+          {
+            "wrong": "The long vowel hums through the nose, most often the wāw.",
+            "fix": "Send the sound forward through the mouth; test by pinching the nose."
+          },
+          {
+            "wrong": "2 counts in one word, 4 in the next.",
+            "fix": "Set one pace before you start and give every natural madd the same two beats."
+          }
+        ],
+        "differs": "Some teachers advise against counting long madds on the fingers and build the timing from the length of a short vowel instead; the book also calls finger counting less reliable than listening to a shaikh.",
+        "sources": [
+          {
+            "name": "About Tajweed, The empty space in the throat and mouth",
+            "url": "http://abouttajweed.com/tajweed-rules/32-articulation-points-and-articulation-areas-of-the-arabic-letters/20-the-empty-space-in-the-throat-and-mouth"
+          },
+          {
+            "name": "Rania Habib, Avoid Mistakes in Recitation",
+            "url": "https://fajrqurancentre.com/wp-content/uploads/2022/08/Rania-Habib-Avoid-mistakes.pdf"
+          },
+          {
+            "name": "Umm Muhammad, An Introduction to Tajweed (Saheeh International)",
+            "url": "https://archive.org/download/en-tajweed-sahih-international/en-tajweed-sahih-international.pdf"
+          },
+          {
+            "name": "Buruj Academy, Ghunnah (nose-pinch test)",
+            "url": "https://burujacademy.com/blog/ghunnah-and-its-rules-a-complete-guide-for-quran-learners/"
+          },
+          {
+            "name": "About Tajweed, Q&A on timing the vowel count",
+            "url": "https://www.abouttajweed.com/q16050101.htm"
+          },
+          {
+            "name": "Muslim Association of Canada, Tajweed Curriculum, ch. 2 Madd",
+            "url": "https://schools.macnet.ca/alotrojah/wp-content/uploads/sites/10/2019/10/11-Madd-L2A-E.pdf"
+          }
+        ]
+      }
     },
     {
       "id": "lin-no-madd",
@@ -599,7 +1218,50 @@
         "translit": "ʿalayhimu",
         "note": "yāʾ sākinah after fatḥah on the lām: līn letter, no Madd"
       },
-      "source": "pp. 44-60"
+      "source": "pp. 44-60",
+      "deep": {
+        "steps": [
+          "Say the **fatḥah** at its normal short length.",
+          "Go straight from it into the letter: **wāw** by rounding the lips, **yāʾ** with the middle of the tongue and a relaxed jaw.",
+          "Let the sound slide softly, with no force.",
+          "Move on to the next letter without holding any counts."
+        ],
+        "check": "You should hear a short a followed by a soft w or y (aw, ay), never one long flat vowel like the English o in 'go' or a in 'day'.",
+        "practice": [
+          "أَوْ and أَيْ: say each five times, short and soft.",
+          "كَيْفَ (105:1): no beat on the yāʾ while you read on.",
+          "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ (105:1) without stopping.",
+          "Sūrah Quraysh, joining the words, and listen for any stretched līn."
+        ],
+        "mistakes": [
+          {
+            "wrong": "aw turns into a long ō, ay into a long ē.",
+            "fix": "Keep a clean fatḥah, then really move to the wāw or yāʾ."
+          },
+          {
+            "wrong": "The fatḥah is stretched so the word sounds like a madd.",
+            "fix": "Make the fatḥah as short as any other."
+          },
+          {
+            "wrong": "The wāw or yāʾ is pressed hard or made heavy.",
+            "fix": "Keep it light and easy: līn means softness."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed, Leen letters",
+            "url": "https://www.abouttajweed.com/101002.htm"
+          },
+          {
+            "name": "Umm Muhammad, An Introduction to Tajweed (Saheeh International)",
+            "url": "https://archive.org/download/en-tajweed-sahih-international/en-tajweed-sahih-international.pdf"
+          },
+          {
+            "name": "Rania Habib, Avoid Mistakes in Recitation",
+            "url": "https://fajrqurancentre.com/wp-content/uploads/2022/08/Rania-Habib-Avoid-mistakes.pdf"
+          }
+        ]
+      }
     },
     {
       "id": "not-madd-letter",
@@ -617,7 +1279,42 @@
         "translit": "faʿamiyat",
         "note": "the yāʾ carries a fatḥah: no Madd"
       },
-      "source": "p. 48"
+      "source": "p. 48",
+      "deep": {
+        "steps": [
+          "Look at the wāw or yāʾ itself: a vowel or a shaddah on it means it is a consonant.",
+          "For **wāw**, bring the lips to a round and let them go into its vowel.",
+          "For **yāʾ**, lift the middle of the tongue towards the palate and release into its vowel.",
+          "With a shaddah, hold the letter a moment and then release it, without adding a long vowel before or after."
+        ],
+        "check": "You should hear a w or y that starts a syllable (hu-wa, quw-wa), not a vowel being stretched.",
+        "practice": [
+          "وَ يَ: five quick times each.",
+          "كُفُوًا (112:4): kufu-wan, the wāw is a w.",
+          "Say هُوَ reading on (huwa), then stop on it (hū, 2 counts).",
+          "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ (112:4): sort each wāw into madd symbol or consonant."
+        ],
+        "mistakes": [
+          {
+            "wrong": "A voweled wāw or yāʾ is stretched because the vowel before it matches.",
+            "fix": "The letter's own vowel decides: say it short and move on."
+          },
+          {
+            "wrong": "The shaddah is dropped: quwatin.",
+            "fix": "Close on the first half of the doubled wāw before releasing: quw-watin."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Umm Muhammad, An Introduction to Tajweed (Saheeh International)",
+            "url": "https://archive.org/download/en-tajweed-sahih-international/en-tajweed-sahih-international.pdf"
+          },
+          {
+            "name": "al-Jazariyyah translated, with al-Sakhawi's poem on good performance (About Tajweed)",
+            "url": "https://www.abouttajweed.com/downloads/2-al-jazariyyah-poem?download=5%3Aal-jazariyyah-poem-translated-with-some-explanation"
+          }
+        ]
+      }
     },
     {
       "id": "madd-connected",
@@ -637,7 +1334,68 @@
         "translit": "ʿishāʾan",
         "note": "alif and hamzah in one word: 5 counts"
       },
-      "source": "pp. 53-54"
+      "source": "pp. 53-54",
+      "deep": {
+        "steps": [
+          "Spot it: madd letter with ـٓ, then a hamzah inside the same word.",
+          "Set the mouth for the madd letter and start the sound.",
+          "Count **5** evenly, about two and a half natural madds, with the volume and mouth shape unchanged.",
+          "Close the throat cleanly for the hamzah, as a single hamzah, not doubled.",
+          "If the word ends in that hamzah and you stop, let the hamzah be clearly heard after the long vowel."
+        ],
+        "check": "Tap the counts while you record: every connected madd in the passage has the same number of taps, and each one ends in a clean, single hamzah.",
+        "practice": [
+          "بَا held for 2, then 4, then 5, adding one finger per count.",
+          "جَآءَ (110:1), five times with the same length.",
+          "ٱلسَّمَآءُ and أُو۟لَٰٓئِكَ: stop on one, read through the other.",
+          "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ (110:1): compare the 5 with the 2 in إِذَا."
+        ],
+        "mistakes": [
+          {
+            "wrong": "The madd shrinks to 2 or 3 when reading faster.",
+            "fix": "Slow or fast, it stays much longer than your natural madd; recount at your new pace."
+          },
+          {
+            "wrong": "The hamzah after the madd is hit like a doubled letter.",
+            "fix": "Release one light, single hamzah."
+          },
+          {
+            "wrong": "The hamzah disappears when stopping on it.",
+            "fix": "Give it a small, clear push at the stop."
+          }
+        ],
+        "differs": "Other sources allow 4 or 5 counts for Connected Madd, and up to 6 when you stop on a final hamzah.",
+        "sources": [
+          {
+            "name": "al-Jazariyyah translated, with al-Sakhawi's poem on good performance (About Tajweed)",
+            "url": "https://www.abouttajweed.com/downloads/2-al-jazariyyah-poem?download=5%3Aal-jazariyyah-poem-translated-with-some-explanation"
+          },
+          {
+            "name": "Rania Habib, Avoid Mistakes in Recitation",
+            "url": "https://fajrqurancentre.com/wp-content/uploads/2022/08/Rania-Habib-Avoid-mistakes.pdf"
+          },
+          {
+            "name": "About Tajweed, an-Nabr Part 2",
+            "url": "https://www.abouttajweed.com/an-nabr_part_2.htm"
+          },
+          {
+            "name": "Buruj Academy, Nabr in Tajweed",
+            "url": "https://burujacademy.com/blog/nabr-in-tajweed/"
+          },
+          {
+            "name": "Umm Muhammad, An Introduction to Tajweed (Saheeh International)",
+            "url": "https://archive.org/download/en-tajweed-sahih-international/en-tajweed-sahih-international.pdf"
+          },
+          {
+            "name": "Muslim Association of Canada, Tajweed Curriculum, ch. 2 Madd",
+            "url": "https://schools.macnet.ca/alotrojah/wp-content/uploads/sites/10/2019/10/11-Madd-L2A-E.pdf"
+          },
+          {
+            "name": "Dalil al-Itqan, Qawaid al-Madd",
+            "url": "https://alitkaan.com/%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%85%D8%AF/"
+          }
+        ]
+      }
     },
     {
       "id": "madd-disconnected",
@@ -658,7 +1416,48 @@
         "translit": "bimā ʾunzila",
         "note": "alif ends bimā, hamzah starts ʾunzila: 4 counts (or 2)"
       },
-      "source": "pp. 53-55"
+      "source": "pp. 53-55",
+      "deep": {
+        "steps": [
+          "Before you begin, decide your length: the book's **4** (beginners) or 2.",
+          "Spot it: the word ends in a madd letter and the next word starts with a hamzah.",
+          "Hold the vowel for your number of counts, without taking a breath.",
+          "Go straight from the vowel into the hamzah of the next word.",
+          "If you stop on the first word instead, give it only 2 counts."
+        ],
+        "check": "Count every disconnected madd on your recording: they must all have the number you chose at the start.",
+        "practice": [
+          "مَآ أَ: 4 counts, then the hamzah, five times.",
+          "قَالُوٓا۟ أَتَجْعَلُ (2:30): join at 4, then stop on قَالُوا۟ at 2.",
+          "يَٰٓأَيُّهَا ٱلْكَٰفِرُونَ (109:1): 4 on the yā.",
+          "Read 2:4 and keep both disconnected madds equal."
+        ],
+        "mistakes": [
+          {
+            "wrong": "4 in one place, 2 in the next.",
+            "fix": "Choose once and keep it to the end of the sitting."
+          },
+          {
+            "wrong": "Breathing between the madd and the hamzah while still stretching 4.",
+            "fix": "Either join without a breath, or stop and give 2 counts only."
+          }
+        ],
+        "differs": "Other sources say that by the usual route of Ḥafṣ (ash-Shāṭibiyyah) Disconnected Madd is 4 or 5 counts, and that 2 belongs to another route (Ṭayyibat an-Nashr) with its own conditions; ask your teacher before choosing 2.",
+        "sources": [
+          {
+            "name": "Umm Muhammad, An Introduction to Tajweed (Saheeh International)",
+            "url": "https://archive.org/download/en-tajweed-sahih-international/en-tajweed-sahih-international.pdf"
+          },
+          {
+            "name": "Surah Quran, Disjoined Madd",
+            "url": "https://surahquran.com/Tajweed/mad-monfasel-en.html"
+          },
+          {
+            "name": "Muslim Association of Canada, Tajweed Curriculum, ch. 2 Madd",
+            "url": "https://schools.macnet.ca/alotrojah/wp-content/uploads/sites/10/2019/10/11-Madd-L2A-E.pdf"
+          }
+        ]
+      }
     },
     {
       "id": "madd-lazim",
@@ -678,7 +1477,52 @@
         "translit": "aḍ-ḍāllīn",
         "note": "alif before the doubled lām (لّ): 6 counts"
       },
-      "source": "pp. 56-57"
+      "source": "pp. 56-57",
+      "deep": {
+        "steps": [
+          "Spot it: madd letter, then a shaddah or a written sukūn in the same word.",
+          "Open the mouth for the madd letter and take enough breath first.",
+          "Count **6** steadily: three natural madds back to back.",
+          "At the end of the 6, give a slight lift of the voice and close firmly on the first, unvowelled half of the doubled letter.",
+          "Release into its vowel."
+        ],
+        "check": "Your recording has three 'natural madd lengths' of vowel, then a doubled letter you can clearly hear: not a single one.",
+        "practice": [
+          "آ held for 2 + 2 + 2 without a break.",
+          "ٱلصَّآخَّةُ (80:33): 6, then a firm doubled khāʾ.",
+          "جَآءَتِ ٱلطَّآمَّةُ (79:34): 5 on the first madd, 6 on the second.",
+          "Al-Fātiḥah 7, stopping on ٱلضَّآلِّينَ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "The madd is cut short when the shaddah comes.",
+            "fix": "Finish all 6 counts before touching the next letter."
+          },
+          {
+            "wrong": "The doubled letter comes out single (aḍ-ḍālīn).",
+            "fix": "Press on the first half with a small accent before releasing."
+          }
+        ],
+        "differs": "Other sources say that in the question words ءَآللَّهُ, ءَآلْـَٰٔنَ and ءَآلذَّكَرَيْنِ Ḥafṣ may also ease the second hamzah instead of the 6-count madd.",
+        "sources": [
+          {
+            "name": "About Tajweed, an-Nabr Part 2",
+            "url": "https://www.abouttajweed.com/an-nabr_part_2.htm"
+          },
+          {
+            "name": "Buruj Academy, Nabr in Tajweed",
+            "url": "https://burujacademy.com/blog/nabr-in-tajweed/"
+          },
+          {
+            "name": "Madrasat El Quran, Tashil in Hafs",
+            "url": "https://madrasatelquran.com/tashil-in-hafs/"
+          },
+          {
+            "name": "Surah Quran, Rulings of the connecting Hamzah",
+            "url": "https://surahquran.com/Tajweed/hamzat-alwasl-en.html"
+          }
+        ]
+      }
     },
     {
       "id": "madd-temporary",
@@ -698,7 +1542,50 @@
         "translit": "al-ʿālamīn",
         "note": "stop: the yāʾ is before the last letter, 2, 4 or 6 counts"
       },
-      "source": "pp. 57-58"
+      "source": "pp. 57-58",
+      "deep": {
+        "steps": [
+          "Before reciting, choose **2, 4 or 6** for all your stops.",
+          "At the stop, drop the last vowel so the last letter is sākin.",
+          "Stretch the madd letter before it for your number of counts, mouth shape unchanged.",
+          "Then pronounce the last letter clearly and breathe."
+        ],
+        "check": "Read three āyāt that end this way: the three endings on your recording should be the same length.",
+        "practice": [
+          "ـِينْ held for 2, then 4, then 6 to learn the difference.",
+          "ٱلْمُفْلِحُونَ (2:5): stop with your chosen length.",
+          "1:2 to 1:4, stopping on each, same count three times.",
+          "Read one āyah joined (2 counts), then stop on it (your count)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "The length grows and shrinks from āyah to āyah.",
+            "fix": "Fix the number before the first āyah and count it every time."
+          },
+          {
+            "wrong": "The last letter is swallowed after the long vowel.",
+            "fix": "Finish the vowel, then make the letter itself."
+          },
+          {
+            "wrong": "4 or 6 is given while reading on.",
+            "fix": "No stop, no temporary madd: 2 counts."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Umm Muhammad, An Introduction to Tajweed (Saheeh International)",
+            "url": "https://archive.org/download/en-tajweed-sahih-international/en-tajweed-sahih-international.pdf"
+          },
+          {
+            "name": "About Tajweed, The Mudood (Lengthenings) Part 7",
+            "url": "https://www.abouttajweed.com/tajweed-rules/49-the-mudood-the-lengthenings/108-the-mudood-lengthenings-part-7"
+          },
+          {
+            "name": "Dalil al-Itqan, Qawaid al-Madd",
+            "url": "https://alitkaan.com/%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%85%D8%AF/"
+          }
+        ]
+      }
     },
     {
       "id": "madd-symbol-between",
@@ -717,7 +1604,41 @@
         "translit": "lahū rabbuhū",
         "note": "small wāw, no hamzah next: 2 counts when you read on"
       },
-      "source": "pp. 58-59"
+      "source": "pp. 58-59",
+      "deep": {
+        "steps": [
+          "Find the small wāw or yāʾ at the end of the word with **no** ـٓ on it.",
+          "Reading on: after the hāʾ, round the lips (wāw) or lower the jaw (yāʾ) and hold **2** counts.",
+          "Go into the next word without a break.",
+          "Stopping here: leave the small letter out and end on a sākin hāʾ."
+        ],
+        "check": "Joined, you hear hū or hī as long as any natural madd; stopped, you hear only a breathy h at the end.",
+        "practice": [
+          "لَهُۥ: once joined (lahū), once stopped (lah).",
+          "لَّهُۥ كُفُوًا (112:4): 2 counts, join.",
+          "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ (112:4) without stopping."
+        ],
+        "mistakes": [
+          {
+            "wrong": "The small letter is rushed, so it sounds like a plain ḍammah.",
+            "fix": "Give it the full two counts when joining."
+          },
+          {
+            "wrong": "It is still said at a stop: lahū.",
+            "fix": "Drop it at a stop: lah."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Umm Muhammad, An Introduction to Tajweed (Saheeh International)",
+            "url": "https://archive.org/download/en-tajweed-sahih-international/en-tajweed-sahih-international.pdf"
+          },
+          {
+            "name": "Learn Quran Tajweed, Ha al-Kinayah",
+            "url": "https://learnqurantajweed.com/blog/ha-al-kinayah-damir/"
+          }
+        ]
+      }
     },
     {
       "id": "madd-symbol-hamzah",
@@ -736,7 +1657,46 @@
         "translit": "rabbuhū ʾaslim",
         "note": "small wāw with ـٓ before ʾaslim: 2 or 4 counts when you read on"
       },
-      "source": "pp. 58-59"
+      "source": "pp. 58-59",
+      "deep": {
+        "steps": [
+          "Find the small wāw or yāʾ carrying ـٓ, with a hamzah opening the next word.",
+          "Use the same number you chose for Disconnected Madd: the book's 2 or 4.",
+          "Hold the ū or ī for that count, then go straight into the hamzah.",
+          "Stopping on the word: drop the small letter and end on a sākin hāʾ."
+        ],
+        "check": "On your recording this madd matches your disconnected madds; at a stop there is no long vowel at all.",
+        "practice": [
+          "ـهُ then أَ: hold 4 counts between them.",
+          "مَالَهُۥٓ أَخْلَدَهُۥ (104:3): join, then stop on مَالَهُ.",
+          "104:3 joined to 104:4, checking each small letter."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Given 5 or 6 counts, like a Connected Madd.",
+            "fix": "Treat it as part of your disconnected choice."
+          },
+          {
+            "wrong": "Still pronounced when stopping.",
+            "fix": "Stop on a bare hāʾ."
+          }
+        ],
+        "differs": "Other sources give this madd 4 or 5 counts by the usual route of Ḥafṣ, the same as their Disconnected Madd.",
+        "sources": [
+          {
+            "name": "Umm Muhammad, An Introduction to Tajweed (Saheeh International)",
+            "url": "https://archive.org/download/en-tajweed-sahih-international/en-tajweed-sahih-international.pdf"
+          },
+          {
+            "name": "Learn Quran Tajweed, Ha al-Kinayah",
+            "url": "https://learnqurantajweed.com/blog/ha-al-kinayah-damir/"
+          },
+          {
+            "name": "Surah Quran, Disjoined Madd",
+            "url": "https://surahquran.com/Tajweed/mad-monfasel-en.html"
+          }
+        ]
+      }
     },
     {
       "id": "madd-lin",
@@ -754,7 +1714,55 @@
         "translit": "quraysh",
         "note": "stop: yāʾ sākinah after fatḥah, before the last letter: 2, 4 or 6 counts"
       },
-      "source": "p. 60"
+      "source": "p. 60",
+      "deep": {
+        "steps": [
+          "Only when stopping: the līn letter is the one before last.",
+          "Drop the last vowel.",
+          "Say a short fatḥah, move into the wāw or yāʾ, and stretch **that letter**, not the fatḥah: 2, 4 or 6.",
+          "Close with the last letter clearly."
+        ],
+        "check": "You hear a quick a, then a long soft w or y, then the last letter. A long ā, ō or ē means the stretch is in the wrong place.",
+        "practice": [
+          "بَيْ and خَوْ: hold the second sound for 2, 4, 6.",
+          "ٱلْبَيْتِ (106:3): stop.",
+          "خَوْفٍ (106:4): stop.",
+          "Sūrah Quraysh stopping on every āyah, with one length."
+        ],
+        "mistakes": [
+          {
+            "wrong": "The fatḥah is stretched: baaayt.",
+            "fix": "Cut the fatḥah short and lengthen on the yāʾ."
+          },
+          {
+            "wrong": "aw becomes a long ō.",
+            "fix": "Round the lips into a real wāw and hold that."
+          }
+        ],
+        "differs": "Other sources add that in one recitation the līn stop should not be longer than your Temporary Madd stop.",
+        "sources": [
+          {
+            "name": "About Tajweed, Leen letters",
+            "url": "https://www.abouttajweed.com/101002.htm"
+          },
+          {
+            "name": "About Tajweed, The Mudood (Lengthenings) Part 7",
+            "url": "https://www.abouttajweed.com/tajweed-rules/49-the-mudood-the-lengthenings/108-the-mudood-lengthenings-part-7"
+          },
+          {
+            "name": "Dalil al-Itqan, Qawaid al-Madd",
+            "url": "https://alitkaan.com/%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%85%D8%AF/"
+          },
+          {
+            "name": "Umm Muhammad, An Introduction to Tajweed (Saheeh International)",
+            "url": "https://archive.org/download/en-tajweed-sahih-international/en-tajweed-sahih-international.pdf"
+          },
+          {
+            "name": "Muslim Association of Canada, Tajweed Curriculum, ch. 2 Madd",
+            "url": "https://schools.macnet.ca/alotrojah/wp-content/uploads/sites/10/2019/10/11-Madd-L2A-E.pdf"
+          }
+        ]
+      }
     },
     {
       "id": "hamzat-qat",
@@ -775,7 +1783,71 @@
         "note": "Hamzah with fatḥah on the alif (أَ): said even after إِذَآ."
       },
       "mistake": "Do not drop it when reading on, as you drop Hamzat al-Waṣl. And do not confuse hamzah, a consonant, with alif, a long vowel (Madd letter).",
-      "source": "pp. 66-67"
+      "source": "pp. 66-67",
+      "deep": {
+        "steps": [
+          "Close the vocal cords completely, deep at the bottom of the throat, so no air passes.",
+          "Release straight into the vowel.",
+          "For a sākin hamzah, close and stop there for a moment, with no bounce, then go on.",
+          "Keep it light: the back of the tongue stays down."
+        ],
+        "check": "Say أَأْ: the sound must be cut off sharply at the throat, with no breath, echo or bounce after it.",
+        "practice": [
+          "أَ إِ أُ, then أَأْ.",
+          "بِئْسَ, then مَأْوَىٰهُمْ: a clean stop in the middle.",
+          "ءَأَنتُمْ (79:27): two separate, full hamzahs.",
+          "2:6, reading slowly and hearing every hamzah."
+        ],
+        "mistakes": [
+          {
+            "wrong": "A sākin hamzah is softened into a long vowel or dropped.",
+            "fix": "Shut the throat fully before moving on."
+          },
+          {
+            "wrong": "It is bounced like a qalqalah letter.",
+            "fix": "Stop and go; only the letters of قُطْبُ جَدٍّ bounce."
+          },
+          {
+            "wrong": "It is forced, like a cough, or made heavy.",
+            "fix": "Use a small, clean closure."
+          }
+        ],
+        "differs": "Other sources name one word where Ḥafṣ eases a hamzah: in ءَا۬عْجَمِىٌّ (41:44) the second is said lightly, between a hamzah and an alif.",
+        "sources": [
+          {
+            "name": "Umm Muhammad, An Introduction to Tajweed (Saheeh International)",
+            "url": "https://archive.org/download/en-tajweed-sahih-international/en-tajweed-sahih-international.pdf"
+          },
+          {
+            "name": "Rania Habib, Avoid Mistakes in Recitation",
+            "url": "https://fajrqurancentre.com/wp-content/uploads/2022/08/Rania-Habib-Avoid-mistakes.pdf"
+          },
+          {
+            "name": "Learn Quran Tajweed, Throat letters",
+            "url": "https://learnqurantajweed.com/blog/throat-letters-in-tajweed/"
+          },
+          {
+            "name": "About Tajweed, Characteristics of the letters Part 3",
+            "url": "https://www.abouttajweed.com/tajweed-rules/52-the-characteristics-of-the-arabic-letters/51-the-characteristics-of-the-letters-part-3-ash-shiddah-at-tawassit-ar-rakhaawah"
+          },
+          {
+            "name": "al-Jazariyyah translated, with al-Sakhawi's poem on good performance (About Tajweed)",
+            "url": "https://www.abouttajweed.com/downloads/2-al-jazariyyah-poem?download=5%3Aal-jazariyyah-poem-translated-with-some-explanation"
+          },
+          {
+            "name": "About Tajweed, Q&A on easing in 41:44",
+            "url": "https://www.abouttajweed.com/210105.htm"
+          },
+          {
+            "name": "Surah Quran, Rulings of the connecting Hamzah",
+            "url": "https://surahquran.com/Tajweed/hamzat-alwasl-en.html"
+          },
+          {
+            "name": "Madrasat El Quran, Tashil in Hafs",
+            "url": "https://madrasatelquran.com/tashil-in-hafs/"
+          }
+        ]
+      }
     },
     {
       "id": "hamzat-wasl",
@@ -796,7 +1868,32 @@
         "note": "ٱ at the start of ٱذْكُرُوا۟, reading on from إِسْرَٰٓءِيلَ: dropped."
       },
       "mistake": "Do not pronounce ٱ in the middle of your recitation; the starting vowels apply only when you start at the word. With a Sun Lām both the ٱ and the lām drop: māliki yawmi-d-dīn (p. 79).",
-      "source": "pp. 67-68"
+      "source": "pp. 67-68",
+      "deep": {
+        "steps": [
+          "Find the ٱ and ask: am I starting here, or coming from a word before?",
+          "Coming from before: keep the last vowel of that word ready.",
+          "Slide from that vowel straight to the letter after ٱ, with no catch in the throat.",
+          "Starting here: say a full hamzah with the start vowel."
+        ],
+        "check": "Say the two words joined: there is no break or throat click between them.",
+        "practice": [
+          "وَٱ: wal-, not wa-al.",
+          "رَبِّكَ ٱلَّذِى (96:1): rabbika-lladhī.",
+          "ٱقْرَأْ بِٱسْمِ رَبِّكَ (96:1): start with a hamzah, then drop the second ٱ.",
+          "1:6 and 1:7: read once stopping, once joined, and name each ٱ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "A hamzah is said in mid-reading: bi-ismi.",
+            "fix": "Jump from bi to the sīn: bismi."
+          },
+          {
+            "wrong": "The voice stops before ٱ to make it easier.",
+            "fix": "Keep one breath and link the vowel to the next letter."
+          }
+        ]
+      }
     },
     {
       "id": "wasl-start-fathah",
@@ -814,7 +1911,31 @@
         "note": "Started as اَلْبَيْتَ: the article takes fatḥah."
       },
       "mistake": "Do not give the article the kasrah of the four nouns (ism, ibn, imraʾah, ithnān); and when reading on, the ٱ is dropped, so no vowel is said at all.",
-      "source": "p. 68"
+      "source": "p. 68",
+      "deep": {
+        "steps": [
+          "Check you are really starting at this word.",
+          "See the article ٱلْ (also ٱلَّذِى and ٱللَّه).",
+          "Open with a clear hamzah and **fatḥah**.",
+          "Then treat the lām: clear (al-) or merged (aṣ-, ash-)."
+        ],
+        "check": "The first sound is a short a from a hamzah, neither stretched nor i.",
+        "practice": [
+          "أَلْ, أَصْ: moon and sun openings.",
+          "Start at ٱلْقَارِعَةُ (101:1).",
+          "Start at ٱلنَّاسُ and ٱلَّذِى, then join each to the word before it."
+        ],
+        "mistakes": [
+          {
+            "wrong": "The fatḥah is stretched: āl-.",
+            "fix": "Keep it short."
+          },
+          {
+            "wrong": "The hamzah is kept when joining.",
+            "fix": "It belongs only to a start."
+          }
+        ]
+      }
     },
     {
       "id": "wasl-start-kasrah",
@@ -832,7 +1953,55 @@
         "note": "Verb: 3rd letter دِ has kasrah, so start with kasrah."
       },
       "mistake": "For the five exception verbs, do not follow the ḍammah on the 3rd letter; verbal nouns take kasrah, not the fatḥah of ٱلْ. Knowing a start vowel is no permission to restart anywhere: the book gives it for necessity or a teacher's test (p. 70).",
-      "source": "pp. 68-70"
+      "source": "pp. 68-70",
+      "deep": {
+        "steps": [
+          "Check you are really starting here.",
+          "Run the test: one of the listed nouns, a verbal noun, one of the five verbs, or a verb with fatḥah or kasrah on letter 3.",
+          "Open with a hamzah and a short **kasrah**, lowering the jaw.",
+          "Continue into the next letter at once."
+        ],
+        "check": "The opening is a short i, not a long ī and not a.",
+        "practice": [
+          "إِضْ, إِسْ: short and crisp.",
+          "Start at ٱضْرِب (2:60).",
+          "Start at ٱرْجِعِىٓ (89:28).",
+          "Start at ٱمْرَأَتُ, ٱسْتِغْفَارُ and ٱبْنُوا۟, saying why each takes kasrah."
+        ],
+        "mistakes": [
+          {
+            "wrong": "ḍammah is used for ٱمْشُوا۟ and its group.",
+            "fix": "They are the five exceptions: kasrah."
+          },
+          {
+            "wrong": "ٱئْتُونِى is started with two hamzahs.",
+            "fix": "Say one hamzah and a long ī (ʾītūnī); ask your teacher to check it."
+          }
+        ],
+        "differs": "Other sources count seven nouns with kasrah, adding forms such as ibnat, imruʾ and ithnatān to the book's four; and when you start at ٱئْتُونِى or ٱئْتُوا۟, the sākin hamzah is said as a long ī.",
+        "sources": [
+          {
+            "name": "About Tajweed, Hamzah al-Wasl Lesson 3",
+            "url": "https://www.abouttajweed.com/tajweed-rules/56-hamzah-al-wasl/71-hamzah-al-wasl-lesson-3"
+          },
+          {
+            "name": "Muslim Association of Canada, Tajweed Curriculum, ch. 2 Madd",
+            "url": "https://schools.macnet.ca/alotrojah/wp-content/uploads/sites/10/2019/10/11-Madd-L2A-E.pdf"
+          },
+          {
+            "name": "About Tajweed, Hamzah al-Wasl Lesson 5",
+            "url": "https://abouttajweed.com/tajweed-rules/56-hamzah-al-wasl/73-hamzah-al-wasl-lesson-5"
+          },
+          {
+            "name": "Surah Quran, Rulings of the connecting Hamzah",
+            "url": "https://surahquran.com/Tajweed/hamzat-alwasl-en.html"
+          },
+          {
+            "name": "Dalil al-Itqan, Hamzat al-Wasl",
+            "url": "https://sites.google.com/view/alitkaan/%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%B9%D8%A7%D9%85%D8%A9/%D9%87%D9%85%D8%B2%D8%A9-%D8%A7%D9%84%D9%88%D8%B5%D9%84"
+          }
+        ]
+      }
     },
     {
       "id": "wasl-start-dammah",
@@ -850,7 +2019,43 @@
         "note": "Verb: ٱ (1), د (2), عُ (3) has ḍammah, so start with ḍammah."
       },
       "mistake": "Count from ٱ itself, not from the first written vowel. Check the five exception verbs before choosing ḍammah. The starting vowel is for when you must start there, not permission to restart mid-āyah (p. 70).",
-      "source": "pp. 69-70"
+      "source": "pp. 69-70",
+      "deep": {
+        "steps": [
+          "Check you are really starting here and the word is a verb.",
+          "Count ٱ as letter 1 and find the vowel on letter 3: ḍammah.",
+          "Make sure it is not one of the five exception verbs.",
+          "Round the lips and open with a hamzah and a short **ḍammah**."
+        ],
+        "check": "Your lips are round from the first sound, and the u is short.",
+        "practice": [
+          "أُعْ, أُتْ: short and round.",
+          "Start at ٱعْبُدُوا۟ (2:21).",
+          "Start at ٱتْلُ (29:45).",
+          "Give the start of ٱدْعُ, ٱمْشُوا۟ and ٱنظُرْ and say why one differs."
+        ],
+        "mistakes": [
+          {
+            "wrong": "The u is stretched into ū.",
+            "fix": "One count only."
+          },
+          {
+            "wrong": "Kasrah is used by habit.",
+            "fix": "Look at letter 3 first."
+          }
+        ],
+        "differs": "Other sources add that when you start at ٱؤْتُمِنَ (2:283), its sākin hamzah is said as a long ū: ʾūtumina.",
+        "sources": [
+          {
+            "name": "Muslim Association of Canada, Tajweed Curriculum, ch. 2 Madd",
+            "url": "https://schools.macnet.ca/alotrojah/wp-content/uploads/sites/10/2019/10/11-Madd-L2A-E.pdf"
+          },
+          {
+            "name": "Dalil al-Itqan, Hamzat al-Wasl",
+            "url": "https://sites.google.com/view/alitkaan/%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%B9%D8%A7%D9%85%D8%A9/%D9%87%D9%85%D8%B2%D8%A9-%D8%A7%D9%84%D9%88%D8%B5%D9%84"
+          }
+        ]
+      }
     },
     {
       "id": "lam-qamariyyah",
@@ -871,7 +2076,42 @@
         "note": "Lām with sukūn before ك, a moon letter: the lām is heard."
       },
       "mistake": "Reading on, the ٱ still drops but the lām stays: aʿṭaynāka-l-kawthar. A prefix such as بِ or وَ does not change the rule; look only at the letter after the lām.",
-      "source": "pp. 76-78"
+      "source": "pp. 76-78",
+      "deep": {
+        "steps": [
+          "Find ٱلْ and look at the letter after the lām. A sukūn on the lām and no shaddah next means the lām is said.",
+          "Put the tip and front edges of your tongue against the gum behind your upper front teeth.",
+          "Say a light lām, as in 'list', with no vowel after it.",
+          "Move straight into the next letter and give that letter its normal single length."
+        ],
+        "check": "Record **al-qamar**. You should hear one clear l, then q. If the q sounds doubled, or you hear 'a-qamar', the lām was lost.",
+        "practice": [
+          "Sound: al, al, al. The tongue reaches the gum and the voice stays thin.",
+          "Word: ٱلْفَجْرِ (al-fajr).",
+          "Phrase: وَٱلْعَصْرِ (wa-l-ʿaṣr).",
+          "Verse: ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Treating it like a Sun Lām and doubling the next letter.",
+            "fix": "Check the writing: sukūn on the lām, no shaddah after it."
+          },
+          {
+            "wrong": "Making the lām dark and heavy, like 'luck'.",
+            "fix": "Keep it light. Only the lām of ٱللَّه is ever heavy."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Common Tajweed Errors",
+            "url": "https://www.abouttajweed.com/tajweed-basics/common-tajweed-errors"
+          },
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/176"
+          }
+        ]
+      }
     },
     {
       "id": "lam-shamsiyyah",
@@ -892,7 +2132,36 @@
         "note": "Bare lām before صَّ, a sun letter with shaddah: the lām is silent."
       },
       "mistake": "Do not sound the lām before a letter with shaddah. Reading on, both the ٱ and the lām drop: māliki yawmi-d-dīn, wa-sh-shamsi (p. 79).",
-      "source": "pp. 77-79"
+      "source": "pp. 77-79",
+      "deep": {
+        "steps": [
+          "Find ٱلْ with a bare lām and a shaddah on the next letter.",
+          "Do not make any lām. Go from the vowel before it straight to the next letter's place.",
+          "Lean on that letter once, then release it with its vowel: one doubled letter, not two taps.",
+          "If the doubled letter is ن, hold its ghunnah for 2 counts, as for every نّ."
+        ],
+        "check": "Say it slowly. Your tongue should go only to the place of the doubled letter, with no l on the way. With ر or ص you can feel this clearly.",
+        "practice": [
+          "Sound: ash-sha, ar-ra, ad-da.",
+          "Word: ٱلرَّحْمَٰنُ (ar-raḥmān).",
+          "Phrase: وَٱلنَّاسِ (wa-n-nās), with ghunnah on the نّ.",
+          "Verse: أَلْهَىٰكُمُ ٱلتَّكَاثُرُ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "A half-said lām before the doubled letter ('al-shams').",
+            "fix": "Say only the second word part slowly: ash-shams. No l at all."
+          },
+          {
+            "wrong": "Dropping the lām but also losing the shaddah ('a-shams').",
+            "fix": "Hold the letter long enough to hear it doubled."
+          },
+          {
+            "wrong": "Saying ٱلنَّاسِ with a quick n and no ghunnah.",
+            "fix": "The sun letter is نّ here: give it the full 2 counts."
+          }
+        ]
+      }
     },
     {
       "id": "lam-allah-heavy",
@@ -911,7 +2180,63 @@
         "note": "Fatḥah on the ق before it: heavy lām."
       },
       "mistake": "Decide by the vowel before the lām, not by the word alone: the Honored Word is not always heavy. Every other lām in the Qurʾān stays light (p. 141).",
-      "source": "pp. 80-81"
+      "source": "pp. 80-81",
+      "deep": {
+        "steps": [
+          "Look at the vowel just before ٱللَّه: fatḥah or ḍammah (or you are starting here) means heavy.",
+          "Put the tongue in the lām position and raise the back of the tongue towards the roof of the mouth.",
+          "Hold the doubled lām so the mouth fills with the sound, and keep the same fullness through the long a.",
+          "Leave the lips relaxed; do not push them forward.",
+          "Make only the lām heavy: a normally light letter next to it, such as the ن of إِنَّ or the final هـ, stays light."
+        ],
+        "check": "Alternate **bi-llāh** and **qāla-llāh**. The second should sound fuller from the lām and the ā, while your lips look the same in a mirror.",
+        "practice": [
+          "Sound: light la, then heavy lla, five times each.",
+          "Compare: لِلَّهِ is light; ٱللَّهُ at a start is heavy.",
+          "Phrase: نَصْرُ ٱللَّهِ (naṣru-llāhi).",
+          "Phrase: قَالَ ٱللَّهُ (qāla-llāhu)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Rounding or pushing the lips forward to make it sound heavy.",
+            "fix": "Lips do nothing for heaviness; lift the back of the tongue instead."
+          },
+          {
+            "wrong": "Letting the heaviness spread to the letter before or to the هـ.",
+            "fix": "Say the letter before light, switch for the lām, then go thin again on the هـ."
+          },
+          {
+            "wrong": "A heavy lām but a thin long ā after it.",
+            "fix": "Keep the back of the tongue up until the ā ends."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al-Mīzān fī Aḥkām Tajwīd al-Qurʾān, rules of lām",
+            "url": "https://shamela.ws/book/38104/92"
+          },
+          {
+            "name": "Eilaf101, Tafkhim and Tarqiq Rules",
+            "url": "https://eilaf101.com/tafkhim-and-tarqiq-rules/"
+          },
+          {
+            "name": "Alukah, al-Kanz al-Mufīd fī ʿIlm al-Tajwīd",
+            "url": "https://www.alukah.net/sharia/0/66402/"
+          },
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Tafkheem and Tarqeeq part 2",
+            "url": "https://www.abouttajweed.com/tajweed-rules/53-tafkheem-and-tarqeeq/58-tafkheem-and-tarqeeq-part-2"
+          },
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/203"
+          },
+          {
+            "name": "Kayfa taqraʾ al-Qurʾān (Qālūn guide), note on the lām of the Honored Word",
+            "url": "https://shamela.ws/book/38033/42"
+          }
+        ]
+      }
     },
     {
       "id": "lam-allah-light",
@@ -930,7 +2255,46 @@
         "note": "Kasrah on the د before it: light lām."
       },
       "mistake": "These rules apply only when you read on into ٱللَّه. If you start at ٱللَّه after a pause, the kasrah or tanwīn before it no longer counts and the lām is heavy (p. 82).",
-      "source": "pp. 81-82"
+      "source": "pp. 81-82",
+      "deep": {
+        "steps": [
+          "Look at the sound just before ٱللَّه: kasrah or tanwīn, and you are reading on, means light.",
+          "Put the tip of the tongue on the gum behind the upper front teeth and keep the back of the tongue low.",
+          "Say a thin doubled lām, then a thin long ā.",
+          "If you stopped before ٱللَّه and start there again, switch to the heavy lām."
+        ],
+        "check": "**lillāhi** should have the same thin l as 'list' from start to end. If the ā sounds like the vowel in 'law', the back of your tongue rose.",
+        "practice": [
+          "Sound: li-lla, bi-lla.",
+          "Word: لِلَّهِ (lillāhi).",
+          "Phrase: أَفِى ٱللَّهِ (ʾa-fi-llāhi).",
+          "Phrase: قُلِ ٱللَّهُمَّ (quli-llāhumma)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Saying every ٱللَّه heavy out of habit.",
+            "fix": "Stop on the word before, find its vowel, then join."
+          },
+          {
+            "wrong": "A thin lām followed by a full, dark ā.",
+            "fix": "Keep the back of the tongue low until the ā ends; the ā copies the lām."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Tafkheem and Tarqeeq part 2",
+            "url": "https://www.abouttajweed.com/tajweed-rules/53-tafkheem-and-tarqeeq/58-tafkheem-and-tarqeeq-part-2"
+          },
+          {
+            "name": "Al-Mīzān fī Aḥkām Tajwīd al-Qurʾān, rules of lām",
+            "url": "https://shamela.ws/book/38104/92"
+          },
+          {
+            "name": "Eilaf101, Tafkhim and Tarqiq Rules",
+            "url": "https://eilaf101.com/tafkhim-and-tarqiq-rules/"
+          }
+        ]
+      }
     },
     {
       "id": "izhar",
@@ -951,7 +2315,54 @@
         "note": "Nūn sākinah before أ, a throat letter."
       },
       "mistake": "Do not add ghunnah or merge the nūn: the throat letters are too far from the tongue tip (p. 89). In an Arabic Muṣḥaf, a bare ن or staggered tanwīn marks are never Iẓhār (p. 90); Urdu/Turkish Muṣḥafs do not show this difference.",
-      "source": "pp. 89-90"
+      "source": "pp. 89-90",
+      "deep": {
+        "steps": [
+          "Spot a throat letter after the nūn or tanwīn.",
+          "Touch the gum behind the upper front teeth with the tongue tip and say a normal n.",
+          "Keep its natural nasal sound short: do not hold it.",
+          "Go straight to the throat letter, with no gap, pause or bounce."
+        ],
+        "check": "Say **min khayr** with the same nasal length as the n in the English 'ten'. If you can count '1, 2' on the n, you held it too long. If you hear a tiny vowel ('mine'), you bounced it.",
+        "practice": [
+          "Sound: an ʾa, an ha, an ʿa, an ḥa, an gha, an kha.",
+          "Word: أَنْعَمْتَ (ʾanʿamta).",
+          "Phrase: مِّنْ خَوْفٍۭ (min khawf).",
+          "Verse: فَصَلِّ لِرَبِّكَ وَٱنْحَرْ (wa-nḥar)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Holding the nasal sound, most often before غ and خ.",
+            "fix": "Release the tongue into the throat letter at once."
+          },
+          {
+            "wrong": "Bouncing the nūn to make it clear ('anaʿamta').",
+            "fix": "Hold the sukūn still; the nūn is not a Qalqalah letter."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Fatḥ Rabb al-Bariyyah, commentary on al-Jazariyyah",
+            "url": "https://shamela.ws/book/21580/43"
+          },
+          {
+            "name": "Maryam al-Balushi (teacher), lesson summary: mistakes in the nūn and mīm sākinah rules",
+            "url": "https://www.omanedusvc.om/2022/01/blog-post_66.html"
+          },
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/71"
+          },
+          {
+            "name": "ʿAbd al-Fattāḥ al-Marṣafī, Hidāyat al-Qārī ilā Tajwīd Kalām al-Bārī",
+            "url": "https://shamela.ws/book/22869/134"
+          },
+          {
+            "name": "Fatḥ Rabb al-Bariyyah, commentary on al-Jazariyyah",
+            "url": "https://shamela.ws/book/21580/33"
+          }
+        ]
+      }
     },
     {
       "id": "idgham-ghunnah",
@@ -972,7 +2383,62 @@
         "note": "Nūn sākinah at the end of مَن before ي of the next word."
       },
       "mistake": "Merge only when you link the two words; if you stop on the first word there is nothing to merge (p. 92). Do not hold a ghunnah before ل or ر: that is Idghām without ghunnah.",
-      "source": "pp. 91-93"
+      "source": "pp. 91-93",
+      "deep": {
+        "steps": [
+          "Check that ي ن م و starts the **next** word and that you are not stopping between them.",
+          "Leave the nūn out: from the vowel go straight to the next letter's place (for م close the lips).",
+          "Stay on that letter and let the sound run through the nose for 2 counts.",
+          "Release into the vowel of the next letter."
+        ],
+        "check": "Pinch your nose during the held sound: it should be cut off or clearly change. The tongue should move only once, to the second letter.",
+        "practice": [
+          "Sound: an-na, am-ma with a 2-count hum.",
+          "Phrase: مِن وَاقٍ (miw-wāq).",
+          "Phrase: خَيْرًا يَرَهُۥ (khayray-yarah).",
+          "Verse: فِى جِيدِهَا حَبْلٌ مِّن مَّسَدٍۭ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Saying a clear n and then the next letter ('min wāq').",
+            "fix": "Do not let the tongue tip touch for an n before و or ي."
+          },
+          {
+            "wrong": "Cutting the ghunnah short.",
+            "fix": "Count two finger movements before releasing."
+          },
+          {
+            "wrong": "Merging the letter name ن into وَ when joining يسٓ to the next verse.",
+            "fix": "Ḥafṣ reads this nūn clearly there, and likewise in نٓ وَٱلْقَلَمِ."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Fatḥ Rabb al-Bariyyah, commentary on al-Jazariyyah",
+            "url": "https://shamela.ws/book/21580/44"
+          },
+          {
+            "name": "ʿAbd al-Fattāḥ al-Marṣafī, Hidāyat al-Qārī ilā Tajwīd Kalām al-Bārī",
+            "url": "https://shamela.ws/book/22869/136"
+          },
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Ranks of the ghunnah",
+            "url": "https://www.abouttajweed.com/tajweed-rules/46-the-ghunnah-and-its-ranks/30-ranks-of-the-ghunnah"
+          },
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/91"
+          },
+          {
+            "name": "ʿAbd al-Fattāḥ al-Marṣafī, Hidāyat al-Qārī ilā Tajwīd Kalām al-Bārī",
+            "url": "https://shamela.ws/book/22869/139"
+          },
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Exceptions to idghaam",
+            "url": "https://www.abouttajweed.com/tajweed-rules/47-the-noon-saakinah-and-tanween/38-exceptions-to-the-idghaam-rule-of-the-noon-saakinah"
+          }
+        ]
+      }
     },
     {
       "id": "idgham-no-ghunnah",
@@ -993,7 +2459,50 @@
         "note": "Nūn sākinah before رَّ: merged, no ghunnah."
       },
       "mistake": "No ghunnah here: do not hold a nasal sound before the لّ or رّ as you would before ي ن م و.",
-      "source": "p. 93"
+      "source": "p. 93",
+      "deep": {
+        "steps": [
+          "Check for ل or ر at the start of the next word, while reading on.",
+          "Remove the nūn completely: no n and no hum.",
+          "Go straight to the lām or rāʾ and lean on it once, as a letter with shaddah.",
+          "Release it with its vowel at once; do not stretch it."
+        ],
+        "check": "Pinch your nose while saying the doubled letter: nothing should change. Say **mir rabbika** and **ya rabbi**: the rr should sound the same.",
+        "practice": [
+          "Sound: al-la, ar-ra.",
+          "Phrase: مِّن لَّدُنْهُ (mil ladunhu).",
+          "Phrase: غَفُورٌ رَّحِيمٌ (ghafūrur raḥīm).",
+          "Verse: وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Humming through the nose as if the letter were و or م.",
+            "fix": "Shorten the doubled letter and keep the air in the mouth."
+          },
+          {
+            "wrong": "Saying a small n first, then ل or ر.",
+            "fix": "Aim the tongue at the lām or rāʾ from the start."
+          }
+        ],
+        "sources": [
+          {
+            "name": "ʿAbd al-Fattāḥ al-Marṣafī, Hidāyat al-Qārī ilā Tajwīd Kalām al-Bārī",
+            "url": "https://shamela.ws/book/22869/153"
+          },
+          {
+            "name": "Fatḥ Rabb al-Bariyyah, commentary on al-Jazariyyah",
+            "url": "https://shamela.ws/book/21580/44"
+          },
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Ranks of the ghunnah",
+            "url": "https://www.abouttajweed.com/tajweed-rules/46-the-ghunnah-and-its-ranks/30-ranks-of-the-ghunnah"
+          },
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/91"
+          }
+        ]
+      }
     },
     {
       "id": "iqlab",
@@ -1014,7 +2523,64 @@
         "note": "Nūn sākinah before ب, small mīm sign on the nūn."
       },
       "mistake": "Do not leave a gap between the lips, the common mistake (p. 95). Do not mix up the small Iqlāb mīm with the mandatory-stop sign مـ.",
-      "source": "pp. 94-95"
+      "source": "pp. 94-95",
+      "deep": {
+        "steps": [
+          "See ب after the nūn or tanwīn.",
+          "Drop the n. Do not let the tongue tip touch the gum.",
+          "Close your lips gently into a mīm, without squeezing.",
+          "Hum through the nose for 2 counts with the lips still closed.",
+          "Open the lips into a clear ب."
+        ],
+        "check": "In a mirror the lips stay together from the start of the mīm to the ب. Pinch your nose during the hum: the sound should stop.",
+        "practice": [
+          "Sound: am-ba with a 2-count hum.",
+          "Word: أَنۢبِئْهُم (ʾambiʾhum).",
+          "Phrase: سَمِيعٌۢ بَصِيرٌ (samīʿum baṣīr).",
+          "Verse: كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Pressing the lips hard, so the sound is strained.",
+            "fix": "Let the lips just meet and stay soft."
+          },
+          {
+            "wrong": "Keeping an n sound before closing the lips.",
+            "fix": "Change to mīm from the start."
+          },
+          {
+            "wrong": "Opening into the ب before the 2 counts finish.",
+            "fix": "Count, then release."
+          }
+        ],
+        "differs": "Some teachers leave a very small gap between the lips; the book says the lips touch.",
+        "sources": [
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/79"
+          },
+          {
+            "name": "ʿAbd al-Fattāḥ al-Marṣafī, Hidāyat al-Qārī ilā Tajwīd Kalām al-Bārī",
+            "url": "https://shamela.ws/book/22869/141"
+          },
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Iqlaab",
+            "url": "https://www.abouttajweed.com/tajweed-rules/47-the-noon-saakinah-and-tanween/39-changing-iqlaab-rule-of-the-noon-saakinah-and-tanween"
+          },
+          {
+            "name": "Maryam al-Balushi (teacher), lesson summary: mistakes in the nūn and mīm sākinah rules",
+            "url": "https://www.omanedusvc.om/2022/01/blog-post_66.html"
+          },
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Ranks of the ghunnah",
+            "url": "https://www.abouttajweed.com/tajweed-rules/46-the-ghunnah-and-its-ranks/30-ranks-of-the-ghunnah"
+          },
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/91"
+          }
+        ]
+      }
     },
     {
       "id": "ikhfa",
@@ -1035,7 +2601,68 @@
         "note": "Nūn sākinah before ت, one of the 15 letters."
       },
       "mistake": "Before ك and ق, Ikhfāʾ is closer to Iẓhār: leave no gap between the back of the tongue and the soft palate (p. 98). Do not press the lips together or double the next letter (p. 97).",
-      "source": "pp. 96-98"
+      "source": "pp. 96-98",
+      "deep": {
+        "steps": [
+          "Find the letter after the nūn and set your mouth for it before you start the nasal sound.",
+          "Do not put the tongue tip on the n place: keep it just off the gum.",
+          "Hum through the nose for 2 counts. Make it full before ص ض ط ظ ق, thin before the others.",
+          "Then say the next letter once, with no shaddah.",
+          "Go from the vowel into the hum at once, without stretching the vowel."
+        ],
+        "check": "During the hum your tongue tip touches nothing and you hear no clear n. Pinch your nose: the hum stops. Record **kuntum**: it must not sound like 'kūntum'.",
+        "practice": [
+          "Sound: hum with the tongue hanging free, then move it near the ت place and release: ...ta.",
+          "Word: كُنتُمْ (kuntum).",
+          "Light then heavy: مِن شَرِّ , then مِن صَلْصَٰلٍ.",
+          "Verse: وَلَآ أَنتُمْ عَٰبِدُونَ مَآ أَعْبُدُ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Tongue tip stays on the gum, giving a clear n with a long hum.",
+            "fix": "Lower the tip a little and keep it off."
+          },
+          {
+            "wrong": "Stretching the vowel before the hum into ā, ī or ū.",
+            "fix": "Cut the vowel short and start the nasal sound."
+          },
+          {
+            "wrong": "Rushing the hum, above all when several Ikhfāʾ come close together.",
+            "fix": "Count 2 on every one."
+          }
+        ],
+        "differs": "Several sources describe the tongue as close to, but not touching, the next letter's place, while the book says to leave no gap for ك and ق.",
+        "sources": [
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/83"
+          },
+          {
+            "name": "ʿAbd al-Fattāḥ al-Marṣafī, Hidāyat al-Qārī ilā Tajwīd Kalām al-Bārī",
+            "url": "https://shamela.ws/book/22869/146"
+          },
+          {
+            "name": "About Tajweed (Kareema Czerepinski), How can the noon hide?",
+            "url": "https://www.abouttajweed.com/questiond.htm"
+          },
+          {
+            "name": "Maryam al-Balushi (teacher), lesson summary: mistakes in the nūn and mīm sākinah rules",
+            "url": "https://www.omanedusvc.om/2022/01/blog-post_66.html"
+          },
+          {
+            "name": "ʿAbd al-Fattāḥ al-Marṣafī, Hidāyat al-Qārī ilā Tajwīd Kalām al-Bārī",
+            "url": "https://shamela.ws/book/22869/153"
+          },
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Ranks of the ghunnah",
+            "url": "https://www.abouttajweed.com/tajweed-rules/46-the-ghunnah-and-its-ranks/30-ranks-of-the-ghunnah"
+          },
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/91"
+          }
+        ]
+      }
     },
     {
       "id": "ghunnah-mushaddad",
@@ -1054,7 +2681,55 @@
         "note": "Stopping on جَآنٌّ: the ghunnah of the نّ is kept in full."
       },
       "mistake": "Do not cut the ghunnah short when you stop on a word ending in نّ or مّ: extend it to show the shaddah (p. 107).",
-      "source": "p. 107"
+      "source": "p. 107",
+      "deep": {
+        "steps": [
+          "Spot the shaddah on ن or م.",
+          "For نّ put the tongue tip on the gum; for مّ close the lips.",
+          "Stay there and hum through the nose for a full 2 counts.",
+          "Release into the vowel. If you stop on the word, keep the whole hum and drop only the vowel."
+        ],
+        "check": "Compare **ʾinna** with **ʾin**: the nasal sound in ʾinna is clearly longer. Pinch your nose while holding it: it stops.",
+        "practice": [
+          "Sound: ʾin-na, ʾum-ma, counting 2.",
+          "Word: عَمَّ (ʿamma).",
+          "Phrase: مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ.",
+          "Verse: عَنِ ٱلنَّبَإِ ٱلْعَظِيمِ, holding the نَّ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Stretching or wavering the hum far past 2 counts.",
+            "fix": "Keep it smooth and count two finger movements."
+          },
+          {
+            "wrong": "Losing the hum when stopping on the word.",
+            "fix": "Hold first, then stop."
+          }
+        ],
+        "differs": "Some sources say ghunnah has no fixed count but follows your reading speed, and call this one the longest kind.",
+        "sources": [
+          {
+            "name": "ʿAbd al-Fattāḥ al-Marṣafī, Hidāyat al-Qārī ilā Tajwīd Kalām al-Bārī",
+            "url": "https://shamela.ws/book/22869/153"
+          },
+          {
+            "name": "surahquran.com, ghunnah of nūn and mīm with shaddah",
+            "url": "https://surahquran.com/Tajweed/ghonnah.html"
+          },
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Ranks of the ghunnah",
+            "url": "https://www.abouttajweed.com/tajweed-rules/46-the-ghunnah-and-its-ranks/30-ranks-of-the-ghunnah"
+          },
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/91"
+          },
+          {
+            "name": "Fatḥ Rabb al-Bariyyah, commentary on al-Jazariyyah",
+            "url": "https://shamela.ws/book/21580/42"
+          }
+        ]
+      }
     },
     {
       "id": "ikhfa-shafawi",
@@ -1075,7 +2750,63 @@
         "note": "Bare mīm at the end of the word, ب starts the next word."
       },
       "mistake": "No gap between the lips and no tight pressing (p. 106). Do not call it Iqlāb: Iqlāb belongs to nūn sākinah and tanwīn only.",
-      "source": "pp. 105-106"
+      "source": "pp. 105-106",
+      "deep": {
+        "steps": [
+          "Find a bare مـ at the end of a word and ب starting the next.",
+          "Close your lips gently for the mīm, without pressing.",
+          "Keep them there and hum through the nose for 2 counts.",
+          "Open the lips into the ب. They close once and open once."
+        ],
+        "check": "A mirror shows the lips meeting once, softly. Pinch your nose during the hum: it stops.",
+        "practice": [
+          "Sound: am-bi with a soft 2-count hum.",
+          "Phrase: صَاحِبُكُم بِمَجْنُونٍ (ṣāḥibukum bi-majnūn).",
+          "Phrase: يَعْتَصِم بِٱللَّهِ (yaʿtaṣim bi-llāh).",
+          "Verse: وَمَا صَاحِبُكُم بِمَجْنُونٍ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Squeezing the lips hard.",
+            "fix": "Let them rest on each other."
+          },
+          {
+            "wrong": "Opening and closing again between the mīm and the ب.",
+            "fix": "Stay closed through the hum; open only for ب."
+          },
+          {
+            "wrong": "Saying a quick clear mīm with no hum.",
+            "fix": "Count 2 before the ب."
+          }
+        ],
+        "differs": "Some teachers leave a slight parting of the lips, and a few reciters read this mīm clearly; the book has lips touching with no gap.",
+        "sources": [
+          {
+            "name": "Al-Dirassa, The rules of Meem Sakinah",
+            "url": "https://al-dirassa.com/en/meem-sakinah-rules-tajweed"
+          },
+          {
+            "name": "Maryam al-Balushi (teacher), lesson summary: mistakes in the nūn and mīm sākinah rules",
+            "url": "https://www.omanedusvc.om/2022/01/blog-post_66.html"
+          },
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Ikhfa' shafawee",
+            "url": "https://www.abouttajweed.com/tajweed-rules/65-the-meem-saakinah/41-the-meem-saakinah-rules-part-1-ikhfa-shafawee"
+          },
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/95"
+          },
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Ranks of the ghunnah",
+            "url": "https://www.abouttajweed.com/tajweed-rules/46-the-ghunnah-and-its-ranks/30-ranks-of-the-ghunnah"
+          },
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/91"
+          }
+        ]
+      }
     },
     {
       "id": "idgham-shafawi",
@@ -1094,7 +2825,54 @@
         "note": "Bare mīm sākinah before the mīm of مَّرَضٌ."
       },
       "mistake": "Only م triggers Idghām of mīm sākinah. Before و, ي, ل or ر the mīm stays clear (Iẓhār), unlike nūn sākinah.",
-      "source": "pp. 106-107"
+      "source": "pp. 106-107",
+      "deep": {
+        "steps": [
+          "Find م sākinah before another م (or one mīm with shaddah).",
+          "Close your lips once; do not reopen them between the two mīms.",
+          "Hum through the nose for 2 counts.",
+          "Open into the vowel of the second mīm."
+        ],
+        "check": "Watch your lips: one closing and one opening. Pinch your nose during the hold: the sound stops.",
+        "practice": [
+          "Sound: am-ma, counting 2.",
+          "Phrase: كَم مِّن (kam min).",
+          "Phrase: أَطْعَمَهُم مِّن (ʾaṭʿamahum min).",
+          "Verse: ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ وَءَامَنَهُم مِّنْ خَوْفٍۭ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Opening the lips between the mīms, so two quick m sounds are heard.",
+            "fix": "Press once and hold."
+          },
+          {
+            "wrong": "Cutting the hum short.",
+            "fix": "Count 2 before opening."
+          }
+        ],
+        "sources": [
+          {
+            "name": "ʿAbd al-Fattāḥ al-Marṣafī, Hidāyat al-Qārī ilā Tajwīd Kalām al-Bārī",
+            "url": "https://shamela.ws/book/22869/167"
+          },
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/96"
+          },
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Idghaam mithlayn sagheer",
+            "url": "https://www.abouttajweed.com/tajweed-rules/65-the-meem-saakinah/42-the-meem-saakinah-rules-part-2-idghaam-mithlayn-sagheer"
+          },
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Ranks of the ghunnah",
+            "url": "https://www.abouttajweed.com/tajweed-rules/46-the-ghunnah-and-its-ranks/30-ranks-of-the-ghunnah"
+          },
+          {
+            "name": "ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd fī ʿIlm al-Tajwīd",
+            "url": "https://shamela.ws/book/7311/91"
+          }
+        ]
+      }
     },
     {
       "id": "izhar-shafawi",
@@ -1113,7 +2891,51 @@
         "note": "Mīm sākinah before د inside the word."
       },
       "mistake": "Do not hold a ghunnah or conceal the mīm because the nūn rules would: before و or ف the mīm stays clear. Only the letter right after the mīm counts: in يَمْشِى بِهِۦ it is ش, so Iẓhār.",
-      "source": "p. 108"
+      "source": "p. 108",
+      "deep": {
+        "steps": [
+          "Check the letter after the mīm: not ب and not م.",
+          "Close your lips fully for a normal m.",
+          "Move on straight away; do not hold the hum.",
+          "Before و or ف be extra careful: finish the closed mīm, then open for the next letter."
+        ],
+        "check": "In a mirror, the lips meet completely before they round for و or touch the teeth for ف. The m is no longer than in 'ham'.",
+        "practice": [
+          "Sound: am-ta, am-wa, am-fa.",
+          "Word: ٱلْحَمْدُ (al-ḥamdu).",
+          "Phrase: أَلَمْ تَرَ (ʾalam tara).",
+          "Before و: لَكُمْ دِينُكُمْ وَلِىَ دِينِ.",
+          "Before ف: وَيَمُدُّهُمْ فِى طُغْيَٰنِهِمْ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Leaving the lips half open before و or ف, which hides the mīm.",
+            "fix": "Touch the lips fully first."
+          },
+          {
+            "wrong": "Holding the nasal sound.",
+            "fix": "Keep the m short and move on."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed (Kareema Czerepinski), Ith-haar shafawee",
+            "url": "https://www.abouttajweed.com/tajweed-rules/65-the-meem-saakinah/43-the-meem-saakinah-rules-part-3-ithhaar-shafawee"
+          },
+          {
+            "name": "ʿAbd al-Fattāḥ al-Marṣafī, Hidāyat al-Qārī ilā Tajwīd Kalām al-Bārī",
+            "url": "https://shamela.ws/book/22869/170"
+          },
+          {
+            "name": "Fatḥ Rabb al-Bariyyah, commentary on al-Jazariyyah",
+            "url": "https://shamela.ws/book/21580/42"
+          },
+          {
+            "name": "Maryam al-Balushi (teacher), lesson summary: mistakes in the nūn and mīm sākinah rules",
+            "url": "https://www.omanedusvc.om/2022/01/blog-post_66.html"
+          }
+        ]
+      }
     },
     {
       "id": "qalqalah-major",
@@ -1131,6 +2953,55 @@
         "ar": "بِٱلْحَقِّ",
         "translit": "bil-ḥaqq",
         "note": "ق with shaddah ends the word; stopping gives it sukūn"
+      },
+      "deep": {
+        "steps": [
+          "Say the word up to the last letter and **stop** there: that letter now has sukūn.",
+          "Close the place of that letter completely: lips for ب, tongue for ق ط ج د.",
+          "If it has shaddah, stay closed a moment on the doubled letter first.",
+          "Open the closure once, clearly. Do not open your jaw or round your lips for a vowel.",
+          "Stop right there: nothing comes after the release."
+        ],
+        "check": "You hear one clear release and then silence. If you can hear a, i or u after it, you added a vowel. Record yourself and listen for that.",
+        "practice": [
+          "Sound: أَبْ , then أَطْ and أَدْ. The three must sound clearly different.",
+          "Word, stopping: ٱلْفَلَقِ",
+          "Word with shaddah, stopping: وَتَبَّ",
+          "Verses: قُلْ هُوَ ٱللَّهُ أَحَدٌ then ٱللَّهُ ٱلصَّمَدُ, stopping at the end of each."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Ending on a small vowel, like 'wa tabbi' or 'wa tabba'.",
+            "fix": "Release, then freeze your mouth. Say it next to the vowelled version and hear the difference."
+          },
+          {
+            "wrong": "Swallowing the letter: you close but never open.",
+            "fix": "The closing is only half. Open it clearly, so the sound gets out."
+          },
+          {
+            "wrong": "A thin qāf or ṭāʾ that sounds like kāf or tāʾ.",
+            "fix": "Keep the back of the tongue up for ق and ط while you release."
+          }
+        ],
+        "differs": "Some teachers count a third, strongest level when you stop on a Qalqalah letter with shaddah; the book has two levels and calls this Major.",
+        "sources": [
+          {
+            "name": "Learning Quraan, Qalqalah in Tajweed",
+            "url": "https://www.learningquraan.co.uk/guides/tajweed-rules/qalqalah/"
+          },
+          {
+            "name": "Jamia Hafs, Qalqalah in Tajweed",
+            "url": "https://jamiahafs.com/qalqalah-in-tajweed/"
+          },
+          {
+            "name": "Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (Arabic with English translation), line 39",
+            "url": "https://thewiseword.co.uk/wp-content/uploads/2020/09/Jazaria-Tajweed-Poem-Arabic-English.pdf"
+          },
+          {
+            "name": "Surah Quran, Qalqalah in Tajweed",
+            "url": "https://surahquran.com/Tajweed/qalqalah-en.html"
+          }
+        ]
       }
     },
     {
@@ -1149,6 +3020,49 @@
         "ar": "عَبْدِهِۦ",
         "translit": "ʿabdihī",
         "note": "بْ with original sukūn in the middle of the word"
+      },
+      "deep": {
+        "steps": [
+          "Check that the sukūn is written, or that the letter ends a word you are reading through.",
+          "Close the place of the letter fully.",
+          "Release it quickly and lightly, keeping the mouth still: no jaw opening, no lip rounding.",
+          "Go straight into the next letter. Do not stop or pause."
+        ],
+        "check": "The bounce is short, and you hear no extra syllable: khalaq-nā has two beats after kha, not kha-la-qa-nā.",
+        "practice": [
+          "Sound: أَقْ , أَجْ , أَدْ.",
+          "Word: خَلَقْنَا",
+          "Word: يَدْخُلُونَ",
+          "Phrase, reading on: لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Turning the bounce into a vowel (khalaqanā, ʿabidihī).",
+            "fix": "Make the release shorter and do not change your mouth shape for it."
+          },
+          {
+            "wrong": "Keeping the mouth in the shape of the vowel before the letter.",
+            "fix": "Let the mouth go neutral on the sukūn. Watch yourself in a mirror."
+          },
+          {
+            "wrong": "Bouncing as hard as on a stop.",
+            "fix": "In the middle of speech keep it light and move on."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Learning Quraan, Qalqalah in Tajweed",
+            "url": "https://www.learningquraan.co.uk/guides/tajweed-rules/qalqalah/"
+          },
+          {
+            "name": "About Tajweed (K. Czerepinski), The Mechanism of the Formation of Letters, part 2",
+            "url": "http://www.abouttajweed.com/index.php/tajweed-rules/45-the-mechanism-for-the-formation-of-letters/33-the-mechanism-of-the-formation-of-letters-part-2"
+          },
+          {
+            "name": "Jamia Hafs, Qalqalah in Tajweed",
+            "url": "https://jamiahafs.com/qalqalah-in-tajweed/"
+          }
+        ]
       }
     },
     {
@@ -1167,6 +3081,30 @@
         "ar": "وَٱسْتَكْبَرَ",
         "translit": "wastakbara",
         "note": "كْ has sukūn, but ك is not a Qalqalah letter"
+      },
+      "deep": {
+        "steps": [
+          "Ask first: is the letter one of ق ط ب ج د?",
+          "Ask second: does it have sukūn here (written, or because you stop)?",
+          "If either answer is no, do not release a bounce.",
+          "For a sākin letter such as ع ك ت, say it once and go smoothly to the next letter."
+        ],
+        "check": "Say the word slowly. There should be no extra 'echo' after ع, ك or ت, and no bounce on a vowelled ب or ط.",
+        "practice": [
+          "Word: نَعْبُدُ (the ع flows, no bounce).",
+          "Word: وَٱسْتَكْبَرَ (neither س nor ك bounces).",
+          "Phrase: لَآ أَعْبُدُ (ع sākin, ب and د vowelled when you read on)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Bouncing any letter that has sukūn.",
+            "fix": "Keep the five letters قُطْبُ جَدٍّ in mind; all others stay plain."
+          },
+          {
+            "wrong": "Bouncing a vowelled ق ط ب ج د.",
+            "fix": "A vowel already opens the letter. Just say the vowel."
+          }
+        ]
       }
     },
     {
@@ -1185,6 +3123,46 @@
         "ar": "يُسْرِف فِّى",
         "translit": "yusrif fī",
         "note": "ف with no sign, then فِّ with shaddah"
+      },
+      "deep": {
+        "steps": [
+          "Spot the pair: same letter, first with no sign, second with shaddah.",
+          "Do not release the first letter at all.",
+          "Go to the letter's place **once** and stay there a moment for the shaddah.",
+          "Leave it with the vowel of the second letter.",
+          "If the pair is مّ or نّ, add the ghunnah of 2 counts."
+        ],
+        "check": "You hear one long, doubled letter, with no break, bounce or tiny vowel in the middle.",
+        "practice": [
+          "Sound: أَدَّ , أَبَّ.",
+          "Two words: وَقَد دَّخَلُوا۟",
+          "Two words: ٱضْرِب بِّعَصَاكَ",
+          "One word: يُدْرِككُّمُ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Saying the letter twice with a small break or bounce.",
+            "fix": "Close once and open once."
+          },
+          {
+            "wrong": "Merging a Madd و or ى into the next و or ى.",
+            "fix": "Keep the long vowel, then start the consonant: فِى يُوسُفَ."
+          },
+          {
+            "wrong": "Merging although the first letter has a vowel.",
+            "fix": "Only a sākin first letter can merge."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (Arabic with English translation), line 50",
+            "url": "https://thewiseword.co.uk/wp-content/uploads/2020/09/Jazaria-Tajweed-Poem-Arabic-English.pdf"
+          },
+          {
+            "name": "Quran Academy, Idgham and its types",
+            "url": "https://alphabet.quranacademy.org/en/lesson/tajweed/idgham-and-its-types"
+          }
+        ]
       }
     },
     {
@@ -1203,6 +3181,54 @@
         "ar": "قَد تَّبَيَّنَ",
         "translit": "qat tabayyana",
         "note": "د with no sign before تَّ: د -> ت"
+      },
+      "deep": {
+        "steps": [
+          "Spot the pair: first letter with no sign, next letter with shaddah.",
+          "Skip the first letter completely: move your tongue or lips straight to the **second** letter.",
+          "Hold the second letter a moment for the shaddah, then give it its vowel.",
+          "For ٱرْكَب مَّعَنَا the second letter is mīm: lips closed, ghunnah 2 counts."
+        ],
+        "check": "Say only the second letter doubled. If any trace of the first letter can be heard, start again more slowly.",
+        "practice": [
+          "قَد تَّبَيَّنَ",
+          "هَمَّت طَّآئِفَتَانِ",
+          "بَل رَّفَعَهُ",
+          "ٱرْكَب مَّعَنَا and أَلَمْ نَخْلُقكُّم"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Pronouncing the first letter, then the second.",
+            "fix": "Aim for the second letter's place from the start."
+          },
+          {
+            "wrong": "Bouncing the د or ب before it merges.",
+            "fix": "A merged letter is not released, so it has no Qalqalah."
+          },
+          {
+            "wrong": "Merging while stopping on the first word.",
+            "fix": "Stop: say the first letter fully. Join: merge."
+          }
+        ],
+        "differs": "Some books call ل → ر and ق → ك merging of **close** letters (mutaqāribayn), not of similar letters; the sound is the same as in the book.",
+        "sources": [
+          {
+            "name": "Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (Arabic with English translation), line 50",
+            "url": "https://thewiseword.co.uk/wp-content/uploads/2020/09/Jazaria-Tajweed-Poem-Arabic-English.pdf"
+          },
+          {
+            "name": "Surah Quran, Idgham Mutajanisayn",
+            "url": "https://surahquran.com/Tajweed/almutajanisin-en.html"
+          },
+          {
+            "name": "Surah Quran, Idgham Mutaqaribayn",
+            "url": "https://surahquran.com/Tajweed/almutaqaribin-en.html"
+          },
+          {
+            "name": "Quran Academy, Idgham and its types",
+            "url": "https://alphabet.quranacademy.org/en/lesson/tajweed/idgham-and-its-types"
+          }
+        ]
       }
     },
     {
@@ -1222,6 +3248,49 @@
         "word": "فَرَّطتُمْ",
         "translit": "mā farraṭtum",
         "note": "ط with no sign before ت inside the word"
+      },
+      "deep": {
+        "steps": [
+          "Set the tongue for ط: tip at the base of the upper front teeth, back of the tongue raised.",
+          "Do **not** release it and do not bounce it.",
+          "Keep that heavy sound for the start, then release the tongue as a light ت.",
+          "Give ت its own vowel; it has no shaddah."
+        ],
+        "check": "You hear a heavy beginning and a light end. Two clear releases means you gave ط Qalqalah; a plain تّ means you lost the ط.",
+        "practice": [
+          "Compare: أَتْ (light), then أَطْ (heavy, with its bounce).",
+          "أَحَطتُ",
+          "بَسَطتَ",
+          "مَا فَرَّطتُ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Dropping the ط: 'basatta' with a thin sound.",
+            "fix": "Raise the back of the tongue before you touch the teeth."
+          },
+          {
+            "wrong": "Bouncing the ط: 'basaṭ-ta'.",
+            "fix": "Open the tongue only once, on the ت."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (Arabic with English translation), line 46",
+            "url": "https://thewiseword.co.uk/wp-content/uploads/2020/09/Jazaria-Tajweed-Poem-Arabic-English.pdf"
+          },
+          {
+            "name": "Surah Quran, Idgham Mutajanisayn",
+            "url": "https://surahquran.com/Tajweed/almutajanisin-en.html"
+          },
+          {
+            "name": "About Tajweed, lesson on idghaam of Ṭāʾ into Tāʾ",
+            "url": "https://www.abouttajweed.com/051202.htm"
+          },
+          {
+            "name": "Surah Quran, articulation points",
+            "url": "https://surahquran.com/Tajweed/capital-letter-exits-en.html"
+          }
+        ]
       }
     },
     {
@@ -1241,6 +3310,40 @@
         "word": "بِبَعْضٍ",
         "translit": "nuʾminu bibaʿḍin",
         "note": "the first ب has kasrah, not sukūn"
+      },
+      "deep": {
+        "steps": [
+          "Look for a reason **not** to merge: a sukūn sign, a vowel on the first letter, or a Madd و or ى first.",
+          "Also check whether you are stopping on the first word.",
+          "Say the first letter fully in its own place.",
+          "Then say the next letter. No shaddah, no swallowing."
+        ],
+        "check": "Both letters can be heard, each one once.",
+        "practice": [
+          "نُؤْمِنُ بِبَعْضٍ",
+          "فِى يُوسُفَ",
+          "قَالُوا۟ وَهُمْ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Running a long ū into the following و.",
+            "fix": "Finish the long vowel first, then round your lips again for wa."
+          },
+          {
+            "wrong": "Merging on a stop.",
+            "fix": "When you stop on the first word, its last letter is said fully."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (Arabic with English translation), line 51",
+            "url": "https://thewiseword.co.uk/wp-content/uploads/2020/09/Jazaria-Tajweed-Poem-Arabic-English.pdf"
+          },
+          {
+            "name": "Quran Academy, Idgham and its types",
+            "url": "https://alphabet.quranacademy.org/en/lesson/tajweed/idgham-and-its-types"
+          }
+        ]
       }
     },
     {
@@ -1261,6 +3364,53 @@
         "ar": "صِرَٰطَ",
         "translit": "ṣirāṭa",
         "note": "ص with kasrah: heavy, at the least heavy degree"
+      },
+      "deep": {
+        "steps": [
+          "Before the letter starts, raise the back of your tongue.",
+          "Keep the inside of the mouth roomy, so the sound fills it.",
+          "Keep your lips relaxed: do not round them.",
+          "Keep the tongue up through the vowel. It is fullest before alif and least with kasrah."
+        ],
+        "check": "Say سَ then صَ, and كَ then قَ, in front of a mirror. The lips look the same; only the inside changes, and the second sound is fuller.",
+        "practice": [
+          "Pairs: سَ / صَ , تَ / طَ , ذَ / ظَ.",
+          "خَلَقَ",
+          "طَغَىٰ",
+          "صِرَٰطَ (ص with kasrah, then a heavy ط)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Rounding the lips to sound deeper.",
+            "fix": "Hold your lips still and move only the back of the tongue."
+          },
+          {
+            "wrong": "Losing the heaviness with kasrah and saying a fully light letter.",
+            "fix": "Keep a little lift at the back: it is less heavy, not light."
+          },
+          {
+            "wrong": "Saying ق like ك.",
+            "fix": "Keep the back of the tongue high and far back for ق."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed, how to make tafkheem",
+            "url": "https://www.abouttajweed.com/q08060101.htm"
+          },
+          {
+            "name": "About Tajweed, Characteristics of the letters part 4 (istiʿlāʾ)",
+            "url": "https://www.abouttajweed.com/tajweed-rules/52-the-characteristics-of-the-arabic-letters/52-the-characteristics-of-the-letters-part-4-al-isti-laa-al-istifaal"
+          },
+          {
+            "name": "AlifBee blog, The 7 Heavy Letters in Arabic",
+            "url": "https://blog.alifbee.com/heavy-letters-in-arabic/"
+          },
+          {
+            "name": "Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (Arabic with English translation), line 45",
+            "url": "https://thewiseword.co.uk/wp-content/uploads/2020/09/Jazaria-Tajweed-Poem-Arabic-English.pdf"
+          }
+        ]
       }
     },
     {
@@ -1279,6 +3429,31 @@
         "ar": "يُخَٰدِعُونَ",
         "translit": "yukhādiʿūna",
         "note": "small alif after the heavy خ"
+      },
+      "deep": {
+        "steps": [
+          "Look at the letter right before the alif.",
+          "If it is heavy (one of the 7, or a heavy rāʾ), raise the back of the tongue for it.",
+          "Keep the tongue raised for the whole alif.",
+          "Hold it for its Madd length, with the same sound from start to end."
+        ],
+        "check": "The long vowel sounds like 'a' in car from beginning to end, with unrounded lips.",
+        "practice": [
+          "قَالَ",
+          "ضَآلًّا",
+          "ٱلصَّآخَّةُ",
+          "ٱلضَّآلِّينَ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Starting heavy and sliding into a thin 'a'.",
+            "fix": "Freeze the tongue until the alif is finished."
+          },
+          {
+            "wrong": "Rounding the lips so it sounds like 'o'.",
+            "fix": "Open the mouth, do not push the lips forward."
+          }
+        ]
       }
     },
     {
@@ -1297,6 +3472,37 @@
         "ar": "نَادَىٰ",
         "translit": "nādā",
         "note": "alif after the light ن"
+      },
+      "deep": {
+        "steps": [
+          "Look at the letter right before the alif.",
+          "If it is light, keep the back of the tongue low.",
+          "Open the mouth and say a bright 'a'.",
+          "Keep it bright even if a heavy letter comes next."
+        ],
+        "check": "It sounds like 'a' in cat, and it does not change when you hold it longer.",
+        "practice": [
+          "كَانَ",
+          "ٱلنَّاسِ",
+          "مَٰلِكِ",
+          "حَٰفِظُونَ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Saying every long alif deep, like 'aw'.",
+            "fix": "Check the letter before; keep the tongue flat after a light one."
+          },
+          {
+            "wrong": "Darkening the alif because a heavy letter follows.",
+            "fix": "Raise the tongue only when you reach the heavy letter."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (Arabic with English translation), line 34",
+            "url": "https://thewiseword.co.uk/wp-content/uploads/2020/09/Jazaria-Tajweed-Poem-Arabic-English.pdf"
+          }
+        ]
       }
     },
     {
@@ -1315,6 +3521,50 @@
         "ar": "تَرَكَ",
         "translit": "taraka",
         "note": "rāʾ with fatḥah"
+      },
+      "deep": {
+        "steps": [
+          "Check the light cases first; if none fits, the rāʾ is heavy.",
+          "Raise the back of the tongue.",
+          "Touch the gum behind the upper front teeth lightly with the tip.",
+          "Let it tap **once**; do not roll it.",
+          "Keep a fatḥah after it full, like 'a' in car."
+        ],
+        "check": "You hear one rāʾ, not 'r-r-r', and the vowel around it is full.",
+        "practice": [
+          "تَرَكَ",
+          "لَبِٱلْمِرْصَادِ",
+          "فِرْقَةٍ",
+          "وَٱلْفَجْرِ (stop on it)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Rolling the rāʾ, most often when it has shaddah.",
+            "fix": "Hide the repeat: one contact, held for the shaddah."
+          },
+          {
+            "wrong": "Making it like an English r, with no touch.",
+            "fix": "Let the tip really meet the gum."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed, the letter Rāʾ",
+            "url": "https://www.abouttajweed.com/070605.htm"
+          },
+          {
+            "name": "About Tajweed, Characteristics without opposites part 8",
+            "url": "http://www.abouttajweed.com/tajweed-rules/52-the-characteristics-of-the-arabic-letters/56-characteristics-of-the-letters-part-8-characteristics-without-opposites-2"
+          },
+          {
+            "name": "Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (Arabic with English translation), line 43",
+            "url": "https://thewiseword.co.uk/wp-content/uploads/2020/09/Jazaria-Tajweed-Poem-Arabic-English.pdf"
+          },
+          {
+            "name": "Surah Quran, articulation points",
+            "url": "https://surahquran.com/Tajweed/capital-letter-exits-en.html"
+          }
+        ]
       }
     },
     {
@@ -1333,6 +3583,45 @@
         "ar": "رِجَالٌ",
         "translit": "rijālun",
         "note": "rāʾ with kasrah"
+      },
+      "deep": {
+        "steps": [
+          "Find the reason: kasrah on it, kasrah before a sākin rāʾ, or a stop after kasrah or yāʾ.",
+          "Keep the back of the tongue down.",
+          "Tap the tip once and lightly against the gum behind the upper front teeth.",
+          "Keep the vowel around it thin and bright."
+        ],
+        "check": "Compare رَ and رِ: the rāʾ in رِ is thin, with a low tongue back. Your light rāʾ should feel like that.",
+        "practice": [
+          "Pair: رَ / رِ.",
+          "مِرْيَةٍ",
+          "فِرْعَوْنَ",
+          "حِجْرٍ (stop on it)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Making rāʾ sākinah heavy by habit in words like فِرْعَوْنَ.",
+            "fix": "Stay thin from the kasrah right into the rāʾ."
+          },
+          {
+            "wrong": "Reading a stop case as light while reading on.",
+            "fix": "Reading on, look at the rāʾ's own vowel."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (Arabic with English translation), line 41",
+            "url": "https://thewiseword.co.uk/wp-content/uploads/2020/09/Jazaria-Tajweed-Poem-Arabic-English.pdf"
+          },
+          {
+            "name": "About Tajweed, the letter Rāʾ",
+            "url": "https://www.abouttajweed.com/070605.htm"
+          },
+          {
+            "name": "Surah Quran, articulation points",
+            "url": "https://surahquran.com/Tajweed/capital-letter-exits-en.html"
+          }
+        ]
       }
     },
     {
@@ -1351,6 +3640,45 @@
         "ar": "لِلْحَىِّ",
         "translit": "lil-ḥayyi",
         "note": "both lāms are light"
+      },
+      "deep": {
+        "steps": [
+          "Put the front edge of the tongue on the gum behind the upper front teeth.",
+          "Keep the back of the tongue down.",
+          "Let the front edges of the tongue touch too, not only the very tip.",
+          "Stay thin even when the next or previous letter is heavy; lift the back only for that letter."
+        ],
+        "check": "Say لَ then طَ. Only for ط should you feel the back of your tongue rise.",
+        "practice": [
+          "Sound: لَ لِ لُ.",
+          "خَلَقَ",
+          "وَلْيَتَلَطَّفْ",
+          "وَلَا ٱلضَّآلِّينَ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Catching heaviness from a nearby heavy letter.",
+            "fix": "Slow down: say the lām alone, then join."
+          },
+          {
+            "wrong": "Making every lām as heavy as the one in the name Allāh.",
+            "fix": "Only that name can have a heavy lām."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed, The Side of the Tongue",
+            "url": "https://www.abouttajweed.com/tajweed-rules/32-articulation-points-and-articulation-areas-of-the-arabic-letters/25-the-side-of-the-tongue"
+          },
+          {
+            "name": "Surah Quran, articulation points",
+            "url": "https://surahquran.com/Tajweed/capital-letter-exits-en.html"
+          },
+          {
+            "name": "Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (Arabic with English translation), line 36",
+            "url": "https://thewiseword.co.uk/wp-content/uploads/2020/09/Jazaria-Tajweed-Poem-Arabic-English.pdf"
+          }
+        ]
       }
     },
     {
@@ -1371,6 +3699,41 @@
         "ar": "نَصِيرٍ",
         "translit": "naṣīrin",
         "note": "ن and ي are light, around the heavy ص"
+      },
+      "deep": {
+        "steps": [
+          "Keep the back of the tongue low and resting.",
+          "Make the letter exactly at its own place.",
+          "Open for a fatḥah with a bright 'a', as in cat.",
+          "Next to a heavy letter, reset: tongue down for the light one, up for the heavy one."
+        ],
+        "check": "Say the letter alone, then inside the word. It should sound the same both times.",
+        "practice": [
+          "Pairs: تَ / طَ , دَ / ضَ , سَ / صَ.",
+          "نَصِيرٍ",
+          "مَخْمَصَةٍ",
+          "وَلْيَتَلَطَّفْ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Copying the weight of the neighbouring letter.",
+            "fix": "Use the book's steps: letter alone, then pairs, then the word."
+          },
+          {
+            "wrong": "Making hamzah deep because it comes from the throat.",
+            "fix": "Hamzah is always light."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed, keeping a light letter light",
+            "url": "https://www.abouttajweed.com/questione.htm"
+          },
+          {
+            "name": "Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (Arabic with English translation), line 34-36",
+            "url": "https://thewiseword.co.uk/wp-content/uploads/2020/09/Jazaria-Tajweed-Poem-Arabic-English.pdf"
+          }
+        ]
       }
     },
     {
@@ -1391,6 +3754,50 @@
         "word": "ضَلَّ",
         "translit": "faqad ḍalla",
         "note": "ض from the side of the tongue: not dalla, not ẓalla"
+      },
+      "deep": {
+        "steps": [
+          "Keep the tip of your tongue out of the work.",
+          "Press the side edge of the tongue against the upper molars. Start with the left side; it is usually easier.",
+          "Raise the back of the tongue for heaviness.",
+          "Use your voice, and let the sound stretch there a moment.",
+          "Keep the contact at the side, without breaking off into a sharp 'd'."
+        ],
+        "check": "You should feel pressure on the molars, not on the front teeth or behind them. Say دَ then ضَ: the place must clearly change.",
+        "practice": [
+          "Sound: أَضْ (hold it and feel the side).",
+          "Pair: دَ / ضَ , then ظَ / ضَ.",
+          "فَقَدْ ضَلَّ",
+          "ٱلضَّآلِّينَ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Using the tongue tip behind the teeth, so it sounds like د.",
+            "fix": "Move the work to the side of the tongue."
+          },
+          {
+            "wrong": "Putting the tip on the front teeth, so it sounds like ظ.",
+            "fix": "Keep the tip off the teeth: that is the place of ظ."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (Arabic with English translation), line 13-14, 26 and 52",
+            "url": "https://thewiseword.co.uk/wp-content/uploads/2020/09/Jazaria-Tajweed-Poem-Arabic-English.pdf"
+          },
+          {
+            "name": "About Tajweed, The Side of the Tongue",
+            "url": "https://www.abouttajweed.com/tajweed-rules/32-articulation-points-and-articulation-areas-of-the-arabic-letters/25-the-side-of-the-tongue"
+          },
+          {
+            "name": "Surah Quran, articulation points",
+            "url": "https://surahquran.com/Tajweed/capital-letter-exits-en.html"
+          },
+          {
+            "name": "About Tajweed, Characteristics without opposites part 8",
+            "url": "http://www.abouttajweed.com/tajweed-rules/52-the-characteristics-of-the-arabic-letters/56-characteristics-of-the-letters-part-8-characteristics-without-opposites-2"
+          }
+        ]
       }
     },
     {
@@ -1409,6 +3816,44 @@
         "ar": "أَنقَضَ ظَهْرَكَ",
         "translit": "ʾanqaḍa ẓahraka",
         "note": "ض, then ظ: both clear"
+      },
+      "deep": {
+        "steps": [
+          "Say ض fully from the side of the tongue at the molars.",
+          "If it has shaddah, hold it.",
+          "Then bring the tongue tip to the edges of the upper front teeth.",
+          "Say ظ. Do not merge the two."
+        ],
+        "check": "You feel two moves: side of the tongue first, then tip at the teeth.",
+        "practice": [
+          "Sounds: أَضْ , then أَظْ.",
+          "أَنقَضَ ظَهْرَكَ",
+          "يَعَضُّ ٱلظَّالِمُ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Turning ض into ظ so you hear one long ظّ.",
+            "fix": "Pause between them while practising, then close the gap."
+          },
+          {
+            "wrong": "Saying ض for both.",
+            "fix": "Make sure the tip reaches the teeth for ظ."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Ibn al-Jazarī, al-Muqaddimah al-Jazariyyah (Arabic with English translation), line 60",
+            "url": "https://thewiseword.co.uk/wp-content/uploads/2020/09/Jazaria-Tajweed-Poem-Arabic-English.pdf"
+          },
+          {
+            "name": "Ṣafwat Maḥmūd Sālim, Fatḥ Rabb al-Bariyyah, sharḥ al-Jazariyyah",
+            "url": "https://shamela.ws/book/21580/40"
+          },
+          {
+            "name": "Surah Quran, articulation points",
+            "url": "https://surahquran.com/Tajweed/capital-letter-exits-en.html"
+          }
+        ]
       }
     },
     {
@@ -1427,7 +3872,32 @@
         "translit": "wal-ʿaṣr",
         "note": "stop: ṣād (original sukūn) + rāʾ (temporary sukūn), read normally"
       },
-      "source": "p. 148"
+      "source": "p. 148",
+      "deep": {
+        "steps": [
+          "Check that both sākin letters are inside **one word**.",
+          "Add nothing and drop nothing.",
+          "Madd letter before shaddah: hold the long vowel for 6 counts, then the doubled letter.",
+          "At a stop: say both final letters, one after the other, with no vowel between them."
+        ],
+        "check": "No new a, i or u appears between the two letters.",
+        "practice": [
+          "وَٱلْعَصْرِ (stop)",
+          "ٱلْقَدْرِ (stop)",
+          "دَآبَّةٍ",
+          "ٱلضَّآلِّينَ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Slipping a vowel between the last two letters at a stop (al-qadir).",
+            "fix": "Close the first and go straight to the second."
+          },
+          {
+            "wrong": "Cutting the Madd short before a shaddah.",
+            "fix": "Count 6 before you close on the doubled letter."
+          }
+        ]
+      }
     },
     {
       "id": "sakinain-prevented",
@@ -1445,7 +3915,31 @@
         "translit": "manih-tadā",
         "note": "the kasrah is already printed on the nūn"
       },
-      "source": "p. 149"
+      "source": "p. 149",
+      "deep": {
+        "steps": [
+          "See that the next word starts with ٱ.",
+          "Look at the last letter of the first word: is a vowel already printed there?",
+          "If yes, read that vowel and join straight to the letter after ٱ.",
+          "Do not say the hamzah."
+        ],
+        "check": "You say only what is printed, with no added nūn and no hamzah in the middle.",
+        "practice": [
+          "قُلِ ٱدْعُوا۟",
+          "لَكُمُ ٱلْيَوْمَ",
+          "مَّنِ ٱهْتَدَىٰ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Saying the hamzah of the second word when joining.",
+            "fix": "Jump from the printed vowel to the next sākin letter."
+          },
+          {
+            "wrong": "Adding a second vowel or a nūn.",
+            "fix": "The printed vowel is all you need."
+          }
+        ]
+      }
     },
     {
       "id": "sakinain-tanwin-kasrah",
@@ -1463,7 +3957,42 @@
         "translit": "nūḥunib-nahū",
         "note": "tanwīn ḍamm before ٱ: nūn with kasrah"
       },
-      "source": "pp. 149-150"
+      "source": "pp. 149-150",
+      "deep": {
+        "steps": [
+          "Find tanwīn at the end of a word, then ٱ at the start of the next.",
+          "Say the first word with its own vowel: u, a or i.",
+          "Add 'ni': the tanwīn's n with a short kasrah.",
+          "Join straight to the letter after ٱ. No hamzah, no pause."
+        ],
+        "check": "You can hear 'u-ni', 'a-ni' or 'i-ni' and the two words run as one.",
+        "practice": [
+          "Say it in two parts, then join: أَحَدٌ + ٱللَّهُ (reading across the two verses).",
+          "نُوحٌ ٱبْنَهُۥ",
+          "مَثَلًا ٱلْقَوْمُ",
+          "خَيْرًا ٱلْوَصِيَّةُ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Dropping the n: 'mathalal-qawmu'.",
+            "fix": "Keep the n and give it kasrah."
+          },
+          {
+            "wrong": "Using the tanwīn's own vowel on the n: 'nūḥunu'.",
+            "fix": "The added vowel is always kasrah."
+          },
+          {
+            "wrong": "Pausing and saying the hamzah.",
+            "fix": "If you join, the hamzah is gone."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed, two sākin letters meeting",
+            "url": "https://abouttajweed.com/121003.htm"
+          }
+        ]
+      }
     },
     {
       "id": "sakinain-drop-madd",
@@ -1481,7 +4010,42 @@
         "translit": "dhul-faḍli",
         "note": "the Madd wāw of dhū is dropped"
       },
-      "source": "p. 150"
+      "source": "p. 150",
+      "deep": {
+        "steps": [
+          "Find a Madd letter at the end of a word, then ٱ at the start of the next.",
+          "Say the vowel before the Madd letter **short**.",
+          "Skip the Madd letter and the hamzah.",
+          "Join to the letter after ٱ. If you stop instead, keep the Madd letter for 2 counts."
+        ],
+        "check": "Clap the beat: the last syllable of the first word takes one count, not two.",
+        "practice": [
+          "ذُو ٱلْفَضْلِ",
+          "ذَاقَا ٱلشَّجَرَةَ",
+          "قَالُوا۟ ٱلْـَٰٔنَ",
+          "وَقَالَا ٱلْحَمْدُ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Keeping the long vowel while joining: 'dhū l-faḍli'.",
+            "fix": "Cut it to a short vowel: dhul-faḍli."
+          },
+          {
+            "wrong": "Dropping the Madd letter even when stopping.",
+            "fix": "On a stop, the long vowel comes back."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed, two sākin letters meeting",
+            "url": "https://abouttajweed.com/121003.htm"
+          },
+          {
+            "name": "Iqra Network, Preventing two saakins",
+            "url": "https://iqranetwork.com/preventing-two-saakins-man-iltiqaa-al-saakinayn/"
+          }
+        ]
+      }
     },
     {
       "id": "disjointed-two",
@@ -1501,7 +4065,41 @@
         "translit": "ḥā mīm",
         "note": "ḥā: 2 counts (the mīm takes 6)"
       },
-      "source": "pp. 156-157"
+      "source": "pp. 156-157",
+      "deep": {
+        "steps": [
+          "Name the letter: ḥā, yā, ṭā, hā or rā.",
+          "Open with the consonant at its own point.",
+          "Stretch the ā for 2 counts.",
+          "End cleanly, with no hamzah, and move to the next name."
+        ],
+        "check": "Tap twice for each of these names; your throat should not snap shut at the end.",
+        "practice": [
+          "Say ṭā, hā for طه.",
+          "Say ḥā alone, then حمٓ in full.",
+          "Say الٓر with 2 counts on rā."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Saying ḥāʾ or yāʾ with a final hamzah.",
+            "fix": "Say the short name: ḥā, yā."
+          },
+          {
+            "wrong": "Stretching it like its neighbour.",
+            "fix": "Count 2 for this group, 6 for the other."
+          }
+        ],
+        "sources": [
+          {
+            "name": "SeekersGuidance, Reciting the disjointed letters",
+            "url": "https://seekersguidance.org/answers/general-answers-feeds/how-should-the-disjointed-letters-at-the-beginning-of-suras-be-recited/"
+          },
+          {
+            "name": "Iqra Network, Al-Madd al-Laazim harfee",
+            "url": "https://iqranetwork.com/blog/al-madd-al-laazim-harfee/"
+          }
+        ]
+      }
     },
     {
       "id": "disjointed-six",
@@ -1521,7 +4119,47 @@
         "translit": "alif lām rā",
         "note": "lām: 6 counts (alif 0, rā 2)"
       },
-      "source": "p. 157"
+      "source": "p. 157",
+      "deep": {
+        "steps": [
+          "Say the full letter name, such as lām or mīm.",
+          "Hold the long vowel for 6 counts.",
+          "Only then close on the last letter of the name.",
+          "Apply the rules where one name meets the next."
+        ],
+        "check": "Count on your fingers: the sixth finger falls just before the closing letter is heard.",
+        "practice": [
+          "Say قٓ (qāf), heavy.",
+          "Say يسٓ: yā 2, sīn 6.",
+          "Say الٓمٓ: alif, lām 6, mīm 6.",
+          "Say كٓهيعٓصٓ slowly, counting each name."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Cutting the length when joining the names.",
+            "fix": "Keep all 6 before you merge or move on."
+          },
+          {
+            "wrong": "Giving 6 counts to ḥā, yā, ṭā, hā or rā.",
+            "fix": "Those take 2."
+          }
+        ],
+        "differs": "For ʿayn, other teachers allow 4 counts as well as 6, and some prefer 4.",
+        "sources": [
+          {
+            "name": "SeekersGuidance, Reciting the disjointed letters",
+            "url": "https://seekersguidance.org/answers/general-answers-feeds/how-should-the-disjointed-letters-at-the-beginning-of-suras-be-recited/"
+          },
+          {
+            "name": "Iqra Network, Al-Madd al-Laazim harfee",
+            "url": "https://iqranetwork.com/blog/al-madd-al-laazim-harfee/"
+          },
+          {
+            "name": "SurahQuran, Madd lazim",
+            "url": "https://surahquran.com/Tajweed/mad-lazem-en.html"
+          }
+        ]
+      }
     },
     {
       "id": "disjointed-alif",
@@ -1541,7 +4179,37 @@
         "translit": "alif lāmmīm",
         "note": "alif: 0 counts; lām and mīm 6 each"
       },
-      "source": "p. 158"
+      "source": "p. 158",
+      "deep": {
+        "steps": [
+          "Start with a clear hamzah and fatḥah.",
+          "Move at once to the lām with kasrah.",
+          "Close on a fāʾ: lower lip to the upper teeth.",
+          "Go straight to the next name, with no stretching."
+        ],
+        "check": "Alif should take no longer than any short two-part word.",
+        "practice": [
+          "Say alif alone.",
+          "Say الٓمٓ and feel how short alif is beside lām and mīm.",
+          "Say الٓر: 0, 6, 2."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Saying a long ā for alif.",
+            "fix": "Say its name: alif."
+          }
+        ],
+        "sources": [
+          {
+            "name": "SeekersGuidance, Reciting the disjointed letters",
+            "url": "https://seekersguidance.org/answers/general-answers-feeds/how-should-the-disjointed-letters-at-the-beginning-of-suras-be-recited/"
+          },
+          {
+            "name": "Iqra Network, Al-Madd al-Laazim harfee",
+            "url": "https://iqranetwork.com/blog/al-madd-al-laazim-harfee/"
+          }
+        ]
+      }
     },
     {
       "id": "disjointed-alimran-mim",
@@ -1559,7 +4227,43 @@
         "translit": "alif lāmmīmallāh",
         "note": "linked to Allāh: the mīm takes fatḥah, 2 counts"
       },
-      "source": "p. 159"
+      "source": "p. 159",
+      "deep": {
+        "steps": [
+          "Decide: stop after the letters, or join to the next āyah.",
+          "Stopping: give mīm its full 6 counts.",
+          "Joining: close the mīm with a fatḥah in place of its sukūn.",
+          "Drop the opening hamzah of Allāh and go straight into the lām.",
+          "As the book teaches, give that mīm 2 counts."
+        ],
+        "check": "Joined, you hear alif lāmmīmallāh with no break and no second hamzah.",
+        "practice": [
+          "Recite الٓمٓ and stop, with 6 counts on mīm.",
+          "Recite الٓمٓ then ٱللَّهُ joined, with 2 counts.",
+          "Continue the joined reading to the end of āyah 2."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Keeping a sukūn on mīm and jumping into Allāh.",
+            "fix": "Give the mīm a fatḥah when joining."
+          },
+          {
+            "wrong": "Reading 2 counts even though you stopped.",
+            "fix": "A stop keeps 6."
+          }
+        ],
+        "differs": "Other sources also allow 6 counts on the joined mīm, and several prefer it.",
+        "sources": [
+          {
+            "name": "Al-Marsafi, Hidayat al-Qari (IslamWeb library)",
+            "url": "https://islamweb.net/ar/library/index.php?page=bookcontents&flag=1&bk_no=231&ID=95"
+          },
+          {
+            "name": "Al-Rawdah al-Nadiyyah, commentary on al-Jazariyyah (Shamela)",
+            "url": "https://shamela.ws/book/17065/83"
+          }
+        ]
+      }
     },
     {
       "id": "disjointed-nun-waw",
@@ -1578,7 +4282,41 @@
         "translit": "nūn wal-qalam",
         "note": "nūn sākinah before و: Iẓhār (more common) or Idghām"
       },
-      "source": "p. 160"
+      "source": "p. 160",
+      "deep": {
+        "steps": [
+          "Say the letter name to the end, with its full length.",
+          "For the usual reading, touch the tongue tip for a clear nūn.",
+          "Then round the lips for the wāw of the next word.",
+          "No nasal merging and no extra hold on the nūn."
+        ],
+        "check": "Your tongue tip touches behind the upper teeth before the lips round: that is iẓhār.",
+        "practice": [
+          "Join يسٓ to وَٱلْقُرْءَانِ with a clear nūn.",
+          "Join نٓ to the following word the same way."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Letting the nūn blur into the wāw without meaning to.",
+            "fix": "Lift the tongue only after the nūn is heard."
+          },
+          {
+            "wrong": "Shortening sīn to hurry into the next word.",
+            "fix": "Keep 6 counts on the name."
+          }
+        ],
+        "differs": "Sources on Ḥafṣ by the Shāṭibiyyah path (the common one) give only iẓhār here; idghām belongs to another path.",
+        "sources": [
+          {
+            "name": "SurahQuran, Idgham of the silent nun",
+            "url": "https://surahquran.com/Tajweed/idgaam-noon-en.html"
+          },
+          {
+            "name": "Madrasatel Quran, How to recite Surah Yaseen",
+            "url": "https://madrasatelquran.com/how-to-recite-surah-yaseen/"
+          }
+        ]
+      }
     },
     {
       "id": "final-ha",
@@ -1597,7 +4335,41 @@
         "translit": "wa fawākiha mimmā yashtahūn",
         "note": "ـه without dots: /h/, here with its fatḥah."
       },
-      "source": "p. 165"
+      "source": "p. 165",
+      "deep": {
+        "steps": [
+          "Check there are no dots on the final letter.",
+          "Make the sound from the deepest part of the throat.",
+          "Let breath flow with it; it is a soft letter.",
+          "Joining, give it its vowel; stopping, give it sukūn."
+        ],
+        "check": "You feel breath on your palm and no rasp higher in the throat.",
+        "practice": [
+          "Say aha, then ih, feeling the bottom of the throat.",
+          "Say فِيهِ with a stop: fīh.",
+          "Say وَفَوَٰكِهَ joined, then stopped."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Losing the h on a stop.",
+            "fix": "Keep a small breath so it is heard."
+          },
+          {
+            "wrong": "Saying the sharper ḥ of the mid throat.",
+            "fix": "Relax and move the sound lower."
+          }
+        ],
+        "sources": [
+          {
+            "name": "SurahQuran, Articulation points",
+            "url": "https://surahquran.com/Tajweed/capital-letter-exits-en.html"
+          },
+          {
+            "name": "SurahQuran, Letter exits and qualities",
+            "url": "https://surahquran.com/Tajweed/letter-exits-sifat-en.html"
+          }
+        ]
+      }
     },
     {
       "id": "final-ta",
@@ -1616,7 +4388,41 @@
         "translit": "wa qālatil-yahūdu laysati",
         "note": "Open ت: /t/ even if you stop (laysat)."
       },
-      "source": "pp. 165-166"
+      "source": "pp. 165-166",
+      "deep": {
+        "steps": [
+          "Put the tongue tip at the base of the upper front teeth.",
+          "Joining: release with the letter’s vowel.",
+          "Stopping: release with no vowel.",
+          "Let a light puff of breath follow, so it is not mistaken for d."
+        ],
+        "check": "On a stop you hear a crisp t with a small breath and no vowel.",
+        "practice": [
+          "Say at, it, ut.",
+          "Say لَيْسَتِ joined, then stopped (laysat).",
+          "Stop on رَحْمَتِ and keep the t."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Turning it into h on a stop.",
+            "fix": "An open ت stays t."
+          },
+          {
+            "wrong": "Adding a small vowel after it.",
+            "fix": "Release with breath only."
+          }
+        ],
+        "sources": [
+          {
+            "name": "SurahQuran, Articulation points",
+            "url": "https://surahquran.com/Tajweed/capital-letter-exits-en.html"
+          },
+          {
+            "name": "SurahQuran, Letter exits and qualities",
+            "url": "https://surahquran.com/Tajweed/letter-exits-sifat-en.html"
+          }
+        ]
+      }
     },
     {
       "id": "alif-maqsurah-dagger",
@@ -1637,7 +4443,27 @@
         "translit": "wadʿu ʾilā rabbika",
         "note": "Dagger alif on the ى: always ā."
       },
-      "source": "pp. 167-168"
+      "source": "pp. 167-168",
+      "deep": {
+        "steps": [
+          "Check the final ى for the small upright alif and no dots.",
+          "Do not move the tongue to a y position.",
+          "Open the mouth for a long ā.",
+          "Hold 2 counts, or longer if a madd sign or hamzah calls for it."
+        ],
+        "check": "The tongue stays low: if you hear y or ī, you read the seat instead of the alif.",
+        "practice": [
+          "Say إِلَىٰ with a stop.",
+          "Read وَٱدْعُ إِلَىٰ رَبِّكَ joined.",
+          "Stop on فَتَرْضَىٰٓ at the end of the āyah."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Reading ī because it looks like yāʾ.",
+            "fix": "The dagger alif decides: ā."
+          }
+        ]
+      }
     },
     {
       "id": "ya-with-haraka",
@@ -1656,7 +4482,27 @@
         "translit": "qāla hiya ʿaṣāya",
         "note": "Fatḥah on the final ى: a normal yāʾ, always read."
       },
-      "source": "pp. 167-168"
+      "source": "pp. 167-168",
+      "deep": {
+        "steps": [
+          "Look for any mark on the final ى: vowel, shaddah or tanwīn.",
+          "If there is one, raise the middle of the tongue for a real yāʾ.",
+          "Joining: say it with its mark.",
+          "Stopping: keep the yāʾ and apply the usual stopping form."
+        ],
+        "check": "You hear a y sound, not only a stretched vowel.",
+        "practice": [
+          "Say عَصَاىَ joined.",
+          "Say وَمَحْيَاىَ joined to the next word.",
+          "Read لَقَوِىٌّ عَزِيزٌ without losing the yāʾ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Dropping it like a bare ى.",
+            "fix": "A mark on it means it is pronounced."
+          }
+        ]
+      }
     },
     {
       "id": "bare-final-ya",
@@ -1675,7 +4521,33 @@
         "translit": "wa-tara n-nāsa",
         "note": "Bare ى before the sākin of ٱلنَّاسَ: dropped when reading on; ā only on a stop."
       },
-      "source": "pp. 167-168"
+      "source": "pp. 167-168",
+      "deep": {
+        "steps": [
+          "Check the final ى has no mark at all.",
+          "Look at what comes next: will you stop, or read into a sākin?",
+          "Reading into a sākin (often ٱ): skip the length and keep only the short vowel.",
+          "Stopping: after fatḥah say ā, after kasrah say ī, 2 counts.",
+          "Before a moving letter, a yāʾ after kasrah stays a long ī."
+        ],
+        "check": "Say the joined pair quickly: there should be one short vowel between the two words.",
+        "practice": [
+          "Join وَتَرَى ٱلنَّاسَ.",
+          "Say وَتَرَى alone with a stop.",
+          "Read يَهْدِى ٱلْقَوْمَ, then stop on يَهْدِى.",
+          "Read بِـَٔايَٰتِى ثَمَنًا, keeping 2 counts."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Stretching the vowel into Hamzat al-Waṣl.",
+            "fix": "Keep it short when joining into a sākin."
+          },
+          {
+            "wrong": "Stopping on a short vowel or a bare sukūn.",
+            "fix": "The full 2-count vowel comes back."
+          }
+        ]
+      }
     },
     {
       "id": "imalah",
@@ -1694,6 +4566,40 @@
         "quran": "11:41",
         "ar": "مَجْر۪ىٰهَا",
         "note": "first alif between alif and yāʾ; light rāʾ"
+      },
+      "deep": {
+        "steps": [
+          "Say jīm normally, with its sukūn and bounce.",
+          "For the rāʾ keep the back of the tongue low: it is light.",
+          "Move the jaw partway from a toward i, so the vowel lands between them.",
+          "Hold that middle vowel like an alif, then finish hā and alif normally."
+        ],
+        "check": "Compare three sounds: rā, rī, and your sound. Yours must sit between the two, with a thin rāʾ.",
+        "practice": [
+          "Say rā, rī, then the middle sound.",
+          "Say مَجْر۪ىٰهَا alone, slowly.",
+          "Recite ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ after listening to a reciter."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Reading a plain ā with a heavy rāʾ.",
+            "fix": "Lean toward i and thin the rāʾ."
+          },
+          {
+            "wrong": "Going all the way to ī.",
+            "fix": "Stop halfway."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed, What is needed for Hafs part 3",
+            "url": "https://www.abouttajweed.com/that_what_is_needed_for_hafs_part_3.htm"
+          },
+          {
+            "name": "Buruj Academy (Khalid Al-Nahas), Tajweed Hafs",
+            "url": "https://burujacademy.com/blog/tajweed-hafs/"
+          }
+        ]
       }
     },
     {
@@ -1714,6 +4620,40 @@
         "ar": "ءَا۬عْجَمِىٌّ",
         "translit": "ʾaʾaʿjamiyyun",
         "note": "the second hamzah (full circle) is eased"
+      },
+      "deep": {
+        "steps": [
+          "Say the first hamzah sharply with fatḥah.",
+          "For the second, do not close the throat fully.",
+          "Let it glide out softly, between a hamzah and an alif.",
+          "Continue with the ʿayn, clearly from the mid throat."
+        ],
+        "check": "You hear one firm catch at the start and no second catch, yet the second sound is not just a long ā.",
+        "practice": [
+          "Say aʾa with two firm catches, then with the second softened.",
+          "Say ءَا۬عْجَمِىٌّ slowly.",
+          "Read ءَا۬عْجَمِىٌّ and compare with أَعْجَمِيًّا earlier in the āyah."
+        ],
+        "mistakes": [
+          {
+            "wrong": "A full second hamzah.",
+            "fix": "Soften it."
+          },
+          {
+            "wrong": "Replacing it with a long alif.",
+            "fix": "Keep a trace of the hamzah."
+          }
+        ],
+        "sources": [
+          {
+            "name": "About Tajweed Q&A, pronouncing tashil",
+            "url": "https://www.abouttajweed.com/210105.htm"
+          },
+          {
+            "name": "Buruj Academy (Khalid Al-Nahas), Tajweed Hafs",
+            "url": "https://burujacademy.com/blog/tajweed-hafs/"
+          }
+        ]
       }
     },
     {
@@ -1734,6 +4674,41 @@
         "ar": "تَأْمَ۫نَّا",
         "translit": "taʾmannā",
         "note": "lips pursed right before the ghunnah of نّ ends"
+      },
+      "deep": {
+        "steps": [
+          "Say the tāʾ and the hamzah, then a clear mīm.",
+          "Put the tongue on the nūn and start the ghunnah of 2 counts.",
+          "While the sound is still in the nose, round your lips as for ḍammah, with no u sound.",
+          "Open the lips for the fatḥah and alif."
+        ],
+        "check": "Use a mirror: the lips visibly round, but a listener with eyes shut hears only the ghunnah.",
+        "practice": [
+          "Round your lips silently while humming a nūn.",
+          "Say مَّ then نَّا with the rounding.",
+          "Say تَأْمَ۫نَّا, then the whole of Yūsuf 11."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Saying an audible u.",
+            "fix": "Only the lips move."
+          },
+          {
+            "wrong": "Rounding the lips during the mīm.",
+            "fix": "Finish the mīm first."
+          }
+        ],
+        "differs": "Other sources start rounding the lips as soon as the first nūn is made still, right after the mīm.",
+        "sources": [
+          {
+            "name": "SurahQuran, The three ways of stopping",
+            "url": "https://surahquran.com/Tajweed/rawam-ishmam-en.html"
+          },
+          {
+            "name": "Darul Uloom Abubakr, Tajweed for Beginners",
+            "url": "https://www.dua.org.za/sites/default/files/publications/A10%20-%20Tajweed%20For%20Beginners%20-%20Digital%20Copy.pdf"
+          }
+        ]
       }
     },
     {
@@ -1753,6 +4728,30 @@
         "ar": "وَيَسْتَحْىِۦ",
         "translit": "wa yastaḥyī",
         "note": "the small yāʾ is pronounced, also on a stop"
+      },
+      "deep": {
+        "steps": [
+          "Say the written yāʾ with its kasrah.",
+          "Then say the small yāʾ as a long ī.",
+          "Joining: move on to the next word.",
+          "Stopping: keep the long ī for 2 counts and end there."
+        ],
+        "check": "Stopped, you hear yī at the end (yas-taḥ-yī), not a clipped yaḥ.",
+        "practice": [
+          "Say yī slowly, then quicker.",
+          "Say وَيَسْتَحْىِۦ with a stop.",
+          "Stop on فَيُحْىِۦ, then on the يُحْىِ before ٱللَّهُ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Dropping the second yāʾ on a stop.",
+            "fix": "This group keeps it."
+          },
+          {
+            "wrong": "Giving the hāʾ rule to it.",
+            "fix": "The small yāʾ after hāʾ drops on a stop; this one does not."
+          }
+        ]
       }
     },
     {
@@ -1771,6 +4770,30 @@
         "ar": "ٱئْتُونِى",
         "translit": "ītūnī",
         "note": "starting at the word"
+      },
+      "deep": {
+        "steps": [
+          "Decide: am I starting here, or coming from the word before?",
+          "Starting: say i with kasrah and stretch it 2 counts: ī, then tūnī.",
+          "Joining: skip the first alif completely.",
+          "Catch the hamzah straight after the word before, then tūnī."
+        ],
+        "check": "Each way has only one of the two: a long ī (start) or one catch (join), never both.",
+        "practice": [
+          "Say ītūnī.",
+          "Say ...ti ʾtūnī joined from ٱلسَّمَٰوَٰتِ.",
+          "Recite فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى joined, then start again at ٱئْتُونِى."
+        ],
+        "mistakes": [
+          {
+            "wrong": "iʾtūnī with two hamzahs.",
+            "fix": "Turn the second into a long ī when starting."
+          },
+          {
+            "wrong": "Saying ī when joining.",
+            "fix": "Joined, say the sākin hamzah."
+          }
+        ]
       }
     },
     {
@@ -1789,6 +4812,30 @@
         "ar": "تَفْتَؤُا۟",
         "translit": "taftaʾ",
         "note": "stopping: hamzah with sukūn, the wāw is silent"
+      },
+      "deep": {
+        "steps": [
+          "Find the hamzah sitting on a wāw or yāʾ at the end.",
+          "Treat the seat letter as not there.",
+          "Joining: say the hamzah with its vowel.",
+          "Stopping: close the throat on a sākin hamzah and release nothing after it."
+        ],
+        "check": "There is no length after the hamzah: a short catch ends a stopped word.",
+        "practice": [
+          "Say تَفْتَؤُا۟ joined, then stopped.",
+          "Say ٱلْمَلَؤُا۟ both ways.",
+          "Read قُلْ مَا يَعْبَؤُا۟ بِكُمْ رَبِّى, joining across the word."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Reading a long ū or ī from the seat.",
+            "fix": "The seat is silent."
+          },
+          {
+            "wrong": "Dropping the hamzah on a stop.",
+            "fix": "Keep the catch."
+          }
+        ]
       }
     },
     {
@@ -1808,6 +4855,41 @@
         "word": "ٱلِٱسْمُ",
         "translit": "biʾsa lismu",
         "note": "reading on: both Hamzat al-Waṣl drop"
+      },
+      "deep": {
+        "steps": [
+          "Reading on from بِئْسَ: end it with its fatḥah.",
+          "Go straight to lām with kasrah, then the still sīn.",
+          "Say the mīm with its vowel: biʾsa lismu.",
+          "Starting at the word: add one hamzah with fatḥah: alismu."
+        ],
+        "check": "Joined, there is no catch in the throat between sa and li.",
+        "practice": [
+          "Say lismu.",
+          "Join بِئْسَ ٱلِٱسْمُ.",
+          "Continue to ٱلْفُسُوقُ without a break."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Saying a hamzah after the lām (al-ismu).",
+            "fix": "Lām takes kasrah and runs into sīn."
+          },
+          {
+            "wrong": "Stopping on sa and then saying lām with no help.",
+            "fix": "Follow the starting rule or go back further."
+          }
+        ],
+        "differs": "Other sources also allow starting directly from the lām (lismu), without the hamzah.",
+        "sources": [
+          {
+            "name": "About Tajweed Q&A, al-ismu",
+            "url": "https://abouttajweed.com/080802.htm"
+          },
+          {
+            "name": "SurahQuran, Rulings of the connecting hamzah",
+            "url": "https://surahquran.com/Tajweed/hamzat-alwasl-en.html"
+          }
+        ]
       }
     }
   ]
