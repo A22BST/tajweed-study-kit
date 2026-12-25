@@ -1342,7 +1342,7 @@
       "id": "ch10-q005",
       "step": 2,
       "prompt": {
-        "en": "Where is the trapped sound of دْ released?",
+        "en": "Where is the held sound of دْ released?",
         "ar": ""
       },
       "options": [
@@ -1420,7 +1420,7 @@
       ],
       "step": 2,
       "prompt": {
-        "en": "You stop on the last word. Where is the trapped sound released?",
+        "en": "You stop on the last word. Where is the held sound released?",
         "ar": "ٱللَّهُ ٱلصَّمَدُ"
       },
       "quran": "112:2",
