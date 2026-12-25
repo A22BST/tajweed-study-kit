@@ -2064,7 +2064,7 @@
       "name": "Lām Qamaryyah (Moon Lām)",
       "ar": "اللَّامُ الْقَمَرِيَّةُ",
       "translit": "al-lām al-qamariyyah",
-      "what": "The lām of the definite article ٱلْ is **pronounced clearly**, with no assimilation.",
+      "what": "The lām of the definite article ٱلْ is **sounded in full** and kept apart from the next letter.",
       "when": "The letter right after the lām is one of the 14 moon letters: أ ب غ ح ج ك و خ ف ع ق ي م ه (mnemonic إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ). In the Muṣḥaf the lām carries a sukūn and the next letter has no shaddah: ٱلْكِتَٰبُ.",
       "sound": "Say the lām with its sukūn, then the next letter: al-kitāb, al-ḥamd, al-ʾarḍ, al-qamar.",
       "example": {
@@ -2120,8 +2120,8 @@
       "name": "Lām Shamsyyah (Sun Lām)",
       "ar": "اللَّامُ الشَّمْسِيَّةُ",
       "translit": "al-lām ash-shamsiyyah",
-      "what": "The lām of the definite article is **not pronounced**: it is fully assimilated into the letter after it, which is said doubled.",
-      "when": "The letter right after the lām is one of the 14 sun letters: ط ث ص ر ت ض ذ ن د س ظ ز ش ل (any letter not in إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ). In the Muṣḥaf the lām has no sukūn or other sign and the next letter has shaddah: ٱلصَّمَدُ. The same in ٱلَّذِى، ٱلَّتِى، ٱلَّذِينَ، ٱلَّٰٓـِٔى and the first lām of ٱللَّه, where the article cannot be removed (pp. 79-80).",
+      "what": "The lām of the definite article is **silent**: the letter after it absorbs it and is said doubled.",
+      "when": "The letter right after the lām is one of the 14 sun letters: ط ث ص ر ت ض ذ ن د س ظ ز ش ل (any letter not in إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ). In the Muṣḥaf the lām has no sukūn or other sign and the next letter has shaddah: ٱلصَّمَدُ. The same in ٱلَّذِى، ٱلَّتِى، ٱلَّذِينَ، ٱلَّٰٓـِٔى and the first lām of ٱللَّه, where the article is built into the word (pp. 79-80).",
       "sound": "Skip the lām and go straight to the doubled letter: aṣ-ṣalāh, ad-dīn, ar-raḥīm, ash-shams.",
       "example": {
         "item": "ch07-s004",
@@ -2944,7 +2944,7 @@
       "name": "Major Qalqalah",
       "what": "The stronger degree of Qalqalah: the most air is released after the sound. It comes when you **stop** on a word that ends in a Qalqalah letter.",
       "when": "One of ق ط ب ج د is the last letter of the word and you stop there, so it has sukūn: an original sukūn, or a temporary sukūn made by the stop. The letter may have shaddah or not (بِٱلْحَقِّ, ٱلْوَدُودُ).",
-      "sound": "Release the sound trapped at the letter's own makhraj, clearly and fully, without the jaw or lip movement of a vowel. Nothing follows it, so the release is fully heard.",
+      "sound": "Let the held sound out at the letter's own makhraj, clearly and fully, with the jaw and lips making no vowel shape. Nothing comes after, so all of it is heard.",
       "mistake": "Major needs a stop. If you read on, a vowelled last letter gets no Qalqalah at all (bil-ḥaqqi), and a last letter with a written sukūn gets only Minor Qalqalah (laqad khalaqnā), pp. 117-118.",
       "source": "p. 117",
       "example": {
@@ -2964,7 +2964,7 @@
         ],
         "check": "You hear one clear release and then silence. If you can hear a, i or u after it, you added a vowel. Record yourself and listen for that.",
         "practice": [
-          "Sound: أَبْ , then أَطْ and أَدْ. The three must sound clearly different.",
+          "Sound: أَبْ , then أَطْ and أَدْ. You should be able to tell the three apart.",
           "Word, stopping: ٱلْفَلَقِ",
           "Word with shaddah, stopping: وَتَبَّ",
           "Verses: قُلْ هُوَ ٱللَّهُ أَحَدٌ then ٱللَّهُ ٱلصَّمَدُ, stopping at the end of each."
@@ -3009,9 +3009,9 @@
       "family": "qalqalah",
       "chapter": 10,
       "name": "Minor Qalqalah",
-      "what": "The lighter degree of Qalqalah: the released air is weaker because the sounds that follow overshadow it.",
+      "what": "The lighter degree of Qalqalah: the next sounds come straight after and partly cover the release, so less breath is noticed.",
       "when": "One of ق ط ب ج د has a written (original) sukūn in the **middle** of a word (عَبْدِهِۦ, تَقْوِيمٍ), or at the **end** of a word that you link to the next word (لَقَدْ خَلَقْنَا).",
-      "sound": "Release the trapped sound at the letter's makhraj with no jaw or lip movement of a vowel; keep the letter sākin and go straight on to the next letter.",
+      "sound": "Let the held sound out at the letter's makhraj without shaping a vowel with jaw or lips; keep the letter sākin and go straight on to the next letter.",
       "mistake": "Do not let the letter before or after colour it into a vowel: khalaqnā, not khalaqanā; ʿabdihī, not ʿabidihī (p. 118). A written sukūn always gets Qalqalah, whether you stop or continue.",
       "source": "p. 117",
       "example": {
@@ -3073,7 +3073,7 @@
       "what": "No Qalqalah is applied: the letter is pronounced normally, without releasing a bounce.",
       "when": "The letter is not one of ق ط ب ج د (e.g. ع ك ت with sukūn: نَعْبُدُ, وَٱسْتَكْبَرَ, ٱلْأَتْقَى); or a Qalqalah letter carries a vowel and you do not stop on it (لَخَٰطِـِٔينَ, أَبُوهُمْ, a last letter when you read on). Stopping on tanwīn fatḥah gives ā, so the letter keeps its fatḥah: حِسَابًا has none (answer key, p. 178).",
       "sound": "Read a vowelled letter with its vowel, and a sākin letter outside ق ط ب ج د as a plain sukūn, with no release.",
-      "mistake": "Bouncing ع, ك or ت (naʿbudu, wastakbara, al-ʾatqā) is a mistake the book highlights: it does not change the meaning, but it adds a characteristic the letter does not have (p. 118).",
+      "mistake": "Bouncing ع, ك or ت (naʿbudu, wastakbara, al-ʾatqā) is a mistake the book highlights: the meaning survives, yet the letter has been given a quality that is not its own (p. 118).",
       "source": "pp. 118-119",
       "example": {
         "item": "ch10-s014",

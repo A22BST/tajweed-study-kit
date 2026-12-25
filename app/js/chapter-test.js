@@ -2,9 +2,10 @@
 // A test of knowing the rules; it says nothing about recitation. A running test lives in memory: it survives
 // switching modes, not closing the app, and nothing is recorded until it is finished.
 import { buildTest, finishTest } from './logic.js';
+import { tr, locale } from './i18n.js';
 
-const day = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
-export const testLine = v => v ? `last ${v.last.score}/${v.last.total} (${day(v.last.at)}) · best ${v.best.score}/${v.best.total} (${day(v.best.at)})` : '--';
+const day = t => new Date(t).toLocaleDateString(locale(), { day: 'numeric', month: 'short', year: 'numeric' });
+export const testLine = v => v ? tr('last {score}/{total} ({day}) · best {bestScore}/{bestTotal} ({bestDay})', { score: v.last.score, total: v.last.total, day: day(v.last.at), bestScore: v.best.score, bestTotal: v.best.total, bestDay: day(v.best.at) }) : '--';
 
 export function createChapterTest(ctx) {
   const { el, button, textBlock, rich, ayah } = ctx;
@@ -22,16 +23,16 @@ export function createChapterTest(ctx) {
     show();
   }
   function renderStart(area) {
-    area.append(el('h2', 'Chapter test'));
-    textBlock(area, 'A test of knowing the rules. It does not check your recitation. No hints and no feedback until the end.', 'subtle');
+    area.append(el('h2', tr('Chapter test')));
+    textBlock(area, tr('A test of knowing the rules. It does not check your recitation. No hints and no feedback until the end.'), 'subtle');
     for (const data of ctx.scope()) {
       const box = el('section', undefined, 'pchap'); box.dataset.chapter = data.chapter; area.append(box);
-      box.append(el('h3', `Chapter ${data.chapter} · ${ctx.title(data.chapter)}`));
+      box.append(el('h3', tr('Chapter {n} · {title}', { n: data.chapter, title: ctx.title(data.chapter) })));
       const n = buildTest(data).length;
-      if (!n) { textBlock(box, 'This chapter has no questions that can be checked.'); continue; }
-      textBlock(box, n < 15 ? `This chapter has only ${n} questions that can be checked, so the test has ${n}.` : `${n} questions.`);
-      textBlock(box, `Test: ${testLine(ctx.progress().scores?.[data.chapter]?.test)}`, 'meta');
-      box.append(button(`Start chapter ${data.chapter} test`, () => begin(data), 'primary'));
+      if (!n) { textBlock(box, tr('This chapter has no questions that can be checked.')); continue; }
+      textBlock(box, n < 15 ? tr('This chapter has only {n} questions that can be checked, so the test has {n}.', { n }) : tr('{n} questions.', { n }));
+      textBlock(box, tr('Test: {line}', { line: testLine(ctx.progress().scores?.[data.chapter]?.test) }), 'meta');
+      box.append(button(tr('Start chapter {n} test', { n: data.chapter }), () => begin(data), 'primary'));
     }
   }
   function prompt(parent, item) {
@@ -48,13 +49,13 @@ export function createChapterTest(ctx) {
   function renderQuestion(area) {
     const i = run.pos, item = run.items[i], picks = run.picks[i], multi = item.kind === 'multi', last = i === run.items.length - 1;
     ctx.quiet();
-    area.append(el('h2', `Chapter ${run.chapter} test`));
-    textBlock(area, `Question ${i + 1} of ${run.items.length}`, 'meta');
-    const meter = el('progress'); meter.max = run.items.length; meter.value = i; meter.setAttribute('aria-label', 'Test progress'); area.append(meter);
+    area.append(el('h2', tr('Chapter {n} test', { n: run.chapter })));
+    textBlock(area, tr('Question {n} of {total}', { n: i + 1, total: run.items.length }), 'meta');
+    const meter = el('progress'); meter.max = run.items.length; meter.value = i; meter.setAttribute('aria-label', tr('Test progress')); area.append(meter);
     const head = el('div', undefined, 'quiz-prompt'); head.dataset.item = item.id; prompt(head, item); area.append(head);
-    if (multi) textBlock(area, 'Select every answer that applies.', 'subtle');
+    if (multi) textBlock(area, tr('Select every answer that applies.'), 'subtle');
     const options = el('div', undefined, 'options'), buttons = [];
-    const next = button(last ? 'Finish test' : 'Next question', () => {
+    const next = button(last ? tr('Finish test') : tr('Next question'), () => {
       if (!run.picks[i].length || run.pos !== i) return;
       if (!last) { run.pos++; show(); return; }
       run.result = finishTest(ctx.progress(), run.items, run.picks); ctx.save(); show();
@@ -69,7 +70,7 @@ export function createChapterTest(ctx) {
       option(b, item, k); buttons.push([b, k]); const row = el('div'); row.append(b); options.append(row);
     }
     paint(); area.append(options, next);
-    area.append(button('Stop this test', () => { if (confirm('Stop this test? Nothing from it will be saved.')) { run = null; show(); } }, 'test-stop'));
+    area.append(button(tr('Stop this test'), () => { if (confirm(tr('Stop this test? Nothing from it will be saved.'))) { run = null; show(); } }, 'test-stop'));
   }
   function answers(parent, label, item, list) {
     parent.append(el('p', label, 'take-name'));
@@ -77,30 +78,30 @@ export function createChapterTest(ctx) {
   }
   function renderResult(area) {
     const { score, total, wrong, rules } = run.result;
-    area.append(el('h2', `Chapter ${run.chapter} test: ${score} / ${total}`));
-    textBlock(area, 'This shows which rules you know, not how you recite.', 'subtle');
-    if (!wrong.length) textBlock(area, 'No wrong answers.');
+    area.append(el('h2', tr('Chapter {n} test: {score} / {total}', { n: run.chapter, score, total })));
+    textBlock(area, tr('This shows which rules you know, not how you recite.'), 'subtle');
+    if (!wrong.length) textBlock(area, tr('No wrong answers.'));
     else {
-      textBlock(area, 'The wrong answers are now in Mistakes.', 'subtle');
+      textBlock(area, tr('The wrong answers are now in Mistakes.'), 'subtle');
       if (rules.length) {
-        const box = el('div', undefined, 'missed-rules'); box.append(el('h3', 'Rules you missed'));
+        const box = el('div', undefined, 'missed-rules'); box.append(el('h3', tr('Rules you missed')));
         for (const id of rules) ctx.ruleLinks(box, { rules: [id] });
         area.append(box);
       }
-      area.append(el('h3', 'Wrong answers'));
+      area.append(el('h3', tr('Wrong answers')));
       for (const item of wrong) {
         const i = run.items.indexOf(item), box = el('section', undefined, 'pchap test-review'); area.append(box);
         ctx.quiet(Boolean(item.quran));
-        textBlock(box, `Question ${i + 1}`, 'meta'); prompt(box, item);
+        textBlock(box, tr('Question {n}', { n: i + 1 }), 'meta'); prompt(box, item);
         const recite = ctx.recite(item); if (recite) box.append(recite);
-        answers(box, 'Your answer', item, run.picks[i]);
-        answers(box, 'Correct answer', item, item.kind === 'multi' ? item.correct : [item.correct]);
+        answers(box, tr('Your answer'), item, run.picks[i]);
+        answers(box, tr('Correct answer'), item, item.kind === 'multi' ? item.correct : [item.correct]);
         if (exercise(item)) ctx.answerKey(box, item);
-        else { textBlock(box, item.explanation, undefined, { terms: true }); ctx.ruleLinks(box, item); textBlock(box, item.source, 'meta'); }
+        else { textBlock(box, item.explanation, undefined, { terms: true }); ctx.ruleLinks(box, item); ctx.sourceNote(box, item.source, { item }); }
       }
     }
-    area.append(button(`Take another chapter ${run.chapter} test`, () => { const data = ctx.chapter(run.chapter); if (data) begin(data); }, 'primary'),
-      button('Back to chapter tests', () => { run = null; show(); }));
+    area.append(button(tr('Take another chapter {n} test', { n: run.chapter }), () => { const data = ctx.chapter(run.chapter); if (data) begin(data); }, 'primary'),
+      button(tr('Back to chapter tests'), () => { run = null; show(); }));
   }
   return {
     render(area) { if (!run) renderStart(area); else if (run.result) renderResult(area); else renderQuestion(area); },

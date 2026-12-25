@@ -16,7 +16,7 @@
         "blocks": [
           {
             "type": "text",
-            "text": "The article is an extra lām sākinah added to a noun. Arabic cannot start with a sākin, so **Hamzat al-Waṣl** (read with fatḥah) is put before it: قَلَمٌ -> لْقَلَمُ -> ٱلْقَلَمُ (indefinite -> can't start with sukūn -> definite)."
+            "text": "To make a noun definite, a lām sākinah goes in front of it. No Arabic word may open on a sākin letter, so **Hamzat al-Waṣl** (read with fatḥah) leads the way: قَلَمٌ -> لْقَلَمُ -> ٱلْقَلَمُ (bare noun -> lām added, not yet sayable -> ready to say)."
           }
         ]
       },
@@ -34,7 +34,7 @@
                 "ar": "ٱلْكِتَٰبُ",
                 "quran": "2:2",
                 "translit": "al-kitāb",
-                "caption": "lām **pronounced** clearly, no assimilation",
+                "caption": "you **hear** the lām; it stays a letter of its own",
                 "note": "Muṣḥaf: sukūn on the lām, no shaddah on the next letter."
               },
               {
@@ -43,7 +43,7 @@
                 "ar": "ٱلصَّمَدُ",
                 "quran": "112:2",
                 "translit": "aṣ-ṣamad",
-                "caption": "lām **not pronounced**: fully assimilated into the next letter",
+                "caption": "lām **silent**: the next letter takes it over and is doubled",
                 "note": "Muṣḥaf: bare lām (no symbol), shaddah on the next letter."
               }
             ]
@@ -68,7 +68,7 @@
                 "any letter not in the moon mnemonic"
               ],
               [
-                "Prime example",
+                "Memory word",
                 "al-qamar = the moon",
                 "ash-shams = the sun"
               ]
@@ -110,15 +110,15 @@
           {
             "type": "callout",
             "tone": "warn",
-            "title": "Exception: the article cannot be removed",
-            "text": "Normally the article is extra: an-nās -> nās. In alladhī, allatī, alladhīna, allāʾī (and ٱللَّه) the Sun Lām is an integral part of the word: there is no لَذِى or لَتِى."
+            "title": "Exception: a built-in article",
+            "text": "Usually you can take the article off: an-nās -> nās. Not so in alladhī, allatī, alladhīna, allāʾī (and ٱللَّه): there the Sun Lām belongs to the word itself, and no لَذِى or لَتِى exists."
           }
         ]
       },
       {
         "heading": "Lām of the Honored Word ٱللَّه",
         "bookPages": "80-82",
-        "note": "One theory: إِلَٰه + ٱلْ, Hamzat al-Qaṭʿ dropped -> two lāms; the first (article) is a Sun Lām, so only the second is discussed.",
+        "note": "One theory: إِلَٰه + ٱلْ, Hamzat al-Qaṭʿ dropped -> two lāms; the first (article) is a Sun Lām, so heavy or light concerns the second only.",
         "blocks": [
           {
             "type": "cards",
@@ -159,7 +159,7 @@
         "exercise": 1,
         "pages": "85",
         "task": "True or false: six statements about Lām Sākinah.",
-        "method": "Test each statement against one rule: Moon/Sun Lām and their shapes (pp. 77-78), the non-removable article (p. 79), the Honored Word (pp. 80-82). Words like 'always' and 'cannot' usually hide the exception.",
+        "method": "Test each statement against one rule: Moon/Sun Lām and their shapes (pp. 77-78), the built-in article (p. 79), the Honored Word (pp. 80-82). Words like 'always' and 'cannot' usually hide the exception.",
         "example": {
           "ar": "ٱلَّذِى",
           "quran": "67:1",
@@ -170,7 +170,7 @@
       {
         "exercise": 2,
         "pages": "85",
-        "task": "Give the two ways to pronounce ٱللَّه in this āyah, and why they differ.",
+        "task": "ٱللَّه in this āyah can sound two ways. Name them and say why.",
         "method": "Ask: do I start at ٱللَّه, or read on from أَحَدٌ? Starting: Hamzat al-Waṣl takes fatḥah, so the lām is heavy. Reading on: the tanwīn is pronounced right before it, so the lām is light.",
         "example": {
           "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ",
@@ -188,7 +188,7 @@
       {
         "exercise": 3,
         "pages": "86",
-        "task": "The article appears once with sukūn and once with no symbol. Why, and does it change the pronunciation?",
+        "task": "One article lām has a sukūn, the other is bare. Why, and does it matter for the sound?",
         "method": "Read the shape: bare lām + shaddah on the next letter = Sun Lām (silent); sukūn on the lām and no shaddah = Moon Lām (pronounced). Yes, the shape tells you how to read it.",
         "example": {
           "ar": "وَٱللَّهُ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
@@ -219,7 +219,7 @@
         "exercise": "Challenge",
         "pages": "86",
         "task": "لِ + ٱللَّه = لِلَّهِ: why does the word seem to lose a letter?",
-        "method": "Recall the makeup of ٱللَّه: its first lām belongs to the article and is a Sun Lām, never pronounced. When a particle is added, the article (with its Hamzat al-Waṣl) is removed and the particle's lām is added.",
+        "method": "Take ٱللَّه apart: the first of its lāms comes from the article, and as a Sun Lām it has no sound. Join a particle and the article (Hamzat al-Waṣl included) gives way to the particle's own lām.",
         "example": {
           "ar": "لِلَّهِ",
           "quran": "2:22",
@@ -239,7 +239,7 @@
       },
       "back": {
         "ar": "",
-        "en": "An unvowelled lām: it carries **sukūn**. This chapter covers the lām added to the beginning of nouns."
+        "en": "A lām with no vowel, marked by **sukūn**. The focus here is the one placed at the front of nouns."
       },
       "tags": [
         "concept"
@@ -258,7 +258,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Arabic cannot start with a sākin, so Hamzat al-Waṣl is put before the lām: قَلَمٌ -> لْقَلَمُ -> ٱلْقَلَمُ."
+        "en": "No Arabic word can open on a sākin, so Hamzat al-Waṣl gives the lām something to lean on: قَلَمٌ -> لْقَلَمُ -> ٱلْقَلَمُ."
       },
       "tags": [
         "concept",
@@ -278,7 +278,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The lām of the article is **clearly pronounced**, with no assimilation. It happens before the 14 moon letters."
+        "en": "The article's lām is **heard in full** and does not blend into what follows. This is the case before the 14 moon letters."
       },
       "tags": [
         "moon-lam"
@@ -297,7 +297,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The lām of the article is **not pronounced**: it is fully assimilated (fused) into the next letter. It happens before the 14 sun letters."
+        "en": "The article's lām is **silent**: the following letter absorbs it (assimilation). This is the case before the 14 sun letters."
       },
       "tags": [
         "sun-lam"
@@ -356,7 +356,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Like stars in the presence of the moon, they shine clearly: the lām before them is heard."
+        "en": "The name paints a night sky: moonlight leaves the stars in view. In the same way, these letters leave the lām to be heard."
       },
       "tags": [
         "moon-lam"
@@ -395,7 +395,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Like stars in the presence of the sun, they disappear: the lām before them is not heard."
+        "en": "The name paints a day sky: sunlight hides the stars. In the same way, these letters hide the lām, so you do not hear it."
       },
       "tags": [
         "sun-lam"
@@ -410,7 +410,7 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "Prime example word for Moon Lām?"
+        "en": "Which word is the memory hook for Moon Lām?"
       },
       "back": {
         "ar": "ٱلْقَمَرُ",
@@ -431,7 +431,7 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "Prime example word for Sun Lām?"
+        "en": "Which word is the memory hook for Sun Lām?"
       },
       "back": {
         "ar": "ٱلشَّمْسُ",
@@ -477,7 +477,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Sun Lām** (Lām Shamsyyah): the lām is not pronounced; it is fully assimilated into the next letter."
+        "en": "**Sun Lām** (Lām Shamsyyah): a silent lām; the next letter absorbs it."
       },
       "tags": [
         "symbol",
@@ -511,7 +511,7 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "Makeup of the Honored Word ٱللَّه (one theory)?"
+        "en": "On one theory, how is the Honored Word ٱللَّه built?"
       },
       "back": {
         "ar": "",
@@ -571,7 +571,7 @@
       },
       "back": {
         "ar": "ٱلصَّمَدُ",
-        "en": "The lām has **no sukūn or any symbol**, and the next letter **always has shaddah** (aṣ-ṣamad)."
+        "en": "**Nothing** is written over the lām, while the letter after it carries a **shaddah** every time (aṣ-ṣamad)."
       },
       "tags": [
         "sun-lam",
@@ -589,7 +589,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The indefinite noun: an-nās 'the people' -> nās 'people'. Sun and Moon Lām are normally an extra part of the noun."
+        "en": "You are left with the indefinite noun (an-nās 'the people' -> nās 'people'), since in most words either lām is only an add-on."
       },
       "tags": [
         "concept"
@@ -608,7 +608,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A **Sun Lām**: the letter after it is lām (a sun letter), so it is fused into the second lām."
+        "en": "A **Sun Lām**: it meets another lām, itself a sun letter, and merges into it."
       },
       "tags": [
         "honored-word",
@@ -688,7 +688,7 @@
       },
       "back": {
         "ar": "",
-        "en": "When it is preceded by **fatḥah** or **ḍammah** -- including when you start at ٱللَّه (Hamzat al-Waṣl takes fatḥah)."
+        "en": "After a **fatḥah** or a **ḍammah**, and also when you start at ٱللَّه (Hamzat al-Waṣl takes fatḥah)."
       },
       "tags": [
         "honored-word",
@@ -727,7 +727,7 @@
       },
       "back": {
         "ar": "",
-        "en": "When it is preceded by **kasrah** or any **tanwīn** and you keep on reading."
+        "en": "After a **kasrah** or a **tanwīn** of any kind, as long as you join the words."
       },
       "tags": [
         "honored-word",
@@ -1278,11 +1278,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Exception: in which words is the Sun Lām an integral part of the word?"
+        "en": "Exception: in which words is the Sun Lām built into the word?"
       },
       "back": {
         "ar": "",
-        "en": "alladhī, allatī, alladhīna, allāʾī (\"who\"/\"which\") -- and the Honored Word ٱللَّه. Removing the article gives no real word."
+        "en": "alladhī, allatī, alladhīna, allāʾī (\"who\"/\"which\") -- and the Honored Word ٱللَّه. Take the article off and no real word is left."
       },
       "tags": [
         "exception",
@@ -1344,7 +1344,7 @@
       },
       "back": {
         "ar": "",
-        "en": "'The ones who' (fem. plural). **No** -- the article is an integral part of the word."
+        "en": "'The ones who' (fem. plural). **No** -- the article is built into the word."
       },
       "quran": "33:4",
       "translit": "allāʾī",
@@ -1358,11 +1358,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Caution: does 'derived' mean words existed before Allāh?"
+        "en": "Caution: if the Honored Word is called 'derived', did some word come before it?"
       },
       "back": {
         "ar": "",
-        "en": "No. Scholars only try to understand the makeup of the word."
+        "en": "No. It is only a way of analysing how the word is built."
       },
       "tags": [
         "honored-word"
@@ -1402,7 +1402,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The first lām of ٱللَّه is a Sun Lām, never pronounced; adding the particle removes the article, and the particle's lām is added."
+        "en": "The lām that goes was silent anyway (a Sun Lām). With the particle, the article gives way and the particle's lām steps in."
       },
       "tags": [
         "honored-word",
@@ -1614,7 +1614,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Sun Lām: no sukūn or any symbol on the lām, and the next letter always has shaddah.",
+      "explanation": "Sun Lām: nothing is written on the lām; the shaddah sits on the letter after it.",
       "source": "p. 78"
     },
     {
@@ -1624,7 +1624,7 @@
       ],
       "step": 2,
       "prompt": {
-        "en": "True or false: in certain cases a Sun Lām is not followed by a letter with shaddah."
+        "en": "True or false: a Sun Lām can sometimes be followed by a letter without shaddah."
       },
       "options": [
         {
@@ -1638,7 +1638,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "False: a Sun Lām is always followed by a letter with shaddah.",
+      "explanation": "False: the letter after a Sun Lām carries shaddah every time.",
       "source": "p. 78"
     },
     {
@@ -1648,7 +1648,7 @@
       ],
       "step": 2,
       "prompt": {
-        "en": "True or false: in certain cases the definite article is completely dropped and not pronounced."
+        "en": "True or false: sometimes none of the definite article is heard at all."
       },
       "options": [
         {
@@ -2451,7 +2451,7 @@
       ],
       "step": 4,
       "prompt": {
-        "en": "In which word is the Sun Lām an integral part that cannot be removed?"
+        "en": "In which word is the Sun Lām built in, so that it cannot be taken off?"
       },
       "options": [
         {
@@ -2468,7 +2468,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "alladhīna (like alladhī, allatī, allāʾī) cannot be broken down; an-nās -> nās can.",
+      "explanation": "alladhīna (like alladhī, allatī, allāʾī) has no form without the article; an-nās does (nās).",
       "source": "p. 79"
     },
     {
@@ -2478,7 +2478,7 @@
       ],
       "step": 4,
       "prompt": {
-        "en": "True or false: the definite article ٱلْ is always an extra addition to the noun."
+        "en": "True or false: in every case, ٱلْ is something added on to the noun."
       },
       "options": [
         {
@@ -2492,7 +2492,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "False: in some words (alladhī, allatī, alladhīna, allāʾī and ٱللَّه) it is an integral part of the word.",
+      "explanation": "False: in some words (alladhī, allatī, alladhīna, allāʾī and ٱللَّه) it is built into the word.",
       "source": "p. 79"
     },
     {
@@ -2663,7 +2663,7 @@
           "en": "Heavy /l/ (mufakhkham), as in qāla-llāhu"
         },
         {
-          "en": "Integral Sun Lām that cannot be removed, as in alladhī"
+          "en": "Built-in Sun Lām, part of the word, as in alladhī"
         }
       ],
       "correct": 0,
@@ -2691,7 +2691,7 @@
           "en": "Heavy /l/ (mufakhkham), as in qāla-llāhu"
         },
         {
-          "en": "Integral Sun Lām that cannot be removed, as in alladhī"
+          "en": "Built-in Sun Lām, part of the word, as in alladhī"
         }
       ],
       "correct": 0,
@@ -2719,7 +2719,7 @@
           "en": "Heavy /l/ (mufakhkham), as in qāla-llāhu"
         },
         {
-          "en": "Integral Sun Lām that cannot be removed, as in alladhī"
+          "en": "Built-in Sun Lām, part of the word, as in alladhī"
         }
       ],
       "correct": 0,
@@ -2747,7 +2747,7 @@
           "en": "Heavy /l/ (mufakhkham), as in qāla-llāhu"
         },
         {
-          "en": "Integral Sun Lām that cannot be removed, as in alladhī"
+          "en": "Built-in Sun Lām, part of the word, as in alladhī"
         }
       ],
       "correct": 1,
@@ -2775,7 +2775,7 @@
           "en": "Heavy /l/ (mufakhkham), as in qāla-llāhu"
         },
         {
-          "en": "Integral Sun Lām that cannot be removed, as in alladhī"
+          "en": "Built-in Sun Lām, part of the word, as in alladhī"
         }
       ],
       "correct": 1,
@@ -2803,7 +2803,7 @@
           "en": "Heavy /l/ (mufakhkham), as in qāla-llāhu"
         },
         {
-          "en": "Integral Sun Lām that cannot be removed, as in alladhī"
+          "en": "Built-in Sun Lām, part of the word, as in alladhī"
         }
       ],
       "correct": 1,
@@ -2831,7 +2831,7 @@
           "en": "Heavy /l/ (mufakhkham), as in qāla-llāhu"
         },
         {
-          "en": "Integral Sun Lām that cannot be removed, as in alladhī"
+          "en": "Built-in Sun Lām, part of the word, as in alladhī"
         }
       ],
       "correct": 1,
@@ -3083,7 +3083,7 @@
           "en": "Heavy /l/ (mufakhkham), as in qāla-llāhu"
         },
         {
-          "en": "Integral Sun Lām that cannot be removed, as in alladhī"
+          "en": "Built-in Sun Lām, part of the word, as in alladhī"
         }
       ],
       "correct": 0,
@@ -3111,7 +3111,7 @@
           "en": "Heavy /l/ (mufakhkham), as in qāla-llāhu"
         },
         {
-          "en": "Integral Sun Lām that cannot be removed, as in alladhī"
+          "en": "Built-in Sun Lām, part of the word, as in alladhī"
         }
       ],
       "correct": 1,
@@ -3143,7 +3143,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "In ٱلَّذِى the article is an integral Sun Lām: the first lām is silent, fused into the doubled lām.",
+      "explanation": "In ٱلَّذِى the article is built in: its lām is a Sun Lām, silent, merged into the doubled lām.",
       "source": "p. 79",
       "step": 4
     },
@@ -3183,7 +3183,7 @@
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: Lām should be pronounced as a light /l/, as in the word 'link'.",
+        "en": "True or false: The normal sound of lām is a light /l/, as in 'link'.",
         "ar": ""
       },
       "how": [
@@ -3201,7 +3201,7 @@
       ],
       "correct": 0,
       "answer": {
-        "en": "True (except in the word Allāh)."
+        "en": "True, apart from the name Allāh."
       },
       "source": "p. 85; key p. 177",
       "step": 1
@@ -3211,7 +3211,7 @@
       "task": "Task 1.2",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: Words in Arabic cannot start with a sākin (consonant).",
+        "en": "True or false: No Arabic word can begin with a letter that has sukūn.",
         "ar": ""
       },
       "how": [
@@ -3243,7 +3243,7 @@
       "task": "Task 1.3",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: The lām in the Honored Word ٱللَّه can have a different pronunciation depending on the word before it.",
+        "en": "True or false: What comes before ٱللَّه can change how its lām sounds.",
         "ar": ""
       },
       "how": [
@@ -3274,7 +3274,7 @@
       "task": "Task 1.4",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: The definite article ٱلْ is always an extra addition to the noun.",
+        "en": "True or false: In every case, ٱلْ is something added on to the noun.",
         "ar": ""
       },
       "how": [
@@ -3292,7 +3292,7 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False (some words have the definite article as an integral part of the word)."
+        "en": "False: in a few words the article is built in."
       },
       "source": "p. 85; key p. 177",
       "step": 2
@@ -3305,7 +3305,7 @@
       "task": "Task 1.5",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: In certain cases, the definite article is completely dropped and not pronounced.",
+        "en": "True or false: Sometimes none of the definite article is heard at all.",
         "ar": ""
       },
       "how": [
@@ -3336,7 +3336,7 @@
       "task": "Task 1.6",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: In certain cases Sun Lām may not be followed by a letter with shaddah.",
+        "en": "True or false: A Sun Lām can sometimes be followed by a letter without shaddah.",
         "ar": ""
       },
       "how": [
@@ -3354,7 +3354,7 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False (it will always be followed by a shaddah)."
+        "en": "False: the shaddah is there every time."
       },
       "source": "p. 85; key p. 177",
       "step": 1
@@ -3368,7 +3368,7 @@
       "task": "Task 2.1",
       "kind": "self",
       "prompt": {
-        "en": "In this āyah the highlighted word ٱللَّه can be pronounced in two different ways. What are the two ways?",
+        "en": "The highlighted ٱللَّه in this āyah has two possible pronunciations. Name them.",
         "ar": ""
       },
       "how": [
@@ -3376,7 +3376,7 @@
         "What do you hear right before the Honored Name each time? Remember what that sound does to its lām (this chapter, p. 81)."
       ],
       "answer": {
-        "en": "Heavy lām if you start at it; light lām if you kept on reading."
+        "en": "Start on the word and the lām is heavy; join it to what comes before and it is light."
       },
       "passages": [
         {
@@ -3402,7 +3402,7 @@
       "task": "Task 2.2",
       "kind": "self",
       "prompt": {
-        "en": "Why is there a difference in the pronunciation of the highlighted Honored Word?",
+        "en": "What makes the highlighted Honored Word sound different in the two readings?",
         "ar": ""
       },
       "how": [
@@ -3410,7 +3410,7 @@
         "What do you hear right before the Honored Name each time? Remember what that sound does to its lām (this chapter, p. 81)."
       ],
       "answer": {
-        "en": "Starting at the Honored Word, there is no letter pronounced before it, so the lām is heavy. Reading on from āyah 1, the tanwīn of أَحَدٌ is pronounced before it, so the lām is light."
+        "en": "If you begin there, nothing is said ahead of the word, and the lām is heavy. If you come in from āyah 1, the tanwīn of أَحَدٌ sounds just before it, and that turns the lām light."
       },
       "passages": [
         {
@@ -3436,7 +3436,7 @@
       "task": "Task 3.1",
       "kind": "self",
       "prompt": {
-        "en": "The lām of the definite article has two shapes here: with a sukūn (ٱلْعَلِيمُ) and without any symbol (ٱلسَّمِيعُ). Why is there a difference?",
+        "en": "One article lām here wears a sukūn (ٱلْعَلِيمُ) and the other is bare (ٱلسَّمِيعُ). What explains this?",
         "ar": "وَٱللَّهُ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ"
       },
       "how": [
@@ -3444,7 +3444,7 @@
         "Say both words slowly: in which one do you hear the lām?"
       ],
       "answer": {
-        "en": "The first lām (ٱلسَّمِيعُ) is a Sun Lām; the second lām (ٱلْعَلِيمُ) is a Moon Lām."
+        "en": "ٱلسَّمِيعُ has a Sun Lām and ٱلْعَلِيمُ a Moon Lām."
       },
       "quran": "5:76",
       "source": "p. 86; key p. 177",
@@ -3459,7 +3459,7 @@
       "task": "Task 3.2",
       "kind": "choice",
       "prompt": {
-        "en": "Does that difference (sukūn vs no symbol on the lām) affect the pronunciation of the lām?",
+        "en": "Does the way the lām is written (sukūn or bare) change what you say?",
         "ar": "وَٱللَّهُ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ"
       },
       "how": [
@@ -3476,7 +3476,7 @@
       ],
       "correct": 0,
       "answer": {
-        "en": "Yes: Sun Lām is not pronounced and the letter after it has shaddah, while Moon Lām is pronounced fully."
+        "en": "Yes. The Sun Lām is silent, with a shaddah on the next letter; the Moon Lām is sounded in full."
       },
       "quran": "5:76",
       "source": "p. 86; key p. 177",
@@ -3491,7 +3491,7 @@
       "task": "Task 4",
       "kind": "tap",
       "prompt": {
-        "en": "Decide if these words have a Sun Lām or a Moon Lām.",
+        "en": "Sort these words: Sun Lām or Moon Lām?",
         "ar": ""
       },
       "how": [
@@ -3678,7 +3678,7 @@
       "task": "Task 4",
       "kind": "recite",
       "prompt": {
-        "en": "Now pronounce each of these words with its Sun or Moon Lām."
+        "en": "Read each of these words aloud, giving its lām the right treatment."
       },
       "how": [
         "First read it slowly without the reciter and mark in your head where a rule applies.",
@@ -3750,7 +3750,7 @@
       "task": "Challenge",
       "kind": "self",
       "prompt": {
-        "en": "لِ + ٱللَّه = لِلَّهِ. When we add a particle to the Honored Name, it seems the word has lost a letter rather than gained one. Why?",
+        "en": "لِ + ٱللَّه = لِلَّهِ. A particle was joined to the Honored Name, yet the word looks one letter short, not one longer. What happened?",
         "ar": ""
       },
       "how": [
@@ -3758,7 +3758,7 @@
         "Which part of the first form is the article, and what happens to an article after the particle لِ?"
       ],
       "answer": {
-        "en": "The first lām of the Honored Word is a Sun Lām (according to many scholars), so it is not pronounced. When you add the particle lām, the definite article is removed and the lām is added: لِلَّهِ."
+        "en": "Many scholars count the first lām of the Honored Word as a Sun Lām, which has no sound of its own. Joining the particle lām takes the article away and puts that lām in: لِلَّهِ."
       },
       "source": "p. 86; key p. 177",
       "step": 4

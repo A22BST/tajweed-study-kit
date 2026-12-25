@@ -1,5 +1,6 @@
 // Optional reference content and course-wide study tools. No progress is recorded here.
 import { splitWord, shuffle } from './logic.js';
+import { tr } from './i18n.js';
 const object = v => v && typeof v === 'object' && !Array.isArray(v);
 const str = v => typeof v === 'string' && v.trim().length > 0;
 const id = v => typeof v === 'string' && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(v);
@@ -61,7 +62,7 @@ export function createReference(api) {
   const leaves = t => Object.values(t.nodes).flatMap(n => n.answers.filter(a => a.rule).map(a => a.rule));
   function dialog(title, fill) {
     const previous = document.activeElement, d = el('dialog', undefined, 'reference-dialog'); d.setAttribute('aria-label', title);
-    d.append(button('Close', () => d.close(), 'reference-close'), el('h2', title)); document.body.append(d);
+    d.append(button(tr('Close'), () => d.close(), 'reference-close'), el('h2', title)); document.body.append(d);
     fill(d); d.addEventListener('close', () => { d.remove(); if (previous?.isConnected) previous.focus(); }, { once: true });
     d.showModal(); d.querySelector('button').focus(); return d;
   }
@@ -73,39 +74,39 @@ export function createReference(api) {
   function fold(parent, title, fill) { const box = el('details', undefined, 'how'); box.append(el('summary', title)); fill(box); parent.append(box); }
   function howTo(d, deep) {
     const numbered = (parent, items) => { const ol = el('ol'); for (const t of items) { const li = el('li'); rich(li, t); ol.append(li); } parent.append(ol); };
-    const box = el('section', undefined, 'howto'); box.append(el('h3', 'How to do it')); numbered(box, deep.steps);
-    box.append(el('h4', 'Check yourself')); textBlock(box, deep.check); d.append(box);
-    fold(d, 'Practise it, from sound to verse', b => numbered(b, deep.practice));
+    const box = el('section', undefined, 'howto'); box.append(el('h3', tr('How to do it'))); numbered(box, deep.steps);
+    box.append(el('h4', tr('Check yourself'))); textBlock(box, deep.check); d.append(box);
+    fold(d, tr('Practise it, from sound to verse'), b => numbered(b, deep.practice));
   }
   function openRule(id) {
     const r = rule(id); if (!r) return;
     dialog(r.name, d => {
-      text(d, r.ar); text(d, r.translit, 'translit'); text(d, `${family(r.family)} · Chapter ${r.chapter}`, 'meta');
-      for (const [label, value] of [['What it is', r.what], ['When it applies', r.when], ['How it sounds', r.sound]]) { d.append(el('h3', label)); text(d, value); }
-      d.append(el('h3', 'Example')); showExample(d, r.example, true);
+      text(d, r.ar); text(d, r.translit, 'translit'); text(d, tr('{family} · Chapter {n}', { family: family(r.family), n: r.chapter }), 'meta');
+      for (const [label, value] of [[tr('What it is'), r.what], [tr('When it applies'), r.when], [tr('How it sounds'), r.sound]]) { d.append(el('h3', label)); text(d, value); }
+      d.append(el('h3', tr('Example'))); showExample(d, r.example, true);
       const deep = cleanDeep(r.deep);
       if (deep) howTo(d, deep);
-      d.append(el('h3', 'Common mistake')); text(d, r.mistake);
-      if (deep?.mistakes.length) fold(d, 'More mistakes and how to fix them', box => { const ul = el('ul'); for (const m of deep.mistakes) { const li = el('li'); textBlock(li, m.wrong, 'mistake-wrong'); textBlock(li, `Fix: ${m.fix}`); ul.append(li); } box.append(ul); });
-      if (deep?.differs) fold(d, 'Where other teachers differ', box => { textBlock(box, deep.differs); textBlock(box, 'The cards and questions follow your book. Ask your teacher if you want to read it another way.', 'meta'); });
-      text(d, `Book ${r.source}`, 'meta');
-      if (deep?.sources.length) fold(d, `Sources for the how-to (${deep.sources.length})`, box => { const ul = el('ul'); for (const s of deep.sources) { const li = el('li'), a = el('a', s.name); a.href = s.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; li.append(a); ul.append(li); } box.append(ul); });
+      d.append(el('h3', tr('Common mistake'))); text(d, r.mistake);
+      if (deep?.mistakes.length) fold(d, tr('More mistakes and how to fix them'), box => { const ul = el('ul'); for (const m of deep.mistakes) { const li = el('li'); textBlock(li, m.wrong, 'mistake-wrong'); textBlock(li, tr('Fix: {fix}', { fix: m.fix })); ul.append(li); } box.append(ul); });
+      if (deep?.differs) fold(d, tr('Where other teachers differ'), box => { textBlock(box, deep.differs); textBlock(box, tr('The cards and questions follow your book. Ask your teacher if you want to read it another way.'), 'meta'); });
+      api.sourceNote(d, r.source, { book: true, terms: true });
+      if (deep?.sources.length) fold(d, tr('Sources for the how-to ({n})', { n: deep.sources.length }), box => { const ul = el('ul'); for (const s of deep.sources) { const li = el('li'), a = el('a', s.name); a.href = s.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; li.append(a); ul.append(li); } box.append(ul); });
       const cards = api.allCards().filter(c => c.rules?.includes(r.id));
-      if (cards.length) d.append(button(`Practise this rule's flashcards (${cards.length})`, () => { d.close(); api.practiseCards(r); }, 'primary'));
-      for (const t of data.trees.filter(t => leaves(t).includes(r.id))) d.append(button(`Open decision tree: ${t.title}`, () => { d.close(); openTree(t); }));
+      if (cards.length) d.append(button(tr("Practise this rule's flashcards ({n})", { n: cards.length }), () => { d.close(); api.practiseCards(r); }, 'primary'));
+      for (const t of data.trees.filter(t => leaves(t).includes(r.id))) d.append(button(tr('Open decision tree: {title}', { title: t.title }), () => { d.close(); openTree(t); }));
     });
   }
   function openTerm(id) {
     const t = data.terms.find(t => t.id === id); if (!t) return;
     dialog(t.term, d => {
-      text(d, t.ar); text(d, t.translit, 'translit'); text(d, `Chapter ${t.chapter}`, 'meta'); text(d, t.meaning);
-      showExample(d, t.example); text(d, `Book ${t.source}`, 'meta');
-      if (rule(t.rule)) d.append(button('Open rule explainer', () => openRule(t.rule)));
+      text(d, t.ar); text(d, t.translit, 'translit'); text(d, tr('Chapter {n}', { n: t.chapter }), 'meta'); text(d, t.meaning);
+      showExample(d, t.example); api.sourceNote(d, t.source, { book: true, terms: true });
+      if (rule(t.rule)) d.append(button(tr('Open rule explainer'), () => openRule(t.rule)));
     });
   }
   function ruleLinks(parent, item) {
     const rs = (Array.isArray(item.rules) ? item.rules : []).map(rule).filter(Boolean); if (!rs.length) return;
-    const row = el('p', 'Rule: ', 'rule-links'); for (const r of rs) row.append(button(r.name, () => openRule(r.id), 'term')); parent.append(row);
+    const row = el('p', tr('Rule: '), 'rule-links'); for (const r of rs) row.append(button(r.name, () => openRule(r.id), 'term')); parent.append(row);
   }
   // Link matches in the original text, keeping bold and Arabic rendering in rich().
   function linkText(target, value, renderPlain, seen = new Set()) {
@@ -124,51 +125,51 @@ export function createReference(api) {
   function openTree(t) { treeState = { tree: t, trail: [], entries: null, index: 0, score: 0 }; tab = 'Decision trees'; api.showRules(); }
   function renderTree(area) {
     const s = treeState, t = s.tree;
-    area.append(button('All decision trees', () => { treeState = null; api.render(); }), el('h3', t.title)); text(area, t.intro); text(area, `Book ${t.source}`, 'meta');
-    if (!s.entries) area.append(button('Practise with real words', () => {
+    area.append(button(tr('All decision trees'), () => { treeState = null; api.render(); }), el('h3', t.title)); text(area, t.intro); api.sourceNote(area, t.source, { book: true, terms: true });
+    if (!s.entries) area.append(button(tr('Practise with real words'), () => {
       const scoped = new Set(api.scopedSpots().map(x => x.id)), selected = t.practice.filter(p => scoped.has(p.item));
       s.entries = shuffle(selected.length ? selected : t.practice); s.fallback = !selected.length; s.index = 0; s.score = 0; s.trail = []; api.render();
     }, 'primary'));
-    if (s.entries && s.index >= s.entries.length) { area.append(el('h3', `Score: ${s.score} / ${s.entries.length}`)); area.append(button('Start again', () => { s.entries = null; s.trail = []; api.render(); })); return; }
+    if (s.entries && s.index >= s.entries.length) { area.append(el('h3', tr('Score: {score} / {total}', { score: s.score, total: s.entries.length }))); area.append(button(tr('Start again'), () => { s.entries = null; s.trail = []; api.render(); })); return; }
     const practice = s.entries?.[s.index], item = practice && items.get(practice.item);
     if (item) {
-      text(area, `${s.index + 1} / ${s.entries.length}${s.fallback ? ' · from all chapters' : ''}`, 'meta');
+      text(area, `${s.index + 1} / ${s.entries.length}${s.fallback ? tr(' · from all chapters') : ''}`, 'meta');
       textBlock(area, item.prompt); ayah(area, item.ar, item.word, item.occurrence); const r = recite(item); if (r) area.append(r);
     }
     const trail = el('ol', undefined, 'tree-trail'); for (const a of s.trail) { const li = el('li'); rich(li, a.label); trail.append(li); } area.append(trail);
     const last = s.trail.at(-1), node = t.nodes[last?.next || t.start];
     if (last?.rule) {
-      const r = rule(last.rule); area.append(el('h3', `Rule: ${r.name}`)); text(area, last.note);
-      area.append(button('Open explainer', () => openRule(r.id)));
+      const r = rule(last.rule); area.append(el('h3', tr('Rule: {name}', { name: r.name }))); text(area, last.note);
+      area.append(button(tr('Open explainer'), () => openRule(r.id)));
       if (practice) {
         const ok = last.rule === practice.rule, feedback = el('div', undefined, ok ? 'feedback ok' : 'feedback wrong'); feedback.setAttribute('role', 'status');
-        text(feedback, ok ? 'Correct' : 'Incorrect'); text(feedback, `Expected rule: ${rule(practice.rule).name}`); text(feedback, item.explanation); text(feedback, `Book ${item.source}`, 'meta'); ruleLinks(feedback, { rules: [practice.rule] }); area.append(feedback);
-        area.append(button('Next', () => { if (ok) s.score++; s.index++; s.trail = []; api.render(); }, 'primary'));
+        text(feedback, ok ? tr('Correct') : tr('Incorrect')); text(feedback, tr('Expected rule: {name}', { name: rule(practice.rule).name })); text(feedback, item.explanation); api.sourceNote(feedback, item.source, { item, book: true, terms: true }); ruleLinks(feedback, { rules: [practice.rule] }); area.append(feedback);
+        area.append(button(tr('Next'), () => { if (ok) s.score++; s.index++; s.trail = []; api.render(); }, 'primary'));
       }
     } else {
       textBlock(area, node.question); const answers = el('div', undefined, 'tree-answers');
       for (const a of node.answers) { const b = button('', () => { s.trail.push(a); api.render(); }); rich(b, a.label); answers.append(b); } area.append(answers);
     }
-    const back = button('Back', () => { s.trail.pop(); api.render(); }); back.disabled = !s.trail.length; area.append(back, button('Start again', () => { s.trail = []; api.render(); }));
+    const back = button(tr('Back'), () => { s.trail.pop(); api.render(); }); back.disabled = !s.trail.length; area.append(back, button(tr('Start again'), () => { s.trail = []; api.render(); }));
   }
   function render(area) {
     const tabs = el('div', undefined, 'reference-tabs');
-    for (const name of ['Rules', 'Glossary', 'Decision trees']) { const b = button(name, () => { tab = name; treeState = null; api.render(); }); b.setAttribute('aria-pressed', String(name === tab)); tabs.append(b); } area.append(tabs);
+    for (const name of ['Rules', 'Glossary', 'Decision trees']) { const b = button(name === 'Rules' ? tr('Rules') : name === 'Glossary' ? tr('Glossary') : tr('Decision trees'), () => { tab = name; treeState = null; api.render(); }); b.setAttribute('aria-pressed', String(name === tab)); tabs.append(b); } area.append(tabs);
     if (tab === 'Rules') for (const f of data.families) {
       const rs = data.rules.filter(r => r.family === f.id); if (!rs.length) continue;
       const section = el('section', undefined, 'reference-list'); section.append(el('h3', f.title));
-      for (const r of rs) section.append(button(`${r.name} · Ch ${r.chapter}`, () => openRule(r.id))); area.append(section);
+      for (const r of rs) section.append(button(tr('{name} · Ch {n}', { name: r.name, n: r.chapter }), () => openRule(r.id))); area.append(section);
     }
     if (tab === 'Glossary') {
-      const label = el('label', 'Search terms'), search = el('input'); search.type = 'search'; label.append(search); const results = el('div', undefined, 'reference-list');
+      const label = el('label', tr('Search terms')), search = el('input'); search.type = 'search'; label.append(search); const results = el('div', undefined, 'reference-list');
       const update = () => { results.replaceChildren(); for (const t of data.terms.filter(t => matchesTerm(t, search.value))) {
-        const entry = el('section'); entry.append(button(t.term, () => openTerm(t.id), 'term')); textBlock(entry, t.ar); textBlock(entry, t.translit, 'translit'); text(entry, t.meaning); text(entry, `Ch ${t.chapter}`, 'meta'); results.append(entry);
-      } if (!results.children.length) results.append(el('p', 'No matching terms.')); };
+        const entry = el('section'); entry.append(button(t.term, () => openTerm(t.id), 'term')); textBlock(entry, t.ar); textBlock(entry, t.translit, 'translit'); text(entry, t.meaning); text(entry, tr('Ch {n}', { n: t.chapter }), 'meta'); results.append(entry);
+      } if (!results.children.length) results.append(el('p', tr('No matching terms.'))); };
       search.oninput = update; area.append(label, results); update();
     }
     if (tab === 'Decision trees') {
       if (treeState) renderTree(area);
-      else for (const t of data.trees) { const section = el('section', undefined, 'reference-list'); section.append(button(t.title, () => openTree(t))); text(section, family(t.family)); const chapters = data.families.find(f => f.id === t.family)?.chapters || []; text(section, `Ch ${chapters.join(', ')}`, 'meta'); area.append(section); }
+      else for (const t of data.trees) { const section = el('section', undefined, 'reference-list'); section.append(button(t.title, () => openTree(t))); text(section, family(t.family)); const chapters = data.families.find(f => f.id === t.family)?.chapters || []; text(section, tr('Ch {n}', { n: chapters.join(', ') }), 'meta'); area.append(section); }
     }
   }
   /** A rule's how-to on the page itself (step 33): the steps, the check, the first practice line and the recitation. */
@@ -176,12 +177,12 @@ export function createReference(api) {
     const r = rule(id); if (!r) return;
     const deep = cleanDeep(r.deep), box = el('section', undefined, 'howto practice-how');
     if (deep) {
-      box.append(el('h3', 'How to do it')); const ol = el('ol'); for (const t of deep.steps) { const li = el('li'); rich(li, t); ol.append(li); } box.append(ol);
-      box.append(el('h4', 'Check yourself')); textBlock(box, deep.check);
-      if (deep.practice[0]) { box.append(el('h4', 'Try it aloud first')); textBlock(box, deep.practice[0]); }
-    } else { box.append(el('h3', 'When it applies')); text(box, r.when); text(box, r.sound); }
-    box.append(el('h4', 'Example')); showExample(box, r.example, true);
-    box.append(button('The whole rule', () => openRule(r.id)));
+      box.append(el('h3', tr('How to do it'))); const ol = el('ol'); for (const t of deep.steps) { const li = el('li'); rich(li, t); ol.append(li); } box.append(ol);
+      box.append(el('h4', tr('Check yourself'))); textBlock(box, deep.check);
+      if (deep.practice[0]) { box.append(el('h4', tr('Try it aloud first'))); textBlock(box, deep.practice[0]); }
+    } else { box.append(el('h3', tr('When it applies'))); text(box, r.when); text(box, r.sound); }
+    box.append(el('h4', tr('Example'))); showExample(box, r.example, true);
+    box.append(button(tr('The whole rule'), () => openRule(r.id)));
     parent.append(box);
   }
   return { render, openRule, ruleLinks, linkText, showExample, showHow, ruleName: id => rule(id)?.name ?? id, chapterRules: n => data.rules.filter(r => r.chapter === n), set(raw, course, allItems) {

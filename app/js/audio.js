@@ -19,9 +19,11 @@ export function parseRef(ref) {
 }
 export const verseUrl = ({ s, a }) => `${SOURCE}${pad(s)}${pad(a)}.mp3`;
 export const refUrls = ref => (parseRef(ref) || []).map(verseUrl);
-/** Unique verse URLs for every card and quiz item of a chapter. */
+/** Unique verse URLs for every card and quiz item of a chapter, and for what its lesson and worksheet recite. */
 export function chapterUrls(chapter) {
-  return [...new Set([...(chapter?.cards || []), ...(chapter?.quiz || [])].flatMap(x => refUrls(x.quran)))];
+  const lesson = (chapter?.lesson?.sections || []).flatMap(s => (s?.blocks || []).filter(b => b?.type === 'cards').flatMap(b => b.items || []));
+  const sheet = [...(chapter?.worksheet?.read || []), ...(chapter?.worksheet?.find || []).map(f => chapter.spot?.find(s => s.id === f?.spot))];
+  return [...new Set([...(chapter?.cards || []), ...(chapter?.quiz || []), ...lesson, ...sheet].flatMap(x => refUrls(x?.quran)))];
 }
 export const canPlayMp3 = () => { try { return typeof Audio === 'function' && new Audio().canPlayType('audio/mpeg') !== ''; } catch { return false; } };
 const hasCache = () => typeof caches !== 'undefined';

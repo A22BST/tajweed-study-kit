@@ -1027,13 +1027,13 @@
       "term": "Lām Qamaryyah",
       "ar": "اللَّامُ الْقَمَرِيَّةُ",
       "translit": "al-lām al-qamariyyah",
-      "meaning": "Moon Lām: the lām of ٱلْ is clearly pronounced before a moon letter; written with sukūn, no shaddah on the next letter.",
+      "meaning": "Moon Lām: the lām of ٱلْ is heard before a moon letter; written with sukūn, no shaddah on the next letter.",
       "source": "pp. 76-77",
       "example": {
         "ar": "ٱلْقَمَرُ",
         "quran": "54:1",
         "translit": "al-qamaru",
-        "note": "the prime example: lām said before ق"
+        "note": "the memory word: lām said before ق"
       },
       "match": [
         "Moon Lām"
@@ -1063,7 +1063,7 @@
       "term": "Lām Shamsyyah",
       "ar": "اللَّامُ الشَّمْسِيَّةُ",
       "translit": "al-lām ash-shamsiyyah",
-      "meaning": "Sun Lām: the lām of ٱلْ is not pronounced but fused into a following sun letter; bare lām, shaddah on the next letter.",
+      "meaning": "Sun Lām: the lām of ٱلْ is silent, merging into a following sun letter; bare lām, shaddah on the next letter.",
       "source": "pp. 76-77",
       "example": {
         "ar": "وَٱلشَّمْسِ وَضُحَىٰهَا",
@@ -1082,13 +1082,13 @@
       "term": "Sun letters",
       "ar": "الْحُرُوفُ الشَّمْسِيَّةُ",
       "translit": "al-ḥurūf ash-shamsiyyah",
-      "meaning": "The other 14 letters (not in إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ). Before them the lām of ٱلْ disappears into the doubled letter (Sun Lām).",
+      "meaning": "The other 14 letters (not in إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ). Before them the lām of ٱلْ merges into the doubled letter (Sun Lām).",
       "source": "p. 77",
       "example": {
         "ar": "ٱلشَّمْسُ",
         "quran": "75:9",
         "translit": "ash-shamsu",
-        "note": "the prime example: ش is a sun letter"
+        "note": "the memory word: ش is a sun letter"
       },
       "match": [
         "sun letter"
@@ -1354,7 +1354,7 @@
       "term": "Qalqalah",
       "ar": "قَلْقَلَة",
       "translit": "qalqalah",
-      "meaning": "Literally shaking or disturbance: releasing the trapped sound of a sākin ق ط ب ج د, a state between sukūn and a vowel.",
+      "meaning": "Literally 'shaking': a sākin ق ط ب ج د lets its held sound out, landing halfway between sukūn and a vowel.",
       "source": "p. 114",
       "chapter": 10,
       "example": {
@@ -1386,7 +1386,7 @@
       "term": "Original sukūn",
       "ar": "السُّكُونُ الأَصْلِيُّ",
       "translit": "as-sukūn al-ʾaṣlī",
-      "meaning": "A sukūn written on the letter; stopping or continuing does not change it, so a Qalqalah letter with it always gets Qalqalah.",
+      "meaning": "A sukūn shown in writing on the letter. Pause or join, it stays, so such a Qalqalah letter always gets Qalqalah.",
       "source": "p. 116",
       "chapter": 10,
       "example": {

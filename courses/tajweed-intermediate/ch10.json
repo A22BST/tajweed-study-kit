@@ -3,11 +3,11 @@
   "title": "Qalqalah",
   "bookPages": "113-122",
   "sheet": {
-    "title": "Qalqalah: free the trapped sound.",
+    "title": "Qalqalah: let the held sound out.",
     "subtitle": "A visual guide to the five Qalqalah letters, the two kinds of sukūn and the two degrees · Book pp. 113-122",
     "coreIdeaLabel": "THE ONE RULE TO REMEMBER",
-    "coreIdea": "Qalqalah happens only on **ق ط ب ج د** when the letter has **sukūn**: release the trapped sound at the letter's own makhraj with **no jaw movement**. Stop on it -> **Major**; middle of the word or linked to the next word -> **Minor**.",
-    "coreIdeaNote": "Mnemonic قُطْبُ جَدٍّ. Qalqalah is a state between a vowel and sukūn; a vowelled Qalqalah letter gets none.",
+    "coreIdea": "Qalqalah happens only on **ق ط ب ج د** when the letter has **sukūn**: let the held sound out at the letter's own makhraj, **without moving the jaw**. Stop on it -> **Major**; middle of the word or linked to the next word -> **Minor**.",
+    "coreIdeaNote": "Mnemonic قُطْبُ جَدٍّ. Qalqalah sits halfway between a vowel and sukūn; a vowelled Qalqalah letter gets none.",
     "sections": [
       {
         "heading": "What Qalqalah is",
@@ -29,7 +29,7 @@
                 "kicker": "shaking / disturbance",
                 "ar": "قَلْقَلَةٌ",
                 "translit": "qalqalah",
-                "caption": "like a boiling pan: not still, not moving -- between **sukūn** and a **vowel**"
+                "caption": "picture water on the boil: it trembles but goes nowhere -- halfway from **sukūn** to a **vowel**"
               }
             ]
           },
@@ -94,7 +94,7 @@
       {
         "heading": "Two degrees",
         "bookPages": "117-118",
-        "note": "Degree = the amount of air released after the sound.",
+        "note": "'Degree' measures how much breath follows the release.",
         "blocks": [
           {
             "type": "cards",
@@ -194,7 +194,7 @@
         "example": {
           "ar": "قُطْبُ جَدٍّ",
           "translit": "quṭbu jadd",
-          "note": "Key: 1 True; 2 False (only these five letters); 3 False (Major and Minor); 4 False (between vowel and sukūn); 5 False (a subtle mistake that does not change the meaning)."
+          "note": "Key: 1 True; 2 False (only these five letters); 3 False (Major and Minor); 4 False (between vowel and sukūn); 5 False (a subtle slip that leaves the meaning as it is)."
         }
       },
       {
@@ -230,7 +230,7 @@
       {
         "exercise": "4.1-4.2",
         "pages": "122",
-        "task": "Do these āyāt contain (possible) Qalqalah?",
+        "task": "Is Qalqalah possible in these āyāt?",
         "method": "Check written sukūn everywhere. At any word where you actually stop, check whether its last consonant becomes a sākin Qalqalah letter.",
         "example": {
           "ar": "لَن يَبْعَثَ",
@@ -248,7 +248,7 @@
       {
         "exercise": "4.3-4.5",
         "pages": "122",
-        "task": "Do these āyāt contain (possible) Qalqalah?",
+        "task": "Is Qalqalah possible in these āyāt?",
         "method": "Look at the last letter of each word: a ق ط ب ج د there gets Major Qalqalah only if you stop on that word.",
         "example": {
           "ar": "ٱلْأَعْرَجِ حَرَجٌ",
@@ -266,7 +266,7 @@
       {
         "exercise": "Challenge",
         "pages": "122",
-        "task": "Recite Sūrah At-Tāriq, then compare your Qalqalah with a recitation.",
+        "task": "Read Sūrah At-Tāriq aloud, then check your Qalqalah against a recitation.",
         "method": "On a verse-end stop, Major only when the final consonant is ق ط ب ج د: verses 1, 2, 3, 5, 6, 7. Minor on sākin Qalqalah letters inside words. (No key; worked from the chapter.)",
         "example": {
           "ar": "وَٱلطَّارِقِ",
@@ -293,7 +293,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Shaking / disturbance** -- Arabs used it for a boiling pan: not still, yet not moving."
+        "en": "**Shaking / disturbance**. Arabs also said it of a pot on the boil, which trembles without going anywhere."
       },
       "translit": "qalqalah",
       "tags": [
@@ -310,7 +310,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A sound **between complete sukūn** (pure consonant) **and a vowel**."
+        "en": "A **halfway** sound: more than a bare consonant with **sukūn**, yet not a **vowel**."
       },
       "tags": [
         "concept"
@@ -326,7 +326,7 @@
       },
       "back": {
         "ar": "",
-        "en": "With sukūn their articulation point closes completely, so the sound is imprisoned and no longer distinguishable. Qalqalah frees it."
+        "en": "Said with sukūn, these letters shut their makhraj tight, so the sound is held inside and the letter can hardly be made out. Qalqalah lets it out."
       },
       "tags": [
         "concept"
@@ -359,7 +359,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Sukūn written on the letter; not affected by stopping or continuing -> Qalqalah **always**."
+        "en": "The sukūn is part of the writing, so pausing or joining makes no difference -> Qalqalah **always**."
       },
       "tags": [
         "sukun"
@@ -375,7 +375,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Appears only when you **stop** on a word and disappears if you continue -> Qalqalah only on a stop."
+        "en": "Your **stop** creates it; join the next word and it is gone -> Qalqalah only on a stop."
       },
       "tags": [
         "sukun"
@@ -417,7 +417,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Two: **Major** and **Minor**. Degree = the amount of air released after the sound."
+        "en": "Two: **Major** and **Minor**. 'Degree' is about how much breath follows the release."
       },
       "tags": [
         "degree"
@@ -433,7 +433,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Release the sound trapped at the letter's articulation point, like a vowelled letter but **without** adding the mouth/jaw gesture of a vowel."
+        "en": "Open the closure and let the held sound out, as for a vowelled letter, but **without** shaping any vowel with the jaw or lips."
       },
       "tags": [
         "concept"
@@ -449,7 +449,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Parting of the two articulators.**"
+        "en": "The two articulators **come apart**."
       },
       "tags": [
         "mechanism"
@@ -465,7 +465,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No jaw movement** -- only the trapped sound is released."
+        "en": "The **jaw stays still** -- all that happens is that the held sound gets out."
       },
       "tags": [
         "mechanism"
@@ -477,11 +477,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Vowel mechanism: what moves for fatḥah, ḍammah, kasrah?"
+        "en": "With vowels, what moves for fatḥah, ḍammah and kasrah?"
       },
       "back": {
         "ar": "",
-        "en": "Fatḥah opens the jaw, ḍammah rounds the lips, kasrah lowers the jaw. Qalqalah has none of this."
+        "en": "Jaws open for fatḥah, lips round for ḍammah, the lower jaw drops for kasrah. Qalqalah does none of these."
       },
       "tags": [
         "mechanism"
@@ -497,7 +497,7 @@
       },
       "back": {
         "ar": "",
-        "en": "بْ at the **lips**; دْ at the **alveolar ridge** (tongue tip). Each letter releases at its own makhraj, so the mouth shape differs."
+        "en": "بْ at the **lips**; دْ at the **alveolar ridge** (tongue tip). The release happens where the letter is made, so the mouth looks different from letter to letter."
       },
       "tags": [
         "mechanism",
@@ -514,7 +514,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Never** -- it needs sukūn and Arabic words cannot start with sukūn. Middle or end only."
+        "en": "**Never**: it needs a sukūn, and no Arabic word opens on one. It can only be inside a word or at its end."
       },
       "tags": [
         "condition"
@@ -546,7 +546,7 @@
       },
       "back": {
         "ar": "",
-        "en": "They must sound **clearly different**. A muffled sound with no audible difference = the sound is not released enough."
+        "en": "You should **easily tell them apart**. If all three come out dull and alike, the release is too weak or missing."
       },
       "translit": "ʾaṭ ʾad ʾab",
       "tags": [
@@ -566,7 +566,7 @@
       },
       "back": {
         "ar": "",
-        "en": "At the **end** of a word, you **stop** at that word; the letter may have shaddah or not."
+        "en": "The letter **closes the word** and you **pause** there, with or without shaddah."
       },
       "tags": [
         "degree",
@@ -586,7 +586,7 @@
       },
       "back": {
         "ar": "",
-        "en": "In the **middle** of a word, or at the **end** of a word **linked** to the next word."
+        "en": "Inside a word, or on its last letter when you carry straight on into the next word."
       },
       "tags": [
         "degree",
@@ -602,11 +602,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Why is Qalqalah weakest in the middle of recitation?"
+        "en": "Why is the bounce faintest while you are still reading on?"
       },
       "back": {
         "ar": "",
-        "en": "The released air is slightly overshadowed by the sounds that follow; on a stop nothing follows."
+        "en": "The next sounds come right after and partly cover the released breath. At a stop there is nothing to cover it."
       },
       "tags": [
         "degree"
@@ -622,7 +622,7 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Qalqalah is situational -- what decides it?"
+        "en": "Whether to bounce, and how strongly, changes with the reading. What decides it?"
       },
       "back": {
         "ar": "",
@@ -840,7 +840,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Minor** -- it ends the word with sukūn, but you do not stop, so it is in the middle of speech."
+        "en": "**Minor** -- its sukūn closes the word, yet your voice carries on, so it counts as inside the flow."
       },
       "quran": "95:4",
       "translit": "laqad khalaqnā",
@@ -1115,7 +1115,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A **mistake**. It does not change the meaning, but letter characteristics must not be added where they are not required."
+        "en": "A **mistake**: the meaning stays the same, but the letter is being given a quality it does not have."
       },
       "tags": [
         "caution"
@@ -1230,7 +1230,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Qalqalah = shaking/disturbance, like a boiling pan (Ghunnah is the nasal sound, Tafkhīm heaviness, Madd lengthening).",
+      "explanation": "Qalqalah = shaking/disturbance, like a pot on the boil (Ghunnah is the nasal sound, Tafkhīm heaviness, Madd lengthening).",
       "source": "p. 114"
     },
     {
@@ -1280,7 +1280,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "It parts the articulators like a vowel but has no jaw movement like sukūn (key, Task 1.4).",
+      "explanation": "It opens the articulators as a vowel does, but keeps the jaw still as sukūn does (key, Task 1.4).",
       "source": "p. 115"
     },
     {
@@ -1322,7 +1322,7 @@
       },
       "options": [
         {
-          "en": "Parting of the two articulators"
+          "en": "The two articulators come apart"
         },
         {
           "en": "Jaw movement"
@@ -1331,7 +1331,7 @@
           "en": "Rounding of the lips"
         },
         {
-          "en": "Collision of the two articulators"
+          "en": "The two articulators come together"
         }
       ],
       "correct": 0,
@@ -1397,10 +1397,10 @@
       },
       "options": [
         {
-          "en": "The three sound clearly different"
+          "en": "Each of the three is easy to tell apart"
         },
         {
-          "en": "The three sound the same, short and muffled"
+          "en": "All three come out alike, short and dull"
         },
         {
           "en": "Each is lengthened for 2 counts"
@@ -1410,7 +1410,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "A muffled sound with no audible difference means the sound is not released enough.",
+      "explanation": "If they come out dull and alike, too little of the sound is getting out.",
       "source": "p. 116"
     },
     {
@@ -1611,7 +1611,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "End of the word and you stop -> Major; the letter may have shaddah or not.",
+      "explanation": "Stop on a word's last letter -> Major, shaddah or no shaddah.",
       "source": "p. 117"
     },
     {
@@ -2031,7 +2031,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "In Minor Qalqalah the letter must not be affected by the letters before or after it.",
+      "explanation": "A Minor Qalqalah letter should stay itself, picking up no vowel from its neighbours.",
       "source": "p. 118"
     },
     {
@@ -2140,7 +2140,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The book: these mistakes do not change the meaning, but adding letter characteristics that are not required is still a mistake (key, Task 1.5: False).",
+      "explanation": "The meaning stays the same, but the letter gets a quality it does not have, so it is still wrong (p. 118; key, Task 1.5: False).",
       "source": "p. 118"
     },
     {
@@ -2150,7 +2150,7 @@
       ],
       "step": 4,
       "prompt": {
-        "en": "Statement: 'Qalqalah is always applied on letters with sukūn.'",
+        "en": "Statement: 'Any letter with sukūn gets Qalqalah.'",
         "ar": ""
       },
       "options": [
@@ -2363,7 +2363,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "End of the word and you stop -> Major Qalqalah; the letter may have shaddah or not.",
+      "explanation": "End of the word and you stop -> Major Qalqalah, shaddah or no shaddah.",
       "source": "p. 117",
       "step": 3
     },
@@ -2503,7 +2503,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "دْ ends the word with original sukūn, but you do not stop: it is in the middle of speech -> Minor, not Major.",
+      "explanation": "دْ closes the word with an original sukūn, but your voice runs on into the next one -> Minor, not Major.",
       "source": "p. 118",
       "step": 3
     },
@@ -2738,7 +2738,7 @@
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: There are only two types of sukūn.",
+        "en": "True or false: Sukūn comes in just two kinds.",
         "ar": ""
       },
       "how": [
@@ -2770,7 +2770,7 @@
       "task": "Task 1.2",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: Qalqalah is always applied on letters with sukūn.",
+        "en": "True or false: Every letter with sukūn gets Qalqalah.",
         "ar": ""
       },
       "how": [
@@ -2803,7 +2803,7 @@
       "task": "Task 1.3",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: There is one degree of Qalqalah when applied on a letter.",
+        "en": "True or false: Qalqalah on a letter always has one and the same degree.",
         "ar": ""
       },
       "how": [
@@ -2821,7 +2821,7 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False: there are two degrees depending on where they come in the word, though there are small differences between them.",
+        "en": "False: there are two, set by where the letter falls in the word; the gap between them is small.",
         "ar": ""
       },
       "source": "p. 121; key p. 178",
@@ -2832,7 +2832,7 @@
       "task": "Task 1.4",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: Qalqalah is a state between real sukūn and temporary sukūn.",
+        "en": "True or false: Qalqalah lies halfway between an original and a temporary sukūn.",
         "ar": ""
       },
       "how": [
@@ -2850,7 +2850,7 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False: it is a state between a vowel and sukūn.",
+        "en": "False: its two sides are a vowel and sukūn.",
         "ar": ""
       },
       "source": "p. 121; key p. 178",
@@ -2864,7 +2864,7 @@
       "task": "Task 1.5",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: Applying Qalqalah on a non-Qalqalah letter is a clear mistake.",
+        "en": "True or false: Bouncing a letter outside the five is a glaring mistake.",
         "ar": ""
       },
       "how": [
@@ -2882,7 +2882,7 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False. The key: \"Not applying Qalqalah is a subtle mistake that does not change the meaning of the word.\" The chapter (p. 118): applying it to other letters is a mistake that does not change the meaning.",
+        "en": "False: it is a subtle slip that leaves the meaning unchanged. (The key words this as leaving Qalqalah out; p. 118 speaks of adding it to other letters.)",
         "ar": ""
       },
       "source": "p. 121; key p. 178",
@@ -2897,7 +2897,7 @@
       "task": "Task 2",
       "kind": "tap",
       "prompt": {
-        "en": "This āyah contains two instances of Qalqalah. Find them.",
+        "en": "Qalqalah occurs twice in this āyah. Find both places.",
         "ar": ""
       },
       "how": [
@@ -2953,7 +2953,7 @@
       "task": "Task 2",
       "kind": "choice",
       "prompt": {
-        "en": "One of the two cases of Qalqalah can be dropped. Which one, and when?",
+        "en": "In one of those two places the Qalqalah can go away. Which one, and on what condition?",
         "ar": "وَمَن يُعَظِّمْ شَعَٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقْوَى ٱلْقُلُوبِ"
       },
       "how": [
@@ -2997,7 +2997,7 @@
       ],
       "quran": "78:36",
       "prompt": {
-        "en": "Does this āyah contain Qalqalah? Why, or why not?",
+        "en": "Is there any Qalqalah in this āyah? Give your reason.",
         "ar": "جَزَآءً مِّن رَّبِّكَ عَطَآءً حِسَابًا"
       },
       "options": [
@@ -3010,7 +3010,7 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "No Qalqalah can be found in this āyah: the Qalqalah letters in it do not have sukūn on them.",
+        "en": "None. Some of the five letters do turn up here, but not one of them has a sukūn.",
         "ar": ""
       },
       "why": "Why? Why not?",
@@ -3022,7 +3022,7 @@
       "task": "Task 3.2",
       "kind": "self",
       "prompt": {
-        "en": "Mention two Tajweed rules you have studied that you can find in this āyah.",
+        "en": "Point out two other Tajweed rules from earlier chapters that show up in this āyah.",
         "ar": "جَزَآءً مِّن رَّبِّكَ عَطَآءً حِسَابًا"
       },
       "how": [
@@ -3046,7 +3046,7 @@
       "task": "Task 4",
       "kind": "tap",
       "prompt": {
-        "en": "Does this contain (possible) Qalqalah? Mark each Qalqalah letter, also those that only sound if you stop at the word.",
+        "en": "Is Qalqalah possible here? Mark every letter that could bounce, including those that do so only when you stop on the word.",
         "ar": ""
       },
       "how": [
@@ -3117,7 +3117,7 @@
       "task": "Task 4",
       "kind": "tap",
       "prompt": {
-        "en": "Does this contain (possible) Qalqalah? Mark each Qalqalah letter, also those that only sound if you stop at the word.",
+        "en": "Is Qalqalah possible here? Mark every letter that could bounce, including those that do so only when you stop on the word.",
         "ar": ""
       },
       "how": [
@@ -3170,7 +3170,7 @@
       "task": "Task 4",
       "kind": "tap",
       "prompt": {
-        "en": "Does this contain (possible) Qalqalah? Mark each Qalqalah letter, also those that only sound if you stop at the word.",
+        "en": "Is Qalqalah possible here? Mark every letter that could bounce, including those that do so only when you stop on the word.",
         "ar": ""
       },
       "how": [
@@ -3218,7 +3218,7 @@
         }
       ],
       "answer": {
-        "en": "Qalqalah in حَرَجٌ - ٱلْأَعْرَجِ - حَرَجٌ (ONLY if you stopped at these words).",
+        "en": "حَرَجٌ, ٱلْأَعْرَجِ and حَرَجٌ bounce, but only when you stop on them.",
         "ar": ""
       },
       "source": "p. 122; key p. 178",
@@ -3232,7 +3232,7 @@
       "task": "Task 4",
       "kind": "tap",
       "prompt": {
-        "en": "Does this contain (possible) Qalqalah? Mark each Qalqalah letter, also those that only sound if you stop at the word.",
+        "en": "Is Qalqalah possible here? Mark every letter that could bounce, including those that do so only when you stop on the word.",
         "ar": ""
       },
       "how": [
@@ -3260,7 +3260,7 @@
         }
       ],
       "answer": {
-        "en": "Qalqalah in ٱلْحَقِّ (ONLY in case of stopping).",
+        "en": "ٱلْحَقِّ bounces, but only when you stop on it.",
         "ar": ""
       },
       "source": "p. 122; key p. 178",
@@ -3274,7 +3274,7 @@
       "task": "Task 4",
       "kind": "tap",
       "prompt": {
-        "en": "Does this contain (possible) Qalqalah? Mark each Qalqalah letter, also those that only sound if you stop at the word.",
+        "en": "Is Qalqalah possible here? Mark every letter that could bounce, including those that do so only when you stop on the word.",
         "ar": ""
       },
       "how": [
@@ -3322,7 +3322,7 @@
         }
       ],
       "answer": {
-        "en": "Qalqalah in عَمِيقٍ - فَجٍّ - بِٱلْحَجِّ (ONLY in case of stopping).",
+        "en": "Only on a stop: Qalqalah in عَمِيقٍ, فَجٍّ and بِٱلْحَجِّ.",
         "ar": ""
       },
       "source": "p. 122; key p. 178",
@@ -3333,7 +3333,7 @@
       "task": "Challenge",
       "kind": "recite",
       "prompt": {
-        "en": "Recite Sūrah At-Ṭāriq, then listen to the reciter and compare your Qalqalah."
+        "en": "Read Sūrah At-Ṭāriq aloud, then check your Qalqalah against the reciter's."
       },
       "how": [
         "First read it slowly without the reciter and mark in your head where a rule applies.",
