@@ -120,7 +120,7 @@
       {
         "heading": "Linking to what follows",
         "bookPages": "159-160",
-        "note": "Linking is allowed, but stopping at the end of each āyah is better: it is the sunnah and easier.",
+        "note": "You may link, but a stop on every āyah end is preferred: it is easier, and it is the Prophet's sunnah.",
         "blocks": [
           {
             "type": "cards",
@@ -263,8 +263,8 @@
       {
         "exercise": 5,
         "pages": "158",
-        "task": "Margin question: what is the difference between alif and hamzah?",
-        "method": "The name أَلِفْ starts with a hamzah, because no word can start with alif. Its letters أ ل ف contain no madd letter, so the alif of an opener is said with no elongation at all.",
+        "task": "Margin question: how do alif and hamzah differ?",
+        "method": "No word can open on an alif, so the name أَلِفْ opens on a hamzah. None of its letters أ ل ف is a madd letter, so in an opener there is nothing to stretch.",
         "example": {
           "ar": "الٓمٓ",
           "quran": "2:1",
@@ -285,7 +285,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Disjointed letters** -- sets of Arabic letters found only at the beginning of 29 sūrahs."
+        "en": "**Disjointed letters** -- letters read one by one by their names. They open 29 sūrahs and appear nowhere else."
       },
       "translit": "al-ḥurūf al-muqaṭṭaʿah",
       "tags": [
@@ -302,7 +302,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**29** sūrahs -- the letters appear only at their beginnings."
+        "en": "**29** sūrahs -- always as the opening, nowhere else."
       },
       "tags": [
         "definition"
@@ -318,7 +318,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Fawātiḥ, 'openers'** -- they form the opening of the sūrahs they appear in."
+        "en": "**Fawātiḥ, 'openers'** -- because a sūrah opens with them."
       },
       "translit": "fawātiḥ",
       "tags": [
@@ -331,11 +331,11 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "What is the most common view on what the disjointed letters mean?"
+        "en": "In the most common view, what do the disjointed letters point to?"
       },
       "back": {
         "ar": "",
-        "en": "They point to the **miraculous nature** of the Qurʾān: it is made of the letters people use daily, yet no one can match it (Allāh knows best)."
+        "en": "To the Qurʾān as a **miracle**: it is built from the ordinary letters everyone speaks with, and still nobody can produce its like (Allāh knows best)."
       },
       "tags": [
         "definition"
@@ -368,7 +368,7 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "Into how many groups are the disjointed letters divided, and by what?"
+        "en": "How are the disjointed letters grouped, and how many groups are there?"
       },
       "back": {
         "ar": "",
@@ -407,11 +407,11 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "How is ى written when it is a separate (disjointed) letter in the Qurʾān?"
+        "en": "How does ى look when it is a separate (disjointed) letter in the Qurʾān?"
       },
       "back": {
         "ar": "",
-        "en": "It **never has two dots** under it."
+        "en": "It is written **without the two dots** below."
       },
       "tags": [
         "natural-madd"
@@ -469,7 +469,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Madd Lāzim** -- the letter must be elongated **6 counts** (letters of نَقَصَ عَسَلُكُمْ)."
+        "en": "**Madd Lāzim** -- hold the letter for **6 counts** (letters of نَقَصَ عَسَلُكُمْ)."
       },
       "tags": [
         "symbol",
@@ -545,7 +545,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Each name has a madd letter (و ا ى) followed by a letter with **sukūn** -> **Madd Lāzim** (Ch 5): 6 counts."
+        "en": "Inside each name a madd letter (و ا ى) runs into a letter with **sukūn** -> **Madd Lāzim** (Ch 5): 6 counts."
       },
       "tags": [
         "madd-lazim"
@@ -600,11 +600,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Remember: what kind of sukūn is in the 6-count disjointed letters?"
+        "en": "What kind of sukūn is in the 6-count disjointed letters?"
       },
       "back": {
         "ar": "",
-        "en": "An **original sukūn**: whether you stop or link to what follows, it stays, and you still extend 6 counts. Exception: when linking the opening mīm to Allāh in Āl ʿImrān, it takes fatḥah and 2 counts (p. 159)."
+        "en": "An **original sukūn**: stopping did not cause it and linking does not remove it, so the 6 counts stay. Exception: when linking the opening mīm to Allāh in Āl ʿImrān, it takes fatḥah and 2 counts (p. 159)."
       },
       "tags": [
         "madd-lazim",
@@ -624,7 +624,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No elongation** -- its name is made of أ ل ف, which has no madd letter, so it is said as 'alif'."
+        "en": "**No elongation** -- none of the letters in its name, أ ل ف, is a madd letter. Just say 'alif'."
       },
       "translit": "alif",
       "tags": [
@@ -644,7 +644,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Only at the beginning** -- never in the middle or at the end."
+        "en": "Always **first**. It never comes later in a combination."
       },
       "tags": [
         "alif"
@@ -656,11 +656,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Since disjointed letters are pronounced as words, what else must you apply?"
+        "en": "You say the disjointed letters as words. What does that mean for the Tajweed rules?"
       },
       "back": {
         "ar": "",
-        "en": "All the **Tajweed rules learned so far** -- Ikhfāʾ, Idghām, Qalqalah, heavy/light -- between and inside the names."
+        "en": "They **all apply** -- Ikhfāʾ, Idghām, Qalqalah, heavy/light -- between the names and inside them."
       },
       "tags": [
         "rules"
@@ -679,7 +679,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Yes** -- each letter keeps its heavy or light attribute, e.g. ṣād, ṭā and qāf are heavy."
+        "en": "**Yes** -- a heavy letter stays heavy inside its name, e.g. ṣād, ṭā and qāf."
       },
       "tags": [
         "heavy-light"
@@ -711,11 +711,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Remember: stop or link at the end of an āyah?"
+        "en": "You reach the end of an āyah. Which is better: stop or link?"
       },
       "back": {
         "ar": "",
-        "en": "It is always better to **stop** at the end of each āyah: it is the sunnah of the Prophet and easier."
+        "en": "**Stop.** It is easier, and it follows the Prophet's sunnah."
       },
       "tags": [
         "linking"
@@ -1113,7 +1113,7 @@
       },
       "back": {
         "ar": "",
-        "en": "ʿayn may also be extended **2 or 4** counts; the book teaches **6** only, treating it like the rest of its group to keep the rule simple."
+        "en": "ʿayn may also take **2 or 4** counts. The book keeps to **6**, like the rest of the group, so that there is one simple rule."
       },
       "tags": [
         "madd-lazim",
@@ -1129,11 +1129,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Did you know: which letter's name does not start with the letter itself?"
+        "en": "Which letter has a name that opens on a different letter?"
       },
       "back": {
         "ar": "",
-        "en": "**Alif** -- its name starts with hamzah (أَلِفْ), since no word may start with alif. Every other name starts with its own letter (بَاءْ، حَاءْ...)."
+        "en": "**Alif** -- no word can open on an alif, so its name opens on a hamzah (أَلِفْ). All the other names open on their own letter (بَاءْ، حَاءْ...)."
       },
       "tags": [
         "alif"
@@ -1221,7 +1221,7 @@
       },
       "back": {
         "ar": "",
-        "en": "It depends on the **Ṭarīq** of the Riwāyah being used; the differences between Ṭuruq are outside this handbook. Iẓhār is the more common."
+        "en": "The choice goes with the **Ṭarīq** (path) of the Riwāyah you follow; this course does not go into the Ṭuruq. Iẓhār is the more common."
       },
       "tags": [
         "linking"
@@ -1312,18 +1312,18 @@
         }
       ],
       "correct": 0,
-      "explanation": "They are called fawātiḥ because they open the sūrahs they appear in.",
+      "explanation": "They are called fawātiḥ, openers, because a sūrah begins with them.",
       "source": "p. 156"
     },
     {
       "id": "ch14-q031",
       "step": 1,
       "prompt": {
-        "en": "According to the most common view, what do the disjointed letters refer to?"
+        "en": "In the most common view, what do the disjointed letters point to?"
       },
       "options": [
         {
-          "en": "The Qurʾān's miraculous nature: made of everyday letters, yet unmatched"
+          "en": "The Qurʾān as a miracle: ordinary letters, yet nobody can match it"
         },
         {
           "en": "The places where a reciter must stop"
@@ -1333,7 +1333,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Most common view (Allāh knows best): they point to the inimitability of the Qurʾān, made of the very letters people speak.",
+      "explanation": "Most common view (Allāh knows best): the Qurʾān is built from the letters people speak with, and still no one can imitate it.",
       "source": "p. 156"
     },
     {
@@ -1554,7 +1554,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Remember box: the sukūn is original, so the 6 counts stay when stopping or linking. The one exception taught: Alif Lām Mīm linked to Allāh (3:1-2), where mīm takes fatḥah and 2 counts (p. 159).",
+      "explanation": "This sukūn does not come from stopping, so the 6 counts stay when you stop or link. The one exception taught: Alif Lām Mīm linked to Allāh (3:1-2), where mīm takes fatḥah and 2 counts (p. 159).",
       "source": "p. 157"
     },
     {
@@ -1581,7 +1581,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The letters of نَقَصَ عَسَلُكُمْ carry the madd symbol, meaning they must be elongated (6 counts).",
+      "explanation": "The madd symbol sits on the letters of نَقَصَ عَسَلُكُمْ and tells you to hold them for 6 counts.",
       "source": "p. 157"
     },
     {
@@ -1605,7 +1605,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "No madd letter in the name -> no madd; it is simply said 'alif'.",
+      "explanation": "None of the letters in the name is a madd letter -> no madd; just say 'alif'.",
       "source": "p. 158"
     },
     {
@@ -1629,14 +1629,14 @@
         }
       ],
       "correct": 0,
-      "explanation": "Alif only opens a combination; it never comes in the middle or at the end.",
+      "explanation": "In a combination, alif is always the first letter.",
       "source": "p. 158"
     },
     {
       "id": "ch14-q033",
       "step": 2,
       "prompt": {
-        "en": "What is recommended at the end of an āyah such as Yā Sīn (36:1)?"
+        "en": "What is best at the end of an āyah such as Yā Sīn (36:1)?"
       },
       "options": [
         {
@@ -1650,7 +1650,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Linking is allowed, but stopping at the end of each āyah is always better: sunnah and easier.",
+      "explanation": "You may link, but stopping at each āyah end is better: it is the sunnah and it is easier.",
       "source": "p. 159"
     },
     {
@@ -1992,7 +1992,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Disjointed letters keep their heavy/light attribute; ط is a heavy letter, sīn and mīm are light.",
+      "explanation": "The letter names follow the heavy/light rules too; ط is a heavy letter, sīn and mīm are light.",
       "source": "p. 158"
     },
     {

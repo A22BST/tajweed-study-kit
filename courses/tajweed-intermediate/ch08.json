@@ -135,7 +135,7 @@
             "type": "callout",
             "tone": "warn",
             "title": "Watch these",
-            "text": "**Four words keep Iẓhār** despite a يَرْمَلُونَ letter: dunyā, ṣinwān, qinwān, bunyān (all written with نْ). **Nūn with shaddah** (نّ) is always Idghām with ghunnah, 2 counts. Before **ك and ق**, Ikhfāʾ is closer to Iẓhār: no gap between the articulators."
+            "text": "**Four words keep Iẓhār** despite a يَرْمَلُونَ letter: dunyā, ṣinwān, qinwān, bunyān (all written with نْ). **Nūn with shaddah** (نّ) is always Idghām with ghunnah, 2 counts. Before **ك and ق**, Ikhfāʾ leans towards Iẓhār: no opening between the articulators."
           }
         ]
       },
@@ -169,12 +169,12 @@
     ],
     "exercisePages": "101-102",
     "exerciseTitle": "Use it on the discussion.",
-    "exerciseIntro": "Book steps: learn the four rules, learn each rule's letters by heart (use the poster, pp. 99-100), and if all four at once is too much, apply one rule at a time.",
+    "exerciseIntro": "Know each rule's letters from memory first (the poster on pp. 99-100 helps). Too much at once? Practise a single rule until it sticks, then add another.",
     "exerciseGuide": [
       {
         "exercise": 1,
         "pages": "101",
-        "task": "Identify and highlight every Nūn Sākinah in four āyāt.",
+        "task": "Four āyāt: mark each Nūn Sākinah you can find.",
         "method": "Scan for the three shapes: نْ, a bare ن and tanwīn at the end of nouns. The answer key also circles nūn with shaddah. Skip any nūn that carries a vowel.",
         "example": {
           "ar": "وَإِنَّ لَكَ مَوْعِدًا لَّن تُخْلَفَهُۥ",
@@ -192,7 +192,7 @@
       {
         "exercise": 2,
         "pages": "101",
-        "task": "Match each set of letters to its rule (one set is too many).",
+        "task": "Pair the letter sets with the rules (one set is left over).",
         "method": "Iẓhār = throat letters; Idghām = يَرْمَلُونَ, split into يَنْمُو (with ghunnah) and ل ر (without); Iqlāb = ب; Ikhfāʾ = the rest. The list says \"met/zonder ghunnah\" = with/without.",
         "example": {
           "ar": "يَنْمُو",
@@ -208,7 +208,7 @@
       {
         "exercise": "3 (1, 5, 8)",
         "pages": "102",
-        "task": "Decide which case of Nūn Sākinah applies, then recite.",
+        "task": "Name the Nūn Sākinah rule in each āyah, then recite.",
         "method": "No nūn sākinah or tanwīn followed by a trigger? Look for نّ: nūn with shaddah is always Idghām with ghunnah, held 2 counts.",
         "example": {
           "ar": "إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
@@ -274,11 +274,11 @@
       "step": 1,
       "front": {
         "ar": "غُنَّة",
-        "en": "What is **ghunnah** in tajweed terminology?"
+        "en": "What does **ghunnah** mean in tajweed?"
       },
       "back": {
         "ar": "",
-        "en": "**Prolonging the nasal sound for 2 counts** (about one second), air passing through the nose. Applied in set cases of the Nūn and Mīm Sākinah rules."
+        "en": "A hum through the nose, **held for 2 counts** (about one second). You use it in set cases of the Nūn and Mīm Sākinah rules."
       },
       "translit": "ghunnah",
       "tags": [
@@ -292,11 +292,11 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "Which two letters always carry a nasal sound, whatever their position?"
+        "en": "Which two letters are nasal by nature, wherever they stand?"
       },
       "back": {
         "ar": "",
-        "en": "**Nūn** ن and **mīm** م. In tajweed, though, \"ghunnah\" always means the **prolonged** nasal sound of 2 counts."
+        "en": "**Nūn** ن and **mīm** م. When a tajweed rule asks for \"ghunnah\", though, it means the **longer** hum of 2 counts."
       },
       "tags": [
         "ghunnah"
@@ -312,7 +312,7 @@
       },
       "back": {
         "ar": "",
-        "en": "1. **Nūn with a sukūn** (نْ). 2. **Nūn with no tashkīl** at all (ن). 3. **Tanwīn** at the end of nouns."
+        "en": "1. نْ **wearing its sukūn**. 2. ن **with nothing written on it**. 3. **Tanwīn**, the n sound that closes a noun."
       },
       "tags": [
         "nun-sakinah",
@@ -329,7 +329,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Tanwīn literally means **adding a nūn** to the end of a noun, so it is a nūn sākinah in sound."
+        "en": "The word tanwīn says it: you **give the noun an n** at its end. You hear a nūn sākinah, even though no nūn is written."
       },
       "translit": "tanwīn",
       "tags": [
@@ -350,7 +350,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Manifestation / making clear.** The nūn is pronounced clearly as a normal /n/, without prolonging or shortening it (no ghunnah)."
+        "en": "**Showing clearly.** Say an everyday /n/ of normal length, with no extra hum (no ghunnah)."
       },
       "translit": "iẓhār",
       "tags": [
@@ -433,7 +433,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Merging / assimilating.** The nūn sākinah merges into the next letter so the two are pronounced as **one doubled letter** (with shaddah)."
+        "en": "**Merging.** The nūn sākinah goes into the letter after it, and you hear a **single doubled letter** (with shaddah)."
       },
       "translit": "idghām",
       "tags": [
@@ -475,7 +475,7 @@
       },
       "back": {
         "ar": "",
-        "en": "ي ن م و -- mnemonic **يَنْمُو** (yanmū). The nūn disappears except for its nasal sound, held for **2 counts**."
+        "en": "ي ن م و -- mnemonic **يَنْمُو** (yanmū). Only the hum of the nūn survives, held for **2 counts**."
       },
       "translit": "idghāmun bighunnah",
       "tags": [
@@ -518,7 +518,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Transformation / conversion.** Nūn sākinah before **ب** is turned into a **mīm** with ghunnah (2 counts)."
+        "en": "**Turning one thing into another.** Before **ب**, a nūn sākinah becomes a **mīm** with ghunnah (2 counts)."
       },
       "translit": "iqlāb",
       "tags": [
@@ -583,7 +583,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Concealing / hiding.** Partial articulation of the nūn sākinah."
+        "en": "**Hiding.** The nūn sākinah is only half said: its hum stays, its tongue position does not."
       },
       "translit": "ikhfāʾ",
       "tags": [
@@ -604,7 +604,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The **15** letters ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك -- every letter left after the 6 of Iẓhār, the 6 of Idghām and the 1 of Iqlāb."
+        "en": "The **15** letters ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك -- take away 6 for Iẓhār, 6 for Idghām and 1 for Iqlāb, and these remain."
       },
       "tags": [
         "ikhfa",
@@ -621,7 +621,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The **articulation point** where a sound is produced. The ghunnah of Ikhfāʾ is tied to the makhraj of the letter after the nūn."
+        "en": "The **spot where a letter is made**. In Ikhfāʾ, the hum takes on the makhraj of the letter after the nūn."
       },
       "translit": "makhraj",
       "tags": [
@@ -660,7 +660,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The **letter that comes after** the Nūn Sākinah. Each rule has its own set of trigger letters."
+        "en": "The **letter right after** the Nūn Sākinah. Each rule answers to its own group of letters."
       },
       "tags": [
         "nun-sakinah",
@@ -676,11 +676,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Why can the nūn not merge with the Iẓhār letters?"
+        "en": "What stops the nūn from merging with the Iẓhār letters?"
       },
       "back": {
         "ar": "",
-        "en": "They come from the **throat**, nūn from the **tip of the tongue**. They are too far apart to merge, so showing the nūn clearly is the only option."
+        "en": "Distance. A nūn is made at the **tongue tip**, these letters in the **throat**. They cannot blend, so the nūn stays clear."
       },
       "tags": [
         "izhar"
@@ -720,7 +720,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Only when you **keep reading** and link the two words. If you stop on the first word, there is nothing to merge."
+        "en": "Only when you **join** the two words. A stop on the first one leaves nothing to merge."
       },
       "tags": [
         "idgham",
@@ -741,7 +741,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Always **Idghām with ghunnah**, 2 counts: نّ = نْ + نَ, i.e. nūn sākinah followed by a nūn (a يَنْمُو letter)."
+        "en": "Always **Idghām with ghunnah**, 2 counts. Unfold it: نّ = نْ + نَ, a nūn sākinah meeting another nūn (a يَنْمُو letter)."
       },
       "tags": [
         "idgham",
@@ -784,7 +784,7 @@
       },
       "back": {
         "ar": "",
-        "en": "It is a **real mīm**: lips **touch** without pressing too tightly. Leaving a **gap** is the common mistake."
+        "en": "Let them **meet softly**, as for any **real mīm**. The usual slip is to leave them **slightly open**."
       },
       "tags": [
         "iqlab",
@@ -800,11 +800,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "A normal nūn = 2 actions. Which one does Ikhfāʾ drop?"
+        "en": "Saying a normal nūn takes 2 things at once. Which one does Ikhfāʾ leave out?"
       },
       "back": {
         "ar": "",
-        "en": "Normal nūn = (1) tongue tip on the **alveolar ridge** + (2) ghunnah. Ikhfāʾ **conceals action 1** and keeps the ghunnah, with the mouth shaped for the next letter."
+        "en": "It leaves out the **tongue tip on the alveolar ridge**. The other part, the ghunnah, stays, while the mouth already takes the shape of the next letter."
       },
       "tags": [
         "ikhfa",
@@ -820,11 +820,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "What should the lips do during Ikhfāʾ?"
+        "en": "Are the lips open or closed during Ikhfāʾ?"
       },
       "back": {
         "ar": "",
-        "en": "Keep a **small gap** between the lips during the 2-count ghunnah. Lips pressed together = not a proper Ikhfāʾ."
+        "en": "**Slightly open** for the 2 counts of ghunnah. If they press together, it is no longer Ikhfāʾ."
       },
       "tags": [
         "ikhfa",
@@ -840,11 +840,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Is there a shaddah / stress in Ikhfāʾ?"
+        "en": "Does Ikhfāʾ double the next letter (shaddah)?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** The nūn and the next letter stay **two letters**, not one doubled letter."
+        "en": "**No.** You hear **two letters**: the hidden nūn, then the next letter, with nothing doubled."
       },
       "tags": [
         "ikhfa"
@@ -1299,7 +1299,7 @@
       },
       "back": {
         "ar": "",
-        "en": "1. Ghunnah for 2 counts **while** shaping the mouth for ت. 2. Then pronounce ت normally, as a separate letter."
+        "en": "1. Set the mouth for ت and hum for 2 counts. 2. Then say a plain ت; it is not doubled."
       },
       "quran": "25:70",
       "translit": "man tāba",
@@ -1608,7 +1608,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Iqlāb = a **small mīm** (م) on the nūn or next to the tanwīn (below the word for kasratān). Mandatory stop = the **mīm-shaped stop sign** (مـ) above the line after a word. Do not mix them up."
+        "en": "Iqlāb = a **small mīm** (م) on the nūn or next to the tanwīn (below the word for kasratān). Mandatory stop = the **mīm-shaped stop sign** (مـ) above the line after a word. One changes a sound, the other tells you to stop."
       },
       "tags": [
         "iqlab",
@@ -1629,7 +1629,7 @@
       },
       "back": {
         "ar": "",
-        "en": "These two are performed **closer to Iẓhār**: apply Ikhfāʾ **without leaving a gap** between the articulators (back of the tongue and soft palate)."
+        "en": "Here Ikhfāʾ **leans towards Iẓhār**: hum with **no opening** between the articulators (back of the tongue and soft palate)."
       },
       "quran": "2:65",
       "translit": "minkum",
@@ -1687,7 +1687,7 @@
       "id": "ch08-q001",
       "step": 1,
       "prompt": {
-        "en": "In tajweed terminology, how long is a ghunnah held?",
+        "en": "How long do you hold a ghunnah in tajweed?",
         "ar": ""
       },
       "options": [
@@ -1705,7 +1705,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Ghunnah (tajweed) = prolonging the nasal sound for 2 counts (about one second).",
+      "explanation": "In tajweed, ghunnah is a nasal hum of 2 counts (about one second).",
       "source": "p. 88"
     },
     {
@@ -1846,7 +1846,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Ikhfāʾ has 15 letters: the rest of the alphabet after 6 Iẓhār + 6 Idghām + 1 Iqlāb.",
+      "explanation": "Take away 6 letters for Iẓhār, 6 for Idghām and 1 for Iqlāb: 15 letters are left for Ikhfāʾ.",
       "source": "p. 96"
     },
     {
@@ -1926,11 +1926,11 @@
           "en": "The vowel on the nūn"
         },
         {
-          "en": "Whether the word is a noun or a verb"
+          "en": "Whether it is in a noun or a verb"
         }
       ],
       "correct": 0,
-      "explanation": "All four rules are triggered by the letter that comes after the Nūn Sākinah.",
+      "explanation": "All four rules depend on what follows the Nūn Sākinah, never on what comes before.",
       "source": "p. 89"
     },
     {
@@ -1940,12 +1940,12 @@
       ],
       "step": 2,
       "prompt": {
-        "en": "Why is Iẓhār the only option before the throat letters?",
+        "en": "Why does the nūn stay clear (Iẓhār) before the throat letters?",
         "ar": ""
       },
       "options": [
         {
-          "en": "They are too far from the nūn (tip of the tongue) to merge"
+          "en": "They are made too far away from the nūn (tongue tip) to merge"
         },
         {
           "en": "They are heavy letters"
@@ -1958,7 +1958,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Throat letters vs nūn from the tongue tip: too far apart to merge, so the nūn is shown clearly.",
+      "explanation": "Throat and tongue tip lie too far apart to blend, so the nūn keeps its own clear sound.",
       "source": "p. 89"
     },
     {
@@ -2002,7 +2002,7 @@
       },
       "options": [
         {
-          "en": "only when you keep reading and link the words"
+          "en": "only when you join the words without stopping"
         },
         {
           "en": "also when you stop on the first word"
@@ -2015,7 +2015,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Assimilation happens only if you continue reading and link the words.",
+      "explanation": "Merging needs both words in one go; a stop between them cancels it.",
       "source": "p. 92"
     },
     {
@@ -2030,20 +2030,20 @@
       },
       "options": [
         {
-          "en": "Touching, without pressing too tightly"
+          "en": "Together, but relaxed"
         },
         {
           "en": "A small gap between them"
         },
         {
-          "en": "Pressed tightly together"
+          "en": "Squeezed hard together"
         },
         {
           "en": "Rounded and open"
         }
       ],
       "correct": 0,
-      "explanation": "The Iqlāb mīm is a real mīm: lips touch lightly. A gap (or pressing too hard) is the common mistake.",
+      "explanation": "Iqlāb gives a real mīm, so the lips meet lightly. Leaving a gap, or squeezing, is the usual slip.",
       "source": "p. 95"
     },
     {
@@ -2058,7 +2058,7 @@
       },
       "options": [
         {
-          "en": "Ghunnah for 2 counts while the mouth takes the shape of the next letter"
+          "en": "Hum for 2 counts with the mouth already set for the next letter"
         },
         {
           "en": "Clear nūn with the tongue tip on the alveolar ridge, no ghunnah"
@@ -2071,7 +2071,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Ikhfāʾ conceals the tongue placement of nūn, keeps the ghunnah (2 counts) and shapes the mouth for the next letter.",
+      "explanation": "The tongue gives up its n position, the hum (2 counts) stays, and the mouth is ready for the next letter.",
       "source": "p. 96"
     },
     {
@@ -2099,7 +2099,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Ikhfāʾ needs a small gap between the lips; lips pressing together = not a proper Ikhfāʾ (that is Iqlāb lip shape).",
+      "explanation": "In Ikhfāʾ the lips stay slightly open. Once they close, you have the mīm of Iqlāb instead.",
       "source": "p. 97"
     },
     {
@@ -3067,13 +3067,13 @@
       ],
       "step": 4,
       "prompt": {
-        "en": "What does the book warn about Ikhfāʾ before ك and ق, as here?",
+        "en": "What is special about Ikhfāʾ before ك and ق, as here?",
         "ar": "مِن قَبْلُ"
       },
       "quran": "2:25",
       "options": [
         {
-          "en": "Perform it closer to Iẓhār, with no gap between the articulators"
+          "en": "It leans towards Iẓhār, with no opening between the articulators"
         },
         {
           "en": "Turn the nūn into a mīm"
@@ -3086,7 +3086,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Before ك and ق, Ikhfāʾ is closer to Iẓhār in performance: no gap between back of the tongue and soft palate.",
+      "explanation": "With ك and ق, leave no opening between the back of the tongue and the soft palate: the result is close to Iẓhār.",
       "source": "p. 98"
     },
     {
@@ -3765,7 +3765,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Nūn sākinah before ك -> Ikhfāʾ, performed closer to Iẓhār (no gap between the articulators), still with ghunnah.",
+      "explanation": "Nūn sākinah before ك -> Ikhfāʾ, leaning towards Iẓhār (no opening between the articulators), still with ghunnah.",
       "source": "p. 98",
       "step": 4
     }
@@ -3776,7 +3776,7 @@
       "task": "Task 1.1",
       "kind": "tap",
       "prompt": {
-        "en": "Identify every Nūn Sākinah in this āyah.",
+        "en": "Mark each Nūn Sākinah you can find in this āyah.",
         "ar": ""
       },
       "how": [
@@ -3839,7 +3839,7 @@
       "task": "Task 1.2",
       "kind": "tap",
       "prompt": {
-        "en": "Identify every Nūn Sākinah in this āyah.",
+        "en": "Mark each Nūn Sākinah you can find in this āyah.",
         "ar": ""
       },
       "how": [
@@ -3887,7 +3887,7 @@
       "task": "Task 1.3",
       "kind": "tap",
       "prompt": {
-        "en": "Identify every Nūn Sākinah in this āyah.",
+        "en": "Mark each Nūn Sākinah you can find in this āyah.",
         "ar": ""
       },
       "how": [
@@ -3938,7 +3938,7 @@
       "task": "Task 1.4",
       "kind": "tap",
       "prompt": {
-        "en": "Identify every Nūn Sākinah in this āyah.",
+        "en": "Mark each Nūn Sākinah you can find in this āyah.",
         "ar": ""
       },
       "how": [
@@ -4033,7 +4033,7 @@
       "kind": "choice",
       "plain": true,
       "prompt": {
-        "en": "Match the correct set of letters to the rule: Idghām. (There is one option too many.)",
+        "en": "Which set of letters belongs to Idghām? (One set fits no rule.)",
         "ar": ""
       },
       "how": [
@@ -4086,7 +4086,7 @@
       "kind": "choice",
       "plain": true,
       "prompt": {
-        "en": "Match the correct set of letters to the rule: Ikhfāʾ. (There is one option too many.)",
+        "en": "Which set of letters belongs to Ikhfāʾ? (One set fits no rule.)",
         "ar": ""
       },
       "how": [
@@ -4139,7 +4139,7 @@
       "kind": "choice",
       "plain": true,
       "prompt": {
-        "en": "Match the correct set of letters to the rule: Iẓhār. (There is one option too many.)",
+        "en": "Which set of letters belongs to Iẓhār? (One set fits no rule.)",
         "ar": ""
       },
       "how": [
@@ -4192,7 +4192,7 @@
       "kind": "choice",
       "plain": true,
       "prompt": {
-        "en": "Match the correct set of letters to the rule: Idghām with ghunnah. (There is one option too many.)",
+        "en": "Which set of letters belongs to Idghām with ghunnah? (One set fits no rule.)",
         "ar": ""
       },
       "how": [
@@ -4245,7 +4245,7 @@
       "kind": "choice",
       "plain": true,
       "prompt": {
-        "en": "Match the correct set of letters to the rule: Idghām without ghunnah. (There is one option too many.)",
+        "en": "Which set of letters belongs to Idghām without ghunnah? (One set fits no rule.)",
         "ar": ""
       },
       "how": [
@@ -4298,7 +4298,7 @@
       "kind": "choice",
       "plain": true,
       "prompt": {
-        "en": "Match the correct set of letters to the rule: Iqlāb. (There is one option too many.)",
+        "en": "Which set of letters belongs to Iqlāb? (One set fits no rule.)",
         "ar": ""
       },
       "how": [
@@ -4351,7 +4351,7 @@
       "task": "Task 3.1",
       "kind": "tap",
       "prompt": {
-        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "en": "Find each Nūn Sākinah in this āyah and name its rule.",
         "ar": ""
       },
       "how": [
@@ -4435,7 +4435,7 @@
       "task": "Task 3.2",
       "kind": "tap",
       "prompt": {
-        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "en": "Find each Nūn Sākinah in this āyah and name its rule.",
         "ar": ""
       },
       "how": [
@@ -4533,7 +4533,7 @@
       "task": "Task 3.3",
       "kind": "tap",
       "prompt": {
-        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "en": "Find each Nūn Sākinah in this āyah and name its rule.",
         "ar": ""
       },
       "how": [
@@ -4642,7 +4642,7 @@
       "task": "Task 3.4",
       "kind": "tap",
       "prompt": {
-        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "en": "Find each Nūn Sākinah in this āyah and name its rule.",
         "ar": ""
       },
       "how": [
@@ -4762,7 +4762,7 @@
       "task": "Task 3.5",
       "kind": "tap",
       "prompt": {
-        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "en": "Find each Nūn Sākinah in this āyah and name its rule.",
         "ar": ""
       },
       "how": [
@@ -4858,7 +4858,7 @@
       "task": "Task 3.6",
       "kind": "tap",
       "prompt": {
-        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "en": "Find each Nūn Sākinah in this āyah and name its rule.",
         "ar": ""
       },
       "how": [
@@ -4978,7 +4978,7 @@
       "task": "Task 3.7",
       "kind": "tap",
       "prompt": {
-        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "en": "Find each Nūn Sākinah in this āyah and name its rule.",
         "ar": ""
       },
       "how": [
@@ -5076,7 +5076,7 @@
       "task": "Task 3.8",
       "kind": "tap",
       "prompt": {
-        "en": "Which case of Nūn Sākinah applies in this āyah? Find each one and name its rule.",
+        "en": "Find each Nūn Sākinah in this āyah and name its rule.",
         "ar": ""
       },
       "how": [
@@ -5172,7 +5172,7 @@
       {
         "task": "Task 2",
         "page": 101,
-        "instruction": "Match each letter set to its Nūn Sākinah rule.",
+        "instruction": "Pair each letter set with its Nūn Sākinah rule.",
         "optional": false,
         "items": [
           "ch08-e005",
@@ -5186,7 +5186,7 @@
       {
         "task": "Task 3",
         "page": 102,
-        "instruction": "Which case of Nūn Sākinah applies? Then recite the āyah.",
+        "instruction": "Name the Nūn Sākinah rule in each āyah, then recite it.",
         "optional": false,
         "items": [
           "ch08-e011",

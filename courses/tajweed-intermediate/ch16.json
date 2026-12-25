@@ -7,8 +7,8 @@
     "title": "Seven cases, special handling.",
     "subtitle": "The few words in Ḥafṣ ʿan ʿĀṣim that the regular rules do not cover · Book pp. 169-174",
     "coreIdeaLabel": "THE ONE RULE TO REMEMBER",
-    "coreIdea": "The regular rules cover about 98% of the Qurʾān. A few **special cases** need their own handling: learn each example's pronunciation **when continuing, stopping or starting**, and imitate the audio.",
-    "coreIdeaNote": "In the Muṣḥaf a small dot or diamond-shaped sign often marks such a word: follow its special pronunciation audibly, not just as written.",
+    "coreIdea": "About 98% of the Qurʾān follows the regular rules. A few **special cases** do not: learn how each word sounds **when continuing, stopping or starting**, and imitate the audio.",
+    "coreIdeaNote": "In the Muṣḥaf a small dot or diamond-shaped sign often marks such a word. The letters alone will not tell you the sound: learn it by ear.",
     "sections": [
       {
         "heading": "Three sound rules, one word each",
@@ -37,7 +37,7 @@
                 "kicker": "Yūsuf 11",
                 "ar": "تَأْمَ۫نَّا",
                 "quran": "12:11",
-                "caption": "mīm with Iẓhār; nūn with ghunnah 2 counts; **purse lips** just before the alif"
+                "caption": "mīm with Iẓhār; nūn with ghunnah 2 counts; **purse lips** at its very end, before the alif"
               }
             ]
           }
@@ -178,13 +178,13 @@
             "type": "callout",
             "tone": "warn",
             "title": "Not written is not silent",
-            "text": "When the small yāʾ is dropped in writing because of Iltiqāʾ As-Sākinain (Ch 13), you **still** pronounce the second yāʾ if you stop at the word."
+            "text": "Sometimes the small yāʾ is missing in writing because of Iltiqāʾ As-Sākinain (Ch 13). If you stop at the word, say the second yāʾ **anyway**."
           },
           {
             "type": "callout",
             "tone": "info",
             "title": "\"Stopping at\" a word",
-            "text": "Does not mean stopping anywhere: only if you must (e.g. for breath) or when your teacher tests you. Otherwise follow the stopping rules of Ch 3."
+            "text": "This is not a free place to stop. Stop mid-āyah only when you must (e.g. for breath) or when your teacher tests you; otherwise Ch 3 applies."
           }
         ]
       },
@@ -234,7 +234,7 @@
         "contrast": {
           "ar": "لَا تَأْمَ۫نَّا عَلَىٰ يُوسُفَ",
           "quran": "12:11",
-          "note": "Ishmām: lips pursed in an O shape right before the ghunnah ends; it is seen, so watch the video.",
+          "note": "Ishmām: lips pursed in an O shape at the very end of the ghunnah; it is seen, so watch the video.",
           "translit": "lā taʾmannā ʿalā yūsufa"
         }
       },
@@ -311,7 +311,7 @@
         }
       }
     ],
-    "exerciseFooter": "Stopping in the middle of an āyah is only for need or for testing (p. 174)."
+    "exerciseFooter": "A stop in the middle of an āyah is only for need or for testing (p. 174)."
   },
   "cards": [
     {
@@ -319,11 +319,11 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "Why does the book treat these special cases only briefly?"
+        "en": "Why is a short look at these special cases enough?"
       },
       "back": {
         "ar": "",
-        "en": "The rules taught so far cover about **98%** of the Qurʾān; these rules apply to one word or a very limited number of words in Ḥafṣ, so you learn how to deal with them without going deeper."
+        "en": "About **98%** of the Qurʾān follows the rules you already know. Each case here touches one word or only a few words in Ḥafṣ, so knowing how to read those words is enough."
       },
       "tags": [
         "orientation"
@@ -339,7 +339,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The word follows a **special rule** for that word only, or needs a special pronunciation that must be followed audibly, not just read as written."
+        "en": "The word goes its **own way**: a special rule or a special sound belongs to it. Learn it by ear, not only from the letters."
       },
       "tags": [
         "orientation",
@@ -359,7 +359,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Imālah** (إِمَالَة): the regular rules will not give the correct Ḥafṣ pronunciation of this word."
+        "en": "**Imālah** (إِمَالَة): read by the regular rules alone, this word would not sound as it does in Ḥafṣ."
       },
       "quran": "11:41",
       "tags": [
@@ -395,11 +395,11 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "Tas-hīl (تَسْهِيل): literal meaning?"
+        "en": "What does the name Tas-hīl (تَسْهِيل) mean?"
       },
       "back": {
         "ar": "",
-        "en": "**Easing**: the pronunciation of the hamzah is eased."
+        "en": "**Easing**: the hamzah is made softer and easier to say."
       },
       "tags": [
         "tashil",
@@ -419,7 +419,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Tas-hīl**: the hamzah is eased, pronounced between alif and hamzah, without its 'stopping' feature."
+        "en": "**Tas-hīl**: the hamzah is eased. It sounds between alif and hamzah, and the throat does not close fully."
       },
       "tags": [
         "symbol",
@@ -459,7 +459,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Pursing the lips**: shaping the lips in an 'O' formation."
+        "en": "**Pursing the lips**: they make the shape of an 'O'."
       },
       "tags": [
         "ishmam",
@@ -479,7 +479,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The noun (ism) already starts with Hamzat al-Waṣl, and the definite article adds another. It occurs **only once** in the Qurʾān (Al-Ḥujurāt 11)."
+        "en": "The noun (ism) has a Hamzat al-Waṣl of its own, and the article brings a second one. You meet this **only once** in the Qurʾān (Al-Ḥujurāt 11)."
       },
       "tags": [
         "ism"
@@ -495,11 +495,11 @@
       "step": 2,
       "front": {
         "ar": "مَجْر۪ىٰهَا",
-        "en": "Imālah changes this word in which two ways?"
+        "en": "What two changes does Imālah make in this word?"
       },
       "back": {
         "ar": "",
-        "en": "1) The first alif sounds **between alif and yāʾ**. 2) The rā is **light**, not heavy as the rule would suggest."
+        "en": "1) The first alif shifts to a sound **between alif and yāʾ**. 2) The rā is **light**, although the usual rule would make it heavy."
       },
       "tags": [
         "imalah"
@@ -519,7 +519,7 @@
       },
       "back": {
         "ar": "",
-        "en": "To make **three consecutive deep throat sounds** (hamzah, hamzah, ʿayn) easier to pronounce one after another."
+        "en": "Three **deep throat sounds** stand side by side (hamzah, hamzah, ʿayn). Easing the middle one makes the word easier to say."
       },
       "tags": [
         "tashil"
@@ -539,7 +539,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The **first hamzah and the ʿayn** are pronounced normally. The **second hamzah** (with the full circle sign) has no 'stopping' feature: it sounds **between alif and hamzah**."
+        "en": "Normal: the **first hamzah and the ʿayn**. Eased: the **second hamzah** (with the full circle sign). The throat does not close fully on it, so it sounds **between alif and hamzah**."
       },
       "tags": [
         "tashil"
@@ -555,11 +555,11 @@
       "step": 2,
       "front": {
         "ar": "تَأْمَ۫نَّا",
-        "en": "Three steps to apply Ishmām in this word?"
+        "en": "How do you do Ishmām in this word? Three steps."
       },
       "back": {
         "ar": "",
-        "en": "1) Mīm normally, with Iẓhār. 2) The doubled nūn with **ghunnah, 2 counts**. 3) **Right before the ghunnah ends** (before the alif), purse the lips."
+        "en": "1) A clear mīm (Iẓhār). 2) The doubled nūn, with **ghunnah for 2 counts**. 3) **At the very end of the ghunnah**, before the alif, purse the lips."
       },
       "tags": [
         "ishmam"
@@ -579,7 +579,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Two**: the yāʾ at the end of the word plus the small yāʾ symbol after it."
+        "en": "**Two**: the written yāʾ, then the small yāʾ behind it."
       },
       "quran": "28:4",
       "translit": "yastaḥyī",
@@ -600,7 +600,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Still **two yāʾs**; the second is stretched **2 counts** (Natural Madd). The exception: the small yāʾ is pronounced whether you stop or continue."
+        "en": "Still **two yāʾs**; the second is stretched **2 counts** (Natural Madd). That is what is special: the small yāʾ does not drop out on a stop."
       },
       "quran": "28:4",
       "translit": "yastaḥyī",
@@ -622,7 +622,7 @@
       },
       "back": {
         "ar": "",
-        "en": "All variations of the root **ح ي ي** (ḥ-y-y), e.g. yuḥyī, tuḥyī, nuḥyī, plus four more words: waliyyī (Yūsuf 101), waliyyiya (Al-Aʿrāf 196), talwū (An-Nisāʾ 135) and faʾwū (Al-Kahf 16)."
+        "en": "Every form of the root **ح ي ي** (ḥ-y-y), e.g. yuḥyī, tuḥyī, nuḥyī, plus four more words: waliyyī (Yūsuf 101), waliyyiya (Al-Aʿrāf 196), talwū (An-Nisāʾ 135) and faʾwū (Al-Kahf 16)."
       },
       "tags": [
         "small-ya"
@@ -642,7 +642,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Hamzat al-Waṣl** then **Hamzat al-Qaṭʿ**. You pronounce only **one** of them, never both."
+        "en": "First **Hamzat al-Waṣl**, then **Hamzat al-Qaṭʿ**. Say only **one** of them, never both."
       },
       "quran": "46:4",
       "tags": [
@@ -767,7 +767,7 @@
       "step": 3,
       "front": {
         "ar": "فَيُحْىِۦ بِهِ ٱلْأَرْضَ",
-        "en": "Root ح ي ي: if you stop at the first word, how is it read?"
+        "en": "Root ح ي ي: you stop at the first word. How does it sound?"
       },
       "back": {
         "ar": "",
@@ -892,7 +892,7 @@
       "step": 3,
       "front": {
         "ar": "ٱلْبَارِئُ ٱلْمُصَوِّرُ",
-        "en": "Hamzah on yāʾ at the end of the 1st word: how is it read?"
+        "en": "The 1st word ends in a hamzah on yāʾ. How do you read it?"
       },
       "back": {
         "ar": "",
@@ -1019,11 +1019,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "What does the book say is most essential to get Imālah right?"
+        "en": "How do you learn the right sound of Imālah?"
       },
       "back": {
         "ar": "",
-        "en": "Following the **audio example** and imitating it: the sound cannot be produced from the regular rules."
+        "en": "By ear: play the **audio example** and copy it. The regular rules alone cannot give you this sound."
       },
       "tags": [
         "imalah",
@@ -1043,7 +1043,7 @@
       },
       "back": {
         "ar": "",
-        "en": "No. A second way, **Ikhtilās** (اِخْتِلَاس), exists, but it belongs to the advanced level; this level uses Ishmām. Watch the video: Ishmām must be **seen** as well as heard."
+        "en": "No. **Ikhtilās** (اِخْتِلَاس) is a second way, but it is taught at the advanced level; here we use Ishmām. Watch the video: you **see** Ishmām as well as hear it."
       },
       "tags": [
         "ishmam",
@@ -1099,11 +1099,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Caution: does \"stopping at\" a word in this chapter mean you may stop there freely?"
+        "en": "Caution: this chapter says \"stopping at\" a word. Is that a free place to stop?"
       },
       "back": {
         "ar": "",
-        "en": "No. Stop mid-āyah only if you have to (e.g. for breath) or when your teacher tests you; otherwise follow the stopping rules of Ch 3."
+        "en": "No. Stop mid-āyah only when you must (e.g. for breath) or when your teacher tests you; otherwise Ch 3 tells you where to stop."
       },
       "tags": [
         "stopping",
@@ -1142,7 +1142,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Ishmām** (one word, Yūsuf 11) -- purse the lips right before the ghunnah of the doubled nūn ends."
+        "en": "**Ishmām** (one word, Yūsuf 11) -- purse the lips at the very end of the ghunnah on the doubled nūn."
       },
       "step": 4,
       "tags": [
@@ -1177,7 +1177,7 @@
       "id": "ch16-q026",
       "step": 1,
       "prompt": {
-        "en": "According to the book, about how much of the Qurʾān do the regular rules already cover?",
+        "en": "According to the book, about how much of the Qurʾān follows the regular rules?",
         "ar": ""
       },
       "options": [
@@ -1192,7 +1192,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "The regular rules cover about 98%; this chapter handles the few remaining one-word cases.",
+      "explanation": "About 98%. This chapter handles the few words that are left.",
       "source": "p. 170"
     },
     {
@@ -1260,7 +1260,7 @@
       ],
       "step": 1,
       "prompt": {
-        "en": "What does Tas-hīl (تَسْهِيل) literally mean?",
+        "en": "What does the name Tas-hīl (تَسْهِيل) mean?",
         "ar": ""
       },
       "options": [
@@ -1363,7 +1363,7 @@
         }
       ],
       "correct": 3,
-      "explanation": "The book stresses it occurs only once: Al-Ḥujurāt 11.",
+      "explanation": "You meet it only once: Al-Ḥujurāt 11.",
       "source": "p. 174",
       "quran": "49:11"
     },
@@ -1419,7 +1419,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Imālah makes the rā light, not heavy as the regular rule would suggest.",
+      "explanation": "With Imālah the rā turns light; the regular rule alone would make it heavy.",
       "source": "p. 170"
     },
     {
@@ -1469,14 +1469,14 @@
           "en": "To avoid two sākin letters meeting"
         },
         {
-          "en": "Because the word is at the end of an āyah"
+          "en": "Because the word stands at the end of an āyah"
         },
         {
-          "en": "To ease three consecutive deep throat sounds"
+          "en": "To ease three deep throat sounds in a row"
         }
       ],
       "correct": 3,
-      "explanation": "Hamzah, hamzah and ʿayn come one after another; easing the second hamzah makes them easier to say.",
+      "explanation": "Hamzah, hamzah and ʿayn stand side by side; easing the second hamzah makes them easier to say.",
       "source": "p. 171",
       "quran": "41:44"
     },
@@ -1499,14 +1499,14 @@
           "en": "At the hamzah"
         },
         {
-          "en": "Right before the ghunnah ends, before the alif"
+          "en": "At the very end of the ghunnah, before the alif"
         },
         {
           "en": "After the alif"
         }
       ],
       "correct": 2,
-      "explanation": "Mīm normally with Iẓhār, nūn with 2-count ghunnah, lips pursed just before the ghunnah ends.",
+      "explanation": "The mīm is clear (Iẓhār), the nūn has a 2-count ghunnah, and the lips purse at the very end of it.",
       "source": "p. 171"
     },
     {
@@ -1901,7 +1901,7 @@
         }
       ],
       "correct": 3,
-      "explanation": "Root ḥ-y-y: the second yāʾ is pronounced on a stop even if you can't see it written.",
+      "explanation": "Root ḥ-y-y: on a stop you say the second yāʾ, whether it is written or not.",
       "source": "p. 172"
     },
     {
@@ -2237,11 +2237,11 @@
           "en": "A regular nūn with shaddah: ghunnah of 2 counts, nothing more"
         },
         {
-          "en": "Ishmām: ghunnah of 2 counts, lips pursed right before the ghunnah ends"
+          "en": "Ishmām: ghunnah of 2 counts, lips pursed at its very end, before the alif"
         }
       ],
       "correct": 3,
-      "explanation": "Ishmām: mīm with Iẓhār, doubled nūn with 2-count ghunnah, lips pursed right before the ghunnah ends (before the alif).",
+      "explanation": "Ishmām: clear mīm (Iẓhār), doubled nūn with 2-count ghunnah, lips pursed at the very end of the ghunnah, before the alif.",
       "source": "p. 171",
       "step": 3
     },

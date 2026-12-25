@@ -7,13 +7,13 @@
     "title": "Basic concepts, before the rules.",
     "subtitle": "Tajweed, laḥn, Qurʾān vs Muṣḥaf, the Uthmānī Codex and the two conditions of recitation · Book pp. 1-8",
     "coreIdeaLabel": "THE ONE IDEA TO REMEMBER",
-    "coreIdea": "Tajweed = reciting the Qurʾān **as close as possible to how the Prophet recited it**. Applying it is **farḍ ʿayn** at the minimum level (clear letters, correct tashkīl, no **clear mistake**); studying the rules by name is **farḍ kifāyah**.",
-    "coreIdeaNote": "And every recitation needs two conditions to be accepted: a sincere **intention** for Allāh alone, and following the **Sunnah**.",
+    "coreIdea": "Tajweed = reading the Qurʾān **the way the Prophet read it, as nearly as you can**. Everyone owes the basics (**farḍ ʿayn**): clear letters, correct tashkīl, no **clear mistake**. Knowing the rules by name is **farḍ kifāyah**.",
+    "coreIdeaNote": "A recitation also needs two things to be accepted: an **intention** meant for Allāh alone, and the **Sunnah** as its model.",
     "sections": [
       {
-        "heading": "Tajweed: studying vs applying",
+        "heading": "Tajweed: knowing it vs doing it",
         "bookPages": "2",
-        "note": "Tajweed (تَجْوِيد) literally = to beautify, embellish or perfect.",
+        "note": "Tajweed (تَجْوِيد) comes from the idea of making something good, or doing it well.",
         "blocks": [
           {
             "type": "table",
@@ -26,18 +26,18 @@
             "rows": [
               [
                 "What",
-                "Rules, names, definitions, how they work",
-                "Reciting the Qurʾān properly, as it was revealed"
+                "The theory: rule names, definitions, reasons",
+                "The practice: a correct recitation, as it was revealed"
               ],
               [
                 "Ruling",
-                "**farḍ kifāyah** (فَرْضُ كِفَايَةٍ): NOT mandatory for every Muslim",
-                "**farḍ ʿayn** (فَرْضُ عَيْنٍ): mandatory for every Muslim, to the best of his ability"
+                "**farḍ kifāyah** (فَرْضُ كِفَايَةٍ): a duty of the community, NOT of each Muslim",
+                "**farḍ ʿayn** (فَرْضُ عَيْنٍ): a duty of each Muslim, as far as he is able"
               ],
               [
                 "So",
-                "Enough that some Muslims know it, to teach others",
-                "Reciting perfectly without knowing what Idghām means is acceptable"
+                "A group of experts who can teach is enough",
+                "You may recite well and never have heard the term Idghām"
               ]
             ]
           }
@@ -57,7 +57,7 @@
                 "ar": "أَنْعَمْتَ",
                 "quran": "1:7",
                 "translit": "ʾanʿamta",
-                "caption": "Read as أَنْعَمْتُ (\"I have blessed\") the **meaning changes** -> Ḥarām"
+                "caption": "With أَنْعَمْتُ (\"I have blessed\") the **meaning changes** -> Ḥarām"
               },
               {
                 "title": "LAḤN KHAFĪ",
@@ -65,7 +65,7 @@
                 "ar": "ٱلسَّمَآءَ",
                 "quran": "67:5",
                 "translit": "as-samāʾa",
-                "caption": "Due 5 counts; read with 2 the **meaning stays** -> not Ḥarām, but less perfect"
+                "caption": "Needs 5 counts; with only 2 the **meaning stays** -> not Ḥarām, but a flaw"
               }
             ]
           },
@@ -73,29 +73,29 @@
             "type": "callout",
             "tone": "warn",
             "title": "When is a clear mistake a sin?",
-            "text": "Laḥn jalī is Ḥarām when one makes no real effort to learn and seek help. Someone who tries his best and still errs is not sinning, in shāʾ Allāh. Causes: changed tashkīl, mixing long and short vowels, mispronounced consonants."
+            "text": "Laḥn jalī is Ḥarām for a reader who does not bother to learn or ask for help. Whoever does his best and slips is not sinning, in shāʾ Allāh. Causes: changed tashkīl, a long vowel read short (or the reverse), a wrong consonant sound."
           }
         ]
       },
       {
-        "heading": "The mandatory minimum",
+        "heading": "What everyone must be able to do",
         "bookPages": "4",
-        "note": "Qalqalah, Secondary Madd, Idghām, Ikhfāʾ are not obligatory to apply, but it is better to apply them.",
+        "note": "Not part of this minimum, though recommended: Qalqalah, Secondary Madd, Idghām, Ikhfāʾ.",
         "blocks": [
           {
             "type": "steps",
             "items": [
               {
                 "title": "Letters",
-                "text": "Pronounce every letter clearly and properly."
+                "text": "Each one sounds like itself and no other."
               },
               {
                 "title": "Tashkīl",
-                "text": "Pronounce the diacritics correctly."
+                "text": "Every vowel sign is read as it is written."
               },
               {
                 "title": "No laḥn jalī",
-                "text": "Recite without any major / clear mistake."
+                "text": "Nothing you say changes what the āyah means."
               }
             ]
           }
@@ -114,12 +114,12 @@
                 "kicker": "any amount",
                 "ar": "ٱلْحَمْدُ لِلَّهِ",
                 "quran": "1:2",
-                "caption": "The word of Allāh, however little; written or spoken"
+                "caption": "Allāh's words, one āyah or all of them, on paper or by voice"
               },
               {
                 "title": "MUṢḤAF",
                 "kicker": "مُصْحَف",
-                "caption": "The physical copy of the **entire** Qurʾān, Al-Fātiḥah -> An-Nās. Al-Baqarah = Qurʾān, not Muṣḥaf"
+                "caption": "The bound book: **everything** from Al-Fātiḥah -> An-Nās. Al-Baqarah = Qurʾān, not Muṣḥaf"
               },
               {
                 "title": "UTHMĀNĪ CODEX",
@@ -127,20 +127,20 @@
                 "arFrom": "الصَّلَاة",
                 "ar": "ٱلصَّلَوٰةَ",
                 "quran": "2:43",
-                "caption": "The **spelling system** of the ṣaḥābah, not the font"
+                "caption": "The **spelling** the ṣaḥābah used, not a lettering style"
               }
             ]
           },
           {
             "type": "callout",
             "tone": "tip",
-            "title": "Words to use",
-            "text": "\"Holy\" Qurʾān is not Ḥarām, but better to use Allāh's own descriptions: karīm, noble (56:77); majīd, honoured (85:21); and ʿaẓīm, great (15:87). Always cite āyāt in the Uthmānī spelling."
+            "title": "Choosing your words",
+            "text": "\"Holy\" Qurʾān is not Ḥarām, but Allāh's own words for it are better: karīm, noble (56:77); majīd, honoured (85:21); and ʿaẓīm, great (15:87). When you quote an āyah, keep the Uthmānī spelling."
           }
         ]
       },
       {
-        "heading": "Two conditions for an accepted recitation",
+        "heading": "What makes a recitation accepted",
         "bookPages": "7-8",
         "blocks": [
           {
@@ -152,12 +152,12 @@
             ],
             "rows": [
               [
-                "1 Intention (most important, easiest to forget)",
-                "Recite solely for Allāh. Evoke it in the heart, not aloud, every time you recite or learn. Not to show off a voice, impress people or earn money."
+                "1 Intention (matters most, slips away first)",
+                "Recite for Allāh and nobody else. Renew it silently in the heart whenever you recite or study. Praise, status and money do not belong in it."
               ],
               [
                 "2 Sunnah",
-                "(a) recite with tajweed, (b) tartīl (تَرْتِيل): not so fast that listeners cannot follow, (c) beautify your voice, without exaggeration or singing."
+                "(a) use tajweed, (b) tartīl (تَرْتِيل): keep a pace that a listener can follow, (c) give it your finest voice, but do not overdo it or sing."
               ]
             ]
           }
@@ -178,7 +178,7 @@
             "rows": [
               [
                 "114 sūrahs",
-                "6236 āyāt (tip: 6 + 23 years of daʿwah + 6)",
+                "6236 āyāt (memory aid: 6, then the 23 years of daʿwah, then 6)",
                 "Shortest: 3 āyāt · longest: Al-Baqarah, 286"
               ]
             ]
@@ -187,54 +187,54 @@
       }
     ],
     "exercisePages": "3-8",
-    "exerciseTitle": "Answer the margin questions.",
-    "exerciseIntro": "Chapter 1 has no DISCUSSION page. These four entries are built from the chapter's margin questions (pp. 3, 4, 7, 8).",
+    "exerciseTitle": "Four questions to think through.",
+    "exerciseIntro": "Chapter 1 has no DISCUSSION page. These four entries follow up points raised in the chapter (pp. 3, 4, 7, 8).",
     "exerciseGuide": [
       {
         "exercise": 1,
         "pages": "3",
-        "task": "How can you avoid making clear mistakes (laḥn jalī) in the Qurʾān?",
-        "method": "Clear mistakes come from changed tashkīl, mixing long and short vowels, or mispronounced consonants. So the first step is mastering consonants and vowels; then check every ḥarakah, because one vowel can change who is speaking.",
+        "task": "What protects you from clear mistakes (laḥn jalī)?",
+        "method": "They have three sources: changed tashkīl, long and short vowels swapped, consonants said wrongly. So train your consonants and vowels before anything else; then check every ḥarakah, because one vowel can change who is speaking.",
         "example": {
           "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
           "quran": "1:7",
           "translit": "ṣirāṭal-ladhīna ʾanʿamta ʿalayhim",
-          "note": "Correct: fatḥah on the تَ = \"those whom **You** have blessed\"."
+          "note": "Correct: fatḥah on the تَ = **You** (Allāh) gave the blessing."
         },
         "contrast": {
           "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتُ عَلَيْهِمْ",
           "translit": "ṣirāṭal-ladhīna ʾanʿamtu ʿalayhim",
-          "note": "Deliberately WRONG reading (ḍammah on تُ) = \"whom **I** have blessed\": laḥn jalī, Ḥarām."
+          "note": "Deliberately WRONG reading (ḍammah on تُ) = **I** gave the blessing: laḥn jalī, Ḥarām."
         }
       },
       {
         "exercise": 2,
         "pages": "4",
-        "task": "Is it mandatory to follow the tajweed rules?",
-        "method": "Mandatory = the minimum: clear letters, correct tashkīl, no clear mistakes. Rules like Qalqalah, Secondary Madd, Idghām, Ikhfāʾ are not obligatory, but better applied. A hidden mistake (laḥn khafī) is not Ḥarām, yet less perfect.",
+        "task": "How much tajweed is a duty?",
+        "method": "The duty is the minimum: clear letters, correct tashkīl, no clear mistakes. Qalqalah, Secondary Madd, Idghām, Ikhfāʾ go beyond it and are recommended. A hidden mistake (laḥn khafī) is not Ḥarām, but it does take something away.",
         "example": {
           "ar": "وَلَقَدْ زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنْيَا بِمَصَٰبِيحَ",
           "quran": "67:5",
           "translit": "wa laqad zayyannas-samāʾad-dunyā bimaṣābīḥa",
-          "note": "ٱلسَّمَآءَ is due 5 counts. Reading 2 counts = laḥn khafī; the meaning is still intact."
+          "note": "ٱلسَّمَآءَ needs 5 counts. Reading 2 counts = laḥn khafī; the āyah still says the same."
         }
       },
       {
         "exercise": 3,
         "pages": "7",
-        "task": "What other examples of bad intentions can you think of?",
-        "method": "Ask: who am I reciting for? Anything aimed at people (praise, status, money) is a wrong intention. A good one points to Allāh: to ponder, to obey, to please Him, to follow the Sunnah, out of love or fear.",
+        "task": "Tell a bad intention from a good one: how?",
+        "method": "Ask: who am I reciting for? If the answer is people (their praise, a position, their money), the intention is wrong. If it is Allāh (to think about His words, obey Him, please Him, out of love or fear), it is right.",
         "example": {
           "ar": "",
           "translit": "ʿibādah",
-          "note": "Recitation is an ʿibādah (act of worship). Wrong: \"to show off my voice\", \"to lead prayer and show my skills\", \"to earn money at gatherings\". Right: \"because Allāh asked us to recite it\"."
+          "note": "Recitation is an ʿibādah (done to worship Allāh). Wrong: \"they should admire my voice\", \"I want to be seen as the best imām\", \"they pay me for it\". Right: \"Allāh told us to recite\"."
         }
       },
       {
         "exercise": 4,
         "pages": "8",
-        "task": "Which sūrahs contain only 3 āyāt?",
-        "method": "The book gives the extremes: shortest sūrah = 3 āyāt, longest = Al-Baqarah with 286. Three sūrahs share the minimum: Al-ʿAṣr (103), Al-Kawthar (108) and An-Naṣr (110).",
+        "task": "Which sūrahs have no more than 3 āyāt?",
+        "method": "The range runs from 3 āyāt to the 286 of Al-Baqarah. Three sūrahs share the minimum: Al-ʿAṣr (103), Al-Kawthar (108) and An-Naṣr (110).",
         "example": {
           "ar": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
           "quran": "108:1",
@@ -243,7 +243,7 @@
         }
       }
     ],
-    "exerciseFooter": "Before the next chapter: renew your intention, for Allāh alone. Bismillāh."
+    "exerciseFooter": "Before you turn to the next chapter, check your intention: is it for Allāh alone? Bismillāh."
   },
   "cards": [
     {
@@ -251,11 +251,11 @@
       "step": 1,
       "front": {
         "ar": "تَجْوِيد",
-        "en": "What does the word tajweed literally mean?"
+        "en": "What is the basic meaning of the word tajweed?"
       },
       "back": {
         "ar": "",
-        "en": "**To beautify, embellish or perfect.** In recitation: perfecting it so it is as close as possible to how the Prophet recited."
+        "en": "**Making something good; doing it well.** For the Qurʾān: training your recitation until it comes as near as possible to the Prophet's."
       },
       "translit": "tajwīd",
       "tags": [
@@ -269,11 +269,11 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "Tajweed as a discipline: definition"
+        "en": "Tajweed as a subject: what does it teach?"
       },
       "back": {
         "ar": "",
-        "en": "**The study of the rules which govern the way you recite the Qurʾān** and enable you to pronounce its words correctly."
+        "en": "**How the Qurʾān is to be read**: its rules show you the correct sound of every word."
       },
       "tags": [
         "tajweed",
@@ -290,7 +290,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**An error / mistake in Qurʾān recitation.** Two types: laḥn jalī (clear) and laḥn khafī (hidden)."
+        "en": "**A slip in reciting the Qurʾān.** Two types: laḥn jalī (clear) and laḥn khafī (hidden)."
       },
       "translit": "laḥn",
       "tags": [
@@ -308,7 +308,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Clear mistake** -- any mistake that **changes the meaning** of an āyah."
+        "en": "**Clear mistake** -- it makes the āyah **say something other than it should**."
       },
       "translit": "laḥnun jaliyy",
       "tags": [
@@ -326,7 +326,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Hidden / subtle mistake** -- does not change the meaning, but makes the recitation less beautiful and less perfect."
+        "en": "**Hidden / subtle mistake** -- the āyah still means the same, but the recitation loses some of its beauty."
       },
       "translit": "laḥnun khafiyy",
       "tags": [
@@ -344,7 +344,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**The physical copy of the entire Qurʾān**, from Al-Fātiḥah to An-Nās. So Sūrat Al-Baqarah is Qurʾān, but not the Muṣḥaf."
+        "en": "**The Qurʾān as a book you can hold**, complete from Al-Fātiḥah to An-Nās. Sūrat Al-Baqarah alone is Qurʾān, but not the Muṣḥaf."
       },
       "translit": "muṣḥaf",
       "tags": [
@@ -362,7 +362,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**The way the ṣaḥābah wrote down the Qurʾān** as revealed. Named after Khalīfah ʿUthmān ibn ʿAffān, who compiled the Qurʾān in one Muṣḥaf during his reign."
+        "en": "**The spelling in which the ṣaḥābah recorded the revelation.** It carries the name of Khalīfah ʿUthmān ibn ʿAffān: under his rule the Qurʾān was gathered in one Muṣḥaf."
       },
       "translit": "ar-rasmul-ʿuthmānī",
       "tags": [
@@ -379,7 +379,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**An act of worship** (like prayer, fasting) -- rewarded, in shāʾ Allāh, even while you are still learning to recite properly."
+        "en": "**Something you do to worship Allāh**, as you pray or fast. It earns reward, in shāʾ Allāh, also while you are still practising."
       },
       "translit": "ʿibādah",
       "tags": [
@@ -396,7 +396,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Your speed of recitation**: never so fast that you or a listener cannot follow. Tartīl also names the medium speed of recitation."
+        "en": "**The pace of your recitation**: slow enough that you and any listener can follow every word. The medium speed of recitation is called tartīl too."
       },
       "quran": "73:4",
       "translit": "wa rattilil-qurʾāna tartīlā",
@@ -416,7 +416,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**A chapter of the Qurʾān.** The Qurʾān has **114** sūrahs."
+        "en": "**One of the 114 chapters** that make up the Qurʾān."
       },
       "translit": "sūrah",
       "tags": [
@@ -433,7 +433,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**A single verse of a sūrah**; plural āyāt (آيَات). The Qurʾān has **6236** āyāt."
+        "en": "**One verse**; several are āyāt (آيَات). All sūrahs together have **6236**."
       },
       "translit": "āyah",
       "tags": [
@@ -450,7 +450,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Shortest: **3 āyāt**. Longest: **Al-Baqarah, 286 āyāt**."
+        "en": "Shortest: **3 āyāt**. Longest: **286 āyāt** (Al-Baqarah)."
       },
       "tags": [
         "surah-ayah"
@@ -466,7 +466,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The Prophet's mission (daʿwah) took **23** years: put a **6 before and a 6 after** -> **6236**."
+        "en": "Write down **23**, the years of the Prophet's daʿwah, and give it **a 6 on the left and a 6 on the right** -> **6236**."
       },
       "tags": [
         "surah-ayah",
@@ -483,7 +483,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Farḍ kifāyah** -- NOT mandatory for every Muslim; enough that some Muslims know it so they can teach others."
+        "en": "**Farḍ kifāyah** -- a duty of the community, not of each person. Once some Muslims know it and can teach it, the duty is met."
       },
       "translit": "farḍu kifāyah",
       "tags": [
@@ -501,7 +501,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Farḍ ʿayn** -- mandatory for every Muslim to learn to recite properly, **to the best of his abilities**, as it was revealed."
+        "en": "**Farḍ ʿayn** -- a duty of each Muslim: learn to recite correctly, as it was revealed, **as well as you are able**."
       },
       "translit": "farḍu ʿayn",
       "tags": [
@@ -519,7 +519,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Ḥarām if you make no real effort** to learn and seek help. If you tried your best and still erred, it is **not a sin**, in shāʾ Allāh."
+        "en": "**It is Ḥarām for someone who does not bother** to learn or get help. If you did your best and slipped, it is **not a sin**, in shāʾ Allāh."
       },
       "tags": [
         "lahn-jali",
@@ -536,7 +536,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Changing the **tashkīl**, mixing **long and short vowels**, mispronouncing **consonants**. First step: learn to pronounce consonants and vowels."
+        "en": "A changed **tashkīl**, **long and short vowels** swapped, a wrongly said **consonant**. First step: train the sounds of the consonants and vowels."
       },
       "tags": [
         "lahn-jali"
@@ -552,7 +552,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No.** Unlike clear mistakes it is not Ḥarām, but it is better to avoid it at all times: it makes recitation less perfect."
+        "en": "**No**, that ruling is for clear mistakes only. Still, try to stay clear of it: a hidden mistake takes away from the recitation."
       },
       "tags": [
         "lahn-khafi",
@@ -565,11 +565,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "The minimum tajweed that is mandatory (3 elements)"
+        "en": "What must every reciter manage at the very least? (3 elements)"
       },
       "back": {
         "ar": "",
-        "en": "(1) Pronounce **letters** clearly and properly, (2) pronounce the **diacritics (tashkīl)** correctly, (3) recite **without clear mistakes**."
+        "en": "(1) Every **letter** clear and correct, (2) **tashkīl** read as written, (3) **no clear mistakes**."
       },
       "tags": [
         "tajweed",
@@ -582,11 +582,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Qalqalah, Secondary Madd, Idghām, Ikhfāʾ: obligatory to apply?"
+        "en": "Qalqalah, Secondary Madd, Idghām, Ikhfāʾ: a duty for every reader?"
       },
       "back": {
         "ar": "",
-        "en": "**Not obligatory**, but it is better to apply them. Reading every letter with its vowel as written in the Muṣḥaf is sufficient."
+        "en": "**No, but recommended.** The duty is met when each letter and its vowel sound the way the Muṣḥaf writes them."
       },
       "tags": [
         "tajweed",
@@ -599,11 +599,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Rule for writing or citing āyāt"
+        "en": "You copy an āyah into your notes. How do you spell it?"
       },
       "back": {
         "ar": "",
-        "en": "**Always use the Uthmānī Codex** -- do not spell the words differently."
+        "en": "**Exactly as in the Uthmānī Codex**, not in everyday Arabic spelling."
       },
       "tags": [
         "uthmani",
@@ -616,11 +616,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "The two conditions for a recitation to be accepted and rewarded"
+        "en": "What two things does an accepted, rewarded recitation need?"
       },
       "back": {
         "ar": "",
-        "en": "(1) **Intention** -- the most important, and the easiest to forget; (2) following the **Sunnah** of the Prophet."
+        "en": "(1) A right **intention** -- it matters most and slips away first; (2) keeping to the **Sunnah** of the Prophet."
       },
       "tags": [
         "recitation",
@@ -637,7 +637,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Recite **solely for the sake of Allāh**. Evoke the intention **in your heart, not aloud**, every time you begin reciting or learning."
+        "en": "Recite **for Allāh and nobody else**. Renew this **silently, in your heart**, at the start of every recitation or lesson."
       },
       "tags": [
         "recitation",
@@ -654,7 +654,7 @@
       },
       "back": {
         "ar": "",
-        "en": "(1) Recite properly **with tajweed**, (2) apply **tartīl**, (3) **beautify your voice** -- your most beautiful voice, without exaggeration or singing."
+        "en": "(1) Use **tajweed**, (2) keep a **tartīl** pace, (3) **make your voice beautiful** -- the best you have, but not overdone and not sung."
       },
       "tags": [
         "recitation",
@@ -671,7 +671,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Laḥn jalī.** \"Whom **You** have blessed\" becomes \"whom **I** have blessed\": the meaning changes, so it is Ḥarām."
+        "en": "**Laḥn jalī.** **You** (Allāh) gave the blessing; with ḍammah it is **I** who gave it. The meaning changes, so it is Ḥarām."
       },
       "quran": "1:7",
       "translit": "ṣirāṭal-ladhīna ʾanʿamta ʿalayhim",
@@ -689,11 +689,11 @@
       "step": 3,
       "front": {
         "ar": "ٱلسَّمَآءَ",
-        "en": "Book's example: how long is this madd, and what if you give it 2 counts?"
+        "en": "How long is this madd, and what if you give it 2 counts?"
       },
       "back": {
         "ar": "",
-        "en": "**5 counts.** Reading only 2 = **laḥn khafī**: the meaning of the āyah stays intact."
+        "en": "**5 counts.** With only 2 it is **laḥn khafī**: the āyah still says the same."
       },
       "quran": "67:5",
       "translit": "as-samāʾa",
@@ -712,7 +712,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Qurʾān** -- the word of Allāh no matter how little or much, written or spoken."
+        "en": "**Qurʾān** -- Allāh's words keep that name in any amount, read aloud or on paper."
       },
       "quran": "1:2",
       "translit": "al-ḥamdu lillāhi rabbil-ʿālamīn",
@@ -727,11 +727,11 @@
       "step": 3,
       "front": {
         "ar": "إِنَّهُۥ لَقُرْءَانٌ كَرِيمٌ",
-        "en": "How does Allāh describe the Qurʾān here?"
+        "en": "Which quality of the Qurʾān does this āyah name?"
       },
       "back": {
         "ar": "",
-        "en": "**Noble** (karīm): \"Indeed, it is a noble Qurʾān.\" (Al-Wāqiʿah 77)"
+        "en": "**Noble** (karīm). The āyah is Al-Wāqiʿah 77."
       },
       "quran": "56:77",
       "translit": "ʾinnahū laqurʾānun karīm",
@@ -746,11 +746,11 @@
       "step": 3,
       "front": {
         "ar": "بَلْ هُوَ قُرْءَانٌ مَّجِيدٌ",
-        "en": "How does Allāh describe the Qurʾān here?"
+        "en": "Which quality of the Qurʾān does this āyah name?"
       },
       "back": {
         "ar": "",
-        "en": "**Honoured** (majīd): \"But this is an honoured Qurʾān.\" (Al-Burūj 21)"
+        "en": "**Honoured** (majīd). The āyah is Al-Burūj 21."
       },
       "quran": "85:21",
       "translit": "bal huwa qurʾānum majīd",
@@ -769,7 +769,7 @@
       },
       "back": {
         "ar": "ٱلصَّلَوٰةَ",
-        "en": "With wāw carrying a small alif -- the same in every Muṣḥaf, whatever the font."
+        "en": "With wāw carrying a small alif. Every Muṣḥaf does this, in any lettering style."
       },
       "quran": "2:43",
       "translit": "aṣ-ṣalāh",
@@ -784,11 +784,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Someone recites with perfect tajweed but cannot define Idghām. Acceptable?"
+        "en": "Someone recites without a flaw but cannot explain what Idghām is. Is that a problem?"
       },
       "back": {
         "ar": "",
-        "en": "**Yes, perfectly acceptable.** Applying is what is mandatory; knowing rule names is a bonus (good for teaching others)."
+        "en": "**No.** The duty is to do it, not to name it. Knowing the terms is still useful, above all if you want to teach."
       },
       "tags": [
         "tajweed",
@@ -801,11 +801,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "If only the minimum is mandatory, why learn every rule?"
+        "en": "If the duty is only the minimum, why learn every rule?"
       },
       "back": {
         "ar": "",
-        "en": "Many learners **cannot tell clear from hidden mistakes** (they do not understand Arabic yet). Learning every rule makes sure you avoid both and recite like the Prophet."
+        "en": "Without Arabic, it is **hard to judge whether a mistake is clear or hidden**. If you know every rule you avoid both, and your recitation follows the Prophet's."
       },
       "tags": [
         "tajweed",
@@ -822,7 +822,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Not Ḥarām** (holy = from Allāh), but better not, to differ from \"Holy\" Bible; describe it with Allāh's own words (karīm, majīd, ʿaẓīm)."
+        "en": "**It is not Ḥarām** (holy = from Allāh). But \"Holy\" is what people call the Bible, so better use the words Allāh chose (karīm, majīd, ʿaẓīm)."
       },
       "tags": [
         "quran-mushaf",
@@ -839,7 +839,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No.** It is the **system used to write each word** (spelling, order of letters). Muṣḥafs can look different, but the difference is only aesthetic."
+        "en": "**No.** It fixes **how each word is spelled**: which letters, in which order. Two Muṣḥafs may differ in lettering style, but not in this."
       },
       "tags": [
         "uthmani",
@@ -853,32 +853,32 @@
       "id": "ch01-q001",
       "step": 1,
       "prompt": {
-        "en": "The word tajweed (تَجْوِيد) literally means...",
+        "en": "What idea lies behind the word tajweed (تَجْوِيد)?",
         "ar": ""
       },
       "options": [
         {
-          "en": "to beautify, embellish or perfect"
+          "en": "making something good, doing it well"
         },
         {
-          "en": "to recite slowly"
+          "en": "reciting something slowly"
         },
         {
-          "en": "to memorise"
+          "en": "learning something by heart"
         },
         {
-          "en": "to recite melodiously, like singing"
+          "en": "turning something into a melody"
         }
       ],
       "correct": 0,
-      "explanation": "Tajweed literally = to beautify, embellish or perfect; in recitation, perfecting it to match the Prophet's recitation.",
+      "explanation": "Tajweed comes from the idea of doing something well; for the Qurʾān, that means coming as near as you can to the Prophet's recitation.",
       "source": "p. 2"
     },
     {
       "id": "ch01-q006",
       "step": 1,
       "prompt": {
-        "en": "Which type of mistake changes the meaning of an āyah?",
+        "en": "Which type of mistake makes the āyah say something else?",
         "ar": ""
       },
       "options": [
@@ -908,17 +908,17 @@
       },
       "options": [
         {
-          "en": "the system used to write each word of the Qurʾān"
+          "en": "the spelling of each word in the Qurʾān"
         },
         {
-          "en": "the calligraphy style or font of the Muṣḥaf"
+          "en": "the lettering style or font of the Muṣḥaf"
         },
         {
           "en": "the Muṣḥaf printed in Ottoman (ʿUthmānī) Turkey"
         }
       ],
       "correct": 0,
-      "explanation": "It is the spelling system of the ṣaḥābah, not a font; Muṣḥafs in any style or country use it.",
+      "explanation": "It is how the ṣaḥābah spelled the words, not a font; Muṣḥafs in any style or country use it.",
       "source": "p. 6"
     },
     {
@@ -930,7 +930,7 @@
       },
       "options": [
         {
-          "en": "Khalīfah ʿUthmān ibn ʿAffān, who compiled the Qurʾān in one Muṣḥaf"
+          "en": "Khalīfah ʿUthmān ibn ʿAffān, who had the Qurʾān gathered in one Muṣḥaf"
         },
         {
           "en": "the Ottoman sultans who printed the Muṣḥaf"
@@ -940,7 +940,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "It is named after Khalīfah ʿUthmān for his efforts to compile the Qurʾān in one Muṣḥaf during his reign.",
+      "explanation": "Khalīfah ʿUthmān had the Qurʾān gathered in one Muṣḥaf while he ruled, so the spelling carries his name.",
       "source": "p. 6"
     },
     {
@@ -963,7 +963,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Tartīl = not reciting so fast that you or a listener cannot follow; it also names the medium speed.",
+      "explanation": "Tartīl = a pace that you and a listener can follow; it is also the name of the medium speed.",
       "source": "p. 8"
     },
     {
@@ -988,7 +988,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "114 sūrahs and 6236 āyāt (23 years of daʿwah with a 6 on each side). 286 is the length of Al-Baqarah.",
+      "explanation": "114 sūrahs and 6236 āyāt (the 23 years of daʿwah, framed by a 6 before and after). 286 is the length of Al-Baqarah.",
       "source": "p. 8"
     },
     {
@@ -1000,24 +1000,24 @@
       },
       "options": [
         {
-          "en": "farḍ ʿayn -- mandatory for every Muslim"
+          "en": "farḍ ʿayn -- a duty of each Muslim"
         },
         {
-          "en": "farḍ kifāyah -- not mandatory for every Muslim"
+          "en": "farḍ kifāyah -- a duty of the community only"
         },
         {
           "en": "Ḥarām to neglect for anyone who recites"
         }
       ],
       "correct": 1,
-      "explanation": "Studying tajweed is farḍ kifāyah: it suffices that some Muslims know it to teach others. Applying it is farḍ ʿayn.",
+      "explanation": "Studying tajweed is farḍ kifāyah: it is enough that some know it and can teach. Applying it is farḍ ʿayn.",
       "source": "p. 2"
     },
     {
       "id": "ch01-q003",
       "step": 2,
       "prompt": {
-        "en": "Applying tajweed (reciting properly to the best of one's ability) is...",
+        "en": "Applying tajweed (reciting correctly, as well as you are able) is...",
         "ar": ""
       },
       "options": [
@@ -1032,19 +1032,19 @@
         }
       ],
       "correct": 1,
-      "explanation": "Applying tajweed is farḍ ʿayn: every Muslim must do his best to recite as it was revealed.",
+      "explanation": "Applying tajweed is farḍ ʿayn: each Muslim works on reciting the Qurʾān as it was revealed.",
       "source": "p. 2"
     },
     {
       "id": "ch01-q008",
       "step": 2,
       "prompt": {
-        "en": "Clear mistakes are mostly caused by...",
+        "en": "What usually lies behind a clear mistake?",
         "ar": ""
       },
       "options": [
         {
-          "en": "changing the tashkīl or mixing long and short vowels"
+          "en": "a changed tashkīl, or a long vowel swapped with a short one"
         },
         {
           "en": "giving a 5-count madd only 2 counts"
@@ -1057,39 +1057,39 @@
         }
       ],
       "correct": 0,
-      "explanation": "The book names wrong tashkīl, mixing long/short vowels and mispronounced consonants. Giving the book's five-count madd only two counts, or missing Ikhfāʾ, is a hidden mistake; shortening a long vowel into a short vowel can be a clear mistake.",
+      "explanation": "Three causes: wrong tashkīl, long and short vowels swapped, consonants said wrongly. Giving the book's five-count madd only two counts, or missing Ikhfāʾ, is a hidden mistake; shortening a long vowel into a short vowel can be a clear mistake.",
       "source": "pp. 3-4"
     },
     {
       "id": "ch01-q009",
       "step": 2,
       "prompt": {
-        "en": "Which is NOT part of the minimum mandatory tajweed?",
+        "en": "Which of these goes BEYOND the minimum every reciter must manage?",
         "ar": ""
       },
       "options": [
         {
-          "en": "Pronouncing the letters clearly"
+          "en": "Making each letter sound like itself"
         },
         {
-          "en": "Pronouncing the tashkīl correctly"
+          "en": "Reading the tashkīl as written"
         },
         {
-          "en": "Avoiding clear mistakes"
+          "en": "Keeping free of clear mistakes"
         },
         {
           "en": "Applying Idghām and Ikhfāʾ"
         }
       ],
       "correct": 3,
-      "explanation": "Qalqalah, Secondary Madd, Idghām and Ikhfāʾ are not obligatory to apply, though it is better to apply them.",
+      "explanation": "Idghām and Ikhfāʾ, like Qalqalah and Secondary Madd, are recommended, not a duty.",
       "source": "p. 4"
     },
     {
       "id": "ch01-q017",
       "step": 2,
       "prompt": {
-        "en": "Which condition of recitation is the most important, yet the easiest to forget?",
+        "en": "Which condition matters most and is also the one people lose sight of first?",
         "ar": ""
       },
       "options": [
@@ -1107,7 +1107,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Condition #1, intention, is the most important and the easiest to skip; the other three belong to condition #2, the Sunnah.",
+      "explanation": "Condition #1, intention: without it the rest does not count, yet it is quickly forgotten. The other three belong to condition #2, the Sunnah.",
       "source": "pp. 7-8"
     },
     {
@@ -1129,7 +1129,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Evoke it every time you recite or learn, without saying it out loud; keep it in your heart.",
+      "explanation": "Renew it silently in the heart each time you recite or study; nothing is said aloud.",
       "source": "p. 7"
     },
     {
@@ -1141,20 +1141,20 @@
       },
       "options": [
         {
-          "en": "To ponder over the word of Allāh"
+          "en": "To think about what Allāh is saying"
         },
         {
-          "en": "To lead people in prayer and show off my skills"
+          "en": "To be admired by the people praying behind me"
         },
         {
-          "en": "To follow the sunnah of the Prophet"
+          "en": "To live by the Prophet's example"
         },
         {
-          "en": "Because Allāh asked us to recite it"
+          "en": "To obey Allāh, who told us to recite"
         }
       ],
       "correct": 1,
-      "explanation": "Showing off is aimed at people, not Allāh. The others are the book's examples of good intentions.",
+      "explanation": "Admiration comes from people, not from Allāh. The other three are aimed at Allāh.",
       "source": "p. 7"
     },
     {
@@ -1166,7 +1166,7 @@
       },
       "options": [
         {
-          "en": "recite with your most beautiful voice, without exaggeration or singing"
+          "en": "use the best voice you have, without overdoing it or singing"
         },
         {
           "en": "imitate the voice of a famous reciter"
@@ -1176,7 +1176,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Not everyone has Shaikh Al-Ḥuṣary's voice; recite with your own best voice, without exaggerating or singing.",
+      "explanation": "You need not sound like Shaikh Al-Ḥuṣary. Your own voice at its best is what is asked, not overdone and not sung.",
       "source": "p. 8"
     },
     {
@@ -1199,7 +1199,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "\"Whom You have blessed\" becomes \"whom I have blessed\": a clear mistake (laḥn jalī) that changes the meaning, and it is Ḥarām.",
+      "explanation": "Now \"I\" gave the blessing instead of \"You\": a clear mistake (laḥn jalī) that changes the meaning, and it is Ḥarām.",
       "source": "p. 3"
     },
     {
@@ -1248,7 +1248,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Qurʾān = the word of Allāh however little; Muṣḥaf = the physical copy of the whole Qurʾān.",
+      "explanation": "Qurʾān = Allāh's words, in any amount; Muṣḥaf = the complete book you hold in your hand.",
       "source": "p. 5"
     },
     {
@@ -1281,7 +1281,7 @@
       "id": "ch01-q007",
       "step": 4,
       "prompt": {
-        "en": "A learner tries his best and seeks help, yet still makes clear mistakes. The ruling?",
+        "en": "A learner works hard and asks for help, yet still makes clear mistakes. The ruling?",
         "ar": ""
       },
       "options": [
@@ -1296,7 +1296,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Clear mistakes are Ḥarām when one makes no effort to learn; whoever tries his best is not sinning.",
+      "explanation": "Clear mistakes are Ḥarām for someone who does not bother to learn; whoever does his best is not sinning.",
       "source": "p. 3"
     },
     {
@@ -1318,7 +1318,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The Muṣḥaf is the entire Qurʾān from Al-Fātiḥah to An-Nās; any part of it is Qurʾān.",
+      "explanation": "The Muṣḥaf is the complete book, from Al-Fātiḥah to An-Nās; any part of it is Qurʾān.",
       "source": "p. 5"
     },
     {
@@ -1333,14 +1333,14 @@
           "en": "Ḥarām"
         },
         {
-          "en": "not Ḥarām, but better to use Allāh's own descriptions"
+          "en": "not Ḥarām, but Allāh's own words for it are better"
         },
         {
           "en": "the best description, used by Allāh Himself"
         }
       ],
       "correct": 1,
-      "explanation": "Holy means 'from Allāh', so it is not Ḥarām; but it is better to avoid the Bible's term and use karīm, majīd, ʿaẓīm.",
+      "explanation": "Holy means 'from Allāh', so it is not Ḥarām; but the word is used for the Bible, and karīm, majīd, ʿaẓīm are Allāh's own choice.",
       "source": "p. 5"
     },
     {
@@ -1363,19 +1363,19 @@
         }
       ],
       "correct": 0,
-      "explanation": "The differences are purely aesthetic; the words are written the same because all follow the Uthmānī Codex.",
+      "explanation": "Only the look differs, not the letters: every Muṣḥaf follows the Uthmānī Codex.",
       "source": "p. 6"
     },
     {
       "id": "ch01-q023",
       "step": 4,
       "prompt": {
-        "en": "Why does the book prefer \"āyah\" to \"verse\"?",
+        "en": "What is a good reason to say \"āyah\" instead of \"verse\"?",
         "ar": ""
       },
       "options": [
         {
-          "en": "\"Verse\" is also used for lyrics and poetry; āyah is only used for the Qurʾān"
+          "en": "Poems and songs have \"verses\" too; āyah belongs to the Qurʾān alone"
         },
         {
           "en": "\"Verse\" is Ḥarām to use"
@@ -1385,7 +1385,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The Arabic words represent the meaning more accurately; 'verse' is also used for poetry and lyrics.",
+      "explanation": "The Arabic term is more exact: 'verse' could also be a line of a poem or a song.",
       "source": "p. 8"
     }
   ]

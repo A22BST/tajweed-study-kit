@@ -36,7 +36,7 @@
             {
               "label": "ـۜ a small sīn (س), also when it stands at an āyah end (Al-Kahf 1)",
               "rule": "saktah",
-              "note": "Pause briefly without a breath (or stop fully and breathe), then go on."
+              "note": "Halt briefly, breath held, then go on. Or stop fully and breathe."
             },
             {
               "label": "No sign at all",
@@ -66,7 +66,7 @@
             {
               "label": "Pause, then go on",
               "rule": "ayah-end-stop",
-              "note": "Stop here: it is the sunnah. Resume at the beginning of the next āyah."
+              "note": "Stop here (this is the sunnah), then carry on with the next āyah."
             },
             {
               "label": "End my recitation here",
@@ -103,7 +103,7 @@
             {
               "label": "ـۖ صلى (Ṣila)",
               "rule": "sila",
-              "note": "Better to continue; if you need a breath, go on from after the sign without repeating."
+              "note": "Reading on is better. If you take a breath here, continue at the next word with no repeat."
             },
             {
               "label": "ـۗ قلى (Qila)",
@@ -128,7 +128,7 @@
             {
               "label": "End my recitation here",
               "rule": "discontinue",
-              "note": "Never end in the middle of a sentence. If you are not sure where the sentence ends, read on to an āyah end."
+              "note": "The sentence must be finished first. Not sure where that is? Read on to an āyah end."
             }
           ],
           "source": "p. 37"
@@ -241,7 +241,7 @@
             {
               "label": "No",
               "rule": "start",
-              "note": "If you do not understand Arabic yet, always start at the beginning of an āyah."
+              "note": "Without understanding Arabic, begin only where an āyah begins."
             },
             {
               "label": "Yes",
@@ -287,7 +287,7 @@
             {
               "label": "At the end of an āyah ۝",
               "rule": "resume",
-              "note": "Resume at the beginning of the next āyah: this always works, even after لا."
+              "note": "Go on with the next āyah from its first word. Always safe, even after لا."
             },
             {
               "label": "At a stopping sign (ـۘ ـۗ ـۚ ـۖ ...)",

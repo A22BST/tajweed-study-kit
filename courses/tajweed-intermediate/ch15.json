@@ -52,7 +52,7 @@
             "type": "callout",
             "tone": "tip",
             "title": "Did you know?",
-            "text": "The alphabet's first letter أ is really **hamzah**; calling it \"alif\" is a loose, beginner-friendly name."
+            "text": "The alphabet's first letter أ is, strictly, **hamzah**. \"Alif\" is only its easy everyday name."
           }
         ]
       },
@@ -239,7 +239,7 @@
         "contrast": {
           "ar": "وَقَالَتِ ٱلْيَهُودُ",
           "translit": "wa-qālati l-yahūdu",
-          "note": "ت = /t/ in every position and state",
+          "note": "ت = /t/ wherever it stands, stop or continue",
           "quran": "2:113"
         }
       },
@@ -247,7 +247,7 @@
         "exercise": 2,
         "pages": "166",
         "task": "Same word, two spellings: how does each end on a stop?",
-        "method": "Continuing, both are /t/. On a stop, follow the spelling: written ة -> /h/ (imraʾah), written ت -> /t/ (imraʾat). The Muṣḥaf's spelling governs the whole Qurʾān.",
+        "method": "Continuing, both are /t/. On a stop, follow the spelling: written ة -> /h/ (imraʾah), written ت -> /t/ (imraʾat). This holds for the whole Qurʾān.",
         "example": {
           "ar": "وَإِنِ ٱمْرَأَةٌ خَافَتْ",
           "translit": "wa-ʾini mraʾatun khāfat",
@@ -323,11 +323,11 @@
       "id": "ch15-c001",
       "front": {
         "ar": "",
-        "en": "Are hamzah and alif the same letter?"
+        "en": "Are hamzah and alif one letter or two?"
       },
       "back": {
         "ar": "",
-        "en": "**No** (the majority view): they differ in articulation point, shape and function -- and many tajweed rules depend on telling them apart."
+        "en": "**Two**, in the majority view: articulation point, shape and function all differ. Mix them up and many tajweed rules stop making sense."
       },
       "tags": [
         "hamzah-alif"
@@ -343,7 +343,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The **glottal stop**; it is the first letter of the Arabic alphabet."
+        "en": "The **glottal stop**, a small catch in the throat. The alphabet begins with it."
       },
       "tags": [
         "hamzah-alif"
@@ -359,7 +359,7 @@
       },
       "back": {
         "ar": "",
-        "en": "أ  إ  ؤ  ئ  ء  and ٱ -- the form depends on context and case ending. The example shows hamzah below alif."
+        "en": "Several, depending on context and case ending: أ  إ  ؤ  ئ  ء  and ٱ. The example shows hamzah below alif."
       },
       "tags": [
         "hamzah-alif"
@@ -409,7 +409,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Hamzah: **all** -- fatḥah, ḍammah, kasrah, sukūn, even tanwīn. Alif: **none**; it has a sukūn, but it is never written."
+        "en": "Hamzah takes **all** of them: fatḥah, ḍammah, kasrah, sukūn, even tanwīn. Alif takes **none**; it is sākin, but no sign shows it."
       },
       "tags": [
         "hamzah-alif"
@@ -428,7 +428,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Hāʾ**: always **/h/**, whether you stop at the word or keep on reading."
+        "en": "**Hāʾ**: an **/h/** sound every time, stop or continue."
       },
       "tags": [
         "symbol",
@@ -448,7 +448,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A \"letter\" (not a separate letter of the alphabet) found **only at the end** of words; always with **two dots** on top."
+        "en": "A special ending, not a letter of the alphabet. It stands **only at the end** of a word and always has **two dots** on top."
       },
       "tags": [
         "ha-ta"
@@ -467,7 +467,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Tāʾ marbūṭah**: **/h/** when you stop at the word, **/t/** when you keep on reading."
+        "en": "**Tāʾ marbūṭah**: **/h/** on a stop, **/t/** when you read on."
       },
       "tags": [
         "symbol",
@@ -487,7 +487,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A variation of the **Madd alif**, used only at the end of words. The **dagger alif** on top shows it is pronounced like a regular alif."
+        "en": "The **Madd alif** in another shape, found only at the end of a word. The **dagger alif** on top tells you to read it as alif."
       },
       "tags": [
         "alif-maqsurah",
@@ -507,7 +507,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A **normal yāʾ**: always pronounced, whether you stop at the word or keep on reading."
+        "en": "A **normal yāʾ**: you always say it, stop or continue."
       },
       "tags": [
         "symbol",
@@ -545,7 +545,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Hamzah is a **consonant**: no elongation, ever. Alif is a **vowel** with Natural Madd of 2 counts, extendable up to 6 by context."
+        "en": "Hamzah: never, because it is a **consonant**. Alif: yes, it is a **vowel** with a Natural Madd of 2 counts, and up to 6 in some contexts."
       },
       "tags": [
         "hamzah-alif",
@@ -668,7 +668,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Stop -> **/h/** (aṣ-ṣalāh). Continue -> **/t/** (aṣ-ṣalāta). Tāʾ marbūṭah looks like ـه in one way and like ت in another."
+        "en": "Stop -> **/h/** (aṣ-ṣalāh). Continue -> **/t/** (aṣ-ṣalāta). The shape of tāʾ marbūṭah hints at both: the body of ـه with the dots of ت."
       },
       "quran": "2:3",
       "translit": "wa-yuqīmūna ṣ-ṣalāta",
@@ -710,7 +710,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Always **/t/** -- in every position, whether you stop or continue."
+        "en": "Always **/t/** -- wherever it stands, stop or continue."
       },
       "quran": "2:113",
       "translit": "wa-qālati l-yahūdu laysati",
@@ -753,7 +753,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A **suffix** (ـهُۥ) was added: tāʾ marbūṭah turns into ت and the rules of ت apply -- /t/ always."
+        "en": "The word has a **suffix** (ـهُۥ). Before a suffix, tāʾ marbūṭah is written as ت and read like any other ت: /t/ always."
       },
       "quran": "12:6",
       "translit": "wa-yutimmu niʿmatahū ʿalayka",
@@ -883,7 +883,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Never** -- it carries shaddah and tanwīn, so it is pronounced whether you stop or continue."
+        "en": "**Never** -- it carries shaddah and tanwīn, so you say it both on a stop and when you continue."
       },
       "quran": "22:40",
       "translit": "ʾinna llāha laqawiyyun ʿazīz",
@@ -1003,11 +1003,11 @@
       "id": "ch15-c008",
       "front": {
         "ar": "",
-        "en": "Why do we say \"alif\" for the first letter أ of the alphabet?"
+        "en": "The alphabet starts with أ, and people call it \"alif\". Is that exact?"
       },
       "back": {
         "ar": "",
-        "en": "It is really **hamzah**; \"alif\" is a loose name used for ease, especially for beginners."
+        "en": "Not quite: the letter is **hamzah**. \"Alif\" is a handy everyday name, easier for beginners."
       },
       "tags": [
         "hamzah-alif"
@@ -1129,11 +1129,11 @@
       "id": "ch15-c020",
       "front": {
         "ar": "",
-        "en": "Caution (margin, p. 166): can you stop anywhere to show the /h/ or /t/?"
+        "en": "Caution (margin, p. 166): may you stop on any word just to hear its /h/ or /t/?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** You cannot stop at a word at random; you need a valid reason to stop."
+        "en": "**No.** A stop always needs a valid reason."
       },
       "tags": [
         "stop",
@@ -1195,7 +1195,7 @@
       },
       "options": [
         {
-          "en": "It never occurs at the beginning of a word"
+          "en": "It never starts a word"
         },
         {
           "en": "It can carry tanwīn"
@@ -1208,7 +1208,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Alif occurs only in the middle or at the end. Tanwīn, the glottal stop and \"never elongated\" all describe hamzah.",
+      "explanation": "An alif never opens a word; you meet it inside a word or closing it. Taking tanwīn, sounding as a glottal stop and never being stretched are all marks of hamzah.",
       "step": 1,
       "source": "p. 164"
     },
@@ -1256,7 +1256,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Alif accepts no diacritics; it has a sukūn, but it is never shown. Hamzah takes all ḥarakāt and tanwīn.",
+      "explanation": "Alif takes no diacritics; it is sākin, but no sign shows it. Hamzah takes all ḥarakāt and tanwīn.",
       "step": 1,
       "source": "p. 164"
     },
@@ -1312,7 +1312,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "ة / ـة always carries two dots; ـه has none. Tāʾ marbūṭah occurs only at the end of words.",
+      "explanation": "Look for the dots: ة / ـة always has two, ـه has none. Tāʾ marbūṭah stands only at the end of a word.",
       "step": 1,
       "source": "p. 165"
     },
@@ -1322,7 +1322,7 @@
         "alif-maqsurah-dagger"
       ],
       "prompt": {
-        "en": "What does the dagger alif on top of a final ى tell you?"
+        "en": "A final ى has a dagger alif on top. What does that tell you?"
       },
       "options": [
         {
@@ -1339,7 +1339,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Alif maqṣūrah with a dagger alif is always pronounced as alif. \"Only on a stop\" is the bare ى.",
+      "explanation": "With a dagger alif, alif maqṣūrah is read ā every time. \"Only on a stop\" is the bare ى.",
       "step": 1,
       "source": "p. 167",
       "tags": [
@@ -1400,7 +1400,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Tāʾ marbūṭah (two dots) is pronounced /h/ when you stop on it.",
+      "explanation": "The two dots mark tāʾ marbūṭah, and on a stop that is /h/.",
       "step": 3,
       "source": "p. 165"
     },
@@ -1426,7 +1426,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Tāʾ marbūṭah is read /t/ when you keep on reading (ḍ-ḍalālata bil-hudā).",
+      "explanation": "Tāʾ marbūṭah is /t/ when you read on (ḍ-ḍalālata bil-hudā).",
       "step": 3,
       "source": "p. 165"
     },
@@ -1452,7 +1452,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Open ت is /t/ in every position and state; stopping only removes the kasrah.",
+      "explanation": "Open ت keeps its /t/ everywhere; stopping only removes the kasrah.",
       "step": 3,
       "source": "p. 165"
     },
@@ -1507,7 +1507,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "When a word ending in tāʾ marbūṭah takes a suffix, it is written ت and the rules of ت apply (/t/ always).",
+      "explanation": "Before a suffix, tāʾ marbūṭah is written as ت, and from then on it is read like any other ت (/t/ always).",
       "step": 3,
       "source": "p. 166"
     },
@@ -1562,7 +1562,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Any tashkīl on the final ى makes it a normal yāʾ, pronounced in every state.",
+      "explanation": "With any tashkīl on it, a final ى is a normal yāʾ, and you say it every time.",
       "step": 3,
       "source": "p. 167"
     },
@@ -1669,7 +1669,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "It carries a dagger alif, so it is always pronounced as alif, unlike the bare ى of تَرَى in the same āyah.",
+      "explanation": "The dagger alif makes it ā every time, unlike the bare ى of تَرَى in the same āyah.",
       "step": 3,
       "source": "p. 168"
     },
@@ -1751,7 +1751,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "It is hamzah; it is only called \"alif\" loosely, for ease and for beginners (Did you know, p. 164).",
+      "explanation": "Strictly it is hamzah; \"alif\" is its everyday name, easier for beginners (Did you know, p. 164).",
       "step": 4,
       "source": "p. 164"
     },
@@ -1966,7 +1966,7 @@
       "quran": "89:7",
       "ar": "إِرَمَ ذَاتِ ٱلْعِمَادِ",
       "word": "إِرَمَ",
-      "prompt": "Which letter is the first letter of the highlighted word?",
+      "prompt": "What kind of letter opens the highlighted word?",
       "options": [
         {
           "en": "Hamzah with a kasrah (the form إ)"
@@ -2066,7 +2066,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Tāʾ marbūṭah (two dots) is read /t/ when you keep on reading: aḍ-ḍalālata bil-hudā.",
+      "explanation": "Tāʾ marbūṭah (two dots) is /t/ when you read on: aḍ-ḍalālata bil-hudā.",
       "source": "p. 165",
       "step": 3
     },
@@ -2094,7 +2094,7 @@
         }
       ],
       "correct": 3,
-      "explanation": "Open ت is /t/ in every position and state; stopping only removes its kasrah.",
+      "explanation": "Open ت keeps its /t/ everywhere; stopping only removes its kasrah.",
       "source": "p. 165",
       "step": 3
     },
@@ -2234,7 +2234,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Alif maqṣūrah with a dagger alif is always pronounced as alif, ā, whether you stop or read on.",
+      "explanation": "With a dagger alif, alif maqṣūrah is read ā every time, whether you stop or read on.",
       "source": "p. 168",
       "step": 3
     },
@@ -2302,7 +2302,7 @@
       "quran": "12:6",
       "ar": "وَكَذَٰلِكَ يَجْتَبِيكَ رَبُّكَ وَيُعَلِّمُكَ مِن تَأْوِيلِ ٱلْأَحَادِيثِ وَيُتِمُّ نِعْمَتَهُۥ عَلَيْكَ وَعَلَىٰٓ ءَالِ يَعْقُوبَ كَمَآ أَتَمَّهَا عَلَىٰٓ أَبَوَيْكَ مِن قَبْلُ إِبْرَٰهِيمَ وَإِسْحَٰقَ ۚ إِنَّ رَبَّكَ عَلِيمٌ حَكِيمٌ",
       "word": "نِعْمَتَهُۥ",
-      "prompt": "How is the ت in the highlighted word pronounced, whether you stop at the word or read on?",
+      "prompt": "What sound does the ت in the highlighted word have, on a stop and when reading on?",
       "options": [
         {
           "en": "/t/ always: a suffix turned tāʾ marbūṭah into ت"

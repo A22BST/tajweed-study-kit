@@ -6,13 +6,13 @@
     "title": "Madd letters, natural length.",
     "subtitle": "A visual guide to Madd letters, līn letters and Natural Madd · Book pp. 43-50",
     "coreIdeaLabel": "THE ONE RULE TO REMEMBER",
-    "coreIdea": "A **Madd letter** is alif, wāw or yāʾ with **no vowel of its own**, after a letter whose short vowel **matches** it (fatḥah-alif, ḍammah-wāw, kasrah-yāʾ). Natural Madd stretches it **exactly 2 counts**: never shorter, never longer.",
-    "coreIdeaNote": "Madd has two main types: **Natural Madd** (this chapter) and **Secondary Madd** (Chapter 5). Madd literally means 'extend' or 'elongate'.",
+    "coreIdea": "A **Madd letter** is an alif, wāw or yāʾ **without a vowel**, standing after its **own** short vowel (fatḥah-alif, ḍammah-wāw, kasrah-yāʾ). Natural Madd holds it for **exactly 2 counts**: no shorter, no longer.",
+    "coreIdeaNote": "Madd comes in two kinds: **Natural Madd** (this chapter) and **Secondary Madd** (Chapter 5). The word itself means 'stretching'.",
     "sections": [
       {
         "heading": "Madd letter or līn letter?",
         "bookPages": "44-45",
-        "note": "Memory word nūḥīhā (Hūd 11:49): ḍammah before wāw, kasrah before yāʾ, fatḥah before alif.",
+        "note": "All three in one word, nūḥīhā (Hūd 11:49): ḍammah before wāw, kasrah before yāʾ, fatḥah before alif.",
         "blocks": [
           {
             "type": "cards",
@@ -73,18 +73,18 @@
               ],
               [
                 "Letter before",
-                "same-type short vowel",
+                "its own short vowel",
                 "fatḥah"
               ],
               [
-                "Symbols in Muṣḥaf",
+                "Small forms in Muṣḥaf",
                 "small alif, small wāw, small yāʾ",
                 "none"
               ],
               [
                 "Madd?",
                 "yes",
-                "no, except one case (Chapter 5)"
+                "no, with one exception (Chapter 5)"
               ]
             ]
           }
@@ -135,7 +135,7 @@
             "items": [
               {
                 "title": "No vowel on it",
-                "text": "The alif, wāw or yāʾ carries no fatḥah, ḍammah, kasrah or shaddah."
+                "text": "There is no fatḥah, ḍammah, kasrah or shaddah on the alif, wāw or yāʾ."
               },
               {
                 "title": "Matching vowel before",
@@ -143,11 +143,11 @@
               },
               {
                 "title": "Stretch 2 ḥarakāt",
-                "text": "1 ḥarakah = time of one letter with a short vowel (بَ, about ½ second). بَا = بَ + بَ, about 1 second."
+                "text": "1 ḥarakah = as long as a short syllable (بَ, about ½ second). بَا = بَ + بَ, about 1 second."
               },
               {
                 "title": "Mandatory",
-                "text": "Skipping or shortening it is **laḥn jaliyy** (clear mistake, ḥarām). Learn the length by listening to a shaikh."
+                "text": "Cutting it short is **laḥn jaliyy** (clear mistake, ḥarām). Train your ear: copy the length from a shaikh."
               }
             ]
           },
@@ -161,15 +161,15 @@
                 "ar": "أَخَذْنَآ",
                 "quran": "9:50",
                 "translit": "ʾakhadhnā",
-                "caption": "'we took' -> shortened it sounds like أَخَذْنَ 'the women took'"
+                "caption": "'we took' -> cut short it becomes أَخَذْنَ 'the women took'"
               },
               {
                 "title": "TOO LONG",
-                "kicker": "meaning intact, still avoid",
+                "kicker": "same meaning, still a mistake",
                 "ar": "صِرَٰطَ",
                 "quran": "1:7",
                 "translit": "ṣirāṭa",
-                "caption": "2 counts only, not more (common mistake in al-Fātiḥah)"
+                "caption": "only 2 counts, though many people hold it longer in al-Fātiḥah"
               }
             ]
           }
@@ -188,7 +188,7 @@
                 "ar": "فَعَمِيَتْ",
                 "quran": "28:66",
                 "translit": "faʿamiyat",
-                "caption": "yāʾ has fatḥah -> no Madd"
+                "caption": "the yāʾ has a fatḥah -> no Madd"
               },
               {
                 "title": "WRONG VOWEL BEFORE",
@@ -202,22 +202,22 @@
                 "ar": "يَوْمَئِذٍ",
                 "quran": "28:66",
                 "translit": "yawmaʾidhin",
-                "caption": "a Madd letter can't begin a word"
+                "caption": "no word opens with a Madd letter"
               }
             ]
           },
           {
             "type": "callout",
             "tone": "warn",
-            "title": "Wāw/yāʾ with fatḥah at the end of a word",
-            "text": "Reading on: huwa, maʿiya, liyajziya have **no Madd** (the letter has fatḥah). **Stopping**: fatḥah becomes sukūn -> Natural Madd, **2 counts** (hū, maʿī, liyajzī). Every alif gets Natural Madd at all times."
+            "title": "A final wāw/yāʾ that has a fatḥah",
+            "text": "Reading on: huwa, maʿiya, liyajziya have **no Madd** (the fatḥah is heard). **Stopping**: sukūn replaces the fatḥah -> Natural Madd, **2 counts** (hū, maʿī, liyajzī). Alif is simpler: it is Natural Madd wherever it stands."
           }
         ]
       }
     ],
     "exercisePages": "49-50",
     "exerciseTitle": "Use it on the discussion.",
-    "exerciseIntro": "Discussion tasks on pp. 49-50; answers in the book's answer key (p. 176). For every alif, wāw or yāʾ ask: vowel on it? which vowel before it?",
+    "exerciseIntro": "Discussion tasks on pp. 49-50; checked with the book's answer key (p. 176). For every alif, wāw or yāʾ ask: vowel on it? which vowel before it?",
     "exerciseTips": [
       {
         "title": "Shaddah or vowel = not free",
@@ -232,25 +232,25 @@
       {
         "exercise": 1,
         "pages": "49",
-        "task": "True or false? Correct the false statements (8 statements on Madd and līn letters).",
+        "task": "True or false? Put the false ones right (8 statements about Madd and līn letters).",
         "method": "Test each statement against the two Madd conditions, the līn condition (fatḥah before wāw/yāʾ; never alif), 'Madd letters have sukūn but no written sign', and the stop rule for final wāw/yāʾ with fatḥah.",
         "example": {
           "ar": "هُوَ",
           "quran": "9:31",
           "translit": "huwa / hū",
-          "note": "'هُوَ does not contain Natural Madd' -> **False**: stopping on it gives hū, 2 counts; reading on, no Madd."
+          "note": "'هُوَ has no Natural Madd' -> **False**: stopping on it gives hū, 2 counts; reading on, no Madd."
         },
         "contrast": {
           "ar": "يَهْدِى",
           "quran": "2:142",
           "translit": "yahdī",
-          "note": "'A word cannot end with a Madd letter' -> **False**: يَهْدِى ends with a yāʾ Madd letter, 2 counts."
+          "note": "'No word ends in a Madd letter' -> **False**: يَهْدِى ends in a yāʾ Madd letter, 2 counts."
         }
       },
       {
         "exercise": "2.1",
         "pages": "49",
-        "task": "Sūrah al-Māʿūn: how many cases of Natural Madd can you find?",
+        "task": "Hunt for every Natural Madd in Sūrah al-Māʿūn. How many are there?",
         "method": "Go word by word, basmalah included. Count each free alif/wāw/yāʾ after its matching vowel, and small alif. Skip letters with a vowel, līn letters, and an alif with the wavy sign ( ٓ ), which is Secondary Madd (Chapter 5). Answer key: 22.",
         "example": {
           "ar": "ٱلْمَاعُونَ",
@@ -268,7 +268,7 @@
       {
         "exercise": "2.2",
         "pages": "49",
-        "task": "Find two instances of līn letters in the sūrah.",
+        "task": "The same sūrah has two līn letters. Where are they?",
         "method": "Look for a wāw or yāʾ with sukūn whose previous letter has fatḥah.",
         "example": {
           "ar": "فَوَيْلٌ",
@@ -280,7 +280,7 @@
       {
         "exercise": 3,
         "pages": "50",
-        "task": "Which of the 12 words contain a Madd letter?",
+        "task": "12 words: which ones have a Madd letter in them?",
         "method": "Find a free alif/wāw/yāʾ (or a small one) after its matching vowel. Key: ḥattā, qālū, faʾammā, ʿāliyatin, jūʿin, ʾīlāfihim, yalwūna, faʿʿālun.",
         "example": {
           "ar": "جُوعٍ",
@@ -298,7 +298,7 @@
       {
         "exercise": 4,
         "pages": "50",
-        "task": "Which of the 12 words contain a līn letter?",
+        "task": "12 words: which ones have a līn letter in them?",
         "method": "Only wāw or yāʾ, with sukūn, after fatḥah. Key: shayʾin, ʾilayhi, fakayfa, mawʿiẓatan, iṣṭafaytuka.",
         "example": {
           "ar": "شَىْءٍ",
@@ -321,11 +321,11 @@
       "id": "ch04-c001",
       "front": {
         "ar": "مَدٌّ",
-        "en": "What does 'Madd' literally mean?"
+        "en": "What is the basic meaning of the word 'Madd'?"
       },
       "back": {
         "ar": "",
-        "en": "**Extend / elongate.** In tajweed: lengthening three letters (alif, wāw, yāʾ), only under certain conditions."
+        "en": "**Stretching something, making it longer.** In tajweed: three letters (alif, wāw, yāʾ) are held longer, but only when the conditions are met."
       },
       "translit": "madd",
       "tags": [
@@ -342,11 +342,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Which three letters does this chapter treat as Madd letters?"
+        "en": "Which three letters can be Madd letters?"
       },
       "back": {
         "ar": "",
-        "en": "**Alif (ا), wāw (و), yāʾ (ي).** Alif functions only as a Madd letter. Wāw and yāʾ in sukūn are Madd letters after their matching short vowel, or līn letters after fatḥah."
+        "en": "**Alif (ا), wāw (و), yāʾ (ي).** Alif is never anything else. A wāw or yāʾ in sukūn is a Madd letter after its own short vowel, and a līn letter after fatḥah."
       },
       "tags": [
         "madd-letters"
@@ -365,7 +365,7 @@
       },
       "back": {
         "ar": "",
-        "en": "1) **No short vowel** on the letter. 2) The letter before has **a short vowel of the same nature** (fatḥah-alif, ḍammah-wāw, kasrah-yāʾ)."
+        "en": "1) The letter itself has **no vowel**. 2) Just before it stands **its own short vowel** (fatḥah-alif, ḍammah-wāw, kasrah-yāʾ)."
       },
       "translit": "ḥarfu madd",
       "tags": [
@@ -386,7 +386,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Wāw or yāʾ** with no short vowel, preceded by **fatḥah** (e.g. qurayshin, mawt)."
+        "en": "**Wāw or yāʾ** without a vowel, right after a **fatḥah** (e.g. qurayshin, mawt)."
       },
       "translit": "ḥarfu līn",
       "tags": [
@@ -469,11 +469,11 @@
       ],
       "front": {
         "ar": "نُوحِيهَآ",
-        "en": "Why does the book use this word as a memory aid?"
+        "en": "Why is this one word a good memory aid for the Madd letters?"
       },
       "back": {
         "ar": "",
-        "en": "It holds all three Madd letters with their conditions: wāw after ḍammah (nū), yāʾ after kasrah (ḥī), alif after fatḥah (hā)."
+        "en": "All three Madd letters are in it, each after its own vowel: wāw after ḍammah (nū), yāʾ after kasrah (ḥī), alif after fatḥah (hā)."
       },
       "quran": "11:49",
       "translit": "nūḥīhā",
@@ -488,11 +488,11 @@
       "id": "ch04-c007",
       "front": {
         "ar": "",
-        "en": "What are the Madd letters, in terms of Arabic vowels?"
+        "en": "How do the Madd letters relate to the short vowels?"
       },
       "back": {
         "ar": "",
-        "en": "The **long vowels**: the longer versions of the short vowels (fatḥah -> ā, ḍammah -> ū, kasrah -> ī)."
+        "en": "Each one is a short vowel held longer, in other words a **long vowel** (fatḥah -> ā, ḍammah -> ū, kasrah -> ī)."
       },
       "tags": [
         "madd-letters"
@@ -504,7 +504,7 @@
       "id": "ch04-c015",
       "front": {
         "ar": "",
-        "en": "The two main types of Madd?"
+        "en": "Madd comes in two kinds. Which?"
       },
       "back": {
         "ar": "",
@@ -527,7 +527,7 @@
       },
       "back": {
         "ar": "الْمَدُّ الْأَصْلِيُّ",
-        "en": "**Basic Madd** (al-madd al-aṣlī): it is the basic component of the Madd letters themselves; without it the letter is not pronounced properly."
+        "en": "**Basic Madd** (al-madd al-aṣlī): this length is what makes the letter a Madd letter. Take it away and only a short vowel is left."
       },
       "tags": [
         "natural-madd",
@@ -547,7 +547,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A **clear mistake** that is ḥarām because it changes the meaning. Not applying Natural Madd properly counts as laḥn jaliyy."
+        "en": "A **clear mistake**: the āyah no longer means the same, so it is ḥarām. Cutting a Natural Madd short belongs here (laḥn jaliyy)."
       },
       "translit": "laḥnun jaliyyun",
       "tags": [
@@ -565,7 +565,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The time it takes to pronounce **one letter with a short vowel**, e.g. بَ: about half a second. Plural: ḥarakāt (حَرَكَات)."
+        "en": "The length of **one short syllable**, e.g. بَ: about half a second. Plural: ḥarakāt (حَرَكَات)."
       },
       "translit": "ḥarakah",
       "tags": [
@@ -603,11 +603,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Can Madd letters and līn letters receive Madd?"
+        "en": "Which can be stretched: Madd letters, līn letters, or both?"
       },
       "back": {
         "ar": "",
-        "en": "Madd letters and their symbols **can**. Līn letters **cannot**, except for one case explained in the next chapter."
+        "en": "Madd letters and their small forms **can**. Līn letters **cannot**, with one exception that the next chapter covers."
       },
       "tags": [
         "lin",
@@ -623,11 +623,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Is Natural Madd optional?"
+        "en": "May a reader leave out Natural Madd?"
       },
       "back": {
         "ar": "",
-        "en": "**No, mandatory.** It cannot be skipped or shortened; doing so can change the meaning of the āyah."
+        "en": "**No, it is mandatory**, and at full length. Cut it short and the āyah may say something else."
       },
       "tags": [
         "natural-madd"
@@ -646,7 +646,7 @@
       },
       "back": {
         "ar": "بَ + بَ",
-        "en": "**2 ḥarakāt (counts)**, about 1 second: saying بَا takes as long as بَ + بَ."
+        "en": "**2 ḥarakāt (counts)**, about 1 second: بَا lasts as long as بَ + بَ."
       },
       "translit": "bā",
       "tags": [
@@ -664,7 +664,7 @@
       },
       "back": {
         "ar": "بَ + بَ + بَ + بَ",
-        "en": "Four short-vowel letters, about **2 seconds**. (Seconds are only an estimate.)"
+        "en": "As long as four short syllables, about **2 seconds**. (Seconds only give you an idea.)"
       },
       "tags": [
         "counts"
@@ -676,11 +676,11 @@
       "id": "ch04-c023",
       "front": {
         "ar": "",
-        "en": "Finger counting vs. listening: what does the book recommend?"
+        "en": "Finger counting vs. listening: which one should you trust?"
       },
       "back": {
         "ar": "",
-        "en": "Linking each count to a finger movement helps, but it is **less reliable** (differs between people). The best practice is **listening to a shaikh**."
+        "en": "Moving a finger for each count is a useful start, but fingers move at different speeds, so it is **less reliable**. Best is **listening to a shaikh** and copying the length."
       },
       "tags": [
         "counts"
@@ -695,11 +695,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Can Madd letters be skipped as Natural Madd 'sometimes'?"
+        "en": "Is there a time when a Madd letter gets no length at all?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** If a letter is a Madd letter, it is lengthened **at least 2 counts** (answer key, Task 1.5)."
+        "en": "**No.** A Madd letter always has **at least 2 counts** (answer key, Task 1.5)."
       },
       "tags": [
         "natural-madd",
@@ -761,7 +761,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A **līn letter**: yāʾ sākinah preceded by fatḥah (not kasrah). No Natural Madd."
+        "en": "A **līn letter**: yāʾ sākinah, and the vowel before it is fatḥah (not kasrah). No Natural Madd."
       },
       "quran": "106:1",
       "translit": "qurayshin",
@@ -783,7 +783,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A **līn letter**: wāw sākinah preceded by fatḥah. No Natural Madd."
+        "en": "A **līn letter**: wāw sākinah, and the vowel before it is fatḥah. No Natural Madd."
       },
       "quran": "2:94",
       "translit": "al-mawta",
@@ -805,7 +805,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Alif in عَذَابٌ (dhā) and yāʾ in عَظِيمٌ (ẓī): free letters after matching vowels -> **2 counts each**."
+        "en": "Alif in عَذَابٌ (dhā) and yāʾ in عَظِيمٌ (ẓī): no vowel of their own, each after its matching vowel -> **2 counts each**."
       },
       "quran": "2:7",
       "translit": "wa lahum ʿadhābun ʿaẓīmun",
@@ -827,7 +827,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Natural Madd, 2 counts**: wāw has no vowel and the qāf before it has ḍammah."
+        "en": "**Natural Madd, 2 counts**: the wāw is without a vowel and the qāf before it has ḍammah."
       },
       "quran": "2:8",
       "translit": "yaqūlu",
@@ -871,7 +871,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No, it is a līn letter**: the yāʾ has sukūn but the lām before it has fatḥah, not kasrah. No Natural Madd."
+        "en": "**No, it is a līn letter**: the yāʾ has sukūn, but the vowel before it (on the lām) is fatḥah and not kasrah. No Natural Madd."
       },
       "quran": "28:66",
       "translit": "ʿalayhimu",
@@ -1267,7 +1267,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No.** Alif can only function as a Madd letter; only wāw and yāʾ can be both Madd and līn letters."
+        "en": "**No.** Alif is a Madd letter and nothing else; only wāw and yāʾ can be one or the other."
       },
       "tags": [
         "lin",
@@ -1283,11 +1283,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Do līn letters have special symbols in the Uthmānī Muṣḥaf?"
+        "en": "Does the Uthmānī Muṣḥaf have small signs for līn letters?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** Only Madd letters have equivalent symbols (small alif, small wāw, small yāʾ)."
+        "en": "**No.** The small signs (small alif, small wāw, small yāʾ) stand for Madd letters only."
       },
       "tags": [
         "lin",
@@ -1303,11 +1303,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Can a word start with a Madd letter?"
+        "en": "Can a Madd letter open a word?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** A Madd letter must follow a letter with a matching short vowel, and it is in a state of sukūn; Arabic never starts a word with a sukūn."
+        "en": "**No.** It needs its own short vowel before it, and at the start of a word nothing comes before. It is also sākin, and no Arabic word opens on a sukūn."
       },
       "tags": [
         "madd-letters",
@@ -1323,11 +1323,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Does a Madd letter carry a written sukūn sign?"
+        "en": "Do you see a sukūn sign on a Madd letter?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** It has sukūn (no short vowel) but **no symbol** is written on it. 'No vowel' does not make it a consonant."
+        "en": "**No.** It counts as sākin (no short vowel), but the Muṣḥaf leaves it **bare**. It is still a long vowel, not a consonant."
       },
       "tags": [
         "madd-letters",
@@ -1340,11 +1340,11 @@
       "id": "ch04-c022",
       "front": {
         "ar": "",
-        "en": "Does one ḥarakah always last the same time?"
+        "en": "Is one ḥarakah the same length in slow and fast recitation?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** It depends on the speed of your recitation, so the length of Madd changes with it. Seconds are only estimates."
+        "en": "**No.** It follows your pace, and every Madd grows or shrinks with it. That is why seconds only give you an idea."
       },
       "tags": [
         "counts",
@@ -1360,11 +1360,11 @@
       ],
       "front": {
         "ar": "يَقُولُوا۟ قَدْ أَخَذْنَآ أَمْرَنَا مِن قَبْلُ",
-        "en": "What happens if the alif of أَخَذْنَآ is shortened?"
+        "en": "What happens if the alif of أَخَذْنَآ is cut short?"
       },
       "back": {
         "ar": "",
-        "en": "'**We** took' becomes أَخَذْنَ '**the women** took': the meaning changes. The alif must get its full Madd."
+        "en": "'**We** took' becomes أَخَذْنَ '**the women** took', which is another meaning. So give the alif its full Madd."
       },
       "quran": "9:50",
       "translit": "yaqūlū qad ʾakhadhnā ʾamranā min qablu",
@@ -1382,11 +1382,11 @@
       ],
       "front": {
         "ar": "صِرَٰطَ",
-        "en": "Is over-extending this Madd a problem?"
+        "en": "Is it a problem to hold this Madd for longer?"
       },
       "back": {
         "ar": "",
-        "en": "Yes, avoid it: Natural Madd is **2 counts only, not more**. Over-extending does not change the meaning but is still a mistake (common in al-Fātiḥah)."
+        "en": "Yes: Natural Madd has **2 counts and no more**. The meaning survives, but it is still a mistake (one you often hear in al-Fātiḥah)."
       },
       "quran": "1:7",
       "translit": "ṣirāṭa",
@@ -1408,7 +1408,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No.** The mīm before it has kasrah, but the yāʾ itself carries a fatḥah, so it cannot be extended."
+        "en": "**No.** There is a kasrah on the mīm before it, but the yāʾ has a vowel of its own (fatḥah), so it cannot be stretched."
       },
       "quran": "28:66",
       "translit": "faʿamiyat",
@@ -1430,7 +1430,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No.** A Madd letter can never begin a word, and this yāʾ carries fatḥah."
+        "en": "**No.** It opens the word, where no Madd letter can stand, and it has a fatḥah."
       },
       "quran": "28:66",
       "translit": "yawmaʾidhin",
@@ -1449,11 +1449,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "A word ends in wāw or yāʾ carrying fatḥah. Natural Madd?"
+        "en": "A final wāw or yāʾ has a fatḥah. Natural Madd?"
       },
       "back": {
         "ar": "",
-        "en": "**Reading on: no** (the letter has a vowel). **Stopping on it: yes**: the fatḥah turns into sukūn, so extend it 2 counts as Natural Madd."
+        "en": "**Reading on: no** (you hear the fatḥah). **Stopping on it: yes**: the stop puts sukūn in place of the fatḥah, and the letter becomes a Natural Madd of 2 counts."
       },
       "tags": [
         "stopping",
@@ -1536,11 +1536,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Does the 'fatḥah at the end' exception apply to alif?"
+        "en": "Does the rule for a final wāw or yāʾ with fatḥah also apply to alif?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** Alif can only be a Madd letter, so every alif in the Qurʾān receives Natural Madd at all times."
+        "en": "**No.** Alif is a Madd letter and nothing else, so it gets Natural Madd wherever it stands in the Qurʾān."
       },
       "tags": [
         "stopping",
@@ -1560,7 +1560,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No.** The wāw carries shaddah (and a vowel), so it is not free; it is a normal consonant."
+        "en": "**No.** There is a shaddah (and a vowel) on the wāw, so it is a normal consonant."
       },
       "quran": "8:60",
       "translit": "quwwatin",
@@ -1600,11 +1600,11 @@
       ],
       "front": {
         "ar": "يَهْدِى",
-        "en": "Can a word end with a Madd letter?"
+        "en": "Can a Madd letter close a word?"
       },
       "back": {
         "ar": "",
-        "en": "**Yes.** يَهْدِى ends with a yāʾ Madd letter (after kasrah) -> extend it 2 counts."
+        "en": "**Yes.** Look at يَهْدِى: its last letter is a yāʾ Madd letter (after kasrah) -> hold it 2 counts."
       },
       "quran": "2:142",
       "translit": "yahdī",
@@ -1640,12 +1640,12 @@
     {
       "id": "ch04-q001",
       "prompt": {
-        "en": "What does the word 'Madd' literally mean?",
+        "en": "What idea lies behind the word 'Madd'?",
         "ar": ""
       },
       "options": [
         {
-          "en": "Extend / elongate"
+          "en": "Stretch, make longer"
         },
         {
           "en": "Merge"
@@ -1658,7 +1658,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Madd (مَدّ) means 'extend' or 'elongate'; in tajweed it lengthens alif, wāw and yāʾ under conditions.",
+      "explanation": "Madd (مَدّ) is about stretching; in tajweed it makes alif, wāw and yāʾ longer when the conditions are met.",
       "step": 1,
       "source": "p. 44"
     },
@@ -1668,7 +1668,7 @@
         "lin-no-madd"
       ],
       "prompt": {
-        "en": "A wāw or yāʾ with no vowel is a līn letter when the letter before it has...",
+        "en": "You see a wāw or yāʾ without a vowel. Which sign before it makes it a līn letter?",
         "ar": ""
       },
       "options": [
@@ -1686,7 +1686,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Līn = wāw/yāʾ without a vowel preceded by fatḥah. Matching ḍammah/kasrah makes it a Madd letter instead.",
+      "explanation": "Līn = a wāw/yāʾ without a vowel, right after fatḥah. After its own vowel (ḍammah/kasrah) it is a Madd letter instead.",
       "step": 1,
       "source": "p. 44"
     },
@@ -1757,7 +1757,7 @@
     {
       "id": "ch04-q026",
       "prompt": {
-        "en": "What are the two main types of Madd?",
+        "en": "Which two kinds does Madd come in?",
         "ar": ""
       },
       "options": [
@@ -1782,15 +1782,15 @@
     {
       "id": "ch04-q009",
       "prompt": {
-        "en": "One ḥarakah (count) is the time it takes to...",
+        "en": "One ḥarakah (count) lasts as long as it takes to...",
         "ar": ""
       },
       "options": [
         {
-          "en": "pronounce one letter with a short vowel (about ½ second)"
+          "en": "say one short syllable (about ½ second)"
         },
         {
-          "en": "pronounce one Madd letter (about 1 second)"
+          "en": "say one Madd letter (about 1 second)"
         },
         {
           "en": "take one breath"
@@ -1800,7 +1800,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "A ḥarakah = one letter with a short vowel, e.g. بَ, roughly half a second (seconds are only estimates).",
+      "explanation": "A ḥarakah = the length of a short syllable, e.g. بَ, roughly half a second (seconds only give you an idea).",
       "step": 1,
       "source": "p. 46"
     },
@@ -1868,12 +1868,12 @@
         "madd-natural"
       ],
       "prompt": {
-        "en": "What does the book call it when Natural Madd is skipped or shortened?",
+        "en": "A reader skips or shortens a Natural Madd. What is that called?",
         "ar": ""
       },
       "options": [
         {
-          "en": "Laḥn jaliyy: a clear mistake that is ḥarām"
+          "en": "Laḥn jaliyy: a clear mistake, and ḥarām"
         },
         {
           "en": "A minor mistake that does not change meaning"
@@ -1886,7 +1886,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Natural Madd is mandatory; not applying it is laḥn jaliyy because it can change the meaning.",
+      "explanation": "Natural Madd is mandatory; without its length the āyah can say something else, and that is laḥn jaliyy.",
       "step": 2,
       "source": "p. 46"
     },
@@ -1914,14 +1914,14 @@
         }
       ],
       "correct": 0,
-      "explanation": "Natural Madd is extended exactly 2 ḥarakāt: بَا takes as long as بَ + بَ.",
+      "explanation": "Natural Madd has exactly 2 ḥarakāt: بَا lasts as long as بَ + بَ.",
       "step": 2,
       "source": "p. 46"
     },
     {
       "id": "ch04-q028",
       "prompt": {
-        "en": "According to the book, what is the best way to learn the length of Madd?",
+        "en": "How do you learn the right length of Madd most reliably?",
         "ar": ""
       },
       "options": [
@@ -1939,7 +1939,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Finger counting helps but differs between people, and seconds are only estimates; listening to a shaikh is the best practice.",
+      "explanation": "Fingers move at different speeds and seconds only give you an idea. By listening you copy a correct length directly.",
       "step": 2,
       "source": "p. 46"
     },
@@ -2025,7 +2025,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The wāw has no vowel and the qāf before it has ḍammah (same nature) -> Natural Madd, 2 counts.",
+      "explanation": "The wāw is without a vowel and the qāf before it has ḍammah, its own vowel -> Natural Madd, 2 counts.",
       "step": 3,
       "source": "p. 47"
     },
@@ -2054,7 +2054,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Alif in عَذَابٌ and yāʾ in عَظِيمٌ. The wāw of وَلَهُمْ carries fatḥah, so it is not a Madd letter.",
+      "explanation": "The alif in عَذَابٌ and the yāʾ in عَظِيمٌ. There is a fatḥah on the wāw of وَلَهُمْ, so it is not a Madd letter.",
       "step": 3,
       "source": "p. 47"
     },
@@ -2083,7 +2083,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The yāʾ has sukūn, but the lām before it has fatḥah, not kasrah -> līn letter, no Natural Madd.",
+      "explanation": "The yāʾ has sukūn, but the vowel before it (on the lām) is fatḥah, not kasrah -> līn letter, no Natural Madd.",
       "step": 3,
       "source": "p. 48"
     },
@@ -2093,7 +2093,7 @@
         "madd-natural"
       ],
       "prompt": {
-        "en": "How many cases of Natural Madd are in this word?",
+        "en": "Count the Natural Madds in this one word.",
         "ar": "ٱلْمَاعُونَ"
       },
       "quran": "107:7",
@@ -2262,7 +2262,7 @@
         "madd-natural"
       ],
       "prompt": {
-        "en": "How many cases of Natural Madd does the answer key count in Sūrah al-Māʿūn (basmalah included)?",
+        "en": "What is the answer key's total of Natural Madds for Sūrah al-Māʿūn, basmalah included?",
         "ar": ""
       },
       "options": [
@@ -2305,7 +2305,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Only wāw and yāʾ can be līn letters; alif can only function as a Madd letter.",
+      "explanation": "Wāw and yāʾ can be līn letters; alif is always a Madd letter.",
       "step": 4,
       "source": "p. 44"
     },
@@ -2315,7 +2315,7 @@
         "madd-natural"
       ],
       "prompt": {
-        "en": "If the final alif of the middle word, ʾakhadhnā ('we took'), is shortened to a short a, what happens?",
+        "en": "In the middle word, ʾakhadhnā ('we took'), a reader cuts the final alif down to a short a. What happens?",
         "ar": "قَدْ أَخَذْنَآ أَمْرَنَا"
       },
       "quran": "9:50",
@@ -2324,7 +2324,7 @@
           "en": "The meaning changes to 'the women took' (a clear mistake)"
         },
         {
-          "en": "Nothing serious: meaning stays, but it should be avoided"
+          "en": "Nothing serious: the meaning stays, but try not to do it"
         },
         {
           "en": "It is allowed when reciting fast"
@@ -2334,7 +2334,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "أَخَذْنَا 'we took' shortened sounds like أَخَذْنَ 'the women took': laḥn jaliyy, it changes the meaning.",
+      "explanation": "أَخَذْنَا 'we took' cut short becomes أَخَذْنَ 'the women took': laḥn jaliyy, it changes the meaning.",
       "step": 4,
       "source": "p. 47"
     },
@@ -2344,26 +2344,26 @@
         "madd-natural"
       ],
       "prompt": {
-        "en": "Over-extending the Natural Madd in this word (more than 2 counts)...",
+        "en": "Holding the Natural Madd in this word for more than 2 counts...",
         "ar": "صِرَٰطَ"
       },
       "quran": "1:7",
       "options": [
         {
-          "en": "does not change the meaning but should still be avoided"
+          "en": "leaves the meaning as it is, but is still a mistake"
         },
         {
-          "en": "changes the meaning of the āyah"
+          "en": "gives the āyah another meaning"
         },
         {
-          "en": "is recommended in al-Fātiḥah"
+          "en": "is a good habit in al-Fātiḥah"
         },
         {
           "en": "is required, because the alif is a small symbol"
         }
       ],
       "correct": 0,
-      "explanation": "Natural Madd is 2 counts only. Over-extending is a (common) mistake in al-Fātiḥah, though it does not change the meaning.",
+      "explanation": "Natural Madd has 2 counts and no more. Many people hold it longer in al-Fātiḥah; the meaning stays, but it is a mistake.",
       "step": 4,
       "source": "p. 47"
     },
@@ -2392,7 +2392,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The mīm has kasrah, but the yāʾ has a fatḥah on it. A Madd letter must have no vowel.",
+      "explanation": "There is a kasrah on the mīm, but the yāʾ has a fatḥah of its own. A Madd letter must have no vowel.",
       "step": 4,
       "source": "p. 48"
     },
@@ -2402,12 +2402,12 @@
         "not-madd-letter"
       ],
       "prompt": {
-        "en": "Why can a word never start with a Madd letter?",
+        "en": "Why does no word open with a Madd letter?",
         "ar": ""
       },
       "options": [
         {
-          "en": "It must follow a letter with a matching short vowel, and it is sākin"
+          "en": "It must come after its own short vowel, and it is sākin"
         },
         {
           "en": "Madd letters are always written as small symbols"
@@ -2420,7 +2420,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "A Madd letter needs a preceding short vowel of its nature and has sukūn; Arabic never starts a word with sukūn.",
+      "explanation": "Nothing stands before the first letter, so the matching short vowel is missing. A Madd letter is also sākin, and no Arabic word opens on a sukūn.",
       "step": 4,
       "source": "p. 48"
     },
@@ -2449,7 +2449,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Reading on, the wāw keeps its fatḥah (huwa), so it is not a Madd letter.",
+      "explanation": "When you read on, the fatḥah is heard (huwa), so this wāw is not a Madd letter.",
       "step": 4,
       "source": "p. 48"
     },
@@ -2478,7 +2478,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "On stopping, the fatḥah turns into sukūn, so the wāw becomes a Madd letter after ḍammah -> 2 counts.",
+      "explanation": "The stop puts sukūn in place of the fatḥah. Now the wāw stands bare after a ḍammah: a Madd letter -> 2 counts.",
       "step": 4,
       "source": "p. 48"
     },
@@ -2488,12 +2488,12 @@
         "madd-natural"
       ],
       "prompt": {
-        "en": "Does the 'final letter with fatḥah' exception (no Madd unless you stop) ever apply to alif?",
+        "en": "A final wāw or yāʾ with fatḥah has no Madd unless you stop. Can the same thing happen with alif?",
         "ar": ""
       },
       "options": [
         {
-          "en": "No: every alif receives Natural Madd at all times"
+          "en": "No: alif is Natural Madd wherever it stands"
         },
         {
           "en": "Yes: alif with fatḥah at the end is not extended"
@@ -2506,7 +2506,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Alif can only be a Madd letter, so every alif in the Qurʾān gets Natural Madd, at all times.",
+      "explanation": "Alif is a Madd letter and nothing else, so it always gets Natural Madd, wherever it stands in the Qurʾān.",
       "step": 4,
       "source": "p. 48"
     },
@@ -2535,7 +2535,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "A Madd letter must have no vowel. Here the wāw is doubled (shaddah) with fatḥah, so it is a normal consonant.",
+      "explanation": "A Madd letter must have no vowel. This wāw is doubled (shaddah) and has fatḥah, so it is a normal consonant.",
       "step": 4,
       "source": "p. 50"
     },
@@ -2545,25 +2545,25 @@
         "madd-natural"
       ],
       "prompt": {
-        "en": "Which statement is correct according to the book's answer key?",
+        "en": "Three of these statements are false. Which one is correct?",
         "ar": ""
       },
       "options": [
         {
-          "en": "Madd letters have sukūn but no written sukūn sign"
+          "en": "Madd letters are sākin, but no sukūn sign is written"
         },
         {
-          "en": "Madd letters must have a sukūn symbol on them"
+          "en": "You can spot a Madd letter by its written sukūn sign"
         },
         {
-          "en": "Līn letters are never extended in any case"
+          "en": "There is no case in which a līn letter is stretched"
         },
         {
-          "en": "A word can never end with a Madd letter"
+          "en": "No word ends in a Madd letter"
         }
       ],
       "correct": 0,
-      "explanation": "Task 1: Madd letters have sukūn without a symbol; līn letters may be extended in one case (Chapter 5); words like يَهْدِى end with a Madd letter.",
+      "explanation": "Task 1: a Madd letter is sākin but stays bare; līn letters can be stretched in one case (Chapter 5); words like يَهْدِى end in a Madd letter.",
       "step": 4,
       "source": "p. 176"
     },
@@ -2592,7 +2592,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "A count is as long as your own short vowel, so it follows your speed. Seconds are only an estimate.",
+      "explanation": "A count is as long as your own short vowel, so it follows your speed. Seconds only give you an idea.",
       "source": "p. 46"
     }
   ],
@@ -2649,7 +2649,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Wāw sākinah preceded by fatḥah (yaw-) -> līn letter, not Natural Madd.",
+      "explanation": "Wāw sākinah right after a fatḥah (yaw-) -> līn letter, not Natural Madd.",
       "source": "p. 44",
       "step": 3
     },
@@ -2733,7 +2733,7 @@
         }
       ],
       "correct": 3,
-      "explanation": "Wāw sākinah preceded by fatḥah (maw-) -> līn letter, not Natural Madd.",
+      "explanation": "Wāw sākinah right after a fatḥah (maw-) -> līn letter, not Natural Madd.",
       "source": "p. 44",
       "step": 3
     },
@@ -2761,7 +2761,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Small alif after fatḥah -> Natural Madd of 2 counts only, not more (ṣirāṭa).",
+      "explanation": "Small alif after fatḥah -> Natural Madd with 2 counts and no more (ṣirāṭa).",
       "source": "p. 47",
       "step": 3
     },
@@ -2789,7 +2789,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "Alif after fatḥah (dhā), free of any vowel -> Natural Madd, 2 counts. Alif can only be a Madd letter.",
+      "explanation": "Alif after fatḥah (dhā), with no vowel on it -> Natural Madd, 2 counts. Alif is always a Madd letter.",
       "source": "p. 47",
       "step": 3
     },
@@ -2845,7 +2845,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "The yāʾ has sukūn but the lām before it has fatḥah, not kasrah -> līn letter, no Natural Madd.",
+      "explanation": "The yāʾ has sukūn, but the lām before it has fatḥah and not kasrah -> līn letter, no Natural Madd.",
       "source": "p. 48",
       "step": 3
     },
@@ -2929,7 +2929,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "The mīm has kasrah, but the yāʾ carries a fatḥah, so it cannot be extended (faʿamiyat).",
+      "explanation": "There is a kasrah on the mīm, but the yāʾ has its own fatḥah, so it cannot be stretched (faʿamiyat).",
       "source": "p. 48",
       "step": 4
     },
@@ -2957,7 +2957,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "A Madd letter can never begin a word, and this yāʾ carries a fatḥah -> no Madd (the wāw after it is a līn letter).",
+      "explanation": "No word opens with a Madd letter, and this yāʾ has a fatḥah -> no Madd (the wāw after it is a līn letter).",
       "source": "p. 48",
       "step": 4
     },
@@ -3041,7 +3041,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "Reading on, the wāw keeps its fatḥah (huwa), so it is not a Madd letter.",
+      "explanation": "When you read on, the fatḥah is heard (huwa), so this wāw is not a Madd letter.",
       "source": "p. 48",
       "step": 4
     },
@@ -3069,7 +3069,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Stopping turns the fatḥah into sukūn, so the wāw after ḍammah becomes a Madd letter -> hū, 2 counts.",
+      "explanation": "The stop puts sukūn in place of the fatḥah, so the wāw after ḍammah becomes a Madd letter -> hū, 2 counts.",
       "source": "p. 48",
       "step": 4
     },
@@ -3098,7 +3098,7 @@
         }
       ],
       "correct": 3,
-      "explanation": "Stopping turns the fatḥah into sukūn, so the yāʾ after kasrah becomes a Madd letter -> maʿī, 2 counts.",
+      "explanation": "The stop puts sukūn in place of the fatḥah, so the yāʾ after kasrah becomes a Madd letter -> maʿī, 2 counts.",
       "source": "p. 48",
       "step": 4
     },
@@ -3113,7 +3113,7 @@
       "prompt": "What is the final yāʾ in the highlighted word?",
       "options": [
         {
-          "en": "No Madd: a word cannot end with a Madd letter"
+          "en": "No Madd: no word ends in a Madd letter"
         },
         {
           "en": "Madd letter: Natural Madd, 2 counts"
@@ -3126,7 +3126,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Yāʾ without a vowel after kasrah at the end of the word -> Natural Madd, 2 counts, reading on or stopping.",
+      "explanation": "Final yāʾ with no vowel, after kasrah -> Natural Madd, 2 counts, whether you read on or stop.",
       "source": "p. 49",
       "step": 4
     }
@@ -3140,12 +3140,12 @@
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
-        "en": "True or false? The letters alif, wāw and yāʾ can both function as Madd letters and līn letters.",
+        "en": "True or false? Each of the three letters alif, wāw and yāʾ can be a Madd letter in one word and a līn letter in another.",
         "ar": ""
       },
       "how": [
         "Say the rule this statement is about in your own words before you look at the statement again.",
-        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "Watch the words that decide it, such as always, each, no and never. One counter-example makes such a statement false.",
         "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
       ],
       "options": [
@@ -3158,10 +3158,10 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False -- only wāw and yāʾ can function as both; alif can only function as a Madd letter.",
+        "en": "False -- that is right for wāw and yāʾ only; alif is always a Madd letter.",
         "ar": ""
       },
-      "why": "If it is false, write the sentence correctly",
+      "why": "If it is false, put the sentence right",
       "source": "p. 49; key p. 176",
       "step": 1
     },
@@ -3173,12 +3173,12 @@
       "task": "Task 1.2",
       "kind": "choice",
       "prompt": {
-        "en": "True or false? It is not possible to end a word with a Madd letter.",
+        "en": "True or false? No word ends in a Madd letter.",
         "ar": ""
       },
       "how": [
         "Say the rule this statement is about in your own words before you look at the statement again.",
-        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "Watch the words that decide it, such as always, each, no and never. One counter-example makes such a statement false.",
         "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
       ],
       "quran": "2:142",
@@ -3192,10 +3192,10 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False -- a word can end with a Madd letter: يَهْدِى ends with a Madd letter extended for 2 counts.",
+        "en": "False -- some words do: the last letter of يَهْدِى is a Madd letter, held for 2 counts.",
         "ar": "يَهْدِى"
       },
-      "why": "If it is false, write the sentence correctly",
+      "why": "If it is false, put the sentence right",
       "source": "p. 49; key p. 176",
       "step": 2
     },
@@ -3207,12 +3207,12 @@
       "task": "Task 1.3",
       "kind": "choice",
       "prompt": {
-        "en": "True or false? Līn letters may be extended in some cases.",
+        "en": "True or false? There are cases in which a līn letter is stretched.",
         "ar": ""
       },
       "how": [
         "Say the rule this statement is about in your own words before you look at the statement again.",
-        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "Watch the words that decide it, such as always, each, no and never. One counter-example makes such a statement false.",
         "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
       ],
       "options": [
@@ -3225,10 +3225,10 @@
       ],
       "correct": 0,
       "answer": {
-        "en": "True -- further explained in Chapter 5.",
+        "en": "True -- Chapter 5 shows when.",
         "ar": ""
       },
-      "why": "If it is false, write the sentence correctly",
+      "why": "If it is false, put the sentence right",
       "source": "p. 49; key p. 176",
       "step": 1
     },
@@ -3240,12 +3240,12 @@
       "task": "Task 1.4",
       "kind": "choice",
       "prompt": {
-        "en": "True or false? Every case of alif is a case of Natural Madd.",
+        "en": "True or false? An alif is always a Natural Madd.",
         "ar": ""
       },
       "how": [
         "Say the rule this statement is about in your own words before you look at the statement again.",
-        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "Watch the words that decide it, such as always, each, no and never. One counter-example makes such a statement false.",
         "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
       ],
       "options": [
@@ -3258,10 +3258,10 @@
       ],
       "correct": 0,
       "answer": {
-        "en": "True -- every single alif is extended at least 2 counts.",
+        "en": "True -- no alif gets less than 2 counts.",
         "ar": ""
       },
-      "why": "If it is false, write the sentence correctly",
+      "why": "If it is false, put the sentence right",
       "source": "p. 49; key p. 176",
       "step": 2
     },
@@ -3273,12 +3273,12 @@
       "task": "Task 1.5",
       "kind": "choice",
       "prompt": {
-        "en": "True or false? Sometimes Madd letters will not be extended as Natural Madd.",
+        "en": "True or false? There are times when a Madd letter is not lengthened at all.",
         "ar": ""
       },
       "how": [
         "Say the rule this statement is about in your own words before you look at the statement again.",
-        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "Watch the words that decide it, such as always, each, no and never. One counter-example makes such a statement false.",
         "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
       ],
       "options": [
@@ -3291,10 +3291,10 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False -- if it is a Madd letter, it is elongated at least 2 counts.",
+        "en": "False -- a Madd letter always has 2 counts or more.",
         "ar": ""
       },
-      "why": "If it is false, write the sentence correctly",
+      "why": "If it is false, put the sentence right",
       "source": "p. 49; key p. 176",
       "step": 2
     },
@@ -3306,12 +3306,12 @@
       "task": "Task 1.6",
       "kind": "choice",
       "prompt": {
-        "en": "True or false? Madd letters must have a sukūn symbol on them.",
+        "en": "True or false? You can spot a Madd letter by the sukūn sign written on it.",
         "ar": ""
       },
       "how": [
         "Say the rule this statement is about in your own words before you look at the statement again.",
-        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "Watch the words that decide it, such as always, each, no and never. One counter-example makes such a statement false.",
         "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
       ],
       "options": [
@@ -3324,10 +3324,10 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False -- Madd letters have sukūn, but without any symbol.",
+        "en": "False -- a Madd letter is sākin, but the Muṣḥaf writes no sign on it.",
         "ar": ""
       },
-      "why": "If it is false, write the sentence correctly",
+      "why": "If it is false, put the sentence right",
       "source": "p. 49; key p. 176",
       "step": 1
     },
@@ -3339,12 +3339,12 @@
       "task": "Task 1.7",
       "kind": "choice",
       "prompt": {
-        "en": "True or false? Natural Madd is a mandatory Madd of exactly 2 counts.",
+        "en": "True or false? Natural Madd may not be left out, and its length is always 2 counts.",
         "ar": ""
       },
       "how": [
         "Say the rule this statement is about in your own words before you look at the statement again.",
-        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "Watch the words that decide it, such as always, each, no and never. One counter-example makes such a statement false.",
         "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
       ],
       "options": [
@@ -3360,7 +3360,7 @@
         "en": "True.",
         "ar": ""
       },
-      "why": "If it is false, write the sentence correctly",
+      "why": "If it is false, put the sentence right",
       "source": "p. 49; key p. 176",
       "step": 1
     },
@@ -3373,12 +3373,12 @@
       "task": "Task 1.8",
       "kind": "choice",
       "prompt": {
-        "en": "True or false? The word shown does not contain Natural Madd.",
+        "en": "True or false? There is no Natural Madd in the word shown.",
         "ar": "هُوَ"
       },
       "how": [
         "Say the rule this statement is about in your own words before you look at the statement again.",
-        "Watch the words that decide it: always, every, must, only, never. One counter-example makes such a statement false.",
+        "Watch the words that decide it, such as always, each, no and never. One counter-example makes such a statement false.",
         "If you are not sure, look for one word in the Qurʾān that tests it, then answer."
       ],
       "quran": "9:31",
@@ -3392,10 +3392,10 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False -- it contains Natural Madd when you stop at it (extend the wāw 2 counts); if you keep reading, there is no Madd.",
+        "en": "False -- stop on it and the wāw is a Natural Madd (2 counts); only when you read on is there no Madd.",
         "ar": ""
       },
-      "why": "If it is false, write the sentence correctly",
+      "why": "If it is false, put the sentence right",
       "source": "p. 49; key p. 176",
       "step": 4
     },
@@ -3407,7 +3407,7 @@
       "task": "Task 2.1",
       "kind": "tap",
       "prompt": {
-        "en": "Sūrat al-Māʿūn: how many cases of Natural Madd can you find in this sūrah? Find every one.",
+        "en": "Mark every Natural Madd in Sūrat al-Māʿūn. How many do you get?",
         "ar": ""
       },
       "how": [
@@ -3710,12 +3710,12 @@
       "task": "Task 2.2",
       "kind": "tap",
       "prompt": {
-        "en": "Now find two instances of līn letters in the sūrah.",
+        "en": "The same sūrah has two līn letters. Mark them.",
         "ar": ""
       },
       "how": [
         "A līn letter is only ever wāw or yāʾ.",
-        "It carries a sukūn, and the letter before it has a fatḥah: aw or ay.",
+        "It has sukūn and comes right after a fatḥah: aw or ay.",
         "So look only at wāw and yāʾ with a visible sukūn sign, and check the vowel before."
       ],
       "passages": [
@@ -3797,7 +3797,7 @@
       "task": "Task 3",
       "kind": "tap",
       "prompt": {
-        "en": "Which of the following contains a Madd letter? Mark the Madd letter in each word that has one.",
+        "en": "Some of these words have a Madd letter in them. Mark it in each of those words.",
         "ar": ""
       },
       "how": [
@@ -4000,7 +4000,7 @@
       "task": "Task 4",
       "kind": "tap",
       "prompt": {
-        "en": "Which of the following contains a līn letter? Mark the līn letter in each word that has one.",
+        "en": "Some of these words have a līn letter in them. Mark it in each of those words.",
         "ar": ""
       },
       "how": [

@@ -5,10 +5,10 @@
   "sheet": {
     "kicker": "TAJWEED / CHAPTER 02",
     "title": "Read the signs, not just the letters.",
-    "subtitle": "Stopping signs, Uthmānī Codex signs and other signs · Book pp. 9-30",
+    "subtitle": "Stopping signs, Uthmānī Codex signs and the rest · Book pp. 9-30",
     "coreIdeaLabel": "THE ONE IDEA TO REMEMBER",
-    "coreIdea": "**Stopping signs** tell you where to stop, pause or keep going. **Uthmānī Codex signs** tell you how to pronounce a word, and they are **never optional**: skipping one skips a sound of the Qurʾān (a clear mistake).",
-    "coreIdeaNote": "Placement comes from the scholars' ijtihād, so Muṣḥafs differ; the meaning never changes.",
+    "coreIdea": "**Stopping signs** guide your breath: stop, pause or read on. **Uthmānī Codex signs** guide your tongue, and you may **never leave one out**: a sound of the Qurʾān would go missing (a clear mistake).",
+    "coreIdeaNote": "Scholars placed the signs by ijtihād, so Muṣḥafs differ here and there; the message stays the same.",
     "sections": [
       {
         "heading": "1. Stopping signs",
@@ -26,49 +26,49 @@
               [
                 "āyah circle",
                 "End of āyah",
-                "**Stop** (sunnah); skipping it is not ḥarām"
+                "**Stop** (sunnah); reading on is not ḥarām"
               ],
               [
                 "مـ",
                 "Al-Waqf al-Lāzim",
-                "**Must stop**: joining changes the meaning"
+                "**Must stop**: joining gives another meaning"
               ],
               [
                 "∴ ∴",
                 "Al-Waqf al-Mutaʿāniq",
-                "Stop at **either** one, never both"
+                "Stop at **one** of the pair, never at both"
               ],
               [
                 "لا",
                 "Lā",
-                "Do not **end** here (a breath and resume is fine)"
+                "Not a place to **finish** (breathe and go on is fine)"
               ],
               [
                 "صلى",
                 "Ṣila (al-waṣlu awlā)",
-                "Better **continue** (70 go / 30 stop)"
+                "Prefer to **read on** (70 go / 30 stop)"
               ],
               [
                 "قلى",
                 "Qila (al-waqfu awlā)",
-                "Better **stop**, then continue (30 go / 70 stop)"
+                "Prefer to **stop**, then go on (30 go / 70 stop)"
               ],
               [
                 "ج",
                 "Jīm (waqf jāʾiz)",
-                "Stop or continue, **50/50**"
+                "Free choice, **50/50**"
               ],
               [
                 "س",
                 "Saktah",
-                "Short pause **without a breath**"
+                "Brief silence, **breath held**"
               ]
             ]
           }
         ]
       },
       {
-        "heading": "2. Uthmānī Codex signs: always pronounce them",
+        "heading": "2. Uthmānī Codex signs: every one is read",
         "bookPages": "16-21",
         "blocks": [
           {
@@ -98,7 +98,7 @@
                     "quran": "106:2"
                   },
                   {
-                    "label": "madd: extend **4 to 6** counts (here 6)",
+                    "label": "madd: hold for **4 to 6** counts (here 6)",
                     "ar": "ٱلضَّآلِّينَ",
                     "translit": "aḍ-ḍāllīn",
                     "quran": "1:7"
@@ -116,19 +116,19 @@
                     "quran": "3:120"
                   },
                   {
-                    "label": "round zero: **always silent**",
+                    "label": "round zero: **silent every time**",
                     "ar": "يَفْرَحُوا۟",
                     "translit": "yafraḥū",
                     "quran": "3:120"
                   },
                   {
-                    "label": "oval zero: silent when **joining**, read when **stopping**",
+                    "label": "oval zero: silent when **joining**, heard when **stopping**",
                     "ar": "أَنَا۠",
                     "translit": "ʾana / ʾanā",
                     "quran": "38:76"
                   },
                   {
-                    "label": "small mīm: nūn/tanwīn read as **mīm**",
+                    "label": "small mīm: nūn/tanwīn sounds as **mīm**",
                     "ar": "ٱلْأَنۢبِيَآءَ",
                     "translit": "al-ʾambiyāʾa",
                     "quran": "3:112"
@@ -138,7 +138,7 @@
             ]
           }
         ],
-        "note": "A letter with no sign at all is also sākin (An-Nisāʾ 78). Never confuse the round zero with the oval zero."
+        "note": "A bare letter, with no sign, is sākin too (An-Nisāʾ 78). Look closely: the round zero and the oval zero give different orders."
       },
       {
         "heading": "3. Other signs",
@@ -154,11 +154,11 @@
             "rows": [
               [
                 "sajdah niche",
-                "Perform **sujūd** after the āyah"
+                "Make **sujūd** once the āyah is finished"
               ],
               [
                 "۞",
-                "**Do nothing**: new ḥizb quarter (1/8 juzʾ)"
+                "**No action**: new ḥizb quarter (1/8 juzʾ)"
               ]
             ]
           }
@@ -170,8 +170,8 @@
     "exerciseIntro": "The answer key (p. 176) covers Task 1 only. Task 2 and the challenge are worked here from the signs in the Arabic (Tanzil) text; your Muṣḥaf may place a few signs differently.",
     "exerciseTips": [
       {
-        "title": "Stop is not end",
-        "text": "The Lā sign allows a pause or breath, but you must not END your recitation (or go to rukūʿ) there."
+        "title": "Stopping is not finishing",
+        "text": "At a Lā sign you may stop for breath. What you may not do is close your recitation or go to rukūʿ there."
       },
       {
         "title": "Joining decides",
@@ -182,29 +182,29 @@
       {
         "exercise": 1,
         "pages": "29",
-        "task": "Match the 12 symbols with the right action (three actions are extra).",
-        "method": "Sort first: the seven stopping signs (Lāzim, Mutaʿāniq, Lā, Ṣila, Qila, Jīm, Saktah), the pronunciation signs (round zero, sukūn, small yāʾ, small mīm) and the ḥizb sign. Traps: س is a pause, not 'pronounce sīn'; لا means don't end, not 'pronounce lām'.",
+        "task": "Pair the 12 symbols with their actions (three actions are left over).",
+        "method": "Sort first: the seven stopping signs (Lāzim, Mutaʿāniq, Lā, Ṣila, Qila, Jīm, Saktah), the pronunciation signs (round zero, sukūn, small yāʾ, small mīm) and the ḥizb sign. Traps: س is a pause, not 'read a sīn'; لا is about finishing, not 'read a lām'.",
         "example": {
           "ar": "مـ",
           "translit": "",
-          "note": "Key: 1-b 2-f 3-g 4-h 5-k 6-m 7-l 8-a 9-n 10-e 11-c 12-d. Item 11 (Lāzim mīm) = c, you must stop."
+          "note": "Key by action: a8, b1, c11, d12, e10, f2, g3, h4, k5, l7, m6, n9. Item 11 (Lāzim mīm) = c, a stop is required."
         },
         "contrast": {
           "ar": "م",
           "translit": "",
-          "note": "Item 4 (small mīm over nūn) = h, pronounce mīm. Same letter, different job from the Lāzim mīm."
+          "note": "Item 4 (small mīm over nūn) = h, read a mīm. Same letter, different job from the Lāzim mīm."
         }
       },
       {
         "exercise": "2.1",
         "pages": "30",
-        "task": "Recite Al-Baqarah 33 following the symbols.",
-        "method": "Ṣila after بِأَسْمَآئِهِمْ: better to continue; a breath there needs no repeat. Small mīm in أَنۢبِئْهُم and أَنۢبَأَهُم: read the nūn as mīm. Dagger alifs in يَٰٓـَٔادَمُ and ٱلسَّمَٰوَٰتِ: read a full alif.",
+        "task": "Al-Baqarah 33: recite it and obey each symbol.",
+        "method": "Ṣila after بِأَسْمَآئِهِمْ: reading on is preferred; after a breath there you repeat nothing. Small mīm in أَنۢبِئْهُم and أَنۢبَأَهُم: read the nūn as mīm. Dagger alifs in يَٰٓـَٔادَمُ and ٱلسَّمَٰوَٰتِ: read a full alif.",
         "example": {
           "ar": "بِأَسْمَآئِهِمْ ۖ فَلَمَّآ",
           "quran": "2:33",
           "translit": "bi-ʾasmāʾihim falammā",
-          "note": "Ṣila: keep going."
+          "note": "Ṣila: prefer to read on."
         },
         "contrast": {
           "ar": "أَنۢبِئْهُم",
@@ -216,13 +216,13 @@
       {
         "exercise": "2.2",
         "pages": "30",
-        "task": "Recite Al-Baqarah 43-44 following the symbols.",
-        "method": "۞ before أَتَأْمُرُونَ: do nothing, a new ḥizb quarter starts (the quarter of أَتَأْمُرُونَ). Jīm after ٱلْكِتَٰبَ: stopping and continuing are equally good. Dagger alif in ٱلرَّٰكِعِينَ: read alif.",
+        "task": "Al-Baqarah 43-44: recite them and obey each symbol.",
+        "method": "۞ before أَتَأْمُرُونَ: no action, a new ḥizb quarter starts (the quarter of أَتَأْمُرُونَ). Jīm after ٱلْكِتَٰبَ: stop or read on, as you like. Dagger alif in ٱلرَّٰكِعِينَ: read alif.",
         "example": {
           "ar": "ٱلْكِتَٰبَ ۚ أَفَلَا",
           "quran": "2:44",
           "translit": "al-kitāba ʾafalā",
-          "note": "Jīm: 50/50, a good place for a breath."
+          "note": "Jīm: 50/50, so breathe here if you want to."
         },
         "contrast": {
           "ar": "مَعَ ٱلرَّٰكِعِينَ",
@@ -234,8 +234,8 @@
       {
         "exercise": "2.3",
         "pages": "30",
-        "task": "Recite Al-Anʿām 2 following the symbols.",
-        "method": "Two ṣila signs (after أَجَلًا and عِندَهُۥ): better to continue. The small wāw on عِندَهُۥ is read only when you join it to ثُمَّ. Madd sign on قَضَىٰٓ: extend it (counts in Chapter 5).",
+        "task": "Al-Anʿām 2: recite it and obey each symbol.",
+        "method": "Two ṣila signs (after أَجَلًا and عِندَهُۥ): prefer to read on. The small wāw on عِندَهُۥ is read only when you join it to ثُمَّ. Madd sign on قَضَىٰٓ: extend it (counts in Chapter 5).",
         "example": {
           "ar": "عِندَهُۥ ۖ ثُمَّ",
           "quran": "6:2",
@@ -246,19 +246,19 @@
           "ar": "أَجَلًا ۖ وَأَجَلٌ",
           "quran": "6:2",
           "translit": "",
-          "note": "Ṣila: better to continue, but a breath here is fine."
+          "note": "Ṣila: prefer to read on, but a breath here is fine."
         }
       },
       {
         "exercise": "2.4",
         "pages": "30",
-        "task": "Recite Al-Anʿām 70 following the symbols.",
-        "method": "Jīm after ٱلدُّنْيَا: 50/50. Qila after مِنْهَآ: better stop. Ṣila after كَسَبُوا۟: better continue. Small mīm on نَفْسٌۢ and أَلِيمٌۢ: tanwīn read as mīm. Round zero in أُو۟لَٰٓئِكَ and كَسَبُوا۟: silent.",
+        "task": "Al-Anʿām 70: recite it and obey each symbol.",
+        "method": "Jīm after ٱلدُّنْيَا: 50/50. Qila after مِنْهَآ: prefer to stop. Ṣila after كَسَبُوا۟: prefer to read on. Small mīm on نَفْسٌۢ and أَلِيمٌۢ: tanwīn read as mīm. Round zero in أُو۟لَٰٓئِكَ and كَسَبُوا۟: silent.",
         "example": {
           "ar": "لَّا يُؤْخَذْ مِنْهَآ ۗ",
           "quran": "6:70",
           "translit": "",
-          "note": "Qila: better to stop here, then start with أُو۟لَٰٓئِكَ."
+          "note": "Qila: a stop is preferred here, then start with أُو۟لَٰٓئِكَ."
         },
         "contrast": {
           "ar": "نَفْسٌۢ بِمَا",
@@ -270,13 +270,13 @@
       {
         "exercise": "Challenge",
         "pages": "30",
-        "task": "Browse the first quarter of juzʾ 29 (Sūrat Al-Mulk), name every symbol, then recite it.",
+        "task": "Open Sūrat Al-Mulk (juzʾ 29, first quarter): say what every symbol asks, then recite it.",
         "method": "Scan each line twice: once above the words for stopping signs, once inside the words for small letters, zeros and small mīm. Say each sign's meaning aloud before reciting.",
         "example": {
           "ar": "طِبَاقًا ۖ مَّا تَرَىٰ",
           "quran": "67:3",
           "translit": "",
-          "note": "Ṣila: better to continue."
+          "note": "Ṣila: prefer to read on."
         },
         "contrast": {
           "ar": "عَلِيمٌۢ بِذَاتِ",
@@ -286,18 +286,18 @@
         }
       }
     ],
-    "exerciseFooter": "Recite to a teacher for feedback, and do not move on until you know every sign of the Muṣḥaf by heart."
+    "exerciseFooter": "Let a teacher hear you, and stay with this chapter until no sign of the Muṣḥaf is strange to you."
   },
   "cards": [
     {
       "id": "ch02-c001",
       "front": {
         "ar": "",
-        "en": "Why learn the Qurʾānic symbols?"
+        "en": "What do the Qurʾānic symbols do for a reader?"
       },
       "back": {
         "ar": "",
-        "en": "Without them you cannot know **where to stop, how to stop**, or how to pronounce some letters in special cases and exceptions."
+        "en": "They answer two questions the letters leave open: **where and how to stop**, and how to say the letters that do not follow the usual spelling."
       },
       "tags": [
         "orientation"
@@ -309,11 +309,11 @@
       "id": "ch02-c002",
       "front": {
         "ar": "",
-        "en": "Where do the symbols and their placement come from?"
+        "en": "Who decided on the symbols and where they go?"
       },
       "back": {
         "ar": "",
-        "en": "The **ijtihādāt** of the scholars of the Qurʾān, mainly derived from how the Prophet recited (where he stopped and resumed), plus Arabic sentence structure."
+        "en": "Scholars of the Qurʾān, by **ijtihād** (a reasoned judgement). Their two guides: the way the Prophet himself stopped and went on, and the build of the Arabic sentences."
       },
       "tags": [
         "orientation"
@@ -328,11 +328,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "End-of-āyah circle: what should you do there?"
+        "en": "You reach the circle that closes an āyah. What now?"
       },
       "back": {
         "ar": "",
-        "en": "**Stop.** It is the Prophet's way (sunnah), even when āyāt are very short. Not stopping is **not ḥarām**, but it is not what he did."
+        "en": "**Stop**, as the Prophet did (sunnah), also after a very short āyah. If you read on it is **not ḥarām**, only different from his way."
       },
       "tags": [
         "stopping",
@@ -352,7 +352,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Al-Waqf al-Lāzim** (mandatory stop): you **must stop** here, because joining changes the meaning."
+        "en": "**Al-Waqf al-Lāzim** (the required stop): you **must stop** here. Run the words together and they say something else."
       },
       "tags": [
         "stopping",
@@ -373,7 +373,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Al-Waqf al-Mutaʿāniq** (interconnected stop): stop at **either** one, **not both**. Stopping at one means reading through the other."
+        "en": "**Al-Waqf al-Mutaʿāniq** (the linked stops): choose **one** of the two places, **never both**. Once you stop at one, read straight past the other."
       },
       "tags": [
         "stopping",
@@ -394,7 +394,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Do not END** your recitation here (or go to rukūʿ in prayer). Pausing for breath and then resuming is not a problem."
+        "en": "This is **not a place to FINISH** your recitation (or to go to rukūʿ in prayer). You may still stop for a breath and then go on."
       },
       "tags": [
         "stopping",
@@ -415,7 +415,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Ṣila** (from al-waṣlu awlā, joining is better): better to **continue** (about 70% go / 30% stop). A breath here needs no repeating."
+        "en": "**Ṣila** (from al-waṣlu awlā, joining comes first): prefer to **read on** (about 70% go / 30% stop). If you do breathe here, you need not repeat anything."
       },
       "tags": [
         "stopping",
@@ -436,7 +436,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Qila** (from al-waqfu awlā, stopping is better): better to **stop**, then continue (about 30% go / 70% stop). Like a full stop ending a sentence."
+        "en": "**Qila** (from al-waqfu awlā, stopping comes first): prefer to **stop**, then go on (about 30% go / 70% stop). One thought is finished and the next one begins."
       },
       "tags": [
         "stopping",
@@ -457,7 +457,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Jīm** = waqf jāʾiz (permissible stop): stopping and continuing are **equally good** (50/50); a good spot for a breath."
+        "en": "**Jīm** = waqf jāʾiz (allowed stop): stop or read on, **as you like** (50/50). Use it if you need air."
       },
       "tags": [
         "stopping",
@@ -478,7 +478,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Saktah** (momentary pause): if continuing, pause briefly **without taking a breath**. Its job: stop the words before and after it from being joined. A full stop with a breath is also possible."
+        "en": "**Saktah** (a brief silence): when you read on, go quiet for a moment **with the breath held**. It keeps the two words around it from running together. You may also make a normal stop and breathe."
       },
       "tags": [
         "stopping",
@@ -499,7 +499,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Al-Alif al-Khinjariyyah** (dagger alif): pronounce a full alif, exactly like a normal one. Skipping it is a clear mistake."
+        "en": "**Al-Alif al-Khinjariyyah** (dagger alif): it is an alif like any other, so read it in full. Without it you make a clear mistake."
       },
       "quran": "2:2",
       "translit": "al-kitābu",
@@ -522,7 +522,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Pronounce wāw**: read it exactly like the letter و as a long vowel (ū). Between two words, only when you keep reading."
+        "en": "**Read a wāw**: a long ū, just as if a full و stood there. If it comes between two words, you hear it only when you join them."
       },
       "tags": [
         "symbol",
@@ -543,7 +543,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Pronounce yāʾ**: read a long ī. Between two words, only when you keep reading."
+        "en": "**Read a yāʾ**: a long ī. If it comes between two words, you hear it only when you join them."
       },
       "tags": [
         "symbol",
@@ -564,7 +564,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Madd**: extend the sound 4 to 6 counts. Here **6 counts**, the longest extension in the Qurʾān (details in Chapter 5)."
+        "en": "**Madd**: hold the sound for 4 to 6 counts. Here **6 counts**, and no sound in the Qurʾān is held longer (details in Chapter 5)."
       },
       "quran": "1:7",
       "translit": "aḍ-ḍāllīn",
@@ -584,7 +584,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Sukūn**: the letter has no short vowel. In regular Arabic sukūn is a small circle, but in the Muṣḥaf the round zero means something else (silent)."
+        "en": "**Sukūn**: no short vowel on this letter. Everyday Arabic writes sukūn as a small circle; in the Muṣḥaf the round zero has another job (silent letter)."
       },
       "tags": [
         "uthmani",
@@ -605,7 +605,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A letter **completely free of tashkīl** is sākin (has sukūn). This special sukūn is explained fully in Chapter 11."
+        "en": "A letter **with no tashkīl at all** is sākin (has sukūn). Chapter 11 explains why this one is left bare."
       },
       "quran": "4:78",
       "translit": "yudrikkumu",
@@ -628,7 +628,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Silent letter**: never pronounced, whether you stop or keep reading."
+        "en": "**Silent letter**: you do not say it, neither in a stop nor when reading on."
       },
       "quran": "3:120",
       "translit": "yafraḥū",
@@ -651,7 +651,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Conditional silent alif**: dropped when you keep reading (ʾana khayrun), pronounced when you stop (ʾanā). Every أَنَا in the Qurʾān has it."
+        "en": "**Sometimes silent alif**: you skip it when reading on (ʾana khayrun) and say it when you stop (ʾanā). Every أَنَا in the Qurʾān has it."
       },
       "quran": "38:76",
       "translit": "ʾana khayrun",
@@ -674,7 +674,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Pronounce mīm**: the sign of **Iqlāb**; the nūn (or tanwīn) before bāʾ is read as mīm."
+        "en": "**Say a mīm**: this is the sign of **Iqlāb**. Before bāʾ, the nūn (or tanwīn) changes into a mīm sound."
       },
       "tags": [
         "symbol",
@@ -695,7 +695,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Perform **sujūd** (prostration) after reading this āyah. Sunnah, so better to do it if possible (mandatory in the Ḥanafī madhhab)."
+        "en": "Make **sujūd** (prostration) when you have read the āyah. It is sunnah, so do it if you can (the Ḥanafī madhhab makes it mandatory)."
       },
       "quran": "7:206",
       "tags": [
@@ -717,7 +717,7 @@
       },
       "back": {
         "ar": "يَسْجُدُونَ",
-        "en": "It marks the **word that triggers** the sujūd (in Al-Aʿrāf 206, shown)."
+        "en": "It points to the **word that is the reason** for the sujūd (in Al-Aʿrāf 206, shown)."
       },
       "tags": [
         "other",
@@ -736,7 +736,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Nothing.** It marks a new quarter of a ḥizb; it has nothing to do with how you read. This one is \"the quarter of أَتَأْمُرُونَ\" (quarters are named by their first word or two)."
+        "en": "**Nothing.** A new quarter of a ḥizb starts here, and your reading stays as it was. This one is \"the quarter of أَتَأْمُرُونَ\" (a quarter takes its name from its opening word or two)."
       },
       "quran": "2:44",
       "tags": [
@@ -775,7 +775,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**End of āyah** -- stop here (the Sunnah). Not stopping is not ḥarām."
+        "en": "**End of āyah** -- stop here (the Sunnah). Reading on is not ḥarām."
       },
       "step": 1,
       "tags": [
@@ -795,7 +795,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Dagger alif** -- read a full alif: long ā. Never skip it."
+        "en": "**Dagger alif** -- read a full alif: long ā. Do not leave it out."
       },
       "step": 1,
       "tags": [
@@ -815,7 +815,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Round zero** -- the letter is **always silent**, stopping or joining."
+        "en": "**Round zero** -- the letter is **silent every time**, stopping or joining."
       },
       "step": 1,
       "tags": [
@@ -836,7 +836,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Oval zero** -- silent when **joining**, pronounced when **stopping** (e.g. ʾana / ʾanā)."
+        "en": "**Oval zero** -- silent when **joining**, heard when **stopping** (e.g. ʾana / ʾanā)."
       },
       "step": 1,
       "tags": [
@@ -857,7 +857,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Small mīm with tanwīn** -- Iqlāb: when joining, read the tanwīn as **mīm**."
+        "en": "**Small mīm with tanwīn** -- Iqlāb: when joining, the tanwīn sounds as **mīm**."
       },
       "step": 1,
       "tags": [
@@ -874,11 +874,11 @@
       ],
       "front": {
         "ar": "۩",
-        "en": "Arch-shaped sign at the end of an āyah"
+        "en": "Small arch that closes an āyah"
       },
       "back": {
         "ar": "",
-        "en": "**Sajdah** -- perform **sujūd** after reading this āyah (Sunnah). A line over a word in that āyah marks the word that calls for sujūd."
+        "en": "**Sajdah** -- make **sujūd** when you have read the āyah (Sunnah). If a word in it has a line above, that word is the reason for the sujūd."
       },
       "step": 1,
       "tags": [
@@ -895,7 +895,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Ḥizb quarter** -- **do nothing**: it only marks a new quarter of a ḥizb (1/8 juzʾ)."
+        "en": "**Ḥizb quarter** -- **no action**: it only shows where a new quarter of a ḥizb starts (1/8 juzʾ)."
       },
       "step": 1,
       "tags": [
@@ -908,11 +908,11 @@
       "id": "ch02-c022",
       "front": {
         "ar": "",
-        "en": "Are Uthmānī Codex symbols optional?"
+        "en": "May a reader leave out the Uthmānī Codex symbols?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** Every reciter must follow them; ignoring one skips a sound of the Qurʾān, which is always a **clear mistake**."
+        "en": "**No.** They stand for real sounds. Leave one out and part of the word is gone: a **clear mistake** every time."
       },
       "tags": [
         "uthmani",
@@ -953,7 +953,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Only when you keep reading.** If you stop on the word, the tanwīn is not pronounced at all."
+        "en": "**Only when you join it to the next word.** In a stop the tanwīn is not heard."
       },
       "tags": [
         "uthmani",
@@ -990,11 +990,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Stop at **one of two** places, never both. Which sign?"
+        "en": "Stop at **one of a pair**, never at both. Which sign?"
       },
       "back": {
         "ar": "ـۛ ـۛ",
-        "en": "Muʿānaqah: stop at one, not both"
+        "en": "Muʿānaqah: choose one of the two"
       },
       "step": 2,
       "tags": [
@@ -1011,7 +1011,7 @@
       ],
       "front": {
         "ar": "",
-        "en": "Better to **continue**. Which sign?"
+        "en": "**Reading on** is preferred. Which sign?"
       },
       "back": {
         "ar": "ـۖ",
@@ -1032,7 +1032,7 @@
       ],
       "front": {
         "ar": "",
-        "en": "Do **not end** your recitation here. Which sign?"
+        "en": "**Not a place to finish** your recitation. Which sign?"
       },
       "back": {
         "ar": "ـۙ",
@@ -1053,7 +1053,7 @@
       ],
       "front": {
         "ar": "",
-        "en": "Better to **stop**, then continue. Which sign?"
+        "en": "**Stopping** is preferred, then go on. Which sign?"
       },
       "back": {
         "ar": "ـۗ",
@@ -1074,7 +1074,7 @@
       ],
       "front": {
         "ar": "",
-        "en": "Pause **without a breath**. Which sign?"
+        "en": "Go quiet **with the breath held**. Which sign?"
       },
       "back": {
         "ar": "ـۜ",
@@ -1095,7 +1095,7 @@
       ],
       "front": {
         "ar": "",
-        "en": "The letter is **always silent**. Which sign?"
+        "en": "The letter is **silent every time**. Which sign?"
       },
       "back": {
         "ar": "ـ۟",
@@ -1116,7 +1116,7 @@
       ],
       "front": {
         "ar": "",
-        "en": "Silent when joining, read when stopping. Which sign?"
+        "en": "Silent when joining, heard when stopping. Which sign?"
       },
       "back": {
         "ar": "ـ۠",
@@ -1162,7 +1162,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Joined, it says \"those who listen **as well as the dead** will respond\". Stopping: only those who listen respond; the dead, Allāh will resurrect."
+        "en": "Joined, **the dead** are counted among those who answer. With the stop, answering belongs to the listeners alone, and a new sentence says that Allāh will raise the dead."
       },
       "quran": "6:36",
       "tags": [
@@ -1183,7 +1183,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Stop at رَيْبَ: \"no doubt; **in it** is guidance\". Stop at فِيهِ: \"in which there is no doubt; it is guidance\". Both correct, each adds meaning."
+        "en": "Stop at رَيْبَ: no doubt about it, and **guidance is in it**. Stop at فِيهِ: no doubt is in it, and the Book itself is guidance. Both are correct, and each adds something."
       },
       "quran": "2:2",
       "tags": [
@@ -1200,11 +1200,11 @@
       ],
       "front": {
         "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
-        "en": "The book shows لا on this āyah end. What if you END here?"
+        "en": "The book shows لا on this āyah end. What if you FINISH here?"
       },
       "back": {
         "ar": "",
-        "en": "\"Woe to those who pray\": a wrong message, ḥarām if deliberate. Go on to āyah 5: \"…who are heedless of their prayer\"."
+        "en": "Your last words would be a \"woe\" to people who pray: a wrong message, ḥarām if deliberate. Āyah 5 says who is meant: those who neglect the prayer."
       },
       "quran": "107:4",
       "tags": [
@@ -1225,7 +1225,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Ṣila**: the meaning does not change either way, but it is better to keep reading."
+        "en": "**Ṣila**: both ways give the same meaning, but reading on is preferred."
       },
       "quran": "104:4",
       "tags": [
@@ -1246,7 +1246,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Better to **stop** (Qila): complete the first sentence before the new one that starts with أَفَكُلَّمَا."
+        "en": "Prefer to **stop** (Qila): let the first sentence come to rest before أَفَكُلَّمَا opens a new one."
       },
       "quran": "2:87",
       "tags": [
@@ -1267,7 +1267,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Either: **Jīm**, 50/50. The meaning becomes neither clearer nor more ambiguous."
+        "en": "As you like: **Jīm**, 50/50. The āyah is equally clear both ways."
       },
       "quran": "110:3",
       "tags": [
@@ -1288,7 +1288,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Joining عِوَجَا to قَيِّمًا reads \"has not made therein any deviance **or value**\". Stop or pause, so قَيِّمًا means \"[He made it] straight\"."
+        "en": "If you join عِوَجَا to قَيِّمًا, the \"not\" seems to cover both words: nothing crooked in the Book **and nothing upright**. A stop or pause sets قَيِّمًا free: the Book is upright."
       },
       "quran": "18:1",
       "tags": [
@@ -1310,7 +1310,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Two**, one after the other: the written wāw and the small wāw (a long ū)."
+        "en": "**Two** in a row: first the written wāw, then the small one (a long ū)."
       },
       "quran": "3:78",
       "translit": "yalwūna",
@@ -1399,7 +1399,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The alif with the round zero is silent: like لِشَيْءٍ."
+        "en": "Skip the alif with the round zero; the word sounds like لِشَيْءٍ."
       },
       "quran": "18:23",
       "translit": "lishayʾin",
@@ -1465,7 +1465,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Both alifs with the round zero are silent."
+        "en": "Both alifs carry the round zero, so you say neither."
       },
       "quran": "12:87",
       "translit": "tayʾasū",
@@ -1509,7 +1509,7 @@
       },
       "back": {
         "ar": "",
-        "en": "As **mīm**: the small mīm is the sign of Iqlāb (nūn before bāʾ), so al-ʾambiyāʾa, not al-ʾanbiyāʾa. Details in Chapter 8."
+        "en": "As **mīm**: the small mīm is the sign of Iqlāb (nūn before bāʾ). Say al-ʾambiyāʾa, not al-ʾanbiyāʾa. Details in Chapter 8."
       },
       "quran": "3:112",
       "translit": "al-ʾambiyāʾa",
@@ -1532,7 +1532,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Joining: the tanwīn is read as mīm (biʿadhābim). Stopping on بَـِٔيسٍۭ: neither the tanwīn nor the mīm is pronounced."
+        "en": "Joining: the tanwīn sounds as mīm (biʿadhābim). Stopping on بَـِٔيسٍۭ: tanwīn and mīm both fall away."
       },
       "quran": "7:165",
       "translit": "biʿadhābim",
@@ -1589,11 +1589,11 @@
       "id": "ch02-c003",
       "front": {
         "ar": "",
-        "en": "Your Muṣḥaf places symbols differently from another one. Problem?"
+        "en": "Two Muṣḥafs do not have their symbols in the same places. Is one of them wrong?"
       },
       "back": {
         "ar": "",
-        "en": "No. Placement is scholarly ijtihād, and schools differ. The differences **do not affect the meaning**."
+        "en": "No. Scholars used ijtihād and followed different schools. **The message of the Qurʾān is the same** in both."
       },
       "tags": [
         "orientation",
@@ -1613,7 +1613,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Doing it **deliberately**, to change the meaning, is prohibited. A genuine mistake without deliberation is forgiven, in shāʾ Allāh."
+        "en": "**On purpose**, to twist the meaning: yes, that is prohibited. A slip you did not intend is forgiven, in shāʾ Allāh."
       },
       "tags": [
         "stopping",
@@ -1630,11 +1630,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Stopping/pausing vs ending: what is the difference?"
+        "en": "Stopping/pausing vs finishing: what is the difference?"
       },
       "back": {
         "ar": "",
-        "en": "**Pausing** = a short stop to breathe, then resuming (as at each āyah end). **Ending** = finishing your recitation, or going to rukūʿ, at that point."
+        "en": "**Pausing** = you take a breath and then go on (as at each āyah end). **Finishing** = this is where your recitation closes, or where you go to rukūʿ."
       },
       "tags": [
         "stopping",
@@ -1677,7 +1677,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Round = **always silent**. Oval = silent only when **joining**, pronounced when **stopping**. The book warns: they must not be confused."
+        "en": "Round = **silent every time**. Oval = silent only when **joining**, heard when **stopping**. Look closely, as they are easy to mix up."
       },
       "tags": [
         "uthmani",
@@ -1692,11 +1692,11 @@
       "id": "ch02-c054",
       "front": {
         "ar": "",
-        "en": "\"Stopping at word x\" in the examples: may you stop at any word you like?"
+        "en": "The examples say \"you stop on word x\". May you stop at any word you like?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** Stopping and resuming is its own branch of knowledge (next chapter). Following the symbols ensures you make no stop/resume mistakes."
+        "en": "**No.** Where to stop and go on is a field of study of its own (the next chapter gives the basics). Until you know it, let the symbols lead you."
       },
       "tags": [
         "caution"
@@ -1740,17 +1740,17 @@
           "en": "You must stop"
         },
         {
-          "en": "Better to stop, then continue"
+          "en": "Prefer to stop, then go on"
         },
         {
-          "en": "Stop or continue, 50/50"
+          "en": "Free choice, 50/50"
         },
         {
-          "en": "Do not end here"
+          "en": "Do not finish here"
         }
       ],
       "correct": 0,
-      "explanation": "The Lāzim mīm = al-waqf al-lāzim, a mandatory stop: joining would change the meaning.",
+      "explanation": "The Lāzim mīm = al-waqf al-lāzim, the required stop: joining would change the meaning.",
       "step": 1,
       "source": "p. 11",
       "tags": [
@@ -1771,17 +1771,17 @@
           "en": "Stop at both"
         },
         {
-          "en": "Stop at either one, not both"
+          "en": "Stop at one of the two, never both"
         },
         {
           "en": "Do nothing"
         },
         {
-          "en": "Do not stop at either"
+          "en": "Read past both of them"
         }
       ],
       "correct": 1,
-      "explanation": "Al-Waqf al-Mutaʿāniq: the two stops are mutually exclusive.",
+      "explanation": "Al-Waqf al-Mutaʿāniq: a stop at one place rules out a stop at the other.",
       "step": 1,
       "source": "p. 12",
       "tags": [
@@ -1802,17 +1802,17 @@
           "en": "Pronounce lām"
         },
         {
-          "en": "You must not stop or breathe here"
+          "en": "No stop and no breath is allowed here"
         },
         {
-          "en": "Do not end your recitation here"
+          "en": "Do not finish your recitation here"
         },
         {
           "en": "End of the sūrah"
         }
       ],
       "correct": 2,
-      "explanation": "لا = do not END here; a pause for breath and resuming is fine.",
+      "explanation": "لا = this is no place to FINISH; you may breathe and go on.",
       "step": 1,
       "source": "p. 13",
       "tags": [
@@ -1830,20 +1830,20 @@
       },
       "options": [
         {
-          "en": "Better to stop"
+          "en": "Prefer to stop"
         },
         {
-          "en": "Stop at either, not both"
+          "en": "Stop at one of the two only"
         },
         {
-          "en": "Better to continue"
+          "en": "Prefer to read on"
         },
         {
           "en": "You must stop"
         }
       ],
       "correct": 2,
-      "explanation": "Ṣila (al-waṣlu awlā): joining is better (about 70% go / 30% stop).",
+      "explanation": "Ṣila (al-waṣlu awlā): joining comes first (about 70% go / 30% stop).",
       "step": 1,
       "source": "p. 13",
       "tags": [
@@ -1861,10 +1861,10 @@
       },
       "options": [
         {
-          "en": "Better to continue"
+          "en": "Prefer to read on"
         },
         {
-          "en": "Better to stop, then continue"
+          "en": "Prefer to stop, then go on"
         },
         {
           "en": "You must stop"
@@ -1874,7 +1874,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Qila (al-waqfu awlā): stopping is better (about 70/30), like a full stop.",
+      "explanation": "Qila (al-waqfu awlā): stopping comes first (about 70/30), because the sentence is complete.",
       "step": 1,
       "source": "p. 14",
       "tags": [
@@ -1895,17 +1895,17 @@
           "en": "Pronounce jīm"
         },
         {
-          "en": "Stop or continue, equally good"
+          "en": "Stop or read on, as you like"
         },
         {
-          "en": "Better to stop"
+          "en": "Prefer to stop"
         },
         {
-          "en": "Short pause without a breath"
+          "en": "Brief silence, breath held"
         }
       ],
       "correct": 1,
-      "explanation": "Jīm = waqf jāʾiz, a permissible stop: 50/50.",
+      "explanation": "Jīm = waqf jāʾiz, an allowed stop: 50/50.",
       "step": 1,
       "source": "p. 14",
       "tags": [
@@ -1929,14 +1929,14 @@
           "en": "You must stop"
         },
         {
-          "en": "Momentary pause without a breath"
+          "en": "A brief silence with the breath held"
         },
         {
-          "en": "Better keep going"
+          "en": "Reading on is preferred"
         }
       ],
       "correct": 2,
-      "explanation": "Saktah: a short pause without breathing, to keep the words before and after it apart.",
+      "explanation": "Saktah: a moment of silence with the breath held, so that the words before and after it do not run together.",
       "step": 1,
       "source": "p. 15",
       "tags": [
@@ -1968,7 +1968,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "A letter completely free of tashkīl is sākin (special case, Chapter 11).",
+      "explanation": "No tashkīl on a letter means it is sākin (special case, Chapter 11).",
       "step": 1,
       "source": "p. 18",
       "tags": [
@@ -2000,7 +2000,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Round zero = silent letter, whether you stop or continue.",
+      "explanation": "Round zero = silent letter, in a stop and when reading on.",
       "step": 1,
       "source": "p. 19",
       "tags": [
@@ -2032,7 +2032,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The sajdah sign: prostrate after reading the āyah (sunnah; mandatory for the Ḥanafīs).",
+      "explanation": "The sajdah sign: make sujūd when the āyah is finished (sunnah; mandatory for the Ḥanafīs).",
       "step": 1,
       "source": "p. 22",
       "tags": [
@@ -2054,7 +2054,7 @@
           "en": "Sujūd"
         },
         {
-          "en": "Ending the recitation"
+          "en": "Finishing the recitation"
         },
         {
           "en": "A short pause"
@@ -2088,7 +2088,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "1 juzʾ = 2 ḥizb, 1 ḥizb = 4 quarters, so 8 quarters (the poster: end of 1/8 juzʾ).",
+      "explanation": "1 juzʾ = 2 ḥizb, 1 ḥizb = 4 quarters, so there are 8 quarters (each is 1/8 juzʾ).",
       "step": 1,
       "source": "p. 22"
     },
@@ -2112,7 +2112,7 @@
           "en": "Never stop here"
         },
         {
-          "en": "Do not end here"
+          "en": "Do not finish here"
         }
       ],
       "correct": 0,
@@ -2137,13 +2137,13 @@
           "en": "Must stop"
         },
         {
-          "en": "Better to stop"
+          "en": "Prefer to stop"
         },
         {
-          "en": "Stop or continue, 50/50"
+          "en": "Free choice, 50/50"
         },
         {
-          "en": "Do not end here"
+          "en": "Do not finish here"
         }
       ],
       "correct": 0,
@@ -2165,7 +2165,7 @@
       },
       "options": [
         {
-          "en": "Stop at one of the two, not both"
+          "en": "Stop at one of the two, never both places"
         },
         {
           "en": "Stop at both"
@@ -2174,11 +2174,11 @@
           "en": "Must stop at the first one"
         },
         {
-          "en": "Pause without a breath at each"
+          "en": "A brief silence at each one"
         }
       ],
       "correct": 0,
-      "explanation": "Al-Waqf al-Mutaʿāniq: stop at either one, then read through the other.",
+      "explanation": "Al-Waqf al-Mutaʿāniq: stop at one of the two places and read straight past the other.",
       "step": 1,
       "tags": [
         "symbol"
@@ -2196,20 +2196,20 @@
       },
       "options": [
         {
-          "en": "Do not end here; a breath is fine"
+          "en": "Do not finish here; a breath is fine"
         },
         {
           "en": "Must stop"
         },
         {
-          "en": "Better to stop"
+          "en": "Prefer to stop"
         },
         {
           "en": "Stop at one of two places"
         }
       ],
       "correct": 0,
-      "explanation": "Lā: do not end your recitation (or go to rukūʿ) here.",
+      "explanation": "Lā: this is no place to close your recitation (or to go to rukūʿ).",
       "step": 1,
       "tags": [
         "symbol"
@@ -2227,20 +2227,20 @@
       },
       "options": [
         {
-          "en": "Better to continue"
+          "en": "Prefer to read on"
         },
         {
-          "en": "Better to stop, then continue"
+          "en": "Prefer to stop, then go on"
         },
         {
           "en": "Must stop"
         },
         {
-          "en": "Stop or continue, 50/50"
+          "en": "Free choice, 50/50"
         }
       ],
       "correct": 0,
-      "explanation": "Ṣila (al-waṣlu awlā): continuing is better. Qila is the opposite.",
+      "explanation": "Ṣila (al-waṣlu awlā): reading on is preferred. Qila is the opposite.",
       "step": 1,
       "tags": [
         "symbol"
@@ -2258,20 +2258,20 @@
       },
       "options": [
         {
-          "en": "Better to continue"
+          "en": "Prefer to read on"
         },
         {
-          "en": "Better to stop, then continue"
+          "en": "Prefer to stop, then go on"
         },
         {
           "en": "Must stop"
         },
         {
-          "en": "Pause without a breath"
+          "en": "Go quiet with the breath held"
         }
       ],
       "correct": 1,
-      "explanation": "Qila (al-waqfu awlā): stopping is better. Ṣila is the opposite.",
+      "explanation": "Qila (al-waqfu awlā): stopping is preferred. Ṣila is the opposite.",
       "step": 1,
       "tags": [
         "symbol"
@@ -2292,13 +2292,13 @@
           "en": "Must stop"
         },
         {
-          "en": "Better to continue"
+          "en": "Prefer to read on"
         },
         {
-          "en": "Stop or continue, equally good"
+          "en": "Stop or read on, as you like"
         },
         {
-          "en": "Pause without a breath"
+          "en": "Go quiet with the breath held"
         }
       ],
       "correct": 2,
@@ -2320,20 +2320,20 @@
       },
       "options": [
         {
-          "en": "Short pause without a breath"
+          "en": "Brief silence, breath held"
         },
         {
           "en": "Stop and take a breath"
         },
         {
-          "en": "Do not end here"
+          "en": "Do not finish here"
         },
         {
           "en": "Must stop"
         }
       ],
       "correct": 0,
-      "explanation": "Saktah: a momentary pause, no breath.",
+      "explanation": "Saktah: a brief silence, no breath.",
       "step": 1,
       "tags": [
         "symbol"
@@ -2454,7 +2454,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Round zero = always silent. The oval zero is silent only when joining.",
+      "explanation": "Round zero = silent every time. The oval zero is silent only when joining.",
       "step": 1,
       "tags": [
         "symbol"
@@ -2485,7 +2485,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Oval zero: conditional silent alif (e.g. ʾana / ʾanā).",
+      "explanation": "Oval zero: an alif that is silent only at times (e.g. ʾana / ʾanā).",
       "step": 1,
       "tags": [
         "symbol"
@@ -2503,7 +2503,7 @@
       },
       "options": [
         {
-          "en": "Perform sujūd after the āyah"
+          "en": "Make sujūd after the āyah"
         },
         {
           "en": "Nothing: a new ḥizb quarter"
@@ -2512,7 +2512,7 @@
           "en": "Must stop"
         },
         {
-          "en": "Pause without a breath"
+          "en": "Go quiet with the breath held"
         }
       ],
       "correct": 0,
@@ -2540,7 +2540,7 @@
           "en": "Must stop"
         },
         {
-          "en": "Better to stop"
+          "en": "Prefer to stop"
         }
       ],
       "correct": 0,
@@ -2557,21 +2557,21 @@
         "ayah-end-stop"
       ],
       "prompt": {
-        "en": "Not stopping at the end of an āyah is…"
+        "en": "If you read past the end of an āyah, that is…"
       },
       "options": [
         {
           "en": "Ḥarām"
         },
         {
-          "en": "Allowed, but unlike the Prophet's way"
+          "en": "Allowed, but not how the Prophet did it"
         },
         {
-          "en": "Required when āyāt are short"
+          "en": "Required when the āyāt are short"
         }
       ],
       "correct": 1,
-      "explanation": "Stopping at each āyah end is the sunnah; skipping it is not ḥarām or a sin.",
+      "explanation": "The sunnah is to stop at every āyah end. Whoever reads on commits no sin; it is not ḥarām.",
       "step": 2,
       "source": "p. 11"
     },
@@ -2595,7 +2595,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "They mark sounds that belong to the word; ignoring them skips a sound of the Qurʾān.",
+      "explanation": "They mark sounds that belong to the word. Leave them out and part of the Qurʾān goes unsaid.",
       "step": 2,
       "source": "p. 16"
     },
@@ -2619,7 +2619,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The head-of-khāʾ shape is sukūn in the Qurʾān; the round zero means a silent letter, the oval zero a conditional silent alif, the wavy line madd.",
+      "explanation": "The head-of-khāʾ shape is sukūn in the Qurʾān; the round zero means a silent letter, the oval zero an alif that is silent only when joining, the wavy line madd.",
       "step": 2,
       "source": "pp. 18-20"
     },
@@ -2694,7 +2694,7 @@
           "en": "Nothing; it is a 50/50 sign"
         },
         {
-          "en": "The dead become \"those who respond\": a changed meaning"
+          "en": "The dead are counted among those who answer: a changed meaning"
         },
         {
           "en": "The sentence is only slightly weaker"
@@ -2704,7 +2704,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Lāzim: joining says those who listen as well as the dead will respond, which is not the meaning.",
+      "explanation": "Lāzim: joined, the āyah would say that the dead answer too. Only the listeners do.",
       "step": 3,
       "source": "p. 11"
     },
@@ -2733,7 +2733,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Mutaʿāniq: if you stop at one sign you cannot stop at the other.",
+      "explanation": "Mutaʿāniq: you have used your one stop, so the second sign is read past.",
       "step": 3,
       "source": "p. 12"
     },
@@ -2743,13 +2743,13 @@
         "la-no-end"
       ],
       "prompt": {
-        "en": "Why is ENDING your recitation after this āyah wrong?",
+        "en": "Why is it wrong to FINISH your recitation after this āyah?",
         "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ"
       },
       "quran": "107:4",
       "options": [
         {
-          "en": "It says \"woe to those who pray\": the wrong message"
+          "en": "It leaves a \"woe\" on people who pray: the wrong message"
         },
         {
           "en": "It is a ḥizb quarter"
@@ -2762,7 +2762,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The book marks لا here: the āyah needs āyah 5 (\"who are heedless of their prayer\") to complete its meaning.",
+      "explanation": "The book marks لا here: only āyah 5 says who is meant (those who neglect the prayer).",
       "step": 3,
       "source": "p. 13"
     },
@@ -2778,7 +2778,7 @@
       "quran": "2:87",
       "options": [
         {
-          "en": "Stop, then continue"
+          "en": "Stop, then go on"
         },
         {
           "en": "Keep going"
@@ -2787,11 +2787,11 @@
           "en": "You must stop"
         },
         {
-          "en": "Pause without a breath"
+          "en": "Go quiet with the breath held"
         }
       ],
       "correct": 0,
-      "explanation": "Qila: better to stop and finish the first sentence before the new one.",
+      "explanation": "Qila: a stop is preferred, so the first sentence can end before the new one starts.",
       "step": 3,
       "source": "p. 14"
     },
@@ -2807,10 +2807,10 @@
       "quran": "104:4",
       "options": [
         {
-          "en": "Better to stop"
+          "en": "Prefer to stop"
         },
         {
-          "en": "Better to keep reading"
+          "en": "Prefer to go on reading"
         },
         {
           "en": "You must stop"
@@ -2820,7 +2820,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Ṣila: the meaning does not change, but continuing is better.",
+      "explanation": "Ṣila: the meaning is the same both ways, but reading on is preferred.",
       "step": 3,
       "source": "p. 14"
     },
@@ -2836,7 +2836,7 @@
       "quran": "18:1",
       "options": [
         {
-          "en": "Short pause without a breath, then قَيِّمًا"
+          "en": "A brief silence with no breath, then قَيِّمًا"
         },
         {
           "en": "Join straight into قَيِّمًا"
@@ -2849,7 +2849,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Saktah: a momentary pause WITHOUT a breath that keeps عِوَجَا apart from قَيِّمًا. (A full stop with a breath is also allowed, but that is a stop, not a saktah.)",
+      "explanation": "Saktah: a brief silence WITHOUT a breath that keeps عِوَجَا apart from قَيِّمًا. (You may also make a normal stop and breathe, but that is a stop, not a saktah.)",
       "step": 3,
       "source": "p. 15"
     },
@@ -2907,7 +2907,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "A small wāw between words is pronounced only when you join the two words.",
+      "explanation": "Between two words, a small wāw is heard only when you join them.",
       "step": 3,
       "source": "p. 17"
     },
@@ -2995,7 +2995,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "The madd sign means 4 to 6 counts; in ٱلضَّآلِّينَ it is 6, the longest in the Qurʾān.",
+      "explanation": "The madd sign means 4 to 6 counts; in ٱلضَّآلِّينَ it is 6, and nothing in the Qurʾān is held longer.",
       "step": 3,
       "source": "p. 18"
     },
@@ -3024,7 +3024,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Oval zero = conditional silent alif: silent when joining, pronounced (ʾanā) only when stopping.",
+      "explanation": "Oval zero = an alif that is silent only at times: skipped when joining, said (ʾanā) when stopping.",
       "step": 3,
       "source": "p. 20"
     },
@@ -3128,7 +3128,7 @@
       "quran": "7:165",
       "options": [
         {
-          "en": "Neither is pronounced"
+          "en": "Neither is heard"
         },
         {
           "en": "Tanwīn read as mīm"
@@ -3141,7 +3141,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Tanwīn is pronounced only when you keep reading; on a stop it disappears, and the Iqlāb sign with it.",
+      "explanation": "A stop takes the tanwīn away, and the Iqlāb sign goes with it. You hear them only when joining.",
       "step": 3,
       "source": "p. 21"
     },
@@ -3228,7 +3228,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "You may stop at either one, not both. Neither sign bans stopping on its own.",
+      "explanation": "The pair gives you one stop, at the place you choose. Neither sign bans stopping on its own.",
       "source": "p. 12",
       "quran": "2:2"
     }
@@ -3245,20 +3245,20 @@
       "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
-          "en": "Better stop, then continue (Qila)"
+          "en": "Prefer to stop, then go on (Qila)"
         },
         {
           "en": "You must stop (Lāzim)"
         },
         {
-          "en": "Stop or continue, equally good (Jīm)"
+          "en": "Stop or read on, as you like (Jīm)"
         },
         {
-          "en": "Better keep going (Ṣila)"
+          "en": "Prefer to read on (Ṣila)"
         }
       ],
       "correct": 1,
-      "explanation": "Mīm sign (al-Waqf al-Lāzim): you must stop; joining makes the dead \"respond\" with the listeners.",
+      "explanation": "Mīm sign (al-Waqf al-Lāzim): you must stop; joining would let the dead answer together with the listeners.",
       "source": "p. 11",
       "step": 3
     },
@@ -3276,13 +3276,13 @@
           "en": "You must stop (Lāzim)"
         },
         {
-          "en": "Better keep going (Ṣila)"
+          "en": "Prefer to read on (Ṣila)"
         },
         {
-          "en": "Don't end your recitation here (lā)"
+          "en": "Do not finish your recitation here (lā)"
         },
         {
-          "en": "Stop or continue, equally good (Jīm)"
+          "en": "Stop or read on, as you like (Jīm)"
         }
       ],
       "correct": 0,
@@ -3304,17 +3304,17 @@
           "en": "You must stop (Lāzim)"
         },
         {
-          "en": "Do nothing (new ḥizb quarter)"
+          "en": "No action (new ḥizb quarter)"
         },
         {
-          "en": "Stop at either sign, not both (Mutaʿāniq)"
+          "en": "Stop at one of the pair, never both (Mutaʿāniq)"
         },
         {
-          "en": "Better stop, then continue (Qila)"
+          "en": "Prefer to stop, then go on (Qila)"
         }
       ],
       "correct": 2,
-      "explanation": "Three-dot pair (Mutaʿāniq) on رَيْبَ and فِيهِ: stop at either one, not both.",
+      "explanation": "Three-dot pair (Mutaʿāniq) on رَيْبَ and فِيهِ: choose one of them for your stop, never both.",
       "source": "p. 12",
       "step": 3
     },
@@ -3329,20 +3329,20 @@
       "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
-          "en": "Stop or continue, equally good (Jīm)"
+          "en": "Stop or read on, as you like (Jīm)"
         },
         {
-          "en": "Stop at either sign, not both (Mutaʿāniq)"
+          "en": "Stop at one of the pair, never both (Mutaʿāniq)"
         },
         {
           "en": "You must stop (Lāzim)"
         },
         {
-          "en": "Better keep going (Ṣila)"
+          "en": "Prefer to read on (Ṣila)"
         }
       ],
       "correct": 1,
-      "explanation": "Three dots on عَلَيْهِمْ and on سَنَةً (Mutaʿāniq): stop at one of them only, not both.",
+      "explanation": "Three dots on عَلَيْهِمْ and on سَنَةً (Mutaʿāniq): choose one of them for your stop, never both.",
       "source": "p. 12",
       "step": 3
     },
@@ -3360,17 +3360,17 @@
           "en": "You must stop (Lāzim)"
         },
         {
-          "en": "Better stop, then continue (Qila)"
+          "en": "Prefer to stop, then go on (Qila)"
         },
         {
-          "en": "Stop at either sign, not both (Mutaʿāniq)"
+          "en": "Stop at one of the pair, never both (Mutaʿāniq)"
         },
         {
-          "en": "Don't end your recitation here (lā)"
+          "en": "Do not finish your recitation here (lā)"
         }
       ],
       "correct": 3,
-      "explanation": "لا sign: do not end your recitation here; the promise (لَهُم مَّغْفِرَةٌ) follows.",
+      "explanation": "لا sign: do not finish your recitation here; the promise (لَهُم مَّغْفِرَةٌ) follows.",
       "source": "p. 13",
       "step": 3
     },
@@ -3385,20 +3385,20 @@
       "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
-          "en": "Better keep going (Ṣila)"
+          "en": "Prefer to read on (Ṣila)"
         },
         {
-          "en": "Better stop, then continue (Qila)"
+          "en": "Prefer to stop, then go on (Qila)"
         },
         {
           "en": "You must stop (Lāzim)"
         },
         {
-          "en": "Stop or continue, equally good (Jīm)"
+          "en": "Stop or read on, as you like (Jīm)"
         }
       ],
       "correct": 0,
-      "explanation": "Ṣila sign (al-waṣlu awlā): better to keep reading; the book's example, the meaning does not change.",
+      "explanation": "Ṣila sign (al-waṣlu awlā): reading on is preferred; the meaning is the same both ways.",
       "source": "pp. 13-14",
       "step": 3
     },
@@ -3413,20 +3413,20 @@
       "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
-          "en": "Better stop, then continue (Qila)"
+          "en": "Prefer to stop, then go on (Qila)"
         },
         {
-          "en": "Stop or continue, equally good (Jīm)"
+          "en": "Stop or read on, as you like (Jīm)"
         },
         {
-          "en": "Better keep going (Ṣila)"
+          "en": "Prefer to read on (Ṣila)"
         },
         {
           "en": "You must stop (Lāzim)"
         }
       ],
       "correct": 2,
-      "explanation": "Ṣila sign on أَجَلًا: better to keep going (about 70% go / 30% stop); a breath here needs no repeating.",
+      "explanation": "Ṣila sign on أَجَلًا: prefer to read on (about 70% go / 30% stop); after a breath here you repeat nothing.",
       "source": "p. 13",
       "step": 3
     },
@@ -3441,20 +3441,20 @@
       "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
-          "en": "Better keep going (Ṣila)"
+          "en": "Prefer to read on (Ṣila)"
         },
         {
-          "en": "Better stop, then continue (Qila)"
+          "en": "Prefer to stop, then go on (Qila)"
         },
         {
           "en": "You must stop (Lāzim)"
         },
         {
-          "en": "Stop or continue, equally good (Jīm)"
+          "en": "Stop or read on, as you like (Jīm)"
         }
       ],
       "correct": 1,
-      "explanation": "Qila sign (al-waqfu awlā): better to stop, completing the sentence before أَفَكُلَّمَا, then continue.",
+      "explanation": "Qila sign (al-waqfu awlā): a stop is preferred, so the sentence ends before أَفَكُلَّمَا; then go on.",
       "source": "p. 14",
       "step": 3
     },
@@ -3469,20 +3469,20 @@
       "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
-          "en": "Better stop, then continue (Qila)"
+          "en": "Prefer to stop, then go on (Qila)"
         },
         {
-          "en": "Better keep going (Ṣila)"
+          "en": "Prefer to read on (Ṣila)"
         },
         {
           "en": "You must stop (Lāzim)"
         },
         {
-          "en": "Stop or continue, equally good (Jīm)"
+          "en": "Stop or read on, as you like (Jīm)"
         }
       ],
       "correct": 3,
-      "explanation": "Jīm (waqf jāʾiz): stopping and continuing are equally good; the book's example.",
+      "explanation": "Jīm (waqf jāʾiz): stopping and reading on are both fine here.",
       "source": "p. 14",
       "step": 3
     },
@@ -3497,20 +3497,20 @@
       "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
-          "en": "Stop or continue, equally good (Jīm)"
+          "en": "Stop or read on, as you like (Jīm)"
         },
         {
           "en": "You must stop (Lāzim)"
         },
         {
-          "en": "Better stop, then continue (Qila)"
+          "en": "Prefer to stop, then go on (Qila)"
         },
         {
-          "en": "Stop at either sign, not both (Mutaʿāniq)"
+          "en": "Stop at one of the pair, never both (Mutaʿāniq)"
         }
       ],
       "correct": 0,
-      "explanation": "Jīm sign on ٱلدُّنْيَا: permissible stop, stopping or continuing equally good (50/50).",
+      "explanation": "Jīm sign on ٱلدُّنْيَا: an allowed stop, and reading on is just as fine (50/50).",
       "source": "p. 14",
       "step": 3
     },
@@ -3528,17 +3528,17 @@
           "en": "You must stop (Lāzim)"
         },
         {
-          "en": "Momentary pause without a breath (Saktah)"
+          "en": "Brief silence, breath held (Saktah)"
         },
         {
-          "en": "Stop or continue, equally good (Jīm)"
+          "en": "Stop or read on, as you like (Jīm)"
         },
         {
           "en": "Pronounce sīn"
         }
       ],
       "correct": 1,
-      "explanation": "Small sīn = saktah: if you continue, pause briefly without a breath so عِوَجَا is not joined to قَيِّمًا.",
+      "explanation": "Small sīn = saktah: when reading on, go quiet for a moment with the breath held, so عِوَجَا does not run into قَيِّمًا.",
       "source": "p. 15",
       "step": 3
     },
@@ -3553,20 +3553,20 @@
       "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
-          "en": "Better stop, then continue (Qila)"
+          "en": "Prefer to stop, then go on (Qila)"
         },
         {
           "en": "You must stop (Lāzim)"
         },
         {
-          "en": "Momentary pause without a breath (Saktah)"
+          "en": "Brief silence, breath held (Saktah)"
         },
         {
-          "en": "Do nothing (new ḥizb quarter)"
+          "en": "No action (new ḥizb quarter)"
         }
       ],
       "correct": 2,
-      "explanation": "Small sīn on بَلْ = saktah: a short pause without a breath before رَانَ (one of the book's three other places).",
+      "explanation": "Small sīn on بَلْ = saktah: a brief silence with the breath held before رَانَ (one of the three other places).",
       "source": "p. 15",
       "step": 3
     },
@@ -3622,7 +3622,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Round zero = silent letter: the alif is never pronounced; read يَفْرَحُو.",
+      "explanation": "Round zero = silent letter: you never say this alif; read يَفْرَحُو.",
       "source": "p. 19",
       "step": 3
     },
@@ -3665,20 +3665,20 @@
       "prompt": "What does the sign at the end of the highlighted word tell you to do?",
       "options": [
         {
-          "en": "Do nothing (new ḥizb quarter)"
+          "en": "No action (new ḥizb quarter)"
         },
         {
-          "en": "Perform sujūd (prostration)"
+          "en": "Make sujūd (prostration)"
         },
         {
           "en": "Go to rukūʿ (ع sign)"
         },
         {
-          "en": "Momentary pause without a breath (Saktah)"
+          "en": "Brief silence, breath held (Saktah)"
         }
       ],
       "correct": 1,
-      "explanation": "Sajdah sign at the end of the āyah: perform sujūd after reading it (sunnah); يَسْجُدُونَ triggers it.",
+      "explanation": "Sajdah sign at the end of the āyah: read it to the end, then make sujūd (sunnah); يَسْجُدُونَ is the reason for it.",
       "source": "p. 22",
       "step": 3
     },
@@ -3690,20 +3690,20 @@
       "prompt": "What does the symbol at the start of the highlighted words tell you to do?",
       "options": [
         {
-          "en": "Perform sujūd (prostration)"
+          "en": "Make sujūd (prostration)"
         },
         {
-          "en": "Do nothing (new ḥizb quarter)"
+          "en": "No action (new ḥizb quarter)"
         },
         {
           "en": "You must stop (Lāzim)"
         },
         {
-          "en": "Momentary pause without a breath (Saktah)"
+          "en": "Brief silence, breath held (Saktah)"
         }
       ],
       "correct": 1,
-      "explanation": "۞ marks the start of a new ḥizb quarter (the quarter of أَتَأْمُرُونَ); it requires no action in reading.",
+      "explanation": "۞ shows where a new ḥizb quarter starts (the quarter of أَتَأْمُرُونَ); your reading does not change.",
       "source": "p. 22",
       "step": 3
     },
@@ -3724,14 +3724,14 @@
           "en": "Stop here as well"
         },
         {
-          "en": "Stop or continue, equally good (Jīm)"
+          "en": "Stop or read on, as you like (Jīm)"
         },
         {
-          "en": "Momentary pause without a breath (Saktah)"
+          "en": "Brief silence, breath held (Saktah)"
         }
       ],
       "correct": 0,
-      "explanation": "Mutaʿāniq pair: if you stop at one sign you cannot stop at the other, so read through فِيهِ.",
+      "explanation": "Mutaʿāniq pair: your one stop is already used, so read straight past فِيهِ.",
       "source": "p. 12",
       "step": 4
     },
@@ -3759,7 +3759,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Small wāw between two words is pronounced only when joining (ḥawlahū dhahaba); stopping on حَوْلَهُۥ drops it.",
+      "explanation": "Between two words, the small wāw is heard only when joining (ḥawlahū dhahaba); a stop on حَوْلَهُۥ drops it.",
       "source": "p. 17",
       "step": 4
     },
@@ -3787,7 +3787,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Oval zero = conditional silent alif: dropped when reading on (ʾana), pronounced only when stopping (ʾanā).",
+      "explanation": "Oval zero = an alif that is silent only at times: skipped when reading on (ʾana), said when stopping (ʾanā).",
       "source": "p. 20",
       "step": 4
     }
@@ -3801,59 +3801,59 @@
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
-        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "en": "What does this symbol ask of you? Choose one action (three of the actions fit no symbol).",
         "ar": "ـۖ"
       },
       "options": [
         {
-          "en": "better stop"
+          "en": "stopping is preferred"
         },
         {
-          "en": "better keep going"
+          "en": "reading on is preferred"
         },
         {
-          "en": "you must stop"
+          "en": "a stop is required"
         },
         {
-          "en": "stop at either"
+          "en": "stop at one of the pair"
         },
         {
-          "en": "momentary pause"
+          "en": "brief silence, no breath"
         },
         {
-          "en": "don't end here"
+          "en": "no place to finish"
         },
         {
-          "en": "do nothing"
+          "en": "no action needed"
         },
         {
-          "en": "pronounce mīm"
+          "en": "read a mīm"
         },
         {
-          "en": "pronounce sīn"
+          "en": "read a sīn"
         },
         {
-          "en": "pronounce lām"
+          "en": "read a lām"
         },
         {
-          "en": "stop / keep on reading"
+          "en": "stop or read on, as you like"
         },
         {
-          "en": "sukūn"
+          "en": "no vowel"
         },
         {
-          "en": "do not pronounce"
+          "en": "silent letter, not read"
         },
         {
-          "en": "pronounce yāʾ"
+          "en": "read a yāʾ"
         },
         {
-          "en": "end of the sūrah"
+          "en": "the sūrah ends here"
         }
       ],
       "correct": 1,
       "answer": {
-        "en": "1-b: better keep going (Ṣila)."
+        "en": "1-b: reading on is preferred (Ṣila)."
       },
       "how": [
         "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
@@ -3871,59 +3871,59 @@
       "task": "Task 1.2",
       "kind": "choice",
       "prompt": {
-        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "en": "What does this symbol ask of you? Choose one action (three of the actions fit no symbol).",
         "ar": "ـۙ"
       },
       "options": [
         {
-          "en": "better stop"
+          "en": "stopping is preferred"
         },
         {
-          "en": "better keep going"
+          "en": "reading on is preferred"
         },
         {
-          "en": "you must stop"
+          "en": "a stop is required"
         },
         {
-          "en": "stop at either"
+          "en": "stop at one of the pair"
         },
         {
-          "en": "momentary pause"
+          "en": "brief silence, no breath"
         },
         {
-          "en": "don't end here"
+          "en": "no place to finish"
         },
         {
-          "en": "do nothing"
+          "en": "no action needed"
         },
         {
-          "en": "pronounce mīm"
+          "en": "read a mīm"
         },
         {
-          "en": "pronounce sīn"
+          "en": "read a sīn"
         },
         {
-          "en": "pronounce lām"
+          "en": "read a lām"
         },
         {
-          "en": "stop / keep on reading"
+          "en": "stop or read on, as you like"
         },
         {
-          "en": "sukūn"
+          "en": "no vowel"
         },
         {
-          "en": "do not pronounce"
+          "en": "silent letter, not read"
         },
         {
-          "en": "pronounce yāʾ"
+          "en": "read a yāʾ"
         },
         {
-          "en": "end of the sūrah"
+          "en": "the sūrah ends here"
         }
       ],
       "correct": 5,
       "answer": {
-        "en": "2-f: don't end here (lā)."
+        "en": "2-f: no place to finish (lā)."
       },
       "how": [
         "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
@@ -3938,59 +3938,59 @@
       "task": "Task 1.3",
       "kind": "choice",
       "prompt": {
-        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "en": "What does this symbol ask of you? Choose one action (three of the actions fit no symbol).",
         "ar": "۞"
       },
       "options": [
         {
-          "en": "better stop"
+          "en": "stopping is preferred"
         },
         {
-          "en": "better keep going"
+          "en": "reading on is preferred"
         },
         {
-          "en": "you must stop"
+          "en": "a stop is required"
         },
         {
-          "en": "stop at either"
+          "en": "stop at one of the pair"
         },
         {
-          "en": "momentary pause"
+          "en": "brief silence, no breath"
         },
         {
-          "en": "don't end here"
+          "en": "no place to finish"
         },
         {
-          "en": "do nothing"
+          "en": "no action needed"
         },
         {
-          "en": "pronounce mīm"
+          "en": "read a mīm"
         },
         {
-          "en": "pronounce sīn"
+          "en": "read a sīn"
         },
         {
-          "en": "pronounce lām"
+          "en": "read a lām"
         },
         {
-          "en": "stop / keep on reading"
+          "en": "stop or read on, as you like"
         },
         {
-          "en": "sukūn"
+          "en": "no vowel"
         },
         {
-          "en": "do not pronounce"
+          "en": "silent letter, not read"
         },
         {
-          "en": "pronounce yāʾ"
+          "en": "read a yāʾ"
         },
         {
-          "en": "end of the sūrah"
+          "en": "the sūrah ends here"
         }
       ],
       "correct": 6,
       "answer": {
-        "en": "3-g: do nothing (ḥizb quarter)."
+        "en": "3-g: no action needed (ḥizb quarter)."
       },
       "how": [
         "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
@@ -4008,59 +4008,59 @@
       "task": "Task 1.4",
       "kind": "choice",
       "prompt": {
-        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "en": "What does this symbol ask of you? Choose one action (three of the actions fit no symbol).",
         "ar": "ـۢ"
       },
       "options": [
         {
-          "en": "better stop"
+          "en": "stopping is preferred"
         },
         {
-          "en": "better keep going"
+          "en": "reading on is preferred"
         },
         {
-          "en": "you must stop"
+          "en": "a stop is required"
         },
         {
-          "en": "stop at either"
+          "en": "stop at one of the pair"
         },
         {
-          "en": "momentary pause"
+          "en": "brief silence, no breath"
         },
         {
-          "en": "don't end here"
+          "en": "no place to finish"
         },
         {
-          "en": "do nothing"
+          "en": "no action needed"
         },
         {
-          "en": "pronounce mīm"
+          "en": "read a mīm"
         },
         {
-          "en": "pronounce sīn"
+          "en": "read a sīn"
         },
         {
-          "en": "pronounce lām"
+          "en": "read a lām"
         },
         {
-          "en": "stop / keep on reading"
+          "en": "stop or read on, as you like"
         },
         {
-          "en": "sukūn"
+          "en": "no vowel"
         },
         {
-          "en": "do not pronounce"
+          "en": "silent letter, not read"
         },
         {
-          "en": "pronounce yāʾ"
+          "en": "read a yāʾ"
         },
         {
-          "en": "end of the sūrah"
+          "en": "the sūrah ends here"
         }
       ],
       "correct": 7,
       "answer": {
-        "en": "4-h: pronounce mīm (Iqlāb)."
+        "en": "4-h: read a mīm (Iqlāb)."
       },
       "how": [
         "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
@@ -4078,59 +4078,59 @@
       "task": "Task 1.5",
       "kind": "choice",
       "prompt": {
-        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "en": "What does this symbol ask of you? Choose one action (three of the actions fit no symbol).",
         "ar": "ـۚ"
       },
       "options": [
         {
-          "en": "better stop"
+          "en": "stopping is preferred"
         },
         {
-          "en": "better keep going"
+          "en": "reading on is preferred"
         },
         {
-          "en": "you must stop"
+          "en": "a stop is required"
         },
         {
-          "en": "stop at either"
+          "en": "stop at one of the pair"
         },
         {
-          "en": "momentary pause"
+          "en": "brief silence, no breath"
         },
         {
-          "en": "don't end here"
+          "en": "no place to finish"
         },
         {
-          "en": "do nothing"
+          "en": "no action needed"
         },
         {
-          "en": "pronounce mīm"
+          "en": "read a mīm"
         },
         {
-          "en": "pronounce sīn"
+          "en": "read a sīn"
         },
         {
-          "en": "pronounce lām"
+          "en": "read a lām"
         },
         {
-          "en": "stop / keep on reading"
+          "en": "stop or read on, as you like"
         },
         {
-          "en": "sukūn"
+          "en": "no vowel"
         },
         {
-          "en": "do not pronounce"
+          "en": "silent letter, not read"
         },
         {
-          "en": "pronounce yāʾ"
+          "en": "read a yāʾ"
         },
         {
-          "en": "end of the sūrah"
+          "en": "the sūrah ends here"
         }
       ],
       "correct": 10,
       "answer": {
-        "en": "5-k: stop / keep on reading (Jīm)."
+        "en": "5-k: stop or read on, as you like (Jīm)."
       },
       "how": [
         "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
@@ -4148,59 +4148,59 @@
       "task": "Task 1.6",
       "kind": "choice",
       "prompt": {
-        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "en": "What does this symbol ask of you? Choose one action (three of the actions fit no symbol).",
         "ar": "ـ۟"
       },
       "options": [
         {
-          "en": "better stop"
+          "en": "stopping is preferred"
         },
         {
-          "en": "better keep going"
+          "en": "reading on is preferred"
         },
         {
-          "en": "you must stop"
+          "en": "a stop is required"
         },
         {
-          "en": "stop at either"
+          "en": "stop at one of the pair"
         },
         {
-          "en": "momentary pause"
+          "en": "brief silence, no breath"
         },
         {
-          "en": "don't end here"
+          "en": "no place to finish"
         },
         {
-          "en": "do nothing"
+          "en": "no action needed"
         },
         {
-          "en": "pronounce mīm"
+          "en": "read a mīm"
         },
         {
-          "en": "pronounce sīn"
+          "en": "read a sīn"
         },
         {
-          "en": "pronounce lām"
+          "en": "read a lām"
         },
         {
-          "en": "stop / keep on reading"
+          "en": "stop or read on, as you like"
         },
         {
-          "en": "sukūn"
+          "en": "no vowel"
         },
         {
-          "en": "do not pronounce"
+          "en": "silent letter, not read"
         },
         {
-          "en": "pronounce yāʾ"
+          "en": "read a yāʾ"
         },
         {
-          "en": "end of the sūrah"
+          "en": "the sūrah ends here"
         }
       ],
       "correct": 12,
       "answer": {
-        "en": "6-m: do not pronounce (silent letter)."
+        "en": "6-m: silent letter, not read (round zero)."
       },
       "how": [
         "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
@@ -4215,59 +4215,59 @@
       "task": "Task 1.7",
       "kind": "choice",
       "prompt": {
-        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "en": "What does this symbol ask of you? Choose one action (three of the actions fit no symbol).",
         "ar": "ـۡ"
       },
       "options": [
         {
-          "en": "better stop"
+          "en": "stopping is preferred"
         },
         {
-          "en": "better keep going"
+          "en": "reading on is preferred"
         },
         {
-          "en": "you must stop"
+          "en": "a stop is required"
         },
         {
-          "en": "stop at either"
+          "en": "stop at one of the pair"
         },
         {
-          "en": "momentary pause"
+          "en": "brief silence, no breath"
         },
         {
-          "en": "don't end here"
+          "en": "no place to finish"
         },
         {
-          "en": "do nothing"
+          "en": "no action needed"
         },
         {
-          "en": "pronounce mīm"
+          "en": "read a mīm"
         },
         {
-          "en": "pronounce sīn"
+          "en": "read a sīn"
         },
         {
-          "en": "pronounce lām"
+          "en": "read a lām"
         },
         {
-          "en": "stop / keep on reading"
+          "en": "stop or read on, as you like"
         },
         {
-          "en": "sukūn"
+          "en": "no vowel"
         },
         {
-          "en": "do not pronounce"
+          "en": "silent letter, not read"
         },
         {
-          "en": "pronounce yāʾ"
+          "en": "read a yāʾ"
         },
         {
-          "en": "end of the sūrah"
+          "en": "the sūrah ends here"
         }
       ],
       "correct": 11,
       "answer": {
-        "en": "7-l: sukūn (sukūn)."
+        "en": "7-l: no vowel (sukūn)."
       },
       "how": [
         "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
@@ -4285,59 +4285,59 @@
       "task": "Task 1.8",
       "kind": "choice",
       "prompt": {
-        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "en": "What does this symbol ask of you? Choose one action (three of the actions fit no symbol).",
         "ar": "ـۗ"
       },
       "options": [
         {
-          "en": "better stop"
+          "en": "stopping is preferred"
         },
         {
-          "en": "better keep going"
+          "en": "reading on is preferred"
         },
         {
-          "en": "you must stop"
+          "en": "a stop is required"
         },
         {
-          "en": "stop at either"
+          "en": "stop at one of the pair"
         },
         {
-          "en": "momentary pause"
+          "en": "brief silence, no breath"
         },
         {
-          "en": "don't end here"
+          "en": "no place to finish"
         },
         {
-          "en": "do nothing"
+          "en": "no action needed"
         },
         {
-          "en": "pronounce mīm"
+          "en": "read a mīm"
         },
         {
-          "en": "pronounce sīn"
+          "en": "read a sīn"
         },
         {
-          "en": "pronounce lām"
+          "en": "read a lām"
         },
         {
-          "en": "stop / keep on reading"
+          "en": "stop or read on, as you like"
         },
         {
-          "en": "sukūn"
+          "en": "no vowel"
         },
         {
-          "en": "do not pronounce"
+          "en": "silent letter, not read"
         },
         {
-          "en": "pronounce yāʾ"
+          "en": "read a yāʾ"
         },
         {
-          "en": "end of the sūrah"
+          "en": "the sūrah ends here"
         }
       ],
       "correct": 0,
       "answer": {
-        "en": "8-a: better stop (Qila)."
+        "en": "8-a: stopping is preferred (Qila)."
       },
       "how": [
         "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
@@ -4355,59 +4355,59 @@
       "task": "Task 1.9",
       "kind": "choice",
       "prompt": {
-        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "en": "What does this symbol ask of you? Choose one action (three of the actions fit no symbol).",
         "ar": "ـۦ"
       },
       "options": [
         {
-          "en": "better stop"
+          "en": "stopping is preferred"
         },
         {
-          "en": "better keep going"
+          "en": "reading on is preferred"
         },
         {
-          "en": "you must stop"
+          "en": "a stop is required"
         },
         {
-          "en": "stop at either"
+          "en": "stop at one of the pair"
         },
         {
-          "en": "momentary pause"
+          "en": "brief silence, no breath"
         },
         {
-          "en": "don't end here"
+          "en": "no place to finish"
         },
         {
-          "en": "do nothing"
+          "en": "no action needed"
         },
         {
-          "en": "pronounce mīm"
+          "en": "read a mīm"
         },
         {
-          "en": "pronounce sīn"
+          "en": "read a sīn"
         },
         {
-          "en": "pronounce lām"
+          "en": "read a lām"
         },
         {
-          "en": "stop / keep on reading"
+          "en": "stop or read on, as you like"
         },
         {
-          "en": "sukūn"
+          "en": "no vowel"
         },
         {
-          "en": "do not pronounce"
+          "en": "silent letter, not read"
         },
         {
-          "en": "pronounce yāʾ"
+          "en": "read a yāʾ"
         },
         {
-          "en": "end of the sūrah"
+          "en": "the sūrah ends here"
         }
       ],
       "correct": 13,
       "answer": {
-        "en": "9-n: pronounce yāʾ (small yāʾ)."
+        "en": "9-n: read a yāʾ (small yāʾ)."
       },
       "how": [
         "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
@@ -4425,59 +4425,59 @@
       "task": "Task 1.10",
       "kind": "choice",
       "prompt": {
-        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "en": "What does this symbol ask of you? Choose one action (three of the actions fit no symbol).",
         "ar": "ـۜ"
       },
       "options": [
         {
-          "en": "better stop"
+          "en": "stopping is preferred"
         },
         {
-          "en": "better keep going"
+          "en": "reading on is preferred"
         },
         {
-          "en": "you must stop"
+          "en": "a stop is required"
         },
         {
-          "en": "stop at either"
+          "en": "stop at one of the pair"
         },
         {
-          "en": "momentary pause"
+          "en": "brief silence, no breath"
         },
         {
-          "en": "don't end here"
+          "en": "no place to finish"
         },
         {
-          "en": "do nothing"
+          "en": "no action needed"
         },
         {
-          "en": "pronounce mīm"
+          "en": "read a mīm"
         },
         {
-          "en": "pronounce sīn"
+          "en": "read a sīn"
         },
         {
-          "en": "pronounce lām"
+          "en": "read a lām"
         },
         {
-          "en": "stop / keep on reading"
+          "en": "stop or read on, as you like"
         },
         {
-          "en": "sukūn"
+          "en": "no vowel"
         },
         {
-          "en": "do not pronounce"
+          "en": "silent letter, not read"
         },
         {
-          "en": "pronounce yāʾ"
+          "en": "read a yāʾ"
         },
         {
-          "en": "end of the sūrah"
+          "en": "the sūrah ends here"
         }
       ],
       "correct": 4,
       "answer": {
-        "en": "10-e: momentary pause (Saktah)."
+        "en": "10-e: brief silence, no breath (Saktah)."
       },
       "how": [
         "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
@@ -4495,59 +4495,59 @@
       "task": "Task 1.11",
       "kind": "choice",
       "prompt": {
-        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "en": "What does this symbol ask of you? Choose one action (three of the actions fit no symbol).",
         "ar": "ـۘ"
       },
       "options": [
         {
-          "en": "better stop"
+          "en": "stopping is preferred"
         },
         {
-          "en": "better keep going"
+          "en": "reading on is preferred"
         },
         {
-          "en": "you must stop"
+          "en": "a stop is required"
         },
         {
-          "en": "stop at either"
+          "en": "stop at one of the pair"
         },
         {
-          "en": "momentary pause"
+          "en": "brief silence, no breath"
         },
         {
-          "en": "don't end here"
+          "en": "no place to finish"
         },
         {
-          "en": "do nothing"
+          "en": "no action needed"
         },
         {
-          "en": "pronounce mīm"
+          "en": "read a mīm"
         },
         {
-          "en": "pronounce sīn"
+          "en": "read a sīn"
         },
         {
-          "en": "pronounce lām"
+          "en": "read a lām"
         },
         {
-          "en": "stop / keep on reading"
+          "en": "stop or read on, as you like"
         },
         {
-          "en": "sukūn"
+          "en": "no vowel"
         },
         {
-          "en": "do not pronounce"
+          "en": "silent letter, not read"
         },
         {
-          "en": "pronounce yāʾ"
+          "en": "read a yāʾ"
         },
         {
-          "en": "end of the sūrah"
+          "en": "the sūrah ends here"
         }
       ],
       "correct": 2,
       "answer": {
-        "en": "11-c: you must stop (Lāzim)."
+        "en": "11-c: a stop is required (Lāzim)."
       },
       "how": [
         "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
@@ -4565,59 +4565,59 @@
       "task": "Task 1.12",
       "kind": "choice",
       "prompt": {
-        "en": "Match the symbol with the appropriate action (there are three actions too many).",
+        "en": "What does this symbol ask of you? Choose one action (three of the actions fit no symbol).",
         "ar": "ـۛ ـۛ"
       },
       "options": [
         {
-          "en": "better stop"
+          "en": "stopping is preferred"
         },
         {
-          "en": "better keep going"
+          "en": "reading on is preferred"
         },
         {
-          "en": "you must stop"
+          "en": "a stop is required"
         },
         {
-          "en": "stop at either"
+          "en": "stop at one of the pair"
         },
         {
-          "en": "momentary pause"
+          "en": "brief silence, no breath"
         },
         {
-          "en": "don't end here"
+          "en": "no place to finish"
         },
         {
-          "en": "do nothing"
+          "en": "no action needed"
         },
         {
-          "en": "pronounce mīm"
+          "en": "read a mīm"
         },
         {
-          "en": "pronounce sīn"
+          "en": "read a sīn"
         },
         {
-          "en": "pronounce lām"
+          "en": "read a lām"
         },
         {
-          "en": "stop / keep on reading"
+          "en": "stop or read on, as you like"
         },
         {
-          "en": "sukūn"
+          "en": "no vowel"
         },
         {
-          "en": "do not pronounce"
+          "en": "silent letter, not read"
         },
         {
-          "en": "pronounce yāʾ"
+          "en": "read a yāʾ"
         },
         {
-          "en": "end of the sūrah"
+          "en": "the sūrah ends here"
         }
       ],
       "correct": 3,
       "answer": {
-        "en": "12-d: stop at either (Mutaʿāniq)."
+        "en": "12-d: stop at one of the pair (Mutaʿāniq)."
       },
       "how": [
         "Decide first what kind of sign it is: does it stand at the end of a word and tell you something about stopping, or does it belong to one letter and tell you how to say it? That rules out about half of the list.",
@@ -4632,7 +4632,7 @@
       "task": "Task 2",
       "kind": "recite",
       "prompt": {
-        "en": "Recite aloud Al-Baqarah 33, following the Qurʾān symbols as much as you can."
+        "en": "Read Al-Baqarah 33 out loud and obey each Qurʾān symbol on the way."
       },
       "passages": [
         {
@@ -4642,7 +4642,7 @@
       ],
       "how": [
         "Before you recite, go through the text and find every symbol. Say aloud what each one asks of you.",
-        "Choose where you will breathe, so that you do not run out in the middle of a sentence.",
+        "Plan your breaths beforehand, so that your air lasts to the end of each sentence.",
         "Listen to the reciter once and follow with your finger. Notice what happens at each symbol.",
         "Record yourself, then play yours and the reciter one after the other. Check one thing at a time: the stops, then the last sound of each word you stop on.",
         "Mark yourself honestly: if you missed a symbol, choose Practise again."
@@ -4655,7 +4655,7 @@
       "task": "Task 2",
       "kind": "recite",
       "prompt": {
-        "en": "Recite aloud Al-Baqarah 43-44, following the Qurʾān symbols as much as you can."
+        "en": "Read Al-Baqarah 43-44 out loud and obey each Qurʾān symbol on the way."
       },
       "passages": [
         {
@@ -4669,7 +4669,7 @@
       ],
       "how": [
         "Before you recite, go through the text and find every symbol. Say aloud what each one asks of you.",
-        "Choose where you will breathe, so that you do not run out in the middle of a sentence.",
+        "Plan your breaths beforehand, so that your air lasts to the end of each sentence.",
         "Listen to the reciter once and follow with your finger. Notice what happens at each symbol.",
         "Record yourself, then play yours and the reciter one after the other. Check one thing at a time: the stops, then the last sound of each word you stop on.",
         "Mark yourself honestly: if you missed a symbol, choose Practise again."
@@ -4682,7 +4682,7 @@
       "task": "Task 2",
       "kind": "recite",
       "prompt": {
-        "en": "Recite aloud Al-Anʿām 2, following the Qurʾān symbols as much as you can."
+        "en": "Read Al-Anʿām 2 out loud and obey each Qurʾān symbol on the way."
       },
       "passages": [
         {
@@ -4692,7 +4692,7 @@
       ],
       "how": [
         "Before you recite, go through the text and find every symbol. Say aloud what each one asks of you.",
-        "Choose where you will breathe, so that you do not run out in the middle of a sentence.",
+        "Plan your breaths beforehand, so that your air lasts to the end of each sentence.",
         "Listen to the reciter once and follow with your finger. Notice what happens at each symbol.",
         "Record yourself, then play yours and the reciter one after the other. Check one thing at a time: the stops, then the last sound of each word you stop on.",
         "Mark yourself honestly: if you missed a symbol, choose Practise again."
@@ -4705,7 +4705,7 @@
       "task": "Task 2",
       "kind": "recite",
       "prompt": {
-        "en": "Recite aloud Al-Anʿām 70, following the Qurʾān symbols as much as you can."
+        "en": "Read Al-Anʿām 70 out loud and obey each Qurʾān symbol on the way."
       },
       "passages": [
         {
@@ -4715,7 +4715,7 @@
       ],
       "how": [
         "Before you recite, go through the text and find every symbol. Say aloud what each one asks of you.",
-        "Choose where you will breathe, so that you do not run out in the middle of a sentence.",
+        "Plan your breaths beforehand, so that your air lasts to the end of each sentence.",
         "Listen to the reciter once and follow with your finger. Notice what happens at each symbol.",
         "Record yourself, then play yours and the reciter one after the other. Check one thing at a time: the stops, then the last sound of each word you stop on.",
         "Mark yourself honestly: if you missed a symbol, choose Practise again."
@@ -4728,7 +4728,7 @@
       "task": "Challenge",
       "kind": "recite",
       "prompt": {
-        "en": "Browse Sūrah Al-Mulk, find the symbols and think about what each means. Then recite the sūrah using them properly."
+        "en": "Go through Sūrah Al-Mulk symbol by symbol and say what each one asks. Then recite the sūrah and do what they ask."
       },
       "passages": [
         {
@@ -4855,7 +4855,7 @@
       "how": [
         "Take the sūrah in parts of five or six āyāt.",
         "Before you recite, go through the text and find every symbol. Say aloud what each one asks of you.",
-        "Choose where you will breathe, so that you do not run out in the middle of a sentence.",
+        "Plan your breaths beforehand, so that your air lasts to the end of each sentence.",
         "Listen to the reciter once and follow with your finger. Notice what happens at each symbol.",
         "Record yourself, then play yours and the reciter one after the other. Check one thing at a time: the stops, then the last sound of each word you stop on.",
         "Mark yourself honestly: if you missed a symbol, choose Practise again."
@@ -4870,7 +4870,7 @@
       {
         "task": "Task 1",
         "page": 29,
-        "instruction": "Match each Muṣḥaf symbol with its action.",
+        "instruction": "Find the action that belongs to each Muṣḥaf symbol.",
         "optional": false,
         "items": [
           "ch02-e001",
@@ -4890,7 +4890,7 @@
       {
         "task": "Task 2",
         "page": 30,
-        "instruction": "Recite the excerpts aloud, following the symbols.",
+        "instruction": "Read the passages out loud and obey the symbols.",
         "optional": false,
         "items": [
           "ch02-e013",

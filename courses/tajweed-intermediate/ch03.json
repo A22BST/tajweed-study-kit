@@ -7,11 +7,11 @@
     "title": "Stop where the meaning is whole.",
     "subtitle": "A visual guide to starting, pausing, resuming and ending your recitation · Book pp. 31-42",
     "coreIdeaLabel": "THE ONE RULE TO REMEMBER",
-    "coreIdea": "Stop at the **end of the āyah** first, then at a **stopping symbol**; never start or end where a sentence is cut. When you stop, the last vowel becomes **sukūn**, tanwīn fatḥ becomes **ā**, and ـة becomes **h**.",
-    "coreIdeaNote": "Poster p. 39: م 100% · قلى 70% · ج 50% · صلى 30% stop. No āyah end and no symbol? Stop & repeat 2-3 words.",
+    "coreIdea": "Look for your stop in this order: the **end of the āyah**, then a **stopping symbol**. Never start or end inside a sentence. In a stop the last vowel becomes **sukūn**, tanwīn fatḥ becomes **ā**, and ـة becomes **h**.",
+    "coreIdeaNote": "How strongly each symbol asks for a stop: م 100% · قلى 70% · ج 50% · صلى 30% (p. 39). None in reach? Stop & repeat 2-3 words.",
     "sections": [
       {
-        "heading": "Four actions of reciting",
+        "heading": "Four things a reciter does",
         "bookPages": "32",
         "blocks": [
           {
@@ -21,29 +21,29 @@
               {
                 "title": "START",
                 "kicker": "begin",
-                "caption": "Initiating your recitation, from the Muṣḥaf or in prayer."
+                "caption": "Your first words, in prayer or from the Muṣḥaf."
               },
               {
                 "title": "PAUSE / STOP",
-                "kicker": "with intent to resume",
-                "caption": "Pausing to take a breath or for another reason."
+                "kicker": "you will go on",
+                "caption": "A break, for instance to breathe."
               },
               {
                 "title": "RESUME",
                 "kicker": "after a pause",
-                "caption": "Continuing your recitation after having paused."
+                "caption": "You pick up the recitation again after the break."
               },
               {
                 "title": "DISCONTINUE",
                 "kicker": "end",
-                "caption": "Ending your recitation: going to rukūʿ, or simply finishing."
+                "caption": "You are done: you go to rukūʿ or close the Muṣḥaf."
               }
             ]
           }
         ]
       },
       {
-        "heading": "Safe points for each action",
+        "heading": "Where each action is safe",
         "bookPages": "32-37",
         "blocks": [
           {
@@ -57,30 +57,30 @@
             "rows": [
               [
                 "Start",
-                "Beginning of an āyah",
-                "After an āyah ending with لا; a word with kasrah case ending (Allāhi at the start of 14:2)"
+                "The first word of an āyah",
+                "An āyah that follows لا; a word with a kasrah case ending (Allāhi, which opens 14:2)"
               ],
               [
                 "Pause / stop",
-                "1. End of each āyah (sunnah)  2. A stopping symbol",
-                "Ending for good at لا"
+                "1. Every āyah end (sunnah)  2. A stopping symbol",
+                "Finishing at لا"
               ],
               [
                 "Resume",
-                "1. Next āyah (works even after لا)  2. After any stopping symbol",
-                "Mid-sentence (unsound beginning)"
+                "1. The next āyah (also after لا)  2. The word after a stopping symbol",
+                "Inside a sentence (unsound beginning)"
               ],
               [
                 "Discontinue",
-                "End of a complete sentence",
-                "At لا (107:4); in the middle of a sentence"
+                "Where a sentence is complete",
+                "At لا (107:4); while a sentence is still open"
               ]
             ]
           }
         ]
       },
       {
-        "heading": "No āyah end or symbol? Two methods",
+        "heading": "No āyah end, no symbol? Two methods",
         "bookPages": "34-36",
         "blocks": [
           {
@@ -89,19 +89,19 @@
             "items": [
               {
                 "title": "STOP & CONTINUE",
-                "kicker": "only if you understand Arabic",
+                "kicker": "for those who follow the Arabic",
                 "ar": "تَسُؤْهُمْ وَإِن تُصِبْكُمْ",
                 "quran": "3:120",
                 "translit": "tasuʾhum wa ʾin tuṣibkum",
-                "caption": "Stop after تَسُؤْهُمْ, continue from وَإِن: no sentence split."
+                "caption": "Stop after تَسُؤْهُمْ, go on from وَإِن: one sentence ends, the next begins."
               },
               {
                 "title": "STOP & REPEAT",
-                "kicker": "works for every reader",
+                "kicker": "safe for everyone",
                 "ar": "وَٱلْفُلْكِ ٱلَّتِى تَجْرِى",
                 "quran": "2:164",
                 "translit": "wal-fulkil-latī tajrī",
-                "caption": "Stopped at تَجْرِى? Repeat **2-3 words**: resume from وَٱلْفُلْكِ."
+                "caption": "Stopped at تَجْرِى? Go back **2-3 words**: start again from وَٱلْفُلْكِ."
               },
               {
                 "title": "UNSOUND BEGINNING",
@@ -109,7 +109,7 @@
                 "ar": "سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ",
                 "quran": "2:6",
                 "translit": "sawāʾun ʿalayhim ʾaʾandhartahum",
-                "caption": "Stopping at عَلَيْهِمْ is not ḥarām, but resuming at ءَأَنذَرْتَهُمْ splits one sentence."
+                "caption": "The stop at عَلَيْهِمْ is not ḥarām, but going on from ءَأَنذَرْتَهُمْ cuts one sentence in two."
               }
             ]
           },
@@ -117,14 +117,14 @@
             "type": "callout",
             "tone": "warn",
             "title": "Caution: قَالَ / قَالُوا (said / they said)",
-            "text": "What follows is a quote. In 3:181, stopping at faqīrun is acceptable, but resuming at ʾinnal-lāha isolates the Jews' words: \"Allāh is poor\". Resume from **qālū** instead."
+            "text": "Next comes someone's speech. In 3:181 you may stop at faqīrun if you have to, but if you go on from ʾinnal-lāha, \"Allāh is poor\" sounds like your own claim, not the Jews' words. Go back to **qālū** instead."
           }
         ]
       },
       {
         "heading": "How the last word sounds when you stop",
         "bookPages": "37-38",
-        "note": "The stop sukūn is a **temporary sukūn** (سُكُونٌ عَارِضٌ): not an original part of the word.",
+        "note": "This sukūn is a **temporary sukūn** (سُكُونٌ عَارِضٌ): it comes with the stop and is gone when you read on.",
         "blocks": [
           {
             "type": "cards",
@@ -171,11 +171,11 @@
                     "translit": "bināʾā"
                   }
                 ],
-                "caption": "Full alif even with no alif written."
+                "caption": "Say a full alif, written or not."
               },
               {
                 "title": "TĀʾ MARBŪṬAH -> H",
-                "kicker": "ـة or ـه stops as /h/",
+                "kicker": "ـة and ـه both end as /h/",
                 "ar": "وَرَحْمَةً",
                 "quran": "46:12",
                 "translit": "wa raḥmatan",
@@ -199,16 +199,16 @@
             "type": "steps",
             "items": [
               {
-                "title": "Never end at لا",
-                "text": "Ending at 107:4 leaves a warning to those who pray."
+                "title": "Never finish at لا",
+                "text": "107:4 alone would leave a \"woe\" on people who pray."
               },
               {
-                "title": "Never end mid-sentence",
-                "text": "Finish the sentence, ideally the āyah."
+                "title": "Never finish inside a sentence",
+                "text": "Read to the end of the sentence, better still of the āyah."
               },
               {
                 "title": "Just stop",
-                "text": "The Prophet (peace be upon him) simply stopped; صَدَقَ اللّٰهُ الْعَظِيمُ at the end was never reported from him."
+                "text": "The Prophet (peace be upon him) read his last word and was silent; no report has him closing with صَدَقَ اللّٰهُ الْعَظِيمُ."
               }
             ]
           }
@@ -221,7 +221,7 @@
     "exerciseTips": [
       {
         "title": "Start check",
-        "text": "Is the first word tied to what came before (kasrah case ending, a quote after قَالُوا)? Then do not start there."
+        "text": "Does the first word hang on what came before (kasrah case ending, a quote after قَالُوا)? Then start earlier."
       },
       {
         "title": "Stop check",
@@ -236,25 +236,25 @@
       {
         "exercise": 1,
         "pages": "41",
-        "task": "Al-Fātiḥah 7: many pause at عَلَيْهِمْ and resume at غَيْرِ. Is this a sound stop / resume?",
-        "method": "Look at the word you resume with. غَيْرِ carries a kasrah case ending, so it is grammatically tied to what came before, and an Arabic sentence cannot start with it. Better: recite the last āyah in one breath.",
+        "task": "Al-Fātiḥah 7: is it sound to pause at عَلَيْهِمْ and go on from غَيْرِ, as many people do?",
+        "method": "Look at the word you go on from. غَيْرِ has a kasrah case ending, so it hangs on the words before it and cannot open an Arabic sentence. Better: one breath for the whole last āyah.",
         "example": {
           "ar": "عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ",
           "quran": "1:7",
           "translit": "ʿalayhim ghayril-maghḍūbi",
-          "note": "Not the best practice: starting at غَيْرِ begins with a kasrah word."
+          "note": "Not the best choice: غَيْرِ would open a sentence with a kasrah."
         }
       },
       {
         "exercise": 2,
         "pages": "41",
-        "task": "Al-Baqarah 76: with stop & repeat, which words will you avoid starting after? Why?",
-        "method": "Find every قَالَ / قَالُوا. What follows is a quote of a particular group; starting right after it cuts the words from their speaker. Repeat back to include قَالُوا.",
+        "task": "Al-Baqarah 76: you use stop & repeat. After which words should you not start, and why?",
+        "method": "Find every قَالَ / قَالُوا. The words after it are what certain people said; if you start there, nobody hears who said them. Go back far enough to include قَالُوا.",
         "example": {
           "ar": "قَالُوٓا۟ ءَامَنَّا",
           "quran": "2:76",
           "translit": "qālū ʾāmannā",
-          "note": "Avoid starting at ءَامَنَّا: resume from قَالُوٓا۟."
+          "note": "Do not start at ءَامَنَّا: go back to قَالُوٓا۟."
         },
         "contrast": {
           "ar": "قَالُوٓا۟ أَتُحَدِّثُونَهُم",
@@ -266,8 +266,8 @@
       {
         "exercise": 3,
         "pages": "41-42",
-        "task": "Fuṣṣilat 10 and Ash-Shuʿarāʾ 136: how do you pronounce سَوَآءً / سَوَآءٌ if you stop, and if you keep reading?",
-        "method": "Check the ending. Tanwīn fatḥ on hamzah: stop with an added alif (ā). Any other tanwīn: drop it and stop on sukūn. Keep reading: pronounce the tanwīn normally.",
+        "task": "Fuṣṣilat 10 and Ash-Shuʿarāʾ 136: say سَوَآءً / سَوَآءٌ twice, once as a stop and once reading on.",
+        "method": "Check the ending. Tanwīn fatḥ on hamzah: the stop gets an extra alif (ā). Any other tanwīn: drop it and stop on sukūn. Reading on: the tanwīn is heard.",
         "example": {
           "ar": "أَيَّامٍ سَوَآءً",
           "quran": "41:10",
@@ -278,31 +278,31 @@
           "ar": "قَالُوا۟ سَوَآءٌ",
           "quran": "26:136",
           "translit": "sawāʾ (stop) / sawāʾun (continue)",
-          "note": "Stop: سَوَآءْ, no addition."
+          "note": "Stop: سَوَآءْ, nothing extra."
         }
       },
       {
         "exercise": 4,
         "pages": "42",
-        "task": "Al-Māʾidah 6 (a long āyah): read it applying the proper stop / resume techniques.",
-        "method": "Breathe at the ج symbols (after ٱلْكَعْبَيْنِ, فَٱطَّهَّرُوا۟, مِّنْهُ). If you must stop elsewhere, stop & repeat 2-3 words. Give every stop its stop form.",
+        "task": "Al-Māʾidah 6 is long. Plan where you stop and where you go on, then read it.",
+        "method": "Breathe at the ج symbols (after ٱلْكَعْبَيْنِ, فَٱطَّهَّرُوا۟, مِّنْهُ). If you need air elsewhere, stop & repeat 2-3 words. Give every stop its stop form.",
         "example": {
           "ar": "إِلَى ٱلْكَعْبَيْنِ",
           "quran": "5:6",
           "translit": "ilal-kaʿbayn",
-          "note": "ج = permissible stop: stop as ٱلْكَعْبَيْنْ, resume from وَإِن كُنتُمْ."
+          "note": "ج = allowed stop: stop as ٱلْكَعْبَيْنْ, go on from وَإِن كُنتُمْ."
         },
         "contrast": {
           "ar": "فَلَمْ تَجِدُوا۟ مَآءً",
           "quran": "5:6",
           "translit": "falam tajidū māʾā",
-          "note": "Out of breath at مَآءً (no symbol)? Stop as مَآءَا, then repeat from فَلَمْ."
+          "note": "Out of breath at مَآءً (no symbol)? Stop as مَآءَا, then go back to فَلَمْ."
         }
       },
       {
         "exercise": "Challenge",
         "pages": "42",
-        "task": "Which āyah of Al-Baqarah is the longest in the Qurʾān? Read it with the symbols and stop / resume techniques.",
+        "task": "The Qurʾān's longest āyah is in Al-Baqarah. Which one? Read it with every symbol and stop rule you know.",
         "method": "It is Al-Baqarah 282 (the debt āyah; not in the answer key). Plan the breaths at its many symbols before you start; give each stopped word its stop form.",
         "example": {
           "ar": "إِذَا تَدَايَنتُم بِدَيْنٍ",
@@ -319,11 +319,11 @@
       "id": "ch03-c001",
       "front": {
         "ar": "",
-        "en": "What are the four actions of reciting the Qurʾān?"
+        "en": "Name the four things a reciter does, from first word to last."
       },
       "back": {
         "ar": "",
-        "en": "**Start, Pause/Stop, Resume, Discontinue** -- each must be done where the meaning stays complete."
+        "en": "**Start, Pause/Stop, Resume, Discontinue** -- with each one, make sure the meaning stays whole."
       },
       "tags": [
         "four-actions"
@@ -339,7 +339,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Starting or initiating your recitation, from the Muṣḥaf or in prayer."
+        "en": "You say the first words of a recitation, in prayer or from the Muṣḥaf."
       },
       "tags": [
         "four-actions"
@@ -355,7 +355,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Pausing **with the intent of resuming**, to take a breath or for another reason."
+        "en": "A break, for instance to breathe, **after which you go on**."
       },
       "tags": [
         "four-actions"
@@ -371,7 +371,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Continuing your recitation after having paused / stopped."
+        "en": "You pick up the recitation again after a break."
       },
       "tags": [
         "four-actions"
@@ -387,7 +387,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Ending your recitation: going to rukūʿ in prayer, or simply finishing."
+        "en": "You are done: in prayer you go to rukūʿ, outside prayer you just finish."
       },
       "tags": [
         "four-actions"
@@ -403,11 +403,11 @@
       ],
       "front": {
         "ar": "ـۙ",
-        "en": "Small لا at the end of an āyah (e.g. Al-Baqarah 219). Meaning?"
+        "en": "An āyah closes with a small لا (e.g. Al-Baqarah 219). Meaning?"
       },
       "back": {
         "ar": "",
-        "en": "**Lā**: the meaning is not yet complete and continues into the next āyah. Do **not start** reciting at the next āyah, and do not end your recitation here; a pause, then resuming with the next āyah, is fine."
+        "en": "**Lā**: the thought runs on into the next āyah. So do **not start** a recitation with that next āyah, and do not finish at this one. A breath between the two is fine."
       },
       "tags": [
         "symbol",
@@ -424,7 +424,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The tashkīl a word receives on its last letter according to its grammatical function in the sentence."
+        "en": "The vowel sign on a word's last letter that shows its role in the sentence."
       },
       "tags": [
         "case-ending"
@@ -443,7 +443,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Starting / resuming in the middle of a sentence so that it does not deliver a full meaning."
+        "en": "You begin, or go on, from a point inside a sentence, so the listener gets only a piece of the meaning."
       },
       "translit": "al-ibtidāʾ al-qabīḥ",
       "tags": [
@@ -456,11 +456,11 @@
       "id": "ch03-c029",
       "front": {
         "ar": "",
-        "en": "What does an **acceptable** stop mean?"
+        "en": "When is a stop called **acceptable**?"
       },
       "back": {
         "ar": "",
-        "en": "If you had to stop with no other choice, it will not necessarily change the meaning -- but not stopping at all is better."
+        "en": "When you could not avoid it and the meaning does not have to suffer. Reading on without a stop would still be better."
       },
       "tags": [
         "stop"
@@ -479,7 +479,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The sukūn you put on the last letter when stopping. It is not an original part of the word."
+        "en": "The sukūn that a stop puts on the last letter. When you read on, the word's own vowel is back."
       },
       "translit": "sukūn ʿāriḍ",
       "tags": [
@@ -492,11 +492,11 @@
       "id": "ch03-c048",
       "front": {
         "ar": "",
-        "en": "Poster: how strongly does each symbol call for a stop?"
+        "en": "How strongly does each symbol ask for a stop?"
       },
       "back": {
         "ar": "",
-        "en": "م 100% · قلى 70% · ج 50% · صلى 30% -- after the end of the āyah."
+        "en": "م 100% · قلى 70% · ج 50% · صلى 30%. The end of the āyah comes before all of them."
       },
       "tags": [
         "symbol",
@@ -509,11 +509,11 @@
       "id": "ch03-c006",
       "front": {
         "ar": "",
-        "en": "Why must each of the four actions be done properly?"
+        "en": "Why does it matter where you start, stop, resume and finish?"
       },
       "back": {
         "ar": "",
-        "en": "So you do not start where the meaning makes no sense, or end where it is incomplete or distorted."
+        "en": "A badly chosen place gives the listener half a thought, or even a wrong one."
       },
       "tags": [
         "four-actions"
@@ -528,11 +528,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "When may you start reciting at any point?"
+        "en": "When are you free to start in the middle of a passage?"
       },
       "back": {
         "ar": "",
-        "en": "As long as it is not connected to what came before **semantically** (meaning) or **grammatically**."
+        "en": "When neither the **meaning** nor the **grammar** ties your first word to the words before it."
       },
       "tags": [
         "start"
@@ -551,7 +551,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Always** start at the beginning of an āyah."
+        "en": "Let your first word be the **first word of an āyah**."
       },
       "tags": [
         "start"
@@ -571,7 +571,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Never** start after an āyah that ends with the لا symbol: its meaning continues into the next āyah."
+        "en": "If the āyah before closes with لا, do **not** start here: its thought is still running."
       },
       "tags": [
         "start",
@@ -591,7 +591,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Do **not** start at a word ending with a **kasrah** case ending, at the beginning or in the middle of an āyah."
+        "en": "**Kasrah** as a case ending on your first word? Do **not** start there, wherever in the āyah it stands."
       },
       "tags": [
         "start",
@@ -607,11 +607,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Your two options for pausing / stopping"
+        "en": "Where may you pause / stop? (two options)"
       },
       "back": {
         "ar": "",
-        "en": "1. At the **end of each āyah** (first priority). 2. At one of the other **stopping symbols**."
+        "en": "1. **Where an āyah ends** (always look here first). 2. At a **stopping symbol**."
       },
       "tags": [
         "stop"
@@ -626,11 +626,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Why is the end of the āyah the first choice for stopping?"
+        "en": "Why does the āyah end come before every other stopping place?"
       },
       "back": {
         "ar": "",
-        "en": "It is the **sunnah**: that is how the Prophet (peace be upon him) recited the Qurʾān."
+        "en": "It is the **sunnah**: the Prophet (peace be upon him) used to stop there."
       },
       "tags": [
         "stop"
@@ -649,7 +649,7 @@
       },
       "back": {
         "ar": "",
-        "en": "When the āyah is very long, or you run out of breath before its end. Chapter 2 symbols: م قلى ج صلى and others."
+        "en": "When a long āyah lasts longer than your breath. Chapter 2 symbols: م قلى ج صلى and others."
       },
       "tags": [
         "stop",
@@ -665,11 +665,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Your two options for resuming"
+        "en": "From where may you resume? (two options)"
       },
       "back": {
         "ar": "",
-        "en": "1. At the **beginning of the next āyah** (always works, even after لا). 2. **After any stopping symbol** (next best)."
+        "en": "1. From the **next āyah** (never wrong, not even after لا). 2. From the **word after a stopping symbol** (second choice)."
       },
       "tags": [
         "resume"
@@ -688,7 +688,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Only if you understand Arabic: stop mid-āyah (not at a symbol) and resume from **after** where you stopped, without splitting one sentence into two."
+        "en": "For readers who follow the Arabic: you stop inside an āyah where there is no symbol, then go on with the **next** word. The stop may not cut a sentence in two."
       },
       "tags": [
         "stop-continue"
@@ -707,7 +707,7 @@
       },
       "back": {
         "ar": "",
-        "en": "For any reader, for an emergency stop anywhere: when you resume, **repeat two or three words** from before you stopped."
+        "en": "For every reader, at any word where the breath runs out: go **two or three words back** and read on from there."
       },
       "tags": [
         "stop-repeat"
@@ -722,11 +722,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Why does stop & repeat keep the meaning in long āyāt?"
+        "en": "How does stop & repeat protect the meaning in long āyāt?"
       },
       "back": {
         "ar": "",
-        "en": "The repeated words overlap the stop, so the parts stay linked and the sentence still makes sense."
+        "en": "The words you say twice are a bridge: they carry the sentence over the break."
       },
       "tags": [
         "stop-repeat"
@@ -741,11 +741,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "The two rules for discontinuing (ending)"
+        "en": "Finishing (discontinue): what are the two don'ts?"
       },
       "back": {
         "ar": "",
-        "en": "1. Never end at the لا symbol. 2. Never end in the middle of a sentence."
+        "en": "1. Not at the لا symbol. 2. Not while a sentence is still open."
       },
       "tags": [
         "discontinue"
@@ -760,11 +760,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "When you stop at a word, what happens to its case ending?"
+        "en": "What does a stop do to the case ending of the word?"
       },
       "back": {
         "ar": "",
-        "en": "Normally the final vowel or tanwīn ḍamm/kasr is dropped and the last letter takes **sukūn**. Exceptions: tanwīn fatḥ on alif or hamzah gives a final **ā**; tāʾ marbūṭah stops as **/h/**."
+        "en": "As a rule the vowel, or tanwīn ḍamm/kasr, falls away and the last letter takes **sukūn**. Exceptions: tanwīn fatḥ on alif or hamzah gives a final **ā**; tāʾ marbūṭah stops as **/h/**."
       },
       "tags": [
         "stop-form"
@@ -779,11 +779,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Exception: when do you **add an alif** when stopping?"
+        "en": "Exception: which words get an **extra alif** in a stop?"
       },
       "back": {
         "ar": "",
-        "en": "When the word ends in alif or hamzah with **tanwīn fatḥ** (e.g. شُكْرًا، مَآءً): stop with a long ā, even if no alif is written."
+        "en": "Words with **tanwīn fatḥ** on a final alif or hamzah (e.g. شُكْرًا، مَآءً): you hear a long ā, also where no alif is written."
       },
       "tags": [
         "stop-form",
@@ -799,11 +799,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "How do you stop at a word ending in ـة or ـه?"
+        "en": "A word ends in ـة or ـه and you stop. What is the last sound?"
       },
       "back": {
         "ar": "",
-        "en": "Pronounce both as ـه -- the /h/ sound."
+        "en": "ـه for both of them -- an /h/."
       },
       "tags": [
         "stop-form",
@@ -820,11 +820,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Poster: no āyah end and no symbol -- what now?"
+        "en": "You need to stop, but no āyah end or symbol is near -- what now?"
       },
       "back": {
         "ar": "",
-        "en": "**Stop & repeat** 2-3 words; **stop & continue** is the advanced option (do not split sentences)."
+        "en": "**Stop & repeat** 2-3 words; **stop & continue** is for advanced readers, who can hear where a sentence ends."
       },
       "tags": [
         "poster",
@@ -885,7 +885,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No** -- it is the middle of the sentence; starting here does not convey a complete meaning."
+        "en": "**No** -- the sentence began in the āyah before; from here the listener gets only its second half."
       },
       "quran": "2:220",
       "translit": "fid-dunyā wal-ʾākhirati",
@@ -903,11 +903,11 @@
       ],
       "front": {
         "ar": "ٱللَّهِ ٱلَّذِى لَهُۥ",
-        "en": "Āyah 2 of Ibrāhīm starts here. A good place to start?"
+        "en": "Āyah 2 of Ibrāhīm opens with this word. A good place to start?"
       },
       "back": {
         "ar": "",
-        "en": "**No** -- ٱللَّهِ has a kasrah case ending, so it is grammatically tied to āyah 1. A sentence cannot start with it."
+        "en": "**No** -- ٱللَّهِ has a kasrah case ending, so its grammar hangs on āyah 1. No Arabic sentence opens that way."
       },
       "quran": "14:2",
       "translit": "allāhil-ladhī lahū",
@@ -930,7 +930,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Yes** -- pause, then continue with the next āyah. Just do **not** end your recitation here."
+        "en": "**Yes** -- take a breath, then read the next āyah. Only do **not** finish here."
       },
       "quran": "107:4",
       "translit": "fa waylul lil-muṣallīn",
@@ -952,7 +952,7 @@
       },
       "back": {
         "ar": "",
-        "en": "After تَسُؤْهُمْ, then continue from وَإِن -- the meaning is not affected."
+        "en": "After تَسُؤْهُمْ, then go on from وَإِن -- a new sentence starts there, so nothing is lost."
       },
       "quran": "3:120",
       "translit": "tasuʾhum wa ʾin tuṣibkum",
@@ -973,7 +973,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No** -- the whole āyah is one sentence: an unsound beginning. Stopping itself is not ḥarām; starting right after is the problem."
+        "en": "**No** -- one sentence runs through the whole āyah, so this is an unsound beginning. The stop is not ḥarām; the place you go on from is the mistake."
       },
       "quran": "2:6",
       "translit": "sawāʾun ʿalayhim ʾaʾandhartahum",
@@ -990,11 +990,11 @@
       ],
       "front": {
         "ar": "وَٱلْفُلْكِ ٱلَّتِى تَجْرِى",
-        "en": "Stop & repeat: your first stop was at تَجْرِى. Where do you resume?"
+        "en": "Stop & repeat: you ran out of breath at تَجْرِى. Where do you resume?"
       },
       "back": {
         "ar": "",
-        "en": "From **وَٱلْفُلْكِ** -- repeat 2-3 words so the sentence links to what you already read."
+        "en": "From **وَٱلْفُلْكِ** -- 2-3 words back, so the sentence holds together."
       },
       "quran": "2:164",
       "translit": "wal-fulkil-latī tajrī",
@@ -1012,11 +1012,11 @@
       ],
       "front": {
         "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
-        "en": "Why never **end** your recitation after this āyah?"
+        "en": "Why should this āyah never be your last one?"
       },
       "back": {
         "ar": "",
-        "en": "It ends with لا: you would conclude with a warning to those who pray -- not the intended meaning."
+        "en": "It closes with لا: your listeners would be left with a \"woe\" on people who pray, and not hear which people are meant."
       },
       "quran": "107:4",
       "translit": "fa waylul lil-muṣallīn",
@@ -1038,7 +1038,7 @@
       },
       "back": {
         "ar": "",
-        "en": "ٱلرَّسُولْ (ar-rasūl) -- the kasrah turns into sukūn."
+        "en": "ٱلرَّسُولْ (ar-rasūl) -- sukūn takes the place of the kasrah."
       },
       "quran": "29:18",
       "translit": "ar-rasūli",
@@ -1055,7 +1055,7 @@
       ],
       "front": {
         "ar": "ٱلرَّسُولِ إِلَّا ٱلْبَلَٰغُ ٱلْمُبِينُ",
-        "en": "You read on and stop at the end of the āyah. How do ٱلرَّسُولِ and ٱلْمُبِينُ sound?"
+        "en": "You do not stop until the āyah is over. How do ٱلرَّسُولِ and ٱلْمُبِينُ sound?"
       },
       "back": {
         "ar": "",
@@ -1165,7 +1165,7 @@
       },
       "back": {
         "ar": "",
-        "en": "بِنَآءَا (bināʾā) -- tanwīn fatḥ always gives a full alif when stopping. Reading on: bināʾan."
+        "en": "بِنَآءَا (bināʾā) -- a stop on tanwīn fatḥ has a full alif, written or not. Reading on: bināʾan."
       },
       "quran": "40:64",
       "translit": "bināʾan",
@@ -1209,7 +1209,7 @@
       },
       "back": {
         "ar": "",
-        "en": "وَرَحْمَهْ (wa raḥmah) -- with /h/ as the last letter."
+        "en": "وَرَحْمَهْ (wa raḥmah) -- the last sound is /h/."
       },
       "quran": "46:12",
       "translit": "wa raḥmatan",
@@ -1231,7 +1231,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Stop: قَبْلِهْ (qablih), kasrah -> sukūn. Reading on: the kasrah is pronounced normally (qablihī)."
+        "en": "Stop: قَبْلِهْ (qablih), kasrah -> sukūn. Reading on: the kasrah is heard (qablihī)."
       },
       "quran": "46:12",
       "translit": "wa min qablihī",
@@ -1248,11 +1248,11 @@
       ],
       "front": {
         "ar": "عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ",
-        "en": "Task 1: pause at عَلَيْهِمْ, resume at غَيْرِ -- sound?"
+        "en": "Task 1: a pause at عَلَيْهِمْ, then on from غَيْرِ -- sound?"
       },
       "back": {
         "ar": "",
-        "en": "Not the best practice: غَيْرِ has a kasrah case ending, so you would start a sentence with it. Recite the last āyah in one go."
+        "en": "Not the best choice: غَيْرِ has a kasrah case ending, and no sentence opens with that. Read the last āyah in one breath."
       },
       "quran": "1:7",
       "translit": "ʿalayhim ghayril-maghḍūbi",
@@ -1274,7 +1274,7 @@
       },
       "back": {
         "ar": "",
-        "en": "سَوَآءَا (sawāʾā) -- tanwīn fatḥ on hamzah: add alif."
+        "en": "سَوَآءَا (sawāʾā) -- tanwīn fatḥ on hamzah: an extra alif."
       },
       "quran": "41:10",
       "translit": "sawāʾan",
@@ -1296,7 +1296,7 @@
       },
       "back": {
         "ar": "",
-        "en": "سَوَآءْ (sawāʾ) -- no tanwīn fatḥ, so no addition: just drop the tanwīn."
+        "en": "سَوَآءْ (sawāʾ) -- tanwīn ḍamm: it falls away and nothing is added."
       },
       "quran": "26:136",
       "translit": "sawāʾun",
@@ -1424,7 +1424,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Start: no** (beginner rule 2). **Resume after a pause: yes** -- the next āyah always works."
+        "en": "**Start: no** (beginner rule 2). **Resume after a pause: yes** -- the next āyah is never a wrong place to go on."
       },
       "tags": [
         "start",
@@ -1445,7 +1445,7 @@
       },
       "back": {
         "ar": "",
-        "en": "What follows is a **quote** Allāh tells us about. Do not isolate it, or it delivers a corrupt meaning."
+        "en": "It introduces a **quote**. Heard without its speaker, the quote can sound like a false statement."
       },
       "tags": [
         "qalu",
@@ -1465,7 +1465,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Not at إِنَّ -- it isolates the Jews' quote (\"Allāh is poor\"). Stopping at فَقِيرٌ is acceptable; resume from **قَالُوٓا۟**."
+        "en": "Not at إِنَّ -- then \"Allāh is poor\" loses its speakers (the Jews it quotes). Stopping at فَقِيرٌ is acceptable; go back to **قَالُوٓا۟**."
       },
       "quran": "3:181",
       "translit": "qālū ʾinnallāha faqīrun",
@@ -1483,11 +1483,11 @@
       ],
       "front": {
         "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ",
-        "en": "Is it always bad to start after قَالُوٓا۟, as here?"
+        "en": "Is it wrong every time to start after قَالُوٓا۟, as here?"
       },
       "back": {
         "ar": "",
-        "en": "Not always -- here the meaning stays sound. But if you do not understand Arabic yet, avoid starting after قَالُوا."
+        "en": "No, here the words are true on their own. But without Arabic you cannot judge that, so keep away from starting after قَالُوا."
       },
       "quran": "2:156",
       "translit": "qālū ʾinnā lillāhi",
@@ -1508,7 +1508,7 @@
       },
       "back": {
         "ar": "",
-        "en": "It was never reported that the Prophet (peace be upon him) ended with it; when he wanted to end, he simply stopped reciting."
+        "en": "No report says that the Prophet (peace be upon him) closed with these words. He read his last āyah and was silent."
       },
       "translit": "ṣadaqallāhul-ʿaẓīm",
       "tags": [
@@ -1522,7 +1522,7 @@
     {
       "id": "ch03-q001",
       "prompt": {
-        "en": "Which action is ending your recitation, e.g. to go to rukūʿ?",
+        "en": "You are done and go to rukūʿ. Which action is that?",
         "ar": ""
       },
       "options": [
@@ -1540,14 +1540,14 @@
         }
       ],
       "correct": 3,
-      "explanation": "Discontinue = ending; a pause is made with the intent of resuming.",
+      "explanation": "Discontinue = finishing; after a pause you go on.",
       "step": 1,
       "source": "p. 32"
     },
     {
       "id": "ch03-q002",
       "prompt": {
-        "en": "You stop to take a breath, intending to carry on. Which action is this?",
+        "en": "You need air and will read on in a moment. Which action is this?",
         "ar": ""
       },
       "options": [
@@ -1565,7 +1565,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Pause / Stop is done with the intent of resuming.",
+      "explanation": "In a Pause / Stop you know that you will go on.",
       "step": 1,
       "source": "p. 32"
     },
@@ -1580,10 +1580,10 @@
       },
       "options": [
         {
-          "en": "Starting in the middle of a sentence so it lacks a full meaning"
+          "en": "Starting or going on from inside a sentence, so that only part of the meaning is heard"
         },
         {
-          "en": "Ending your recitation at لا"
+          "en": "Finishing your recitation at لا"
         },
         {
           "en": "Stopping without a symbol"
@@ -1593,7 +1593,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Margin definition: starting / resuming mid-sentence without a full meaning.",
+      "explanation": "\"Unsound\" = you begin inside a sentence and part of the meaning is missing.",
       "step": 1,
       "source": "p. 34"
     },
@@ -1605,7 +1605,7 @@
       },
       "options": [
         {
-          "en": "Allowed if you had no choice; not stopping is better"
+          "en": "You could not avoid it; reading on would be better"
         },
         {
           "en": "The best place to stop"
@@ -1618,7 +1618,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Acceptable = will not necessarily change the meaning, but not stopping at all is the better option.",
+      "explanation": "Acceptable = the meaning does not have to suffer, but it is still second best to reading on.",
       "step": 1,
       "source": "p. 36"
     },
@@ -1628,7 +1628,7 @@
         "stop-sukun"
       ],
       "prompt": {
-        "en": "What is the sukūn added when stopping called?",
+        "en": "A stop puts a sukūn on the last letter. What is it called?",
         "ar": ""
       },
       "options": [
@@ -1643,7 +1643,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "It is temporary: not an original part of the word.",
+      "explanation": "It lasts only while you stop; read on and the vowel is back.",
       "step": 1,
       "source": "p. 37"
     },
@@ -1653,12 +1653,12 @@
         "ayah-end-stop"
       ],
       "prompt": {
-        "en": "What is your first priority for stopping?",
+        "en": "Where should you look first for a place to stop?",
         "ar": ""
       },
       "options": [
         {
-          "en": "The end of each āyah"
+          "en": "Where the āyah ends"
         },
         {
           "en": "Any ج symbol"
@@ -1671,7 +1671,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Stopping at each āyah end is the sunnah, how the Prophet (peace be upon him) recited.",
+      "explanation": "The Prophet (peace be upon him) stopped where an āyah ended, so doing the same is sunnah.",
       "step": 2,
       "source": "p. 33"
     },
@@ -1681,7 +1681,7 @@
         "ayah-end-stop"
       ],
       "prompt": {
-        "en": "The āyah is very long and you run out of breath. What is the next best stopping place?",
+        "en": "Your breath will not last to the end of a long āyah. Where do you look next for a stop?",
         "ar": ""
       },
       "options": [
@@ -1699,7 +1699,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "After the āyah end, the stopping symbols are your next best option.",
+      "explanation": "First the āyah end, then the stopping symbols.",
       "step": 2,
       "source": "p. 33"
     },
@@ -1709,15 +1709,15 @@
         "resume"
       ],
       "prompt": {
-        "en": "After stopping at the end of an āyah, what is the book's first option for resuming?",
+        "en": "You stopped where an āyah ends. From where does the book tell you to resume first of all?",
         "ar": ""
       },
       "options": [
         {
-          "en": "The beginning of the next āyah"
+          "en": "The first word of the next āyah"
         },
         {
-          "en": "The word right after where you stopped"
+          "en": "The word on which you stopped"
         },
         {
           "en": "Any word with a kasrah ending"
@@ -1727,7 +1727,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Resuming at the next āyah always works, even if the previous āyah ended with لا.",
+      "explanation": "The next āyah is never a wrong place to go on, not even after لا.",
       "step": 2,
       "source": "p. 34"
     },
@@ -1742,7 +1742,7 @@
       },
       "options": [
         {
-          "en": "Only readers who understand Arabic and follow the meaning"
+          "en": "Only readers who can follow the Arabic as they read"
         },
         {
           "en": "Every reader"
@@ -1755,7 +1755,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Stop & continue needs you to know where a sentence ends; otherwise use stop & repeat.",
+      "explanation": "You must hear where a sentence ends. If you cannot, use stop & repeat.",
       "step": 2,
       "source": "p. 34"
     },
@@ -1765,12 +1765,12 @@
         "stop-and-repeat"
       ],
       "prompt": {
-        "en": "In stop & repeat, how much do you repeat when you resume?",
+        "en": "Stop & repeat: how far back do you go when you resume?",
         "ar": ""
       },
       "options": [
         {
-          "en": "Two or three words from before the stop"
+          "en": "Two or three words back"
         },
         {
           "en": "Only the word you stopped on"
@@ -1783,7 +1783,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Repeat 2-3 words so the sentence links to what you already read.",
+      "explanation": "Going back 2-3 words carries the sentence over the break.",
       "step": 2,
       "source": "p. 35"
     },
@@ -1793,7 +1793,7 @@
         "stop-and-repeat"
       ],
       "prompt": {
-        "en": "Which method works even if you do not understand Arabic?",
+        "en": "Which method is safe for a reader who knows no Arabic?",
         "ar": ""
       },
       "options": [
@@ -1811,7 +1811,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Stop & repeat works for every reader; stop & continue needs understanding.",
+      "explanation": "Stop & repeat is safe for everyone; stop & continue is for those who follow the meaning.",
       "step": 2,
       "source": "p. 35"
     },
@@ -1839,7 +1839,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Every case ending turns into sukūn at a stop (exceptions: tanwīn fatḥ, ـة).",
+      "explanation": "In a stop the case ending gives way to sukūn (exceptions: tanwīn fatḥ, ـة).",
       "step": 2,
       "source": "pp. 37-38"
     },
@@ -1849,7 +1849,7 @@
         "waqf-lazim"
       ],
       "prompt": {
-        "en": "Poster: which symbol calls for a stop 100% of the time?",
+        "en": "Which symbol asks for a stop 100% of the time?",
         "ar": ""
       },
       "options": [
@@ -1877,7 +1877,7 @@
         "sila"
       ],
       "prompt": {
-        "en": "Poster: which symbol is only a 30% stop (continuing is better)?",
+        "en": "Which symbol is only a 30% stop (reading on is better)?",
         "ar": ""
       },
       "options": [
@@ -1912,7 +1912,7 @@
       "quran": "2:220",
       "options": [
         {
-          "en": "No -- the meaning continues from āyah 219"
+          "en": "No -- āyah 219 has not finished its thought"
         },
         {
           "en": "Yes -- every āyah start is a sound start"
@@ -1925,7 +1925,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Never start after an āyah ending with لا: this is the middle of the sentence.",
+      "explanation": "The لا before it says that the sentence runs on, so this āyah is no place to start.",
       "step": 3,
       "source": "p. 32"
     },
@@ -1941,7 +1941,7 @@
       "quran": "14:2",
       "options": [
         {
-          "en": "The word has a kasrah case ending, so it is tied to āyah 1"
+          "en": "The word has a kasrah case ending, so it hangs on āyah 1"
         },
         {
           "en": "Āyah 1 ends with لا"
@@ -1954,7 +1954,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "A sentence cannot begin with a kasrah case ending; the word belongs grammatically to āyah 1.",
+      "explanation": "No sentence opens with a kasrah case ending; the grammar of this word goes back to āyah 1.",
       "step": 3,
       "source": "p. 33"
     },
@@ -1971,20 +1971,20 @@
       "quran": "107:4",
       "options": [
         {
-          "en": "Pause, then continue with the next āyah"
+          "en": "Take a breath, then read the next āyah"
         },
         {
-          "en": "End your recitation here"
+          "en": "Finish your recitation here"
         },
         {
-          "en": "Nothing -- pausing here is forbidden"
+          "en": "Nothing -- even a breath is forbidden here"
         },
         {
           "en": "Go to rukūʿ here"
         }
       ],
       "correct": 0,
-      "explanation": "You may pause at an āyah end with لا as long as you do not discontinue there.",
+      "explanation": "لا at an āyah end leaves room for a breath, but not for finishing.",
       "step": 3,
       "source": "p. 33"
     },
@@ -1994,13 +1994,13 @@
         "stop-and-continue"
       ],
       "prompt": {
-        "en": "Stop after تَسُؤْهُمْ and continue from وَإِن: is this a proper stop & continue?",
+        "en": "Stop after تَسُؤْهُمْ and go on from وَإِن: is this a proper stop & continue?",
         "ar": "إِن تَمْسَسْكُمْ حَسَنَةٌ تَسُؤْهُمْ"
       },
       "quran": "3:120",
       "options": [
         {
-          "en": "Yes -- the sentence is complete; the meaning is not affected"
+          "en": "Yes -- a sentence ends there and a new one begins"
         },
         {
           "en": "No -- you must repeat 2-3 words"
@@ -2010,7 +2010,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The book's model of a proper stop & continue: no sentence is split.",
+      "explanation": "A good stop & continue: both sentences stay whole.",
       "step": 3,
       "source": "p. 34"
     },
@@ -2039,7 +2039,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The whole āyah is one sentence; starting right after عَلَيْهِمْ distorts the message.",
+      "explanation": "One sentence runs through the whole āyah; going on after عَلَيْهِمْ gives only its second half.",
       "step": 3,
       "source": "p. 34"
     },
@@ -2049,7 +2049,7 @@
         "stop-and-repeat"
       ],
       "prompt": {
-        "en": "In the book's illustrated stop & repeat example you stop at تَجْرِى. Which word begins the suggested 2-3-word repeat?",
+        "en": "The book shows a stop & repeat with the stop at تَجْرِى. From which word does it read again (2-3 words)?",
         "ar": "وَٱلْفُلْكِ ٱلَّتِى تَجْرِى"
       },
       "quran": "2:164",
@@ -2068,7 +2068,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The book's model: stop at تَجْرِى, resume from وَٱلْفُلْكِ (2-3 words back).",
+      "explanation": "Stop at تَجْرِى, then read again from وَٱلْفُلْكِ (2-3 words back).",
       "step": 3,
       "source": "p. 35"
     },
@@ -2079,13 +2079,13 @@
         "la-no-end"
       ],
       "prompt": {
-        "en": "Why must you not END your recitation after this āyah?",
+        "en": "Why is it wrong to FINISH your recitation after this āyah?",
         "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ"
       },
       "quran": "107:4",
       "options": [
         {
-          "en": "You would end with a warning to those who pray"
+          "en": "It leaves a \"woe\" on people who pray"
         },
         {
           "en": "لا means a mandatory stop"
@@ -2094,11 +2094,11 @@
           "en": "The last word has a kasrah ending"
         },
         {
-          "en": "Because pausing at the end of each āyah is forbidden"
+          "en": "Because even a breath at an āyah end is forbidden"
         }
       ],
       "correct": 0,
-      "explanation": "Never end at لا: the meaning continues into āyah 5.",
+      "explanation": "Never finish at لا: only āyah 5 completes the thought.",
       "step": 3,
       "source": "p. 37"
     },
@@ -2127,7 +2127,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The kasrah turns into a temporary sukūn.",
+      "explanation": "The kasrah gives way to a temporary sukūn.",
       "step": 3,
       "source": "p. 37"
     },
@@ -2214,7 +2214,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Tanwīn fatḥ always gives a full alif when stopping, even with no alif written.",
+      "explanation": "A stop on tanwīn fatḥ has a full alif, also where none is written.",
       "step": 3,
       "source": "p. 38"
     },
@@ -2224,7 +2224,7 @@
         "stop-tanwin-fath"
       ],
       "prompt": {
-        "en": "If you keep on reading (no stop), how is this word pronounced?",
+        "en": "You read on without a stop. How does this word sound?",
         "ar": "أَعْدَآءً"
       },
       "quran": "46:6",
@@ -2240,7 +2240,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Without a stop the tanwīn is pronounced normally; aʿdāʾā is the stop form.",
+      "explanation": "Without a stop the tanwīn is heard; aʿdāʾā is the stop form.",
       "step": 3,
       "source": "p. 38"
     },
@@ -2298,7 +2298,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Stopping turns the kasrah into sukūn; reading on, it is pronounced normally.",
+      "explanation": "The stop turns the kasrah into sukūn; you hear it again when you read on.",
       "step": 3,
       "source": "p. 38"
     },
@@ -2308,13 +2308,13 @@
         "start"
       ],
       "prompt": {
-        "en": "Task 1: many pause at عَلَيْهِمْ and resume at غَيْرِ. Is this sound?",
+        "en": "Task 1: a pause at عَلَيْهِمْ, then on from غَيْرِ. Is this sound?",
         "ar": "عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ"
       },
       "quran": "1:7",
       "options": [
         {
-          "en": "Not the best practice: غَيْرِ has a kasrah case ending"
+          "en": "Not the best choice: غَيْرِ has a kasrah case ending"
         },
         {
           "en": "Sound: it is a stop & continue"
@@ -2327,7 +2327,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Answer key: you would start a sentence with a kasrah word; recite the last āyah in one go.",
+      "explanation": "You would open a sentence with a kasrah case ending. Better: the whole last āyah in one breath.",
       "step": 3,
       "source": "p. 176"
     },
@@ -2356,7 +2356,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Answer key: tanwīn fatḥ -> add alif after the hamzah.",
+      "explanation": "Tanwīn fatḥ -> an extra alif after the hamzah.",
       "step": 3,
       "source": "p. 176"
     },
@@ -2385,7 +2385,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Answer key: no tanwīn fatḥ, no addition -- pronounce it without the tanwīn.",
+      "explanation": "This is tanwīn ḍamm: it falls away in the stop and nothing is added.",
       "step": 3,
       "source": "p. 176"
     },
@@ -2429,7 +2429,7 @@
       },
       "options": [
         {
-          "en": "No -- the problem is starting right after it"
+          "en": "No -- the mistake is to go on right after it"
         },
         {
           "en": "Yes -- stopping there is prohibited"
@@ -2442,7 +2442,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The book: stopping there is not ḥarām; resuming right after it is an unsound beginning.",
+      "explanation": "The stop is not ḥarām; going on from the next word is an unsound beginning.",
       "step": 4,
       "source": "p. 34"
     },
@@ -2452,7 +2452,7 @@
         "stop-and-repeat"
       ],
       "prompt": {
-        "en": "You must stop at فَقِيرٌ in this āyah. Where should you resume?",
+        "en": "Your breath ends at فَقِيرٌ in this āyah. From where do you resume?",
         "ar": "قَالُوٓا۟ إِنَّ ٱللَّهَ فَقِيرٌ"
       },
       "quran": "3:181",
@@ -2468,7 +2468,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Resuming at إِنَّ isolates the quote \"Allāh is poor\"; go back to قَالُوٓا۟.",
+      "explanation": "If you go on from إِنَّ, \"Allāh is poor\" has lost its speakers; go back to قَالُوٓا۟.",
       "step": 4,
       "source": "p. 36"
     },
@@ -2483,7 +2483,7 @@
       },
       "options": [
         {
-          "en": "What follows is a quote; isolating it can corrupt the meaning"
+          "en": "Someone's speech follows; without the speaker the meaning can go wrong"
         },
         {
           "en": "قَالُوا always carries a لا symbol"
@@ -2496,7 +2496,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The words after قَالُوا are someone's statement that Allāh reports.",
+      "explanation": "Allāh reports what others said. قَالُوا tells the listener whose words they are.",
       "step": 4,
       "source": "p. 36"
     },
@@ -2506,13 +2506,13 @@
         "stop-and-repeat"
       ],
       "prompt": {
-        "en": "Starting after قَالُوٓا۟ in 2:156: what does the book say?",
+        "en": "Starting after قَالُوٓا۟ in 2:156: is that a problem?",
         "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ"
       },
       "quran": "2:156",
       "options": [
         {
-          "en": "Not unsound here, but beginners should still avoid it"
+          "en": "Not here, but beginners should still keep away from it"
         },
         {
           "en": "Always corrupts the meaning"
@@ -2525,7 +2525,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Some instances stay sound, but if you do not understand Arabic, avoid starting after قَالُوا.",
+      "explanation": "The words here are true on their own. Without Arabic you cannot judge that, so do not start after قَالُوا.",
       "step": 4,
       "source": "p. 36"
     },
@@ -2535,12 +2535,12 @@
         "discontinue"
       ],
       "prompt": {
-        "en": "Ending recitation with صَدَقَ اللّٰهُ الْعَظِيمُ:",
+        "en": "Closing a recitation with صَدَقَ اللّٰهُ الْعَظِيمُ:",
         "ar": ""
       },
       "options": [
         {
-          "en": "Never reported from the Prophet (peace be upon him); he simply stopped"
+          "en": "No report has the Prophet (peace be upon him) doing it; he read his last word and was silent"
         },
         {
           "en": "A sunnah of the Prophet (peace be upon him)"
@@ -2553,7 +2553,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Did-you-know box, p. 37.",
+      "explanation": "See p. 37: no such report about him exists.",
       "step": 4,
       "source": "p. 37"
     },
@@ -2563,7 +2563,7 @@
         "stop-and-repeat"
       ],
       "prompt": {
-        "en": "Task 2: in this āyah, after which word should you avoid starting?",
+        "en": "Task 2: after which word in this āyah should you not start?",
         "ar": "قَالُوٓا۟ ءَامَنَّا"
       },
       "quran": "2:76",
@@ -2582,7 +2582,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Answer key: starting at ءَامَنَّا takes the words out of their context -- they were said by a certain group.",
+      "explanation": "If you start at ءَامَنَّا, the listener does not hear that these are the words of certain people.",
       "step": 4,
       "source": "p. 176"
     },
@@ -2640,7 +2640,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Going on from the next word is stop & continue, only for those who follow the meaning.",
+      "explanation": "Going on from the next word is stop & continue, only for those who follow the Arabic.",
       "source": "pp. 34-35"
     }
   ],
@@ -2657,20 +2657,20 @@
       "prompt": "The āyah before this one (2:219) ends with the Lā symbol. Can you START your recitation at the highlighted word?",
       "options": [
         {
-          "en": "No -- the meaning continues from the previous āyah"
+          "en": "No -- the āyah before has not finished its thought"
         },
         {
-          "en": "Yes -- every āyah start is a sound place to start"
+          "en": "Yes -- the first word of an āyah is always a sound start"
         },
         {
           "en": "No -- the word has a kasrah case ending"
         },
         {
-          "en": "Yes -- the Lā symbol only forbids ending there, not starting after it"
+          "en": "Yes -- the Lā symbol only forbids finishing there, not starting after it"
         }
       ],
       "correct": 0,
-      "explanation": "Never start after an āyah ending with Lā: āyah 220 is the middle of the sentence.",
+      "explanation": "The Lā before it says that the sentence runs on, so āyah 220 is no place to start.",
       "source": "p. 32",
       "step": 3
     },
@@ -2685,10 +2685,10 @@
       "prompt": "The highlighted word begins āyah 2. Is it a sound place to START your recitation?",
       "options": [
         {
-          "en": "No -- it has a kasrah case ending, so it is tied to āyah 1"
+          "en": "No -- it has a kasrah case ending, so it hangs on āyah 1"
         },
         {
-          "en": "Yes -- every āyah start is a sound place to start"
+          "en": "Yes -- the first word of an āyah is always a sound start"
         },
         {
           "en": "No -- the previous āyah ends with the Lā symbol"
@@ -2698,7 +2698,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "A sentence cannot start with a kasrah case ending; ٱللَّهِ belongs grammatically to āyah 1.",
+      "explanation": "No sentence opens with a kasrah case ending; the grammar of ٱللَّهِ goes back to āyah 1.",
       "source": "p. 33",
       "step": 3
     },
@@ -2713,7 +2713,7 @@
       "prompt": "You stopped at the word before the highlighted word (no symbol there) and resume right at the highlighted word, repeating nothing. Is this sound?",
       "options": [
         {
-          "en": "No -- an unsound beginning: the whole āyah is one sentence"
+          "en": "No -- an unsound beginning: one sentence runs through the whole āyah"
         },
         {
           "en": "Yes -- a proper stop & continue"
@@ -2726,7 +2726,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The āyah is one sentence; starting right after عَلَيْهِمْ is an unsound beginning (the stop itself is not ḥarām).",
+      "explanation": "It is all one sentence, so going on after عَلَيْهِمْ is an unsound beginning (the stop itself is not ḥarām).",
       "source": "p. 34",
       "step": 3
     },
@@ -2741,7 +2741,7 @@
       "prompt": "You stopped at فَقِيرٌ and must go back to repeat a few words. Is the highlighted word a sound place to resume from?",
       "options": [
         {
-          "en": "No -- it isolates the quote after \"they said\"; resume from qālū"
+          "en": "No -- the quote loses its \"they said\"; go back to qālū"
         },
         {
           "en": "Yes -- it repeats two or three words, as stop & repeat requires"
@@ -2754,7 +2754,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Words after قَالُوٓا۟ are a quote; starting at إِنَّ gives \"Allāh is poor\" as if said by Allāh.",
+      "explanation": "What follows قَالُوٓا۟ is a quote; from إِنَّ on, \"Allāh is poor\" would sound like Allāh's own statement.",
       "source": "p. 36",
       "step": 3
     },
@@ -2767,23 +2767,23 @@
       "quran": "107:4",
       "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
       "word": "لِّلْمُصَلِّينَ",
-      "prompt": "This āyah ends with the Lā symbol. May you END (discontinue) your recitation at the highlighted word?",
+      "prompt": "This āyah ends with the Lā symbol. May you FINISH (discontinue) your recitation at the highlighted word?",
       "options": [
         {
-          "en": "No -- you may pause here and go on, but never end here"
+          "en": "No -- you may breathe here and go on, but not finish here"
         },
         {
-          "en": "Yes -- every āyah end is a sound place to end"
+          "en": "Yes -- every āyah end is a sound place to finish"
         },
         {
-          "en": "No -- you may not even pause here"
+          "en": "No -- not even a breath is allowed here"
         },
         {
           "en": "Yes -- but only outside prayer"
         }
       ],
       "correct": 0,
-      "explanation": "Never end at Lā: you would close with a warning to those who pray. Pausing and going on is fine.",
+      "explanation": "Never finish at Lā: a \"woe\" on people who pray would be your last word. A breath is fine.",
       "source": "p. 37",
       "step": 3
     },
@@ -2795,7 +2795,7 @@
       "quran": "29:18",
       "ar": "وَإِن تُكَذِّبُوا۟ فَقَدْ كَذَّبَ أُمَمٌ مِّن قَبْلِكُمْ ۖ وَمَا عَلَى ٱلرَّسُولِ إِلَّا ٱلْبَلَٰغُ ٱلْمُبِينُ",
       "word": "ٱلرَّسُولِ",
-      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "prompt": "You stop at the highlighted word. How does it sound?",
       "options": [
         {
           "en": "ar-rasūl"
@@ -2811,7 +2811,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "At a stop the kasrah case ending turns into a temporary sukūn: ٱلرَّسُولْ.",
+      "explanation": "In a stop the kasrah case ending gives way to a temporary sukūn: ٱلرَّسُولْ.",
       "source": "p. 37",
       "step": 3
     },
@@ -2823,7 +2823,7 @@
       "quran": "2:25",
       "ar": "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ جَنَّٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ",
       "word": "جَنَّٰتٍ",
-      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "prompt": "You stop at the highlighted word. How does it sound?",
       "options": [
         {
           "en": "jannāt"
@@ -2851,7 +2851,7 @@
       "quran": "2:15",
       "ar": "ٱللَّهُ يَسْتَهْزِئُ بِهِمْ وَيَمُدُّهُمْ فِى طُغْيَٰنِهِمْ يَعْمَهُونَ",
       "word": "يَسْتَهْزِئُ",
-      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "prompt": "You stop at the highlighted word. How does it sound?",
       "options": [
         {
           "en": "yastahziʾ"
@@ -2879,7 +2879,7 @@
       "quran": "2:29",
       "ar": "هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًا ثُمَّ ٱسْتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبْعَ سَمَٰوَٰتٍ ۚ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
       "word": "عَلِيمٌ",
-      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "prompt": "You stop at the highlighted word. How does it sound?",
       "options": [
         {
           "en": "ʿalīm"
@@ -2907,7 +2907,7 @@
       "quran": "40:64",
       "ar": "ٱللَّهُ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ قَرَارًا وَٱلسَّمَآءَ بِنَآءً وَصَوَّرَكُمْ فَأَحْسَنَ صُوَرَكُمْ وَرَزَقَكُم مِّنَ ٱلطَّيِّبَٰتِ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ ۖ فَتَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ",
       "word": "قَرَارًا",
-      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "prompt": "You stop at the highlighted word. How does it sound?",
       "options": [
         {
           "en": "qarārā"
@@ -2935,7 +2935,7 @@
       "quran": "46:12",
       "ar": "وَمِن قَبْلِهِۦ كِتَٰبُ مُوسَىٰٓ إِمَامًا وَرَحْمَةً ۚ وَهَٰذَا كِتَٰبٌ مُّصَدِّقٌ لِّسَانًا عَرَبِيًّا لِّيُنذِرَ ٱلَّذِينَ ظَلَمُوا۟ وَبُشْرَىٰ لِلْمُحْسِنِينَ",
       "word": "قَبْلِهِۦ",
-      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "prompt": "You stop at the highlighted word. How does it sound?",
       "options": [
         {
           "en": "qablih"
@@ -2951,7 +2951,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "At a stop the kasrah on the last letter turns into sukūn: قَبْلِهْ. Reading on, it is pronounced normally.",
+      "explanation": "In a stop the kasrah on the last letter gives way to sukūn: قَبْلِهْ. When you read on, you hear it.",
       "source": "p. 38",
       "step": 3
     },
@@ -2963,10 +2963,10 @@
       "quran": "1:7",
       "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
       "word": "غَيْرِ",
-      "prompt": "Many learners pause at the word before the highlighted word and resume at the highlighted word. Is this a sound resume?",
+      "prompt": "A common habit is to pause just before the highlighted word and then go on from it. Is that a sound resume?",
       "options": [
         {
-          "en": "Not the best practice -- it has a kasrah case ending, so no sentence can start with it"
+          "en": "Not the best choice -- it has a kasrah case ending, and no sentence opens with that"
         },
         {
           "en": "Yes -- a proper stop & continue"
@@ -2979,7 +2979,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "غَيْرِ has a kasrah case ending: starting a sentence with it cannot happen in Arabic. Recite the āyah in one go.",
+      "explanation": "غَيْرِ has a kasrah case ending, so it cannot open an Arabic sentence. Read the āyah in one breath.",
       "source": "p. 33",
       "step": 4
     },
@@ -2994,10 +2994,10 @@
       "prompt": "You paused at the end of āyah 4, which ends with the Lā symbol. May you RESUME at the highlighted word?",
       "options": [
         {
-          "en": "Yes -- resuming at the next āyah always works, even after Lā"
+          "en": "Yes -- the next āyah is always a sound place to go on, also after Lā"
         },
         {
-          "en": "No -- never start after an āyah with the Lā symbol"
+          "en": "No -- an āyah that follows the Lā symbol is no place to start"
         },
         {
           "en": "No -- you must first go back and repeat two or three words"
@@ -3007,7 +3007,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Starting after Lā is avoided, but after a pause, resuming at the next āyah is always acceptable.",
+      "explanation": "Do not start a recitation after Lā. After a pause it is different: the next āyah is always a sound place to go on.",
       "source": "p. 34",
       "step": 4
     },
@@ -3022,20 +3022,20 @@
       "prompt": "You understand Arabic and stop at the word before the highlighted word (no symbol there). Can you continue from the highlighted word without repeating?",
       "options": [
         {
-          "en": "Yes -- a proper stop & continue: the first sentence is complete"
+          "en": "Yes -- a proper stop & continue: a new sentence begins here"
         },
         {
-          "en": "No -- without a symbol you must always repeat two or three words"
+          "en": "No -- without a symbol you must always go back two or three words"
         },
         {
-          "en": "No -- an unsound beginning: it splits one sentence"
+          "en": "No -- an unsound beginning: it cuts one sentence in two"
         },
         {
-          "en": "No -- you may only resume at the beginning of an āyah"
+          "en": "No -- only the first word of an āyah is a sound place to go on"
         }
       ],
       "correct": 0,
-      "explanation": "The book's model stop & continue: stop after تَسُؤْهُمْ, continue from وَإِن; no sentence is split.",
+      "explanation": "A good stop & continue: stop after تَسُؤْهُمْ, go on from وَإِن; both sentences stay whole.",
       "source": "p. 34",
       "step": 4
     },
@@ -3047,7 +3047,7 @@
       "quran": "29:18",
       "ar": "وَإِن تُكَذِّبُوا۟ فَقَدْ كَذَّبَ أُمَمٌ مِّن قَبْلِكُمْ ۖ وَمَا عَلَى ٱلرَّسُولِ إِلَّا ٱلْبَلَٰغُ ٱلْمُبِينُ",
       "word": "ٱلرَّسُولِ",
-      "prompt": "Reading on without stopping at the highlighted word, you stop only at the end of the āyah. How is the highlighted word pronounced?",
+      "prompt": "You read past the highlighted word and stop only where the āyah ends. How does the highlighted word sound?",
       "options": [
         {
           "en": "ar-rasūli"
@@ -3063,7 +3063,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Only the word you stop at loses its case ending; reading on, ٱلرَّسُولِ keeps its kasrah (ٱلْمُبِينُ becomes ٱلْمُبِينْ).",
+      "explanation": "A stop changes only the word you stop at; when you read on, ٱلرَّسُولِ keeps its kasrah (ٱلْمُبِينُ becomes ٱلْمُبِينْ).",
       "source": "p. 37",
       "step": 4
     },
@@ -3075,7 +3075,7 @@
       "quran": "26:136",
       "ar": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ",
       "word": "سَوَآءٌ",
-      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "prompt": "You stop at the highlighted word. How does it sound?",
       "options": [
         {
           "en": "sawāʾ"
@@ -3103,7 +3103,7 @@
       "quran": "40:64",
       "ar": "ٱللَّهُ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ قَرَارًا وَٱلسَّمَآءَ بِنَآءً وَصَوَّرَكُمْ فَأَحْسَنَ صُوَرَكُمْ وَرَزَقَكُم مِّنَ ٱلطَّيِّبَٰتِ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ ۖ فَتَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ",
       "word": "بِنَآءً",
-      "prompt": "No alif is written at the end. If you stop at the highlighted word, how is it pronounced?",
+      "prompt": "No alif is written at the end. You stop at the highlighted word. How does it sound?",
       "options": [
         {
           "en": "bināʾā"
@@ -3119,7 +3119,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Tanwīn fatḥ on hamzah at a stop -> add an alif (long ā), even though no alif is written.",
+      "explanation": "A stop on tanwīn fatḥ over hamzah -> an extra alif (long ā), written or not.",
       "source": "p. 38",
       "step": 4
     },
@@ -3131,7 +3131,7 @@
       "quran": "46:12",
       "ar": "وَمِن قَبْلِهِۦ كِتَٰبُ مُوسَىٰٓ إِمَامًا وَرَحْمَةً ۚ وَهَٰذَا كِتَٰبٌ مُّصَدِّقٌ لِّسَانًا عَرَبِيًّا لِّيُنذِرَ ٱلَّذِينَ ظَلَمُوا۟ وَبُشْرَىٰ لِلْمُحْسِنِينَ",
       "word": "وَرَحْمَةً ۚ",
-      "prompt": "If you stop at the highlighted word, how is it pronounced?",
+      "prompt": "You stop at the highlighted word. How does it sound?",
       "options": [
         {
           "en": "wa raḥmah"
@@ -3161,11 +3161,11 @@
       "task": "Task 1",
       "kind": "choice",
       "prompt": {
-        "en": "Many learners pause at عَلَيْهِمْ and then resume at غَيْرِ. Is this a sound stop/resume?",
+        "en": "Pause at عَلَيْهِمْ, then go on from غَيْرِ, as many people do. Is that sound?",
         "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"
       },
       "how": [
-        "Read the āyah aloud with the stop, then start again at the next word.",
+        "Read the āyah aloud with the pause, then go on from the next word.",
         "Ask two things: is the meaning complete where you stopped, and can an Arabic sentence start with the word you start at? Look at its last vowel."
       ],
       "quran": "1:7",
@@ -3175,15 +3175,15 @@
           "en": "Yes, it is sound"
         },
         {
-          "en": "No, it is not the best practice"
+          "en": "No, there is a better way"
         }
       ],
       "correct": 1,
       "answer": {
-        "en": "Not the best practice: starting at غَيْرِ means starting a sentence with a word that has kasrah, which cannot happen in Arabic. Better not to stop and recite the last āyah in one go.",
+        "en": "There is a better way: غَيْرِ has a kasrah case ending, and no Arabic sentence opens with that. Read the last āyah in one breath, without the pause.",
         "ar": ""
       },
-      "why": "Why? Why not?",
+      "why": "Give your reason",
       "source": "p. 41; key p. 176",
       "step": 3
     },
@@ -3195,12 +3195,12 @@
       "task": "Task 2",
       "kind": "tap",
       "prompt": {
-        "en": "If you have to apply the stop & repeat technique when reading this āyah, which words will you avoid starting after?",
+        "en": "Imagine you run out of breath in this āyah and use stop & repeat. After which words should you not start again?",
         "ar": ""
       },
       "how": [
         "Read the āyah for its meaning: who is speaking, and to whom?",
-        "Find the words that introduce speech (\"they said\"). What comes after them belongs to them.",
+        "Find the words that introduce speech (\"they said\"). What comes after them belongs to the speakers.",
         "Ask of each word: if I start right after it, does it sound as if I am saying this myself, or is the sentence cut in half? That is the word to avoid."
       ],
       "passages": [
@@ -3218,7 +3218,7 @@
               4
             ]
           ],
-          "note": "Starting at the next word cuts the speech off from the people who said it."
+          "note": "Starting at the next word hides who is speaking."
         },
         {
           "at": [
@@ -3228,11 +3228,11 @@
             ]
           ],
           "optional": true,
-          "note": "The same reason: what follows is what they said. The key names the first one."
+          "note": "The same reason: their speech follows. The key names the first one."
         }
       ],
       "answer": {
-        "en": "After قَالُوٓا۟: starting at ءَامَنَّا would take the words out of their context -- they were said by a certain group of people.",
+        "en": "After قَالُوٓا۟: if you start at ءَامَنَّا, the listener does not hear that certain people said this.",
         "ar": ""
       },
       "why": "Why?",
@@ -3248,7 +3248,7 @@
       "task": "Task 3",
       "kind": "tap",
       "prompt": {
-        "en": "If you must stop at the highlighted words, how would you pronounce them?",
+        "en": "Stop on each highlighted word. How does its ending sound?",
         "ar": ""
       },
       "how": [
@@ -3305,7 +3305,7 @@
         }
       ],
       "answer": {
-        "en": "First word: it ends with tanwīn fatḥ, so when stopping you must add an alif after the hamzah: sawāʾā (سَوَآءَا). Second word: no tanwīn fatḥ, so no addition is needed: sawāʾ.",
+        "en": "First word: its tanwīn fatḥ turns into a long alif after the hamzah: sawāʾā (سَوَآءَا). Second word: this is tanwīn ḍamm, so it falls away and nothing is added: sawāʾ.",
         "ar": ""
       },
       "source": "pp. 41-42; key p. 176",
@@ -3320,7 +3320,7 @@
       "task": "Task 3",
       "kind": "tap",
       "prompt": {
-        "en": "And if you link the highlighted words to what comes after them, how would you pronounce their ending?",
+        "en": "Now read on from each highlighted word to the next. How does its ending sound?",
         "ar": ""
       },
       "how": [
@@ -3388,7 +3388,7 @@
       "task": "Task 4",
       "kind": "recite",
       "prompt": {
-        "en": "Recite this āyah of Sūrah Al-Māʾidah, applying the proper stop and resume techniques."
+        "en": "Recite this āyah of Sūrah Al-Māʾidah and choose good places to stop and resume."
       },
       "how": [
         "First read it slowly without the reciter and mark in your head where a rule applies.",
@@ -3410,7 +3410,7 @@
       "task": "Challenge",
       "kind": "recite",
       "prompt": {
-        "en": "Sūrah Al-Baqarah has the longest āyah in the Qurʾān. Which āyah is it? Recite all of it, applying the symbols and the stop and resume techniques."
+        "en": "The Qurʾān's longest āyah is in Sūrah Al-Baqarah. Find it, then recite it from start to end with every symbol and stop rule you know."
       },
       "how": [
         "First read it slowly without the reciter and mark in your head where a rule applies.",
@@ -3436,7 +3436,7 @@
       {
         "task": "Task 1",
         "page": 41,
-        "instruction": "Judge a stop and resume in the last āyah of Al-Fātiḥah.",
+        "instruction": "Is this pause in the last āyah of Al-Fātiḥah sound?",
         "optional": false,
         "items": [
           "ch03-e001"
@@ -3445,7 +3445,7 @@
       {
         "task": "Task 2",
         "page": 41,
-        "instruction": "Stop and repeat: which word should you avoid starting after?",
+        "instruction": "Stop and repeat: after which word should you not start?",
         "optional": false,
         "items": [
           "ch03-e002"
@@ -3454,7 +3454,7 @@
       {
         "task": "Task 3",
         "page": 41,
-        "instruction": "How to pronounce the highlighted words when you stop, and when you link.",
+        "instruction": "Say the highlighted words in two ways: as a stop, and joined to the next word.",
         "optional": false,
         "items": [
           "ch03-e003",
@@ -3464,7 +3464,7 @@
       {
         "task": "Task 4",
         "page": 42,
-        "instruction": "Recite Al-Māʾidah 6 with proper stop and resume.",
+        "instruction": "Recite Al-Māʾidah 6 with good places to stop and resume.",
         "optional": false,
         "items": [
           "ch03-e007"

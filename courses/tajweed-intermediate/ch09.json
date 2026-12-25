@@ -24,7 +24,7 @@
                 "ar": "تَرْمِيهِم بِحِجَارَةٍ",
                 "quran": "105:4",
                 "translit": "tarmīhim biḥijāratin",
-                "caption": "'Labial concealment': start with mīm, end with bāʾ, lips touching. **Ghunnah 2 counts.**",
+                "caption": "Hiding at the lips: they close lightly for the mīm and open on the bāʾ. **Ghunnah 2 counts.**",
                 "note": "Only between two words."
               },
               {
@@ -33,7 +33,7 @@
                 "ar": "فِى قُلُوبِهِم مَّرَضٌ",
                 "quran": "2:10",
                 "translit": "fī qulūbihim maraḍun",
-                "caption": "First mīm merges into the second: one doubled mīm. **Ghunnah 2 counts.**",
+                "caption": "The two mīms become one doubled mīm. **Ghunnah 2 counts.**",
                 "note": "One word (lammā) or across two words (lahum mā)."
               },
               {
@@ -42,7 +42,7 @@
                 "ar": "إِن كُنتُمْ صَٰدِقِينَ",
                 "quran": "7:194",
                 "translit": "in kuntum ṣādiqīn",
-                "caption": "Plain, clear mīm like English /m/. **No extended ghunnah**, no lengthening.",
+                "caption": "An everyday, clear m, as in 'man'. **No extended ghunnah**, nothing drawn out.",
                 "note": "Inside a word too: al-ḥamdu."
               }
             ]
@@ -89,7 +89,7 @@
           },
           {
             "type": "text",
-            "text": "Mīm sākinah = mīm with sukūn. It appears in two forms: **with the sukūn sign** (مْ) or **bare, with no tashkīl** (م). The sign itself tells you the rule: sukūn shown = Iẓhār; bare mīm = Ikhfāʾ or Idghām."
+            "text": "A mīm sākinah is written either **with its sukūn sign** (مْ) or **bare** (م). The writing already gives you the rule: sukūn shown = Iẓhār; bare mīm = Ikhfāʾ or Idghām."
           }
         ]
       },
@@ -102,15 +102,15 @@
             "items": [
               {
                 "title": "Start with mīm",
-                "text": "Press the lips together lightly for the mīm, with ghunnah of 2 counts."
+                "text": "Let the lips meet softly for the mīm and hum for 2 counts."
               },
               {
                 "title": "Open into bāʾ",
-                "text": "Before the mīm is complete, open the lips with the bāʾ: both come from one place, like one letter."
+                "text": "Do not finish the mīm on its own: part the lips straight on the bāʾ, so both letters share one movement."
               },
               {
-                "title": "Not too tight, no gap",
-                "text": "Lips touch without pressing hard and without a gap, exactly as in Iqlāb."
+                "title": "Closed, but soft",
+                "text": "Avoid both extremes, squeezed lips and open lips. The mīm of Iqlāb is made the same way."
               }
             ]
           },
@@ -118,7 +118,7 @@
             "type": "callout",
             "tone": "tip",
             "title": "Why bāʾ?",
-            "text": "Bāʾ and mīm share the same makhraj and most attributes, so concealing the mīm is the easiest way to say them together."
+            "text": "Bāʾ and mīm are made in the same place and are alike in most other ways. Hiding the mīm is the smoothest path from one to the other."
           }
         ]
       },
@@ -130,7 +130,7 @@
             "type": "callout",
             "tone": "warn",
             "title": "Shaddah on mīm = Idghām, always with ghunnah",
-            "text": "A mīm with shaddah is a mīm sākinah followed by a mīm (ʿammā, fathamma). Mīm or nūn with shaddah has the **heaviest, clearest ghunnah**: keep it even when you **stop** on the word (fi-l-yamm, jānn) and when you keep reading."
+            "text": "A mīm with shaddah is a mīm sākinah plus a mīm (ʿammā, fathamma). The **heaviest ghunnah of all**, and the easiest to hear, is on a mīm or nūn with shaddah: hold it when you **stop** on the word (fi-l-yamm, jānn) and when you read on."
           }
         ]
       }
@@ -170,7 +170,7 @@
       {
         "exercise": "2 (1, 4)",
         "pages": "111-112",
-        "task": "Choose the case of mīm sākinah: Iẓhār, Ikhfāʾ or Idghām.",
+        "task": "Which mīm sākinah rule is it: Iẓhār, Ikhfāʾ or Idghām?",
         "method": "Find each mīm with sukūn or bare mīm at a word end, then read the first letter of the next word. Hamzah, ع and every letter other than ب or م -> Iẓhār.",
         "example": {
           "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ",
@@ -224,7 +224,7 @@
       {
         "exercise": "Challenge",
         "pages": "112",
-        "task": "How many mīms should you pronounce in this āyah?",
+        "task": "Count the mīms you say in this āyah.",
         "method": "Count each mīm articulation in connected reading, a doubled (shaddah) mīm counting once: two single mīms, then three doubled mīms (tanwīn -> mīm, then nūn -> mīm twice). Keep the 2-count ghunnah on each doubled mīm.",
         "example": {
           "ar": "وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ",
@@ -246,7 +246,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The **unvowelled mīm**: a mīm with sukūn on it."
+        "en": "A mīm with **no vowel** of its own, only a sukūn."
       },
       "tags": [
         "definition"
@@ -262,7 +262,7 @@
       },
       "back": {
         "ar": "",
-        "en": "(1) mīm **with the sukūn sign** (مْ); (2) mīm **without any tashkīl** at all (bare م)."
+        "en": "(1) مْ, **wearing its sukūn sign**; (2) م, **with nothing written on it**."
       },
       "tags": [
         "definition",
@@ -280,11 +280,11 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "The rules of mīm sākinah, in the book's order"
+        "en": "In which order does the book teach the rules of mīm sākinah?"
       },
       "back": {
         "ar": "",
-        "en": "**1 Ikhfāʾ, 2 Idghām, 3 Iẓhār**. Learn them in this order: each leads logically to the next."
+        "en": "**1 Ikhfāʾ, 2 Idghām, 3 Iẓhār**. Keep to this order: each rule is a step towards the next."
       },
       "tags": [
         "overview"
@@ -300,7 +300,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Both are **nasal sounds** and both use **ghunnah**; mīm sākinah is divided and applied like nūn sākinah (Ch 8)."
+        "en": "Each has a **nasal sound**, each uses **ghunnah**, and their rules are sorted in a similar way (Ch 8)."
       },
       "tags": [
         "overview"
@@ -319,7 +319,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Labial concealment**: the concealment is done with the lips only."
+        "en": "**Labial concealment**: the mīm is hidden, and only the lips do the work."
       },
       "tags": [
         "ikhfa",
@@ -339,7 +339,7 @@
       },
       "back": {
         "ar": "ب",
-        "en": "One single letter: **bāʾ**."
+        "en": "Only one: **bāʾ**."
       },
       "tags": [
         "ikhfa",
@@ -359,7 +359,7 @@
       },
       "back": {
         "ar": "م",
-        "en": "One single letter: **mīm**."
+        "en": "Only one: **mīm**."
       },
       "tags": [
         "idgham",
@@ -380,7 +380,7 @@
       },
       "back": {
         "ar": "مْ + مَ = مَّ",
-        "en": "A **mīm sākinah followed by a mīm**, so it is read with Idghām and ghunnah."
+        "en": "Two mīms, the **first one sākin**. That is why you read it with Idghām and ghunnah."
       },
       "tags": [
         "idgham",
@@ -423,7 +423,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Manifestation**: showing the mīm sākinah clearly."
+        "en": "**Making plain**: the mīm sākinah is heard clearly."
       },
       "tags": [
         "izhar",
@@ -443,7 +443,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Every other letter** of the alphabet -- all letters except ب (Ikhfāʾ) and م (Idghām)."
+        "en": "**All letters but two**: ب gives Ikhfāʾ and م gives Idghām."
       },
       "tags": [
         "izhar",
@@ -498,11 +498,11 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "Can mīm sākinah come at the beginning of a word?"
+        "en": "Can a word begin with mīm sākinah?"
       },
       "back": {
         "ar": "",
-        "en": "**No** -- a word never starts with a sukūn; mīm sākinah sits inside or at the end of a word."
+        "en": "**No.** Arabic words do not open on a sukūn, so look for it in the middle or at the end."
       },
       "tags": [
         "definition",
@@ -522,7 +522,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Start the mīm by **slightly pressing the lips**, and before it is complete **open the lips into bāʾ**: both come from one place, like one letter."
+        "en": "Let the lips **meet softly** for the mīm, then **open them on the bāʾ** before the mīm is finished off. The two letters share one movement."
       },
       "tags": [
         "ikhfa",
@@ -562,7 +562,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Only **between two words** (mīm at the end of one word, bāʾ at the start of the next), never within one word."
+        "en": "Only **between two words**: the mīm closes the first and the bāʾ opens the second. Inside a single word it does not happen."
       },
       "tags": [
         "ikhfa",
@@ -582,7 +582,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Bāʾ and mīm have the **same makhraj** and share most attributes, so concealment is the easiest way to say them together."
+        "en": "They share **one makhraj** and are alike in most other ways. Hiding the mīm is the least effort between two such close letters."
       },
       "tags": [
         "ikhfa",
@@ -598,11 +598,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Lip shape for the mīm of Ikhfāʾ: too tight, adequate or gap?"
+        "en": "Ikhfāʾ Shafawī: do you squeeze the lips, close them lightly or leave them open?"
       },
       "back": {
         "ar": "",
-        "en": "**Adequate**: lips touching without pressing too tightly, and **no gap** between them."
+        "en": "**Close them lightly**: no squeezing, and **no gap** either."
       },
       "tags": [
         "ikhfa",
@@ -622,7 +622,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The first mīm is **assimilated** into the second: one **doubled mīm** with ghunnah of **2 counts**."
+        "en": "Two mīms turn into **one doubled mīm** with ghunnah of **2 counts**: the first goes into the second."
       },
       "tags": [
         "idgham",
@@ -642,7 +642,7 @@
       },
       "back": {
         "ar": "",
-        "en": "You **still extend the ghunnah**, to show the letter has shaddah. Same when you keep reading."
+        "en": "**It stays**, at full length: that is how the shaddah is heard. Reading on, it is the same."
       },
       "tags": [
         "shaddah",
@@ -659,11 +659,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Which type of ghunnah is the heaviest and clearest?"
+        "en": "Which ghunnah is the heaviest of all, and the easiest to hear?"
       },
       "back": {
         "ar": "",
-        "en": "The ghunnah of **mīm or nūn with shaddah**."
+        "en": "The one on a **mīm or nūn with shaddah**."
       },
       "tags": [
         "shaddah",
@@ -683,7 +683,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Say the mīm **normally**, like English /m/: **no extended ghunnah**, no elongation."
+        "en": "As an **everyday m**, like the one in 'man': **no extended ghunnah**, nothing drawn out."
       },
       "tags": [
         "izhar",
@@ -701,11 +701,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Poster: ghunnah and shaddah switches for each rule"
+        "en": "For each rule: is there a ghunnah, and is there a shaddah?"
       },
       "back": {
         "ar": "",
-        "en": "Ikhfāʾ: ghunnah **on**, shaddah off. Idghām: ghunnah **on**, shaddah **on**. Iẓhār: both off."
+        "en": "Ikhfāʾ: ghunnah **yes**, shaddah no. Idghām: **both**. Iẓhār: neither."
       },
       "tags": [
         "overview",
@@ -718,11 +718,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Does the ghunnah of mīm sākinah get longer or shorter by position in the sentence?"
+        "en": "Do you hold the ghunnah of mīm sākinah longer at the end of a sentence than in the middle?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** Where there is ghunnah it is **2 counts** regardless of position."
+        "en": "**No.** Where there is ghunnah, it is **2 counts**, early or late in the sentence."
       },
       "tags": [
         "ghunnah",
@@ -740,7 +740,7 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Does every mīm sākinah need its ghunnah extended?"
+        "en": "Do you hold a ghunnah on every mīm sākinah?"
       },
       "back": {
         "ar": "",
@@ -1161,7 +1161,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Idghām in one word**: mīm with shaddah = mīm sākinah + mīm, ghunnah 2 counts (poster: 'one word')."
+        "en": "**Idghām in one word**: mīm with shaddah = mīm sākinah + mīm, ghunnah 2 counts."
       },
       "quran": "49:14",
       "translit": "wa lammā yadkhuli",
@@ -1293,7 +1293,7 @@
       "step": 3,
       "front": {
         "ar": "وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ",
-        "en": "Challenge: how many mīms do you pronounce (a doubled mīm counts once)?"
+        "en": "Challenge: count the mīms you say here (a doubled mīm counts once)."
       },
       "back": {
         "ar": "",
@@ -1337,11 +1337,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Ikhfāʾ Shafawī is nearly identical to which nūn sākinah rule?"
+        "en": "Which nūn sākinah rule sounds almost the same as Ikhfāʾ Shafawī?"
       },
       "back": {
         "ar": "",
-        "en": "**Iqlāb**: nūn turned into mīm before bāʾ, with concealment and ghunnah. Same lips, same ghunnah."
+        "en": "**Iqlāb**: there the nūn becomes a mīm before bāʾ. From then on, the lips, the hiding and the ghunnah are the same."
       },
       "tags": [
         "ikhfa",
@@ -1433,7 +1433,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Shafawī = of the lips: the concealment is done only with the lips.",
+      "explanation": "Shafawī = of the lips: they alone do the hiding.",
       "source": "p. 105"
     },
     {
@@ -1460,7 +1460,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Ikhfāʾ of mīm sākinah has one single trigger letter: bāʾ.",
+      "explanation": "Only bāʾ sets off Ikhfāʾ of mīm sākinah.",
       "source": "p. 105"
     },
     {
@@ -1498,7 +1498,7 @@
       ],
       "step": 1,
       "prompt": {
-        "en": "A mīm with shaddah (مَّ) is essentially:"
+        "en": "What is a mīm with shaddah (مَّ) made of?"
       },
       "options": [
         {
@@ -1610,7 +1610,7 @@
       "id": "ch09-q027",
       "step": 1,
       "prompt": {
-        "en": "Can mīm sākinah come at the beginning of a word?"
+        "en": "Can a word begin with mīm sākinah?"
       },
       "options": [
         {
@@ -1624,7 +1624,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Answer key Task 1.6: true that it cannot -- a word never begins with a sukūn.",
+      "explanation": "No word opens on a sukūn (answer key, Task 1.6).",
       "source": "p. 177"
     },
     {
@@ -1675,7 +1675,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Ikhfāʾ of mīm sākinah is applied with a ghunnah of two ḥarakāt.",
+      "explanation": "Ikhfāʾ Shafawī always comes with a hum of two ḥarakāt.",
       "source": "p. 105"
     },
     {
@@ -1702,7 +1702,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Ikhfāʾ of mīm sākinah only occurs between two words, never within the same word.",
+      "explanation": "It needs a mīm that closes one word and a bāʾ that opens the next.",
       "source": "p. 105"
     },
     {
@@ -1719,7 +1719,7 @@
           "en": "Bāʾ is an Idghām trigger for mīm"
         },
         {
-          "en": "Bāʾ and mīm share the same makhraj and most attributes"
+          "en": "Bāʾ and mīm have one makhraj and are alike in most attributes"
         },
         {
           "en": "Bāʾ is a throat letter"
@@ -1729,7 +1729,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Same place of articulation and shared attributes make concealment the easiest way to join them.",
+      "explanation": "Two letters so close in place and character are easiest to join when the mīm is hidden.",
       "source": "p. 105"
     },
     {
@@ -1743,10 +1743,10 @@
       },
       "options": [
         {
-          "en": "Press together tightly"
+          "en": "Squeeze together hard"
         },
         {
-          "en": "Touch without pressing, no gap"
+          "en": "Meet lightly, with no gap"
         },
         {
           "en": "Stay slightly open with a gap"
@@ -1756,7 +1756,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "The book's chart: 'too tight' and 'gap' are wrong; the adequate shape is lips touching without pressing too tightly.",
+      "explanation": "Squeezing and leaving a gap are both wrong: the lips just meet.",
       "source": "p. 106"
     },
     {
@@ -1766,7 +1766,7 @@
       ],
       "step": 2,
       "prompt": {
-        "en": "Which ghunnah is the heaviest and clearest?"
+        "en": "Which ghunnah is the heaviest of all, and the easiest to hear?"
       },
       "options": [
         {
@@ -1783,7 +1783,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The book calls the ghunnah of mīm/nūn with shaddah the heaviest type, which should be the clearest.",
+      "explanation": "No ghunnah is heavier than the one on a mīm or nūn with shaddah, so it should stand out clearly.",
       "source": "p. 107"
     },
     {
@@ -1797,7 +1797,7 @@
       },
       "options": [
         {
-          "en": "Normally, like English /m/, no extended ghunnah"
+          "en": "As a plain m, with no extended ghunnah"
         },
         {
           "en": "With ghunnah of 2 counts"
@@ -1810,7 +1810,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Iẓhār: no extended ghunnah, no elongation, just a normal mīm.",
+      "explanation": "Iẓhār leaves the mīm as it is: no extended ghunnah, nothing drawn out.",
       "source": "p. 108"
     },
     {
@@ -1820,7 +1820,7 @@
       ],
       "step": 2,
       "prompt": {
-        "en": "On the poster, which rule has both 'Ghunnah' and 'Shaddah' switched on?"
+        "en": "Which rule has both a ghunnah and a shaddah?"
       },
       "options": [
         {
@@ -1834,7 +1834,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Idghām: ghunnah on and shaddah on. Ikhfāʾ: ghunnah only. Iẓhār: neither.",
+      "explanation": "Idghām has both. Ikhfāʾ has the ghunnah only, Iẓhār neither.",
       "source": "pp. 109-110"
     },
     {
@@ -1845,7 +1845,7 @@
       ],
       "step": 2,
       "prompt": {
-        "en": "True or false: mīm sākinah always requires you to extend its ghunnah."
+        "en": "True or false: every mīm sākinah needs a held ghunnah."
       },
       "options": [
         {
@@ -1866,21 +1866,21 @@
       "id": "ch09-q026",
       "step": 2,
       "prompt": {
-        "en": "Does the length of the ghunnah of mīm sākinah depend on its position in the sentence?"
+        "en": "Does the place of a mīm sākinah in the sentence change how long its ghunnah is?"
       },
       "options": [
         {
           "en": "Yes, longer at the end of an āyah"
         },
         {
-          "en": "No, it is 2 counts regardless of position"
+          "en": "No, it is 2 counts in every position"
         },
         {
           "en": "Yes, longer in the middle of a word"
         }
       ],
       "correct": 1,
-      "explanation": "Answer key Task 1.5: the ghunnah of mīm sākinah is two counts wherever it is.",
+      "explanation": "A ghunnah on the mīm lasts two counts, early or late in the sentence (answer key, Task 1.5).",
       "source": "p. 177"
     },
     {
@@ -2023,7 +2023,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Mīm or nūn with shaddah keep their ghunnah even at a stop, to show the shaddah.",
+      "explanation": "The held ghunnah is what lets you hear the shaddah, so a mīm or nūn with shaddah keeps it at a stop too.",
       "source": "p. 107"
     },
     {
@@ -2156,7 +2156,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "بَيْنَكُم is followed by ب -> Ikhfāʾ (the poster's example: start with mīm, end with bāʾ).",
+      "explanation": "بَيْنَكُم is followed by ب -> Ikhfāʾ: the lips close on the mīm and open on the bāʾ.",
       "source": "p. 109"
     },
     {
@@ -2186,7 +2186,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Mīm with shaddah = mīm sākinah + mīm: Idghām within one word (poster: 'one word'), ghunnah and shaddah both on.",
+      "explanation": "Mīm with shaddah = mīm sākinah + mīm: Idghām within one word, with both ghunnah and shaddah.",
       "source": "p. 109"
     },
     {
@@ -2196,7 +2196,7 @@
       ],
       "step": 3,
       "prompt": {
-        "en": "Choose the correct case of mīm sākinah.",
+        "en": "Which mīm sākinah rule do you need here?",
         "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ"
       },
       "quran": "6:40",
@@ -2222,7 +2222,7 @@
       ],
       "step": 3,
       "prompt": {
-        "en": "Choose the correct case of mīm sākinah.",
+        "en": "Which mīm sākinah rule do you need here?",
         "ar": "وَمَآ أَنتُم بِمُعْجِزِينَ"
       },
       "quran": "6:134",
@@ -2248,7 +2248,7 @@
       ],
       "step": 3,
       "prompt": {
-        "en": "Choose the correct case of mīm sākinah.",
+        "en": "Which mīm sākinah rule do you need here?",
         "ar": "وَكُفْرِهِم بِـَٔايَٰتِ ٱللَّهِ وَقَتْلِهِمُ ٱلْأَنۢبِيَآءَ"
       },
       "quran": "4:155",
@@ -2274,7 +2274,7 @@
       ],
       "step": 3,
       "prompt": {
-        "en": "Choose the correct case of mīm sākinah.",
+        "en": "Which mīm sākinah rule do you need here?",
         "ar": "هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ"
       },
       "quran": "11:61",
@@ -2327,7 +2327,7 @@
       ],
       "step": 3,
       "prompt": {
-        "en": "Challenge: how many mīms should you pronounce (count each doubled mīm once)?",
+        "en": "Challenge: count the mīms you say here (each doubled mīm once).",
         "ar": "وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ"
       },
       "quran": "11:48",
@@ -2473,7 +2473,7 @@
       ],
       "step": 4,
       "prompt": {
-        "en": "Ikhfāʾ Shafawī is nearly identical to which nūn sākinah rule?"
+        "en": "Which nūn sākinah rule sounds almost the same as Ikhfāʾ Shafawī?"
       },
       "options": [
         {
@@ -2490,7 +2490,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "Iqlāb turns nūn into a mīm before bāʾ with concealment and ghunnah: the same sound as Ikhfāʾ Shafawī.",
+      "explanation": "In Iqlāb the nūn first becomes a mīm; after that, the hiding and the ghunnah before bāʾ sound the same as in Ikhfāʾ Shafawī.",
       "source": "p. 105"
     },
     {
@@ -2511,7 +2511,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "Answer key Task 1.2: Iqlāb cannot be applied to mīm sākinah; nor is it divided like nūn into four rules.",
+      "explanation": "Iqlāb is not a rule of mīm sākinah (answer key, Task 1.2), which has three rules, not four like nūn.",
       "source": "p. 177"
     },
     {
@@ -2906,7 +2906,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Bare mīm of بَيْنَكُم before the ب of بِٱلْبَٰطِلِ -> Ikhfāʾ: start with mīm, end with bāʾ (poster).",
+      "explanation": "Bare mīm of بَيْنَكُم before the ب of بِٱلْبَٰطِلِ -> Ikhfāʾ: the lips close on the mīm and open on the bāʾ.",
       "source": "p. 109",
       "step": 3
     },
@@ -2934,7 +2934,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Mīm sākinah before the mīm of مَّا (two words) -> Idghām: ghunnah on, shaddah on (poster).",
+      "explanation": "Mīm sākinah before the mīm of مَّا (two words) -> Idghām, with both ghunnah and shaddah.",
       "source": "p. 110",
       "step": 3
     },
@@ -2991,7 +2991,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Nūn (or mīm) with shaddah keeps its full ghunnah even when you stop on it, to show the shaddah.",
+      "explanation": "A nūn (or mīm) with shaddah keeps its full ghunnah at a stop; that is how the shaddah is heard.",
       "source": "p. 107",
       "step": 4
     },
@@ -3119,7 +3119,7 @@
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: Mīm Sākinah will always require you to extend its ghunnah.",
+        "en": "True or false: Every Mīm Sākinah needs a held ghunnah.",
         "ar": ""
       },
       "how": [
@@ -3137,7 +3137,7 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False (ghunnah in terms of tajweed is extending the nasal sound for two ḥarakāt).",
+        "en": "False. In tajweed, ghunnah means a hum held for two ḥarakāt, and not every Mīm Sākinah gets that.",
         "ar": ""
       },
       "source": "p. 111; key p. 177",
@@ -3148,7 +3148,7 @@
       "task": "Task 1.2",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: Iẓhār and Iqlāb can be applied on Mīm Sākinah just like Nūn Sākinah.",
+        "en": "True or false: Mīm Sākinah shares both Iẓhār and Iqlāb with Nūn Sākinah.",
         "ar": ""
       },
       "how": [
@@ -3166,7 +3166,7 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False (Iqlāb cannot be applied on Mīm Sākinah).",
+        "en": "False: Iẓhār yes, but Iqlāb is not a rule of Mīm Sākinah.",
         "ar": ""
       },
       "source": "p. 111; key p. 177",
@@ -3180,7 +3180,7 @@
       "task": "Task 1.3",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: Ikhfāʾ of Mīm Sākinah requires leaving no gap between the lips.",
+        "en": "True or false: In Ikhfāʾ of Mīm Sākinah the lips must meet, with no opening left.",
         "ar": ""
       },
       "how": [
@@ -3213,7 +3213,7 @@
       "task": "Task 1.4",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: Mīm with shaddah is also a case of Mīm Sākinah.",
+        "en": "True or false: A mīm that carries shaddah counts as Mīm Sākinah too.",
         "ar": ""
       },
       "how": [
@@ -3246,7 +3246,7 @@
       "task": "Task 1.5",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: The length of the ghunnah of Mīm Sākinah depends on its position in the sentence.",
+        "en": "True or false: Where a Mīm Sākinah stands in the sentence decides how long its ghunnah is.",
         "ar": ""
       },
       "how": [
@@ -3264,7 +3264,7 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False (the ghunnah of Mīm Sākinah is two counts regardless of where it is in the sentence).",
+        "en": "False: its ghunnah is two counts, early or late in the sentence.",
         "ar": ""
       },
       "source": "p. 111; key p. 177",
@@ -3275,7 +3275,7 @@
       "task": "Task 1.6",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: Mīm Sākinah cannot come at the beginning of a word.",
+        "en": "True or false: No word can begin with Mīm Sākinah.",
         "ar": ""
       },
       "how": [
@@ -3307,7 +3307,7 @@
       "task": "Task 2",
       "kind": "tap",
       "prompt": {
-        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "en": "Which Mīm Sākinah rule applies in this āyah?",
         "ar": ""
       },
       "how": [
@@ -3368,7 +3368,7 @@
       "task": "Task 2",
       "kind": "tap",
       "prompt": {
-        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "en": "Which Mīm Sākinah rule applies in this āyah?",
         "ar": ""
       },
       "how": [
@@ -3419,7 +3419,7 @@
       "task": "Task 2",
       "kind": "tap",
       "prompt": {
-        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "en": "Which Mīm Sākinah rule applies in this āyah?",
         "ar": ""
       },
       "how": [
@@ -3482,7 +3482,7 @@
       "task": "Task 2",
       "kind": "tap",
       "prompt": {
-        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "en": "Which Mīm Sākinah rule applies in this āyah?",
         "ar": ""
       },
       "how": [
@@ -3545,7 +3545,7 @@
       "task": "Task 2",
       "kind": "tap",
       "prompt": {
-        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "en": "Which Mīm Sākinah rule applies in this āyah?",
         "ar": ""
       },
       "how": [
@@ -3608,7 +3608,7 @@
       "task": "Task 2",
       "kind": "tap",
       "prompt": {
-        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "en": "Which Mīm Sākinah rule applies in this āyah?",
         "ar": ""
       },
       "how": [
@@ -3665,7 +3665,7 @@
       "task": "Task 2",
       "kind": "tap",
       "prompt": {
-        "en": "Choose the correct case of Mīm Sākinah in this āyah.",
+        "en": "Which Mīm Sākinah rule applies in this āyah?",
         "ar": ""
       },
       "how": [
@@ -3729,7 +3729,7 @@
       "task": "Challenge",
       "kind": "self",
       "prompt": {
-        "en": "How many 'Mīm' should you pronounce in this āyah?",
+        "en": "Say this passage and count its mīms. What number do you get?",
         "ar": "وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ"
       },
       "how": [
@@ -3737,7 +3737,7 @@
         "Then say it slowly: which of them do you hold with ghunnah?"
       ],
       "answer": {
-        "en": "There are **5** mīms following one another. (Written letters: أُمَمٍ 2, مِّمَّن 2, مَّعَكَ 1.) If you count sounds instead, with every shaddah as two and the tanwīn and nūn that turn into mīm, you get 8; the key counts 5.",
+        "en": "**5** mīms, all in a row. (Written letters: أُمَمٍ 2, مِّمَّن 2, مَّعَكَ 1.) If you count sounds instead, with every shaddah as two and the tanwīn and nūn that turn into mīm, you get 8; the key counts 5.",
         "ar": ""
       },
       "quran": "11:48",
@@ -3780,7 +3780,7 @@
       {
         "task": "Challenge",
         "page": 112,
-        "instruction": "How many Mīm should you pronounce in this āyah?",
+        "instruction": "Count the mīms you say in this āyah.",
         "optional": true,
         "items": [
           "ch09-e014"

@@ -5,15 +5,15 @@
   "sheet": {
     "kicker": "TAJWEED / CHAPTER 13",
     "title": "Two sākins meet: read on or fix it.",
-    "subtitle": "Iltiqāʾ As-Sākinain: two consonants in a row, where it is allowed and the two cases you must fix · Book pp. 147-154",
+    "subtitle": "Iltiqāʾ As-Sākinain: two sākins side by side, when to leave them and the two cases you must fix · Book pp. 147-154",
     "coreIdeaLabel": "THE ONE RULE TO REMEMBER",
     "coreIdea": "Inside **one word**, two sākins are read as they are. Across **two words** the Muṣḥaf has usually fixed it already; only two cases are left to you: **tanwīn + Hamzat al-Waṣl -> add kasrah** to the nūn, and **Madd letter + Hamzat al-Waṣl -> drop the Madd letter**.",
     "coreIdeaNote": "Both fixes happen only when you connect the words. Stop on the first word and it is read normally.",
     "sections": [
       {
-        "heading": "Same word: no change to your recitation",
+        "heading": "Same word: read it as it is",
         "bookPages": "148-149",
-        "note": "A consonant = a letter with sukūn or no vowel sign; Madd and Līn letters are always sākin.",
+        "note": "Consonant here = a letter with a sukūn or no vowel sign. Madd and Līn letters count too: they are always sākin.",
         "blocks": [
           {
             "type": "cards",
@@ -126,11 +126,11 @@
               },
               {
                 "title": "2 · MADD LETTER + HAMZAT AL-WAṢL",
-                "kicker": "drop the Madd letter completely",
+                "kicker": "leave out the whole Madd letter",
                 "ar": "وَقَالَا ٱلْحَمْدُ",
                 "quran": "27:15",
                 "translit": "wa qālal-ḥamdu",
-                "caption": "alif, wāw or yāʾ is not pronounced -> **no Madd**",
+                "caption": "alif, wāw or yāʾ is silent -> **no Madd**",
                 "rows": [
                   {
                     "label": "wāw",
@@ -203,7 +203,7 @@
       {
         "exercise": 1,
         "pages": "153",
-        "task": "True or false: statements about Iltiqāʾ As-Sākinain.",
+        "task": "True or false? Three statements about Iltiqāʾ As-Sākinain.",
         "method": "Ask: same word or two words? Inside one word it is never fixed, so 1 is False. The two-word fixes are required, so 2 is False (the key's True looks wrong). A Madd letter before Hamzat al-Waṣl always meets a sākin when connected: 3 is True.",
         "example": {
           "ar": "ٱلضَّآلِّينَ",
@@ -221,7 +221,7 @@
       {
         "exercise": "2 (items 1, 2, 4, 5)",
         "pages": "153",
-        "task": "Recite each āyah while avoiding Iltiqāʾ As-Sākinain.",
+        "task": "Read each āyah aloud so that no two sākins meet.",
         "method": "Find a word ending in a Madd letter (ا و ى, also wāw followed by a silent alif) right before Hamzat al-Waṣl. Drop the Madd letter and the hamzah and join straight onto the sākin letter.",
         "example": {
           "ar": "وَإِذْ قَالُوا۟ ٱللَّهُمَّ",
@@ -240,7 +240,7 @@
         "exercise": "2 (item 3)",
         "pages": "153",
         "task": "Is there anything to fix here?",
-        "method": "If the last letter already carries a vowel in the Muṣḥaf, the Iltiqāʾ was prevented in advance: just read it. Here the yāʾ has a kasrah, so it is not a Madd letter. Compare a sākin yāʾ, which is dropped.",
+        "method": "A printed vowel on the last letter means the Muṣḥaf has done the work: just read it. Here the yāʾ has a kasrah, so it is not a Madd letter. Compare a sākin yāʾ, which is dropped.",
         "example": {
           "ar": "يَٰصَٰحِبَىِ ٱلسِّجْنِ",
           "quran": "12:39",
@@ -257,7 +257,7 @@
       {
         "exercise": "Challenge 1",
         "pages": "154",
-        "task": "Stop at the end of āyah 16, then recite it joined to āyah 17.",
+        "task": "Read āyah 16 and stop; then read it again, straight into āyah 17.",
         "method": "Stopping: tanwīn fatḥah becomes an alif (ṭuwā), and you start the verb with kasrah (its third letter has fatḥah, Ch 6). Connecting: tanwīn meets Hamzat al-Waṣl -> nūn with kasrah.",
         "example": {
           "ar": "طُوًى ٱذْهَبْ",
@@ -275,7 +275,7 @@
       {
         "exercise": "Challenge 2",
         "pages": "154",
-        "task": "Recite stopping only at bil-ghayb; name three rules you apply.",
+        "task": "Read it with one stop only, at bil-ghayb; name three rules you apply.",
         "method": "ʿadnin + al-latī: tanwīn + Hamzat al-Waṣl -> nūn with kasrah. Stop at bil-ghayb with Qalqalah on the bāʾ (Ch 10). Join āyah 61 to 62: tanwīn before lām -> Idghām without ghunnah (Ch 8).",
         "example": {
           "ar": "عَدْنٍ ٱلَّتِى",
@@ -302,7 +302,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Literally **two consecutive consonants**. In Tajweed: the rule that prevents two consonants from following one another."
+        "en": "The **meeting of two sākins**. In Tajweed: the rule that keeps two sākin letters (consonants) from standing side by side."
       },
       "translit": "iltiqāʾ as-sākinain",
       "tags": [
@@ -319,7 +319,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Any letter free from **fatḥah, ḍammah and kasrah**: it has a sukūn sign or no sign at all."
+        "en": "A letter without **fatḥah, ḍammah or kasrah**. Some show a sukūn sign, others show nothing."
       },
       "tags": [
         "definition"
@@ -331,11 +331,11 @@
       "id": "ch13-c004",
       "front": {
         "ar": "",
-        "en": "In which two situations can Iltiqāʾ As-Sākinain happen in the Qurʾān?"
+        "en": "Where in the Qurʾān can two sākins meet? Two places."
       },
       "back": {
         "ar": "",
-        "en": "**Within the same word** and **between two words**."
+        "en": "**Inside one word** and **across two words**."
       },
       "tags": [
         "cases"
@@ -347,11 +347,11 @@
       "id": "ch13-c003",
       "front": {
         "ar": "",
-        "en": "Why do Arabs avoid two consonants in a row?"
+        "en": "Why does Arabic avoid two consonants in a row?"
       },
       "back": {
         "ar": "",
-        "en": "It makes the word **too heavy** to pronounce (like two south poles of a magnet repelling), so the sukūn on the first is replaced with a short vowel."
+        "en": "The pair is **too heavy** on the tongue: no vowel carries you from one letter to the next. So the first sukūn becomes a short vowel, a small stepping stone between them."
       },
       "tags": [
         "definition"
@@ -370,7 +370,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Nothing**: it is pronounced normally. Other elements in the word lessen the heaviness."
+        "en": "**Nothing**: read the word as it is. Inside one word there is always something that makes the pair light enough to say."
       },
       "tags": [
         "same-word"
@@ -389,7 +389,7 @@
       },
       "back": {
         "ar": "",
-        "en": "1. **Temporary sukūn preceded by an original sukūn** (when stopping). 2. **Madd letter followed by shaddah**."
+        "en": "1. **An original sukūn, then a temporary one** (when stopping). 2. **A Madd letter, then a shaddah**."
       },
       "tags": [
         "same-word"
@@ -408,7 +408,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Madd letters (ا و ى) are **always in a state of sukūn**, and a shaddah contains a letter with sukūn."
+        "en": "Madd letters (ا و ى) **never carry a vowel**, so they count as sākin; the first half of a shaddah is sākin too."
       },
       "tags": [
         "same-word"
@@ -423,11 +423,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Two words where a consonant ends the first and starts the second: what usually happens?"
+        "en": "One word ends in a consonant and the next begins with one: what has the Muṣḥaf usually done?"
       },
       "back": {
         "ar": "",
-        "en": "Most cases are **already prevented in the Muṣḥaf**: the tashkīl gives the first word a vowel. Just read them as they are."
+        "en": "It has **solved most cases for you**: the tashkīl gives the first word a vowel. Read what you see."
       },
       "tags": [
         "two-words"
@@ -443,7 +443,7 @@
       ],
       "front": {
         "ar": "",
-        "en": "Which two cases across words cannot be prevented by tashkīl?"
+        "en": "Which two cases across words are left for you to solve?"
       },
       "back": {
         "ar": "",
@@ -466,7 +466,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Tanwīn is essentially a **nūn sākinah**; Hamzat al-Waṣl is always followed by a sākin letter and is **dropped** when you keep reading."
+        "en": "Inside the tanwīn is a **nūn sākinah**. Read on and Hamzat al-Waṣl is **dropped**, so that nūn runs into the sākin letter behind it."
       },
       "tags": [
         "tanwin-wasl"
@@ -481,11 +481,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Case 1 (tanwīn + Hamzat al-Waṣl): how is it prevented?"
+        "en": "Case 1 (tanwīn + Hamzat al-Waṣl): what do you do?"
       },
       "back": {
         "ar": "",
-        "en": "Add a **kasrah to the nūn sākinah** of the tanwīn at the end of the first word."
+        "en": "Give the tanwīn's **nūn sākinah a kasrah**, so that the first word ends in -ni."
       },
       "tags": [
         "tanwin-wasl"
@@ -500,11 +500,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Case 2 (Madd letter + Hamzat al-Waṣl): how is it prevented?"
+        "en": "Case 2 (Madd letter + Hamzat al-Waṣl): what do you do?"
       },
       "back": {
         "ar": "",
-        "en": "By **completely dropping the Madd letter** at the end of the first word, so there is no Madd."
+        "en": "**Leave the Madd letter out completely.** The first word then ends in a short vowel, with no Madd."
       },
       "tags": [
         "madd-wasl"
@@ -543,7 +543,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Temporary sukūn preceded by original sukūn** (ṣ has an original sukūn, r gets one on stopping). Same word -> read normally."
+        "en": "**An original sukūn, then a temporary one**: ṣ already has sukūn, r gets one when you stop. Same word -> read normally."
       },
       "quran": "103:1",
       "translit": "wal-ʿaṣr",
@@ -587,7 +587,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Temporary sukūn preceded by original sukūn**: the yāʾ is sākin, the nūn gets sukūn on stopping. Read normally."
+        "en": "**An original sukūn, then a temporary one**: the yāʾ is sākin, the nūn gets sukūn when you stop. Read normally."
       },
       "quran": "1:5",
       "translit": "wa iyyāka nastaʿīn",
@@ -610,7 +610,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Madd letter followed by shaddah** (= Madd Lāzim, Ch 5): read normally, alif for **6 counts**."
+        "en": "**A Madd letter, then a shaddah** (= Madd Lāzim, Ch 5): read normally, alif for **6 counts**."
       },
       "quran": "1:7",
       "translit": "aḍ-ḍāllīn",
@@ -654,7 +654,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The Muṣḥaf has **already adjusted** the tashkīl to prevent Iltiqāʾ As-Sākinain: read as written."
+        "en": "The Muṣḥaf has **already added it** to keep two sākins apart: read as written."
       },
       "quran": "17:15",
       "translit": "manih-tadā",
@@ -676,7 +676,7 @@
       },
       "back": {
         "ar": "",
-        "en": "No. The ḍammah on the mīm is already printed: the case was **prevented in advance**."
+        "en": "No. The ḍammah on the mīm is already printed: the Muṣḥaf has **solved it for you**."
       },
       "quran": "8:48",
       "translit": "lakumul-yawma",
@@ -698,7 +698,7 @@
       },
       "back": {
         "ar": "",
-        "en": "With the **kasrah already printed**: amir-tābū. The Muṣḥaf prevented the two sākins."
+        "en": "With the **kasrah already printed**: amir-tābū. It keeps the two sākins apart."
       },
       "quran": "24:50",
       "translit": "amir-tābū",
@@ -889,7 +889,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**yahdil-qawma**: remove the Madd letter (poster example)."
+        "en": "**yahdil-qawma**: the Madd letter is left out (poster example)."
       },
       "quran": "9:24",
       "translit": "yahdil-qawma",
@@ -906,7 +906,7 @@
       ],
       "front": {
         "ar": "وَإِذْ قَالُوا۟ ٱللَّهُمَّ",
-        "en": "Recite it avoiding Iltiqāʾ As-Sākinain."
+        "en": "Recite it so that no two sākins meet."
       },
       "back": {
         "ar": "",
@@ -928,7 +928,7 @@
       ],
       "front": {
         "ar": "أَفِى ٱللَّهِ شَكٌّ",
-        "en": "Recite it avoiding Iltiqāʾ As-Sākinain."
+        "en": "Recite it so that no two sākins meet."
       },
       "back": {
         "ar": "",
@@ -950,7 +950,7 @@
       ],
       "front": {
         "ar": "وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ",
-        "en": "Recite it avoiding Iltiqāʾ As-Sākinain."
+        "en": "Recite it so that no two sākins meet."
       },
       "back": {
         "ar": "",
@@ -972,7 +972,7 @@
       ],
       "front": {
         "ar": "فِى ٱلْحُطَمَةِ",
-        "en": "Recite it avoiding Iltiqāʾ As-Sākinain."
+        "en": "Recite it so that no two sākins meet."
       },
       "back": {
         "ar": "",
@@ -1123,11 +1123,11 @@
       ],
       "front": {
         "ar": "ٱلْجَآنَّ",
-        "en": "Stopping here: how many consonants follow one another?"
+        "en": "Stopping here: how many consonants stand in a row?"
       },
       "back": {
         "ar": "",
-        "en": "**Three**: the Madd alif, the first nūn (original sukūn) and the second nūn (temporary sukūn). Still acceptable, read normally."
+        "en": "**Three**: the Madd alif, the first nūn (original sukūn) and the second nūn (temporary sukūn). Inside one word even that is fine: read normally."
       },
       "quran": "55:15",
       "translit": "al-jānn",
@@ -1168,7 +1168,7 @@
       },
       "back": {
         "ar": "",
-        "en": "It is pronounced normally with its **Natural Madd (2 counts)**. The alif is dropped only when you link the two words."
+        "en": "It stays, with its **Natural Madd (2 counts)**. It only drops out when you join the next word."
       },
       "quran": "27:15",
       "translit": "wa qālā",
@@ -1188,11 +1188,11 @@
       ],
       "front": {
         "ar": "",
-        "en": "Poster summary: same word vs two words?"
+        "en": "In short: one word vs two words?"
       },
       "back": {
         "ar": "",
-        "en": "**Same word** (Madd letter + shaddah, temporary sukūn): no changes. **Two words**: tanwīn -> add kasrah; Madd letter -> remove it."
+        "en": "**Same word** (Madd letter + shaddah, temporary sukūn): read it as it is. **Two words**: tanwīn -> add kasrah; Madd letter -> drop it."
       },
       "tags": [
         "summary"
@@ -1227,15 +1227,15 @@
     {
       "id": "ch13-q001",
       "prompt": {
-        "en": "What does Iltiqāʾ As-Sākinain literally mean?",
+        "en": "Word for word, what is Iltiqāʾ As-Sākinain?",
         "ar": ""
       },
       "options": [
         {
-          "en": "Two consecutive consonants"
+          "en": "The meeting of two sākins"
         },
         {
-          "en": "Two hamzahs meeting"
+          "en": "The meeting of two hamzahs"
         },
         {
           "en": "Two Madd letters in a row"
@@ -1245,7 +1245,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Iltiqāʾ As-Sākinain = two consecutive consonants (sākin letters); the rule prevents them from following one another.",
+      "explanation": "Iltiqāʾ = meeting, as-sākinain = the two sākins (consonants). The rule keeps them from standing side by side.",
       "source": "p. 148",
       "step": 1
     },
@@ -1270,7 +1270,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "A consonant is any letter free from the three short vowels, whether it shows a sukūn or no symbol at all (like Madd letters).",
+      "explanation": "If a letter has none of the three short vowels, it is a consonant, whether it shows a sukūn or nothing at all (like Madd letters).",
       "source": "p. 148",
       "step": 1
     },
@@ -1298,7 +1298,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Within one word Iltiqāʾ As-Sākinain causes no problem; it is pronounced normally.",
+      "explanation": "Inside one word two sākins may stand together; read it normally.",
       "source": "p. 148",
       "step": 2
     },
@@ -1309,7 +1309,7 @@
         "sakinain-drop-madd"
       ],
       "prompt": {
-        "en": "How many two-word cases cannot be prevented by adding tashkīl?",
+        "en": "How many two-word cases does the tashkīl leave for you to solve?",
         "ar": ""
       },
       "options": [
@@ -1355,7 +1355,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Tanwīn is essentially a nūn sākinah; Hamzat al-Waṣl is always followed by a sākin letter and is dropped when you keep reading.",
+      "explanation": "The nūn sākinah in the tanwīn meets the sākin letter after Hamzat al-Waṣl, because the hamzah itself is dropped when you keep reading.",
       "source": "p. 149",
       "step": 2
     },
@@ -1412,7 +1412,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Poster: Add kasrah to tanwīn; Remove Madd letter.",
+      "explanation": "The tanwīn's nūn gets a kasrah; a Madd letter is left out.",
       "source": "pp. 151-152",
       "step": 2
     },
@@ -1422,7 +1422,7 @@
         "sakinain-drop-madd"
       ],
       "prompt": {
-        "en": "True or false: a long vowel followed by Hamzat al-Waṣl always triggers Iltiqāʾ As-Sākinain.",
+        "en": "True or false: every time a long vowel comes before Hamzat al-Waṣl, there is Iltiqāʾ As-Sākinain.",
         "ar": ""
       },
       "options": [
@@ -1430,7 +1430,7 @@
           "en": "True"
         },
         {
-          "en": "False: only alif triggers it"
+          "en": "False: only alif does this"
         },
         {
           "en": "False: only when stopping"
@@ -1453,10 +1453,10 @@
       "quran": "103:1",
       "options": [
         {
-          "en": "Temporary sukūn preceded by original sukūn"
+          "en": "Original sukūn, then temporary sukūn"
         },
         {
-          "en": "Madd letter followed by shaddah"
+          "en": "Madd letter, then shaddah"
         },
         {
           "en": "Tanwīn + Hamzat al-Waṣl"
@@ -1466,7 +1466,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The ṣād has an original sukūn and the rāʾ gets a temporary sukūn on stopping: same word, read normally.",
+      "explanation": "The ṣād is sākin by itself, and the rāʾ becomes sākin because you stop: same word, read normally.",
       "source": "p. 148",
       "step": 3
     },
@@ -1482,10 +1482,10 @@
       "quran": "1:7",
       "options": [
         {
-          "en": "Madd letter followed by shaddah"
+          "en": "Madd letter, then shaddah"
         },
         {
-          "en": "Temporary sukūn preceded by original sukūn"
+          "en": "Original sukūn, then temporary sukūn"
         },
         {
           "en": "Madd letter + Hamzat al-Waṣl"
@@ -1541,7 +1541,7 @@
       "quran": "17:15",
       "options": [
         {
-          "en": "The Muṣḥaf already adjusted the tashkīl to prevent two sākins"
+          "en": "The Muṣḥaf already printed a vowel to keep two sākins apart"
         },
         {
           "en": "You must add it yourself: the Muṣḥaf does not print it"
@@ -1554,7 +1554,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Most two-word cases are prevented in the Muṣḥaf in advance; you simply read them as written.",
+      "explanation": "The Muṣḥaf has solved most two-word cases for you; read what is written.",
       "source": "p. 149",
       "step": 3
     },
@@ -1579,7 +1579,7 @@
           "en": "Madd letter + shaddah"
         },
         {
-          "en": "Already prevented in the Muṣḥaf"
+          "en": "Already solved in the Muṣḥaf"
         }
       ],
       "correct": 0,
@@ -1709,7 +1709,7 @@
         "sakinain-drop-madd"
       ],
       "prompt": {
-        "en": "How is the Iltiqāʾ As-Sākinain prevented here?",
+        "en": "What do you do with the two sākins here?",
         "ar": "ذُو ٱلْفَضْلِ"
       },
       "quran": "2:105",
@@ -1728,7 +1728,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "A word ending in a Madd letter before Hamzat al-Waṣl: the Madd letter is dropped -> dhul-faḍli.",
+      "explanation": "The first word ends in a Madd letter and Hamzat al-Waṣl follows: leave the Madd letter out -> dhul-faḍli.",
       "source": "p. 150",
       "step": 3
     },
@@ -1764,7 +1764,7 @@
         "sakinain-drop-madd"
       ],
       "prompt": {
-        "en": "Recite avoiding Iltiqāʾ As-Sākinain:",
+        "en": "Recite it so that no two sākins meet:",
         "ar": "وَإِذْ قَالُوا۟ ٱللَّهُمَّ"
       },
       "quran": "8:32",
@@ -1793,7 +1793,7 @@
         "sakinain-drop-madd"
       ],
       "prompt": {
-        "en": "Recite avoiding Iltiqāʾ As-Sākinain:",
+        "en": "Recite it so that no two sākins meet:",
         "ar": "فِى ٱلْحُطَمَةِ"
       },
       "quran": "104:4",
@@ -2025,7 +2025,7 @@
         "sakinain-same-word"
       ],
       "prompt": {
-        "en": "Stopping on this word, how many consonants follow one another at the end?",
+        "en": "You stop on this word. How many consonants stand in a row at its end?",
         "ar": "ٱلْجَآنَّ"
       },
       "quran": "55:15",
@@ -2072,7 +2072,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Tanwīn + Hamzat al-Waṣl cannot be fixed by tashkīl; you add the kasrah (nūḥunib-nahū). The others already show the vowel.",
+      "explanation": "Tanwīn + Hamzat al-Waṣl is left for you: add the kasrah (nūḥunib-nahū). The others already show the vowel.",
       "source": "p. 149",
       "step": 4
     },
@@ -2101,7 +2101,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The alif is dropped only when you link the two words; on stopping it keeps its Natural Madd.",
+      "explanation": "The alif drops out only when you join the next word. If you stop, it keeps its Natural Madd.",
       "source": "p. 150",
       "step": 4
     },
@@ -2141,7 +2141,7 @@
         "sakinain-same-word"
       ],
       "prompt": {
-        "en": "True or false: Iltiqāʾ As-Sākinain must always be avoided.",
+        "en": "True or false: Iltiqāʾ As-Sākinain is never allowed.",
         "ar": ""
       },
       "options": [
@@ -2149,14 +2149,14 @@
           "en": "False: inside one word it is read normally"
         },
         {
-          "en": "True: it is never allowed"
+          "en": "True: it always needs a fix"
         },
         {
           "en": "True, except when stopping"
         }
       ],
       "correct": 0,
-      "explanation": "Answer key: False. If it comes within the same word it does not have to be avoided.",
+      "explanation": "Answer key: False. Inside one word, two sākins may meet.",
       "source": "p. 153",
       "step": 4
     },
@@ -2166,7 +2166,7 @@
         "sakinain-prevented"
       ],
       "prompt": {
-        "en": "Is there a case of Iltiqāʾ As-Sākinain to fix here?",
+        "en": "Do two sākins meet here, so that you must fix something?",
         "ar": "يَٰصَٰحِبَىِ ٱلسِّجْنِ"
       },
       "quran": "12:39",
@@ -2327,7 +2327,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Madd letter followed by shaddah in one word (Madd Lāzim): read normally, nothing is dropped.",
+      "explanation": "A Madd letter, then a shaddah, in one word (Madd Lāzim): read normally, nothing is dropped.",
       "source": "p. 148",
       "step": 3
     },
@@ -2383,7 +2383,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Man would end in a sākin nūn, but the Muṣḥaf prints a kasrah (manih-tadā): prevented in advance, read as written.",
+      "explanation": "Man would end in a sākin nūn, but the Muṣḥaf prints a kasrah (manih-tadā): nothing left to fix, read as written.",
       "source": "p. 149",
       "step": 3
     },
@@ -2411,7 +2411,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "The ḍammah on the mīm of lakumu is already printed: prevented in advance, read as written (lakumul-yawma).",
+      "explanation": "The ḍammah on the mīm of lakumu is already printed: nothing left to fix, read as written (lakumul-yawma).",
       "source": "p. 149",
       "step": 3
     },
@@ -2439,7 +2439,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "The kasrah on the mīm of ami is already printed: prevented in advance, read as written (amir-tābū).",
+      "explanation": "The kasrah on the mīm of ami is already printed: nothing left to fix, read as written (amir-tābū).",
       "source": "p. 149",
       "step": 3
     },
@@ -2817,7 +2817,7 @@
       "task": "Task 1.1",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: Iltiqāʾ As-Sākinain must always be avoided.",
+        "en": "True or false: Iltiqāʾ As-Sākinain is never allowed.",
         "ar": ""
       },
       "how": [
@@ -2835,7 +2835,7 @@
       ],
       "correct": 1,
       "answer": {
-        "en": "False: if it comes within the same word, it does not have to be avoided."
+        "en": "False: inside one word, two sākins may meet."
       },
       "source": "p. 153; key p. 178",
       "step": 2
@@ -2849,7 +2849,7 @@
       "task": "Task 1.2",
       "kind": "self",
       "prompt": {
-        "en": "True or false: Iltiqāʾ As-Sākinain is a secondary tajweed rule that can be skipped.",
+        "en": "True or false: Iltiqāʾ As-Sākinain is a minor tajweed rule, and you may leave it out.",
         "ar": ""
       },
       "how": [
@@ -2871,7 +2871,7 @@
       "task": "Task 1.3",
       "kind": "choice",
       "prompt": {
-        "en": "True or false: when a long vowel is followed by Hamzat al-Waṣl, it always triggers Iltiqāʾ As-Sākinain.",
+        "en": "True or false: every time a long vowel comes before Hamzat al-Waṣl, there is Iltiqāʾ As-Sākinain.",
         "ar": ""
       },
       "how": [
@@ -2902,7 +2902,7 @@
       "task": "Task 2.1",
       "kind": "recite",
       "prompt": {
-        "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
+        "en": "Recite this so that no two sākins meet."
       },
       "how": [
         "Find where the first word ends in a sukūn or a long vowel and the next one starts with ٱ.",
@@ -2930,7 +2930,7 @@
       "task": "Task 2.2",
       "kind": "recite",
       "prompt": {
-        "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
+        "en": "Recite this so that no two sākins meet."
       },
       "how": [
         "Find where the first word ends in a sukūn or a long vowel and the next one starts with ٱ.",
@@ -2958,7 +2958,7 @@
       "task": "Task 2.3",
       "kind": "recite",
       "prompt": {
-        "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
+        "en": "Recite this so that no two sākins meet."
       },
       "how": [
         "Find where the first word ends in a sukūn or a long vowel and the next one starts with ٱ.",
@@ -2986,7 +2986,7 @@
       "task": "Task 2.4",
       "kind": "recite",
       "prompt": {
-        "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
+        "en": "Recite this so that no two sākins meet."
       },
       "how": [
         "Find where the first word ends in a sukūn or a long vowel and the next one starts with ٱ.",
@@ -3014,7 +3014,7 @@
       "task": "Task 2.5",
       "kind": "recite",
       "prompt": {
-        "en": "Recite this while avoiding Iltiqāʾ as-Sākinain."
+        "en": "Recite this so that no two sākins meet."
       },
       "how": [
         "Find where the first word ends in a sukūn or a long vowel and the next one starts with ٱ.",
@@ -3043,7 +3043,7 @@
       "task": "Challenge 1",
       "kind": "choice",
       "prompt": {
-        "en": "If you stop at the end of āyah 16, how do you recite its last word and then the first word of āyah 17?",
+        "en": "You stop after āyah 16. How do you say its last word, and how do you then begin āyah 17?",
         "ar": "إِذْ نَادَىٰهُ رَبُّهُۥ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى ۝ ٱذْهَبْ إِلَىٰ فِرْعَوْنَ"
       },
       "how": [
@@ -3082,7 +3082,7 @@
       "task": "Challenge 1",
       "kind": "choice",
       "prompt": {
-        "en": "If you do not stop between the two āyāt, how do you recite from the last word of āyah 16 into āyah 17?",
+        "en": "You read from āyah 16 into āyah 17 without a stop. How does the join sound?",
         "ar": "إِذْ نَادَىٰهُ رَبُّهُۥ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى ۝ ٱذْهَبْ إِلَىٰ فِرْعَوْنَ"
       },
       "how": [
@@ -3123,7 +3123,7 @@
       "task": "Challenge 1",
       "kind": "self",
       "prompt": {
-        "en": "Explain your choices.",
+        "en": "Which rules did you use, and why?",
         "ar": "إِذْ نَادَىٰهُ رَبُّهُۥ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى ۝ ٱذْهَبْ إِلَىٰ فِرْعَوْنَ"
       },
       "how": [
@@ -3144,7 +3144,7 @@
       "task": "Challenge 2",
       "kind": "recite",
       "prompt": {
-        "en": "Recite this excerpt while stopping only at the word بِٱلْغَيْبِ."
+        "en": "Recite this excerpt with one stop only, at the word بِٱلْغَيْبِ."
       },
       "how": [
         "Read the two āyāt once for each family of rules: Madd, Nūn and Mīm Sākinah, Qalqalah, Lām.",
@@ -3169,7 +3169,7 @@
       "task": "Challenge 2",
       "kind": "self",
       "prompt": {
-        "en": "List 3 different tajweed rules you have learned that you can find in these two āyāt.",
+        "en": "Which tajweed rules do you recognise in these two āyāt? Name 3.",
         "ar": "جَنَّٰتِ عَدْنٍ ٱلَّتِى وَعَدَ ٱلرَّحْمَٰنُ عِبَادَهُۥ بِٱلْغَيْبِ ۚ إِنَّهُۥ كَانَ وَعْدُهُۥ مَأْتِيًّا ۝ لَّا يَسْمَعُونَ فِيهَا لَغْوًا إِلَّا سَلَٰمًا ۖ"
       },
       "how": [
@@ -3202,7 +3202,7 @@
       {
         "task": "Task 2",
         "page": 153,
-        "instruction": "Recite each āyah while avoiding Iltiqāʾ as-Sākinain.",
+        "instruction": "Recite each āyah so that no two sākins meet.",
         "optional": false,
         "items": [
           "ch13-e004",

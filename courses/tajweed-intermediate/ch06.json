@@ -34,7 +34,7 @@
                 "quran": "2:158",
                 "translit": "ḥajja l-bayta",
                 "caption": "Read on: ٱ is **dropped**, ٱلْبَيْتَ begins with ل. Start at it: **al-bayta**.",
-                "note": "Only at the start of a word; most often in the article ٱلْ."
+                "note": "Always the first letter of its word; you meet it mainly in the article ٱلْ."
               }
             ]
           }
@@ -179,7 +179,7 @@
             "type": "callout",
             "tone": "warn",
             "title": "Only when starting",
-            "text": "These rules apply only when you begin at the word. Knowing a verb's starting vowel is **not** permission to restart anywhere mid-āyah: the book gives these starts for necessity or a teacher's test."
+            "text": "These rules work only when you begin at the word. They do **not** invite you to restart anywhere mid-āyah: save them for a forced stop or a teacher's test."
           }
         ]
       },
@@ -232,7 +232,7 @@
       {
         "exercise": "1 (Q1)",
         "pages": "73",
-        "task": "Find and identify every hamzah in Al-Qiyāmah 75:26-30.",
+        "task": "Find the hamzahs in Al-Qiyāmah 75:26-30 and name the type of each.",
         "method": "Go word by word. A hamzah with its own vowel or sukūn (إ أ ئ) is **Qaṭʿ**; a bare ٱ is **Waṣl**. Key: 4 Qaṭʿ (idhā, annahu, ilā, yawmaʾidhin) and 6 Waṣl.",
         "example": {
           "ar": "إِذَا بَلَغَتِ ٱلتَّرَاقِىَ",
@@ -250,7 +250,7 @@
       {
         "exercise": "1 (Q2-3)",
         "pages": "73",
-        "task": "Best way to recite āyah 27; two ways to say ٱلتَّرَاقِىَ.",
+        "task": "How to read āyah 27; the two readings of ٱلتَّرَاقِىَ.",
         "method": "Āyah 27: pause briefly at the small **س** (no breath), then رَاقٍ. ٱلتَّرَاقِىَ: stopping on it gives a Natural Madd of **2 counts**; reading on, the yāʾ carries fatḥah, so no Madd (Ch 4-5).",
         "example": {
           "ar": "مَنْ ۜ رَاقٍ",
@@ -268,7 +268,7 @@
       {
         "exercise": 2,
         "pages": "73",
-        "task": "Decide which words have Hamzat al-Waṣl and which Hamzat al-Qaṭʿ; pronounce them.",
+        "task": "Hamzat al-Waṣl or Hamzat al-Qaṭʿ? Sort the words, then say them.",
         "method": "One word can hold **both**: ٱ of the article (Waṣl) plus a voweled hamzah inside (Qaṭʿ). Key, Waṣl: aṣ-ṣābiʾūna, al-injīla, al-ākhiri, bil-maʿrūfi. Every other hamzah is Qaṭʿ.",
         "example": {
           "ar": "وَٱلْإِنجِيلَ",
@@ -286,7 +286,7 @@
       {
         "exercise": 3,
         "pages": "74",
-        "task": "How do you start reciting at ٱرْكُضْ? (Book says Sūrah Hūd; the āyah is Ṣād 38:42.)",
+        "task": "You begin at ٱرْكُضْ. Which vowel comes first? (Book says Sūrah Hūd; the āyah is Ṣād 38:42.)",
         "method": "It is a verb. Count ٱ (1), ر (2), ك (3): the 3rd letter has **ḍammah**, so start with **ḍammah**.",
         "example": {
           "ar": "ٱرْكُضْ بِرِجْلِكَ",
@@ -298,7 +298,7 @@
       {
         "exercise": 4,
         "pages": "74",
-        "task": "Which short vowel does Hamzat al-Waṣl take at the start of these verbs?",
+        "task": "You start at one of these verbs. Which short vowel do you give its Hamzat al-Waṣl?",
         "method": "Vowel on the 3rd letter: ḍammah -> **ḍammah**; fatḥah or kasrah -> **kasrah**. Key: only ٱشْكُرُوا and ٱدْخُلُوا take ḍammah; the other eight take kasrah.",
         "example": {
           "ar": "ٱدْخُلُوا۟",
@@ -316,7 +316,7 @@
       {
         "exercise": "Challenge",
         "pages": "74",
-        "task": "Recite the five passages in one breath, then pausing at each āyah or stop sign; compare.",
+        "task": "Read the five passages twice, once in a single breath and once pausing at each āyah or stop sign; compare.",
         "method": "Reading on, every ٱ is silent. After a pause, the next word starts on its ٱ: apply the noun/verb rule (istikbāran i, idfaʿ i, ʾtūnī i by exception, alladhīna a, iqraʾ i).",
         "example": {
           "ar": "ٱدْفَعْ",
@@ -332,7 +332,7 @@
         }
       }
     ],
-    "exerciseFooter": "Poster pp. 71-72: Qaṭʿ = always pronounced; Waṣl = pronounced when starting, dropped when keeping on."
+    "exerciseFooter": "In short (poster pp. 71-72): say Qaṭʿ every time; say Waṣl only where you begin."
   },
   "cards": [
     {
@@ -344,7 +344,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No.** Hamzah is a consonant (first letter of the alphabet); alif is a long vowel / Madd letter."
+        "en": "**No.** Alif only lengthens: it is a long vowel / Madd letter. Hamzah is a consonant, and the alphabet begins with it."
       },
       "tags": [
         "concept"
@@ -383,7 +383,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**\"Cutting hamzah\"** -- the sound is produced by stopping / cutting the air."
+        "en": "**\"Cutting hamzah\"**: to say it, you shut the air off for an instant."
       },
       "translit": "hamzatu l-qaṭʿ",
       "tags": [
@@ -598,7 +598,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Only at the beginning** -- never in the middle or at the end. Most common: the article ٱلْ."
+        "en": "**As the first letter, nowhere else.** Most of the time it belongs to the article ٱلْ."
       },
       "tags": [
         "wasl"
@@ -638,7 +638,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Always** -- whether you start at its word or read on from the word before. This includes all its shapes."
+        "en": "**Always**, in all its shapes: when you start at its word and when you come from the word before."
       },
       "tags": [
         "qat"
@@ -657,7 +657,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Only when you start** at its word. Reading on from the word before, it is **completely dropped**."
+        "en": "**Only when you start** at its word. Joined to the word before, it **leaves no sound at all**."
       },
       "tags": [
         "wasl"
@@ -676,7 +676,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Whether the word is a **noun or a verb** -- each has its own rule for the vowel."
+        "en": "**Noun or verb?** The two follow different rules for the vowel."
       },
       "tags": [
         "wasl",
@@ -798,7 +798,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No.** The book's 3rd-letter test has cases for ḍammah, fatḥah and kasrah only; such verbs with sukūn on letter 3 do not exist."
+        "en": "**No.** No verb of this kind has a sākin 3rd letter, so the book's test only needs ḍammah, fatḥah and kasrah."
       },
       "tags": [
         "wasl",
@@ -836,11 +836,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Why is no vowel mark written on Hamzat al-Waṣl?"
+        "en": "Why does the Muṣḥaf leave Hamzat al-Waṣl without a vowel mark?"
       },
       "back": {
         "ar": "",
-        "en": "It is **dropped far more often than pronounced**; a mark would suggest it is always read."
+        "en": "Most of the time you pass over it in **silence**. A written vowel would tempt you to say it every time."
       },
       "tags": [
         "wasl"
@@ -859,7 +859,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Yes.** It is Hamzat al-Qaṭʿ, pronounced on every occasion."
+        "en": "**Yes.** It is Hamzat al-Qaṭʿ; a word before it changes nothing."
       },
       "quran": "2:156",
       "translit": "qālū innā lillāhi",
@@ -1256,7 +1256,7 @@
       },
       "back": {
         "ar": "",
-        "en": "أَحَدٌ: Qaṭʿ, said even while keeping on. ٱللَّهُ: Waṣl, dropped after هُوَ."
+        "en": "أَحَدٌ: Qaṭʿ, said even while reading on. ٱللَّهُ: Waṣl, dropped after هُوَ."
       },
       "quran": "112:1",
       "translit": "qul huwa llāhu aḥad",
@@ -1278,7 +1278,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No** -- dropped when keeping on: ...isrāʾīla dhkurū."
+        "en": "**No** -- dropped when reading on: ...isrāʾīla dhkurū."
       },
       "quran": "2:40",
       "translit": "yā banī isrāʾīla dhkurū",
@@ -1524,11 +1524,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Caution: does knowing a verb's starting vowel let you restart anywhere mid-āyah?"
+        "en": "You know a verb's starting vowel. May you now restart there anywhere mid-āyah?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** These isolated starts are for when you are forced (an emergency) or tested by your teacher; otherwise restart at a suitable place (Ch 3)."
+        "en": "**No.** Use such a start only when you had no choice (an emergency) or your teacher is testing you. Otherwise go back to a suitable place (Ch 3)."
       },
       "tags": [
         "caution"
@@ -1547,7 +1547,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No.** Reading on, ٱ is dropped completely, so none of these rules apply."
+        "en": "**No.** Reading on, ٱ makes no sound, so it needs no vowel."
       },
       "tags": [
         "wasl",
@@ -1655,7 +1655,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Never in the middle or at the end; most often in the article ٱلْ.",
+      "explanation": "It is always the first letter of its word, most often in the article ٱلْ.",
       "source": "p. 67"
     },
     {
@@ -1996,7 +1996,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Qaṭʿ is pronounced whether starting or keeping on. Only the Waṣl hamzah of ٱللَّهُ drops here.",
+      "explanation": "A Qaṭʿ is said whether you start there or read on. Only the Waṣl hamzah of ٱللَّهُ drops here.",
       "source": "p. 71"
     },
     {
@@ -2022,7 +2022,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Hamzat al-Waṣl is pronounced only when starting; keeping on, it drops: isrāʾīla dhkurū. (Starting, it would take ḍammah.)",
+      "explanation": "Hamzat al-Waṣl is pronounced only when starting; reading on, it drops: isrāʾīla dhkurū. (Starting, it would take ḍammah.)",
       "source": "p. 72"
     },
     {
@@ -2148,13 +2148,13 @@
       ],
       "step": 3,
       "prompt": {
-        "en": "What is the best way to recite this āyah?",
+        "en": "Which way of reading this āyah is recommended?",
         "ar": "وَقِيلَ مَنْ ۜ رَاقٍ"
       },
       "quran": "75:27",
       "options": [
         {
-          "en": "Pause briefly at the small س without taking a breath, then read رَاقٍ"
+          "en": "Fall silent for a moment at the small س, keep your breath, then read رَاقٍ"
         },
         {
           "en": "Stop at مَنْ, take a breath, then start at رَاقٍ"
@@ -2167,7 +2167,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The small س marks a short silent pause without breath before رَاقٍ (answer key p. 177).",
+      "explanation": "The small س asks for a short silence, with no new breath, before رَاقٍ (answer key p. 177).",
       "source": "p. 177"
     },
     {
@@ -2698,12 +2698,12 @@
       "id": "ch06-q034",
       "step": 4,
       "prompt": {
-        "en": "According to the book's caution, when should you start at a word with Hamzat al-Waṣl mid-āyah?",
+        "en": "When is it right to start at a word with Hamzat al-Waṣl mid-āyah?",
         "ar": ""
       },
       "options": [
         {
-          "en": "Only if you have to (an emergency) or when tested by your teacher"
+          "en": "Only when forced to (an emergency) or when your teacher tests you"
         },
         {
           "en": "Whenever you like, now that you know the rules"
@@ -2713,7 +2713,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The starting rules are not a licence to start there; use them when forced or when tested.",
+      "explanation": "Knowing how to start there is no reason to do it; wait for a real need or a test.",
       "source": "p. 70"
     },
     {
@@ -2755,7 +2755,7 @@
       "quran": "9:114",
       "ar": "وَمَا كَانَ ٱسْتِغْفَارُ إِبْرَٰهِيمَ لِأَبِيهِ إِلَّا عَن مَّوْعِدَةٍ وَعَدَهَآ إِيَّاهُ فَلَمَّا تَبَيَّنَ لَهُۥٓ أَنَّهُۥ عَدُوٌّ لِّلَّهِ تَبَرَّأَ مِنْهُ ۚ إِنَّ إِبْرَٰهِيمَ لَأَوَّٰهٌ حَلِيمٌ",
       "word": "إِبْرَٰهِيمَ",
-      "prompt": "Which hamzah is the first letter of the highlighted word?",
+      "prompt": "The highlighted word opens with a hamzah. Which one?",
       "options": [
         {
           "en": "Hamzat al-Qaṭʿ with fatḥah"
@@ -2783,7 +2783,7 @@
       "quran": "2:156",
       "ar": "ٱلَّذِينَ إِذَآ أَصَٰبَتْهُم مُّصِيبَةٌ قَالُوٓا۟ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
       "word": "أَصَٰبَتْهُم",
-      "prompt": "Which hamzah is the first letter of the highlighted word?",
+      "prompt": "The highlighted word opens with a hamzah. Which one?",
       "options": [
         {
           "en": "Hamzat al-Qaṭʿ with fatḥah"
@@ -2811,7 +2811,7 @@
       "quran": "2:157",
       "ar": "أُو۟لَٰٓئِكَ عَلَيْهِمْ صَلَوَٰتٌ مِّن رَّبِّهِمْ وَرَحْمَةٌ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُهْتَدُونَ",
       "word": "أُو۟لَٰٓئِكَ",
-      "prompt": "Which hamzah is the first letter of the highlighted word?",
+      "prompt": "The highlighted word opens with a hamzah. Which one?",
       "options": [
         {
           "en": "Hamzat al-Qaṭʿ with fatḥah"
@@ -2839,7 +2839,7 @@
       "quran": "108:1",
       "ar": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
       "word": "ٱلْكَوْثَرَ",
-      "prompt": "Which hamzah is the first letter of the highlighted word?",
+      "prompt": "The highlighted word opens with a hamzah. Which one?",
       "options": [
         {
           "en": "Hamzat al-Qaṭʿ with fatḥah"
@@ -2867,7 +2867,7 @@
       "quran": "2:158",
       "ar": "۞ إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ ۖ فَمَنْ حَجَّ ٱلْبَيْتَ أَوِ ٱعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ۚ وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ ٱللَّهَ شَاكِرٌ عَلِيمٌ",
       "word": "ٱلْبَيْتَ",
-      "prompt": "Which hamzah is the first letter of the highlighted word?",
+      "prompt": "The highlighted word opens with a hamzah. Which one?",
       "options": [
         {
           "en": "Hamzat al-Qaṭʿ with fatḥah"
@@ -3262,7 +3262,7 @@
       "task": "Task 1.1",
       "kind": "tap",
       "prompt": {
-        "en": "Find and identify every hamzah in these āyāt.",
+        "en": "Search these āyāt for hamzahs and name the type of each.",
         "ar": ""
       },
       "how": [
@@ -3413,7 +3413,7 @@
         }
       ],
       "answer": {
-        "en": "Āyah 26: إِذَا Hamzat al-Qaṭʿ with kasrah, ٱلتَّرَاقِىَ Hamzat al-Waṣl. Āyah 28: أَنَّهُ al-Qaṭʿ with fatḥah, ٱلْفِرَاقُ al-Waṣl. Āyah 29: all three are al-Waṣl. Āyah 30: إِلَىٰ and يَوْمَئِذٍ al-Qaṭʿ with kasrah, ٱلْمَسَاقُ al-Waṣl.",
+        "en": "Hamzat al-Qaṭʿ with kasrah: إِذَا (āyah 26), إِلَىٰ and يَوْمَئِذٍ (āyah 30). Al-Qaṭʿ with fatḥah: أَنَّهُ (āyah 28). Hamzat al-Waṣl: ٱلتَّرَاقِىَ (26), ٱلْفِرَاقُ (28), ٱلْمَسَاقُ (30) and all three hamzahs of āyah 29.",
         "ar": ""
       },
       "source": "p. 73; key pp. 176-177",
@@ -3427,11 +3427,11 @@
       "task": "Task 1.2",
       "kind": "self",
       "prompt": {
-        "en": "What is the best way to recite āyah 27?",
+        "en": "There is a special sign in āyah 27. How do you read the āyah?",
         "ar": ""
       },
       "answer": {
-        "en": "Pause at the symbol س (ۜ) without taking a breath, then continue to رَاقٍ."
+        "en": "Fall silent for a moment at the small س (ۜ), still on the same breath, then go on to رَاقٍ."
       },
       "source": "p. 73; key p. 177",
       "step": 3,
@@ -3475,11 +3475,11 @@
       "task": "Task 1.3",
       "kind": "self",
       "prompt": {
-        "en": "We should pronounce the word ٱلتَّرَاقِىَ in two different ways, depending on whether we stop or keep on reading. What are these two ways?",
+        "en": "ٱلتَّرَاقِىَ can end in two ways. What do you say at a stop, and what when you read on?",
         "ar": ""
       },
       "answer": {
-        "en": "Stopping: it ends with a Natural Madd of 2 ḥarakāt. Keeping on: no Madd at its end (the yāʾ is read with its fatḥah). See Chapter 4, Task 5."
+        "en": "At a stop: a Natural Madd of 2 ḥarakāt closes the word. Reading on: the yāʾ has its fatḥah, so there is no Madd. See Chapter 4, Task 5."
       },
       "source": "p. 73; key p. 177",
       "step": 4,
@@ -3525,7 +3525,7 @@
       "task": "Task 2",
       "kind": "tap",
       "prompt": {
-        "en": "Decide whether these words have Hamzat al-Waṣl or Hamzat al-Qaṭʿ. Mark each hamzah and name it.",
+        "en": "Hamzat al-Waṣl or Hamzat al-Qaṭʿ? Mark each hamzah in these words and name it.",
         "ar": ""
       },
       "how": [
@@ -3822,7 +3822,7 @@
       "task": "Task 3",
       "kind": "choice",
       "prompt": {
-        "en": "How can you start reciting at the highlighted word? Which vowel does its Hamzat al-Waṣl take? (The book labels the āyah Sūrah Hūd; it is Ṣād 38:42.)",
+        "en": "You start reciting at the highlighted word. Which vowel do you give its Hamzat al-Waṣl? (The book labels the āyah Sūrah Hūd; it is Ṣād 38:42.)",
         "ar": "ٱرْكُضْ بِرِجْلِكَ ۖ هَٰذَا مُغْتَسَلٌۢ بَارِدٌ وَشَرَابٌ"
       },
       "how": [
@@ -3843,7 +3843,7 @@
       ],
       "correct": 2,
       "answer": {
-        "en": "The word should start with ḍammah: urkuḍ (3rd letter كُ has ḍammah)."
+        "en": "With ḍammah: urkuḍ, because the 3rd letter كُ has ḍammah."
       },
       "quran": "38:42",
       "source": "p. 74; key p. 177",
@@ -3858,7 +3858,7 @@
       "task": "Task 4",
       "kind": "tap",
       "prompt": {
-        "en": "Which short vowel should Hamzat al-Waṣl receive at the beginning of these verbs?",
+        "en": "These verbs open with Hamzat al-Waṣl. With which short vowel do you start each one?",
         "ar": ""
       },
       "note": "Shown as in the book; in the Muṣḥaf two of them carry the prefix وَ.",
@@ -4034,7 +4034,7 @@
         }
       ],
       "answer": {
-        "en": "Kasrah: irtaḍā. Ḍammah: ushkurū. Kasrah: ishmaʾazzat. Kasrah: irtaqibū. Kasrah: irkab. Kasrah: ijʿal. Ḍammah: udkhulū. Kasrah: iṣṭafāhu. Kasrah: ighfir. Kasrah: istazallahum.",
+        "en": "Two take ḍammah: ushkurū and udkhulū. The other eight take kasrah: irtaḍā, ishmaʾazzat, irtaqibū, irkab, ijʿal, iṣṭafāhu, ighfir, istazallahum.",
         "ar": ""
       },
       "source": "p. 74; key p. 177",
@@ -4045,7 +4045,7 @@
       "task": "Challenge",
       "kind": "recite",
       "prompt": {
-        "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
+        "en": "Make two recordings: the āyāt in one breath, then with a pause at every āyah or stop sign. What is different? Then check both against the reciter."
       },
       "how": [
         "First read it slowly without the reciter and mark in your head where a rule applies.",
@@ -4067,7 +4067,7 @@
         "In one breath",
         "With pauses"
       ],
-      "why": "What changed in your recitation? Do you notice any differences from the reciter?",
+      "why": "How do your two takes differ? And where does the reciter do something else?",
       "source": "p. 74",
       "step": 4,
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
@@ -4077,7 +4077,7 @@
       "task": "Challenge",
       "kind": "recite",
       "prompt": {
-        "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
+        "en": "Make two recordings: the āyāt in one breath, then with a pause at every āyah or stop sign. What is different? Then check both against the reciter."
       },
       "how": [
         "First read it slowly without the reciter and mark in your head where a rule applies.",
@@ -4095,7 +4095,7 @@
         "In one breath",
         "With pauses"
       ],
-      "why": "What changed in your recitation? Do you notice any differences from the reciter?",
+      "why": "How do your two takes differ? And where does the reciter do something else?",
       "source": "p. 74",
       "step": 4,
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
@@ -4105,7 +4105,7 @@
       "task": "Challenge",
       "kind": "recite",
       "prompt": {
-        "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
+        "en": "Make two recordings: the āyāt in one breath, then with a pause at every āyah or stop sign. What is different? Then check both against the reciter."
       },
       "how": [
         "First read it slowly without the reciter and mark in your head where a rule applies.",
@@ -4123,7 +4123,7 @@
         "In one breath",
         "With pauses"
       ],
-      "why": "What changed in your recitation? Do you notice any differences from the reciter?",
+      "why": "How do your two takes differ? And where does the reciter do something else?",
       "source": "p. 74",
       "step": 4,
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
@@ -4133,7 +4133,7 @@
       "task": "Challenge",
       "kind": "recite",
       "prompt": {
-        "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
+        "en": "Make two recordings: the āyāt in one breath, then with a pause at every āyah or stop sign. What is different? Then check both against the reciter."
       },
       "how": [
         "First read it slowly without the reciter and mark in your head where a rule applies.",
@@ -4155,7 +4155,7 @@
         "In one breath",
         "With pauses"
       ],
-      "why": "What changed in your recitation? Do you notice any differences from the reciter?",
+      "why": "How do your two takes differ? And where does the reciter do something else?",
       "source": "p. 74",
       "step": 4,
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
@@ -4165,7 +4165,7 @@
       "task": "Challenge",
       "kind": "recite",
       "prompt": {
-        "en": "Record the āyāt in one breath, then again pausing at each āyah or stopping symbol. What changed? Then compare both with the reciter."
+        "en": "Make two recordings: the āyāt in one breath, then with a pause at every āyah or stop sign. What is different? Then check both against the reciter."
       },
       "how": [
         "First read it slowly without the reciter and mark in your head where a rule applies.",
@@ -4187,7 +4187,7 @@
         "In one breath",
         "With pauses"
       ],
-      "why": "What changed in your recitation? Do you notice any differences from the reciter?",
+      "why": "How do your two takes differ? And where does the reciter do something else?",
       "source": "p. 74",
       "step": 4,
       "note": "The book asks for an excerpt; the reciter’s audio plays the whole āyah."
@@ -4199,7 +4199,7 @@
       {
         "task": "Task 1",
         "page": 73,
-        "instruction": "Āyāt from Al-Qiyāmah: find each hamzah and how to recite them.",
+        "instruction": "Āyāt from Al-Qiyāmah: name each hamzah and work out the reading.",
         "optional": false,
         "items": [
           "ch06-e001",
@@ -4210,7 +4210,7 @@
       {
         "task": "Task 2",
         "page": 73,
-        "instruction": "Hamzat al-Waṣl or al-Qaṭʿ? Then pronounce the words.",
+        "instruction": "Hamzat al-Waṣl or al-Qaṭʿ? Sort the words, then say them.",
         "optional": false,
         "items": [
           "ch06-e013",
@@ -4220,7 +4220,7 @@
       {
         "task": "Task 3",
         "page": 74,
-        "instruction": "How to start reciting at one word of Sūrah Hūd.",
+        "instruction": "You begin at one word of Sūrah Hūd: which vowel?",
         "optional": false,
         "items": [
           "ch06-e015"
@@ -4238,7 +4238,7 @@
       {
         "task": "Challenge",
         "page": 74,
-        "instruction": "Record in one breath and with pauses; compare with a reciter.",
+        "instruction": "Make two recordings, one in a single breath and one with pauses; check both against a reciter.",
         "optional": true,
         "items": [
           "ch06-e027",

@@ -93,13 +93,13 @@
               ],
               [
                 "Temporary Madd",
-                "stop: Madd letter is the letter before last",
+                "stop, with the Madd letter second to last",
                 "2, 4 or 6",
                 "only at a stop"
               ],
               [
                 "Līn letter (وْ يْ after fatḥah)",
-                "stop: līn letter is the letter before last",
+                "stop, with the līn letter second to last",
                 "2, 4 or 6",
                 "only at a stop"
               ],
@@ -111,7 +111,7 @@
               ],
               [
                 "Small symbol inside a word",
-                "part of the word",
+                "belongs to the word",
                 "2",
                 "always"
               ]
@@ -127,14 +127,14 @@
             "type": "callout",
             "tone": "warn",
             "title": "Choose once, keep it",
-            "text": "Not extending Disconnected Madd still means **2 counts** (Natural Madd), never less. Whatever you pick (4 or 2 for Disconnected; 2, 4 or 6 for Temporary) you **keep to the end of the recitation**."
+            "text": "Leaving out Disconnected Madd still gives **2 counts** (Natural Madd), never fewer. Settle on your lengths first (4 or 2 for Disconnected; 2, 4 or 6 for Temporary), then **use the same ones all the way through**."
           }
         ]
       },
       {
         "heading": "Looks connected, is disconnected",
         "bookPages": "55",
-        "note": "Two words written as one in the Uthmānī script: the Madd across them is Disconnected.",
+        "note": "The Uthmānī script joins two words here, so the Madd between them is Disconnected.",
         "blocks": [
           {
             "type": "cards",
@@ -202,7 +202,7 @@
                 "ar": "قُرَيْشٍ",
                 "quran": "106:1",
                 "translit": "quraysh",
-                "caption": "no Madd, except a stop with it before last: **2, 4 or 6**"
+                "caption": "no Madd, except at a stop when it is second to last: **2, 4 or 6**"
               }
             ]
           }
@@ -239,7 +239,7 @@
       {
         "exercise": 1,
         "pages": "63",
-        "task": "Circle all the Madd letters in this āyah (69:25), then recite it extending each Natural Madd for 2 counts.",
+        "task": "Mark every Madd letter in 69:25, then read the āyah aloud with 2 counts on each Natural Madd.",
         "method": "Test each ا و ى: no vowel on it and a matching short vowel before it; count the small alif too. Skip the yāʾ of ʾūtiya (it has fatḥah) and the yāʾ sākinah of laytanī (a līn letter). The key circles 10 Madd letters.",
         "example": {
           "ar": "يَٰلَيْتَنِى",
@@ -251,7 +251,7 @@
       {
         "exercise": 2,
         "pages": "63",
-        "task": "There are three types of Madd in this āyah (26:136). Which are they?",
+        "task": "26:136 holds three kinds of Madd. Name them.",
         "method": "Look right after each Madd letter: nothing special -> Natural (2); hamzah in the same word -> Connected (5); hamzah opening the next word -> Disconnected (4, optional).",
         "example": {
           "ar": "سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ",
@@ -263,13 +263,13 @@
       {
         "exercise": 3,
         "pages": "63",
-        "task": "In 2:3 find a word with a līn letter (can it take Madd at a stop?) and any Temporary Madd.",
-        "method": "Līn = وْ or يْ after fatḥah; it gets Madd only when you stop and it is the letter before last. Temporary Madd = a Madd letter before the last letter of the word you stop on.",
+        "task": "Search 2:3: where is the līn letter, could a stop lengthen it, and is there a Temporary Madd?",
+        "method": "Līn = وْ or يْ after fatḥah; it gets Madd only when you stop and it is the second-to-last letter. Temporary Madd = a Madd letter before the last letter of the word you stop on.",
         "example": {
           "ar": "بِٱلْغَيْبِ",
           "quran": "2:3",
           "translit": "bil-ghayb",
-          "note": "يْ after fatḥah = līn letter, and it is the letter before last: stopping here gives 2, 4 or 6."
+          "note": "يْ after fatḥah = līn letter, and it is the second-to-last letter: stopping here gives 2, 4 or 6."
         },
         "contrast": {
           "ar": "يُنفِقُونَ",
@@ -281,7 +281,7 @@
       {
         "exercise": 4,
         "pages": "64",
-        "task": "Which rule of Madd applies to the highlighted letters (six phrases)?",
+        "task": "Name the Madd on each highlighted letter (six phrases).",
         "method": "Hamzah before Madd is no trigger: Natural 2. Madd before the next word's hamzah: Disconnected 4 or 2. A stop gives Temporary or līn Madd only before the final consonant: 2, 4 or 6. Final alif: 2.",
         "example": {
           "ar": "لِيَزْدَادُوٓا۟ إِيمَٰنًا",
@@ -299,8 +299,8 @@
       {
         "exercise": 5,
         "pages": "64",
-        "task": "The word هُوَ in 20:98 can be pronounced in two ways. What are they, and why?",
-        "method": "A final wāw or yāʾ with fatḥah is not a Madd letter while you continue. Stopping turns the fatḥah into sukūn, so the wāw meets the Madd conditions.",
+        "task": "Give the two readings of هُوَ in 20:98 and the reason for each.",
+        "method": "With its fatḥah, this wāw is a consonant, not a Madd letter. Stop, and the fatḥah gives way to a sukūn: a sākin wāw after ḍammah is a Madd letter.",
         "example": {
           "ar": "إِلَّا هُوَ",
           "quran": "20:98",
@@ -311,7 +311,7 @@
       {
         "exercise": "Challenge",
         "pages": "64",
-        "task": "Highlight every Madd case (līn letters included) in 2:153-155 and recite it.",
+        "task": "Read 2:153-155 aloud and mark each Madd you meet, līn letters too.",
         "method": "Go word by word: Natural (2), Connected (5), Disconnected (4 or 2), and at each āyah end Temporary or līn (2, 4 or 6). Keep the same choices throughout.",
         "example": {
           "ar": "يَٰٓأَيُّهَا ٱلَّذِينَ",
@@ -339,7 +339,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Extending a Madd letter **beyond its 2 natural counts** because of what comes right after it."
+        "en": "The extra length a Madd letter gets, **on top of its 2 natural counts**, because of the sound right after it."
       },
       "tags": [
         "secondary-madd",
@@ -356,7 +356,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Extend it for **more than 2 counts** (Secondary Madd). The symbol evolved from the word مَدّ."
+        "en": "Go **past 2 counts** here (Secondary Madd). The sign grew out of the written word مَدّ."
       },
       "tags": [
         "symbol"
@@ -372,7 +372,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Connected, Disconnected and Madd Lāzim carry it. **Temporary Madd has no symbol**: it only appears when you stop."
+        "en": "The Connected, Disconnected and Lāzim types do. **Temporary Madd does not**: it exists only while you are stopping."
       },
       "tags": [
         "symbol"
@@ -391,7 +391,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Not only ء: it can also sit on a seat, like أ or إ. Tip: the Madd symbol ـٓ always marks a Madd letter before hamzah."
+        "en": "As a bare ء, or on a seat such as أ or إ. Whatever its shape, the Madd letter before it wears the sign ـٓ."
       },
       "tags": [
         "hamzah"
@@ -410,7 +410,7 @@
       },
       "back": {
         "ar": "",
-        "en": "1. The **sukūn symbol** ـْ. 2. The **shaddah** ـّ, which contains a sukūn inside it."
+        "en": "1. A written **sukūn** ـْ. 2. A **shaddah** ـّ: the first half of a doubled letter is sākin."
       },
       "tags": [
         "sukun",
@@ -430,7 +430,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The shaddah **contains a sukūn** (the doubled letter's first half is sākin), so the Madd letter is before sukūn: **Madd Lāzim**, 6 counts."
+        "en": "A doubled letter **opens with a sākin half**, so a sukūn comes straight after the Madd letter: **Madd Lāzim**, 6 counts."
       },
       "tags": [
         "symbol",
@@ -451,7 +451,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Madd letter symbol not followed by hamzah**: read it only when you connect to the next word, **2 counts**. Stop on the word: no Madd."
+        "en": "**No hamzah comes next.** Joining the words: **2 counts**. Stopping on this word: leave the small letter out, no Madd."
       },
       "tags": [
         "symbol",
@@ -471,7 +471,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Madd letter symbol followed by hamzah**: when you connect, extend **2 or 4 counts**. Stop on the word: no Madd."
+        "en": "**A hamzah comes next.** Joining the words: **2 or 4 counts**. Stopping on this word: no Madd."
       },
       "tags": [
         "symbol",
@@ -492,7 +492,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Wāw sākinah and yāʾ sākinah preceded by fatḥah** (ـَوْ ـَيْ). Līn = 'easy': they are pronounced easily."
+        "en": "**A wāw or yāʾ with sukūn, right after a fatḥah** (ـَوْ ـَيْ). The name means 'easy': they take little effort to say."
       },
       "tags": [
         "lin",
@@ -509,7 +509,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A **hamzah** or a **sukūn** right after the Madd letter."
+        "en": "What comes right after it: a **hamzah** or a **sukūn**."
       },
       "tags": [
         "secondary-madd"
@@ -565,11 +565,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "The book's tip for beginners on Madd before hamzah?"
+        "en": "You are a beginner. Do you use the optional Madd before hamzah too?"
       },
       "back": {
         "ar": "",
-        "en": "Always extend both Connected and Disconnected Madd: it trains the length of Madd and gives a good pace."
+        "en": "The book advises yes: lengthen Connected and Disconnected every time. You learn to feel long counts, and your reading keeps an even pace."
       },
       "tags": [
         "disconnected",
@@ -589,7 +589,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Madd letter + sukūn (or shaddah) in the same word. **6 counts**, mandatory: never skipped, shortened or read as Natural."
+        "en": "Madd letter + sukūn (or shaddah) in the same word. **6 counts**, mandatory: you may not leave it out or settle for fewer."
       },
       "tags": [
         "lazim",
@@ -609,7 +609,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Shaddah = the same letter twice, the first with sukūn: قّ = قْ + قَ. So the alif is followed by a sukūn: **Madd Lāzim, 6**."
+        "en": "Unfold the shaddah: قّ = قْ + قَ. What meets the alif is the sākin half: **Madd Lāzim, 6**."
       },
       "quran": "69:1",
       "translit": "al-ḥāqqah",
@@ -627,11 +627,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "What is the longest you ever extend a letter in the Qurʾān?"
+        "en": "What is the upper limit for any lengthening in the Qurʾān?"
       },
       "back": {
         "ar": "",
-        "en": "**6 counts.** Anything longer is a mistake."
+        "en": "**6 counts.** If you pass that, something went wrong."
       },
       "tags": [
         "lazim",
@@ -651,7 +651,7 @@
       },
       "back": {
         "ar": "",
-        "en": "The **temporary sukūn** of stopping, when the Madd letter is the **letter before last**. **2, 4 or 6 counts.**"
+        "en": "**Stopping** puts a sukūn on the final letter, and a Madd letter stands just before it. **2, 4 or 6 counts.**"
       },
       "tags": [
         "temporary",
@@ -671,7 +671,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Only when it is the **letter before last** and you **stop** on the word: **2, 4 or 6 counts**. Otherwise no Madd."
+        "en": "Only at a **stop**, on a word that has it as its **second-to-last letter**: **2, 4 or 6 counts**. Otherwise no Madd."
       },
       "tags": [
         "lin",
@@ -775,7 +775,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Disconnected Madd, 4 counts** (optional): the word ends in a Madd letter and the next starts with hamzah."
+        "en": "**Disconnected Madd, 4 counts** (optional): the Madd letter closes its word and the hamzah opens the next."
       },
       "quran": "18:71",
       "translit": "ḥattā ʾidhā",
@@ -926,7 +926,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Madd Lāzim, 6 counts**: the alif is followed by the doubled lām, whose shaddah contains a sukūn."
+        "en": "**Madd Lāzim, 6 counts**: the alif meets the doubled lām, whose first half is sākin."
       },
       "quran": "10:59",
       "translit": "ʾāllāhu",
@@ -947,7 +947,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Temporary Madd, 2, 4 or 6**: the yāʾ is the letter before last and stopping puts sukūn on the nūn."
+        "en": "**Temporary Madd, 2, 4 or 6**: your stop makes the nūn sākin, and the yāʾ stands right before it."
       },
       "quran": "1:2",
       "translit": "al-ʿālamīn",
@@ -968,7 +968,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**2 counts, Natural Madd.** Temporary Madd (2, 4 or 6) applies only if you stop here."
+        "en": "**2 counts, Natural Madd.** Only a stop here would make it Temporary Madd (2, 4 or 6)."
       },
       "quran": "2:53",
       "translit": "wal-furqāna",
@@ -1118,7 +1118,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Temporary Madd, 2, 4 or 6**: the yāʾ is the letter before last and stopping gives the nūn a sukūn."
+        "en": "**Temporary Madd, 2, 4 or 6**: the nūn turns sākin when you stop, right after the Madd yāʾ."
       },
       "quran": "1:5",
       "translit": "nastaʿīn",
@@ -1138,7 +1138,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Madd letter symbol before a hamzah** -- when you join to the next word, extend **2 or 4 counts**. Stop on the word: no Madd. (Without the madd sign: 2 counts when joining.)"
+        "en": "**A hamzah opens the next word** -- **2 or 4 counts** when you join. Stop on the word: no Madd. (Without the madd sign: 2 counts when joining.)"
       },
       "step": 3,
       "tags": [
@@ -1198,11 +1198,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Disconnected Madd is optional. If you do not extend it, how long is it?"
+        "en": "You leave out the optional Disconnected Madd. What length remains?"
       },
       "back": {
         "ar": "",
-        "en": "Still **2 counts** as Natural Madd. Optional means 4 or 2, never shorter than 2."
+        "en": "**2 counts**, as Natural Madd. The choice is 4 or 2, and nothing shorter."
       },
       "tags": [
         "disconnected",
@@ -1218,11 +1218,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "May you extend Disconnected Madd in one āyah and drop it in the next?"
+        "en": "You gave Disconnected Madd its full length in one āyah. May you shorten it in the next?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** Choose 4 or 2 and keep that choice until the end of your recitation/session."
+        "en": "**No.** The length you begin with, 4 or 2, holds until you finish reading."
       },
       "tags": [
         "disconnected",
@@ -1243,7 +1243,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Disconnected, 4 counts.** It is two words (yā + ʾayyuhā) written as one in the Uthmānī script."
+        "en": "**Disconnected, 4 counts.** The Uthmānī script joins yā and ʾayyuhā, but they are two words."
       },
       "quran": "28:38",
       "translit": "yā ʾayyuhā",
@@ -1265,7 +1265,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Disconnected, 4 counts**: the vocative yā is joined to a word starting with hamzah. All such yā-phrases are Disconnected."
+        "en": "**Disconnected, 4 counts**: the calling word yā ('O') is attached to a word that opens with hamzah. Every yā phrase built this way works the same."
       },
       "quran": "3:64",
       "translit": "yā ʾahla",
@@ -1328,11 +1328,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Al-Qaṣaṣ 28:38 has three Disconnected Madds. If you extend the first (yā ʾayyuhā) to 4, what about the rest?"
+        "en": "Al-Qaṣaṣ 28:38: you read the first of its three Disconnected Madds (yā ʾayyuhā) with 4 counts. And the other two?"
       },
       "back": {
         "ar": "",
-        "en": "Extend **every** other Disconnected Madd to 4 too. If you did not extend the first, keep them all at 2 (Natural)."
+        "en": "They get 4 as well, like **every** later one. Had you kept the first at its natural length, the rest would stay at 2 (Natural)."
       },
       "tags": [
         "disconnected",
@@ -1348,11 +1348,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Can Madd Lāzim happen across two words?"
+        "en": "Could a word end in a Madd letter and the next word supply the sukūn for Madd Lāzim?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** No Arabic word starts with sukūn or shaddah, so its trigger is always inside the word (never at its beginning)."
+        "en": "**No.** An Arabic word never opens on a sukūn or shaddah, so the trigger always sits further inside the same word."
       },
       "tags": [
         "lazim"
@@ -1367,11 +1367,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Temporary Madd allows 2, 4 or 6. Can you change between them during one recitation?"
+        "en": "You ended one āyah with 6 counts of Temporary Madd. May the next stop get 2 or 4?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** If you start with 6, keep 6 for every Temporary Madd until the recitation ends."
+        "en": "**No.** Your first choice counts for every Temporary Madd: 6 at the start means 6 until you finish."
       },
       "tags": [
         "temporary",
@@ -1392,7 +1392,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Always 2 counts**: a symbol inside a word is part of the word and is never skipped or shortened."
+        "en": "**Always 2 counts**: here the small letter is a full member of its word, so you never leave it out."
       },
       "quran": "2:258",
       "translit": "ʾibrāhīma",
@@ -1414,7 +1414,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Always 2 counts**: it is inside the word, so it works like any Madd letter."
+        "en": "**Always 2 counts**: sitting inside the word, it does the job of a full-size wāw."
       },
       "quran": "9:19",
       "translit": "yastawūna",
@@ -1436,7 +1436,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**No Madd on the wāw.** It is a līn letter but not the letter before last. At the stop the word is yawmā (fatḥah-tanwīn -> alif, p. 38): the final alif is 2 counts."
+        "en": "**No Madd on the wāw.** It is a līn letter but not the second-to-last letter. At the stop the word is yawmā (fatḥah-tanwīn -> alif, p. 38): the final alif is 2 counts."
       },
       "quran": "2:259",
       "translit": "yawmā",
@@ -1454,11 +1454,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Why can alif never be a līn letter, and why can no word start with one?"
+        "en": "Two facts about līn letters: alif is never one, and no word opens on one. Why?"
       },
       "back": {
         "ar": "",
-        "en": "Alif after fatḥah is already a Madd letter. Līn letters need a letter with fatḥah before them, so they cannot open a word."
+        "en": "With a fatḥah before it, an alif is already a Madd letter. And a līn letter needs a fatḥah on the letter before it, so something must come first."
       },
       "tags": [
         "lin"
@@ -1499,7 +1499,7 @@
       },
       "back": {
         "ar": "",
-        "en": "mā: **Disconnected, 2 or 4**. Final alif of ʾanā: dropped completely if you continue; 2 counts if you stop on it."
+        "en": "mā: **Disconnected, 2 or 4**. Final alif of ʾanā: silent when you read on; 2 counts when you stop there."
       },
       "quran": "5:28",
       "translit": "mā ʾana",
@@ -1521,7 +1521,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Continue: **huwa**, no Madd (the wāw has fatḥah). Stop: the fatḥah becomes sukūn, so **hū** with Natural Madd, 2 counts."
+        "en": "Reading on: **huwa**, wāw with its fatḥah, no Madd. Stopping: the fatḥah falls away and leaves **hū** with a Natural Madd of 2 counts."
       },
       "quran": "20:98",
       "translit": "ʾillā huwa",
@@ -1642,7 +1642,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Līn letters are wāw sākinah and yāʾ sākinah preceded by fatḥah; after a matching vowel they would be Madd letters.",
+      "explanation": "A līn letter is a wāw or yāʾ with sukūn and a fatḥah before it; after a matching vowel they would be Madd letters.",
       "source": "p. 60"
     },
     {
@@ -1698,7 +1698,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "The vocative yā and ʾayyuhā are two words written as one, so your disconnected choice applies.",
+      "explanation": "yā and ʾayyuhā are separate words sharing one written form, so your disconnected choice applies.",
       "source": "p. 55",
       "quran": "109:1"
     },
@@ -1753,7 +1753,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Secondary Madd is triggered by a hamzah or a sukūn coming after the Madd letter.",
+      "explanation": "What counts is the letter after the Madd letter: a hamzah or a sukūn there gives Secondary Madd.",
       "source": "p. 52"
     },
     {
@@ -1865,7 +1865,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "Madd Lāzim (binding/necessary Madd) is mandatory: always 6 counts.",
+      "explanation": "Lāzim means 'binding': there is no choice here, always 6 counts.",
       "source": "p. 56"
     },
     {
@@ -1875,7 +1875,7 @@
       ],
       "step": 2,
       "prompt": {
-        "en": "What is the longest any letter is extended in the Qurʾān?",
+        "en": "What is the highest number of counts a letter can get in the Qurʾān?",
         "ar": ""
       },
       "options": [
@@ -1893,7 +1893,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "6 counts (Madd Lāzim) is the maximum; anything longer is a mistake.",
+      "explanation": "6 counts (Madd Lāzim) is the top; going past it is an error.",
       "source": "p. 56"
     },
     {
@@ -2124,7 +2124,7 @@
         }
       ],
       "correct": 3,
-      "explanation": "Stopping puts a temporary sukūn on the last letter and the yāʾ is before last: Temporary Madd, 2, 4 or 6.",
+      "explanation": "Your stop makes the last letter sākin, and the yāʾ stands just before it: Temporary Madd, 2, 4 or 6.",
       "source": "p. 57"
     },
     {
@@ -2211,7 +2211,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "A Madd letter symbol between words followed by hamzah carries the Madd symbol: 2 or 4 counts when you continue.",
+      "explanation": "This small wāw has the Madd symbol because a hamzah opens the next word: 2 or 4 counts when you continue.",
       "source": "p. 59"
     },
     {
@@ -2227,7 +2227,7 @@
       "quran": "2:131",
       "options": [
         {
-          "en": "Ignored: no Madd"
+          "en": "Left out: no Madd"
         },
         {
           "en": "2 counts"
@@ -2240,7 +2240,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Symbols between words are pronounced only when you connect the two words; at a stop there is no Madd.",
+      "explanation": "The small letters between words belong to the joined reading only; once you stop, there is no Madd.",
       "source": "p. 59"
     },
     {
@@ -2269,7 +2269,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "A līn letter that is the letter before last gets 2, 4 or 6 counts when you stop on the word.",
+      "explanation": "In second-to-last place, a līn letter gets 2, 4 or 6 counts when you stop on the word.",
       "source": "p. 60"
     },
     {
@@ -2528,7 +2528,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "Not applying it means treating it as Natural Madd: still 2 counts.",
+      "explanation": "Leaving it out takes you back to Natural Madd: still 2 counts.",
       "source": "p. 54"
     },
     {
@@ -2556,7 +2556,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Optional does not mean mixing: keep your choice until the end of the recitation.",
+      "explanation": "One length for the whole recitation: what you chose first stays to the end.",
       "source": "p. 54"
     },
     {
@@ -2651,7 +2651,7 @@
       ],
       "step": 4,
       "prompt": {
-        "en": "Which Madd can never happen across two words?",
+        "en": "Which Madd can never be spread over two words?",
         "ar": ""
       },
       "options": [
@@ -2666,7 +2666,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "No Arabic word starts with sukūn or shaddah, so the Lāzim trigger is always inside the word.",
+      "explanation": "A word cannot open on a sukūn or a shaddah, so the Madd letter of Lāzim and its trigger share one word.",
       "source": "p. 57"
     },
     {
@@ -2695,7 +2695,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "A symbol inside a word is part of the word: always 2 counts, never skipped.",
+      "explanation": "Inside a word, the small yāʾ is one of its letters: 2 counts every time.",
       "source": "p. 59"
     },
     {
@@ -2724,7 +2724,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The wāw is a līn letter but not the letter before last, so it gets no Madd even at a stop.",
+      "explanation": "The wāw is a līn letter but not the second-to-last letter, so it gets no Madd even at a stop.",
       "source": "p. 60"
     },
     {
@@ -2749,7 +2749,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Fatḥah is the same nature as alif, so an alif after fatḥah is a Madd letter, not a līn letter.",
+      "explanation": "Fatḥah and alif match each other, so together they always give a Madd letter, never a līn letter.",
       "source": "p. 60"
     },
     {
@@ -2807,7 +2807,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The final alif of ʾanā is dropped when you continue; only at a stop is it read, 2 counts (answer key, Task 4).",
+      "explanation": "Reading on, this alif is dropped; a stop brings it back with 2 counts (answer key, Task 4).",
       "source": "p. 64"
     },
     {
@@ -2836,7 +2836,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Stopping turns the fatḥah into sukūn, so the wāw becomes a Madd letter: Natural Madd, 2 counts.",
+      "explanation": "At a stop the wāw loses its fatḥah and stands sākin after ḍammah: a Madd letter, so Natural Madd, 2 counts.",
       "source": "p. 64"
     },
     {
@@ -3036,7 +3036,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "The alif is followed by لّ; the shaddah contains a sukūn: Madd Lāzim, 6 counts.",
+      "explanation": "The alif is followed by لّ, and the first half of a shaddah is sākin: Madd Lāzim, 6 counts.",
       "source": "p. 56",
       "step": 3
     },
@@ -3120,7 +3120,7 @@
         }
       ],
       "correct": 3,
-      "explanation": "Stopping puts a temporary sukūn on the nūn; the yāʾ is the letter before last: Temporary Madd, 2, 4 or 6.",
+      "explanation": "Stopping makes the nūn sākin, and the yāʾ stands right before it: Temporary Madd, 2, 4 or 6.",
       "source": "p. 57",
       "step": 3
     },
@@ -3204,7 +3204,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "يْ after fatḥah is a līn letter and the letter before last: at a stop, 2, 4 or 6 counts.",
+      "explanation": "يْ after fatḥah is a līn letter and the second-to-last letter: at a stop, 2, 4 or 6 counts.",
       "source": "p. 60",
       "step": 3
     },
@@ -3372,7 +3372,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Without a stop there is no temporary sukūn, so the alif is Natural Madd, 2 counts.",
+      "explanation": "Only a stop would put a sukūn after this alif; reading on, it is Natural Madd, 2 counts.",
       "source": "p. 58",
       "step": 4
     },
@@ -3429,7 +3429,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The wāw is a līn letter but not the letter before last (yawmā at a stop), so it gets no Madd.",
+      "explanation": "The wāw is a līn letter but not the second-to-last letter (yawmā at a stop), so it gets no Madd.",
       "source": "p. 60",
       "step": 4
     },
@@ -3457,7 +3457,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "A Madd letter symbol inside a word is part of the word: always 2 counts, never skipped.",
+      "explanation": "Inside a word, a Madd letter symbol counts as one of the letters: always 2 counts.",
       "source": "p. 59",
       "step": 4
     },
@@ -3485,7 +3485,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Stopping turns the wāw's fatḥah into sukūn after a ḍammah, so it becomes a Madd letter: Natural Madd, 2 counts.",
+      "explanation": "Take the fatḥah off the wāw at a stop and it is sākin after a ḍammah, so it is a Madd letter: Natural Madd, 2 counts.",
       "source": "p. 64",
       "step": 4
     }
@@ -3499,7 +3499,7 @@
       "task": "Task 1",
       "kind": "tap",
       "prompt": {
-        "en": "Circle all the Madd letters in this āyah.",
+        "en": "Mark each Madd letter you find in this āyah.",
         "ar": ""
       },
       "how": [
@@ -3657,7 +3657,7 @@
       "task": "Task 1",
       "kind": "recite",
       "prompt": {
-        "en": "Recite the āyah in a beautiful way, extending the Natural Madd letters by two counts."
+        "en": "Read the āyah aloud as beautifully as you can, with two counts on every Natural Madd."
       },
       "how": [
         "First read it slowly without the reciter and mark in your head where a rule applies.",
@@ -3684,7 +3684,7 @@
       "task": "Task 2",
       "kind": "tap",
       "prompt": {
-        "en": "There are three types of Madd in this āyah. Find each Madd letter and say which type it is.",
+        "en": "This āyah holds three kinds of Madd. Point out each Madd letter and name its kind.",
         "ar": ""
       },
       "how": [
@@ -3753,7 +3753,7 @@
             ]
           ],
           "label": 2,
-          "note": "The hamzah is the first letter of the next word."
+          "note": "This hamzah opens the following word."
         },
         {
           "at": [
@@ -3794,7 +3794,7 @@
         }
       ],
       "answer": {
-        "en": "قَالُوا۟: Natural Madd in the alif and the wāw, 2 ḥarakāt. سَوَآءٌ: Secondary Madd, mandatory, 5 ḥarakāt. عَلَيْنَآ: Secondary Madd, optional, 4 ḥarakāt. ٱلْوَٰعِظِينَ: Natural Madd in the alif and the yāʾ, 2 ḥarakāt.",
+        "en": "قَالُوا۟: two Natural Madds (alif and wāw), 2 ḥarakāt each. سَوَآءٌ: Connected Madd, always 5 ḥarakāt. عَلَيْنَآ: Disconnected Madd, 4 ḥarakāt if you take the option. ٱلْوَٰعِظِينَ: Natural Madd again, in the alif and the yāʾ, 2 ḥarakāt each.",
         "ar": ""
       },
       "source": "p. 63; key p. 176",
@@ -3808,7 +3808,7 @@
       "task": "Task 3",
       "kind": "tap",
       "prompt": {
-        "en": "Find a word containing a līn letter.",
+        "en": "Which word here has a līn letter?",
         "ar": ""
       },
       "how": [
@@ -3848,7 +3848,7 @@
       "task": "Task 3",
       "kind": "choice",
       "prompt": {
-        "en": "Can the highlighted word receive Madd if we stop at it?",
+        "en": "If you stop on the highlighted word, can it take a Madd?",
         "ar": "ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ"
       },
       "quran": "2:3",
@@ -3864,12 +3864,12 @@
           "en": "Yes: it is then Madd Lāzim, 6 counts"
         },
         {
-          "en": "Only when you keep on reading"
+          "en": "Only if you read on"
         }
       ],
       "correct": 0,
       "answer": {
-        "en": "Yes. The līn yāʾ is the letter before the last, so stopping on the word lets you extend it 2, 4 or 6 counts.",
+        "en": "Yes. The līn yāʾ is second to last, so stopping on the word lets you stretch it 2, 4 or 6 counts.",
         "ar": ""
       },
       "notInKey": "p. 60",
@@ -3888,7 +3888,7 @@
       "task": "Task 3",
       "kind": "tap",
       "prompt": {
-        "en": "Does this āyah contain Temporary Madd? Mark the Madd letter, if there is one.",
+        "en": "Is there a Temporary Madd in this āyah? If so, mark its Madd letter.",
         "ar": ""
       },
       "how": [
@@ -3910,7 +3910,7 @@
               4
             ]
           ],
-          "note": "You stop at the end of the āyah: the nūn gets a sukūn, right after the Madd wāw."
+          "note": "The āyah ends here, so you stop: the nūn becomes sākin straight after the Madd wāw."
         }
       ],
       "traps": [
@@ -3926,7 +3926,7 @@
         }
       ],
       "answer": {
-        "en": "Yes, in the word يُنفِقُونَ.",
+        "en": "Yes, on the final word يُنفِقُونَ.",
         "ar": ""
       },
       "source": "p. 63; key p. 176",
@@ -3967,7 +3967,7 @@
       "task": "Task 4.1",
       "kind": "tap",
       "prompt": {
-        "en": "Which Madd rule applies to the highlighted letters?",
+        "en": "Name the Madd on the highlighted letters.",
         "ar": ""
       },
       "how": [
@@ -4022,7 +4022,7 @@
         }
       ],
       "answer": {
-        "en": "Natural Madd on ءَامَنُكُمْ, 2 ḥarakāt. Temporary Madd on عَلَيْهِ, 2, 4 or 6 ḥarakāt (a līn letter at a stop, p. 60).",
+        "en": "ءَامَنُكُمْ: Natural Madd, 2 ḥarakāt. عَلَيْهِ: a līn letter, so stopping on it gives 2, 4 or 6 ḥarakāt (Temporary Madd; p. 60).",
         "ar": ""
       },
       "source": "p. 64; key p. 176",
@@ -4036,7 +4036,7 @@
       "task": "Task 4.2",
       "kind": "tap",
       "prompt": {
-        "en": "Which Madd rule applies to the highlighted letter?",
+        "en": "Name the Madd on the highlighted letter.",
         "ar": ""
       },
       "how": [
@@ -4094,7 +4094,7 @@
       "task": "Task 4.3",
       "kind": "tap",
       "prompt": {
-        "en": "Which Madd rule applies to the highlighted letters?",
+        "en": "Name the Madd on the highlighted letters.",
         "ar": ""
       },
       "how": [
@@ -4152,7 +4152,7 @@
         }
       ],
       "answer": {
-        "en": "مَآ: Optional Madd, 2 or 4 ḥarakāt. أَنَا۠: if you stop at it, 2 ḥarakāt; if you keep reading, drop the alif completely.",
+        "en": "مَآ: Disconnected (optional) Madd, 2 or 4 ḥarakāt. أَنَا۠: 2 ḥarakāt at a stop, silent when you read on.",
         "ar": ""
       },
       "source": "p. 64; key p. 176",
@@ -4167,7 +4167,7 @@
       "task": "Task 4.4",
       "kind": "tap",
       "prompt": {
-        "en": "Which Madd rule applies to the highlighted letters?",
+        "en": "Name the Madd on the highlighted letters.",
         "ar": ""
       },
       "how": [
@@ -4240,7 +4240,7 @@
         }
       ],
       "answer": {
-        "en": "All cases are Natural Madd of 2 ḥarakāt. If you stop at لَغَفُورٌ or رَّحِيمٌ, that one is a case of Temporary Madd (2, 4 or 6 ḥarakāt).",
+        "en": "Everything here is Natural Madd, 2 ḥarakāt. Only a stop changes that: on لَغَفُورٌ or رَّحِيمٌ it gives Temporary Madd (2, 4 or 6 ḥarakāt).",
         "ar": ""
       },
       "source": "p. 64; key p. 176",
@@ -4254,7 +4254,7 @@
       "task": "Task 4.5",
       "kind": "tap",
       "prompt": {
-        "en": "Which Madd rule applies to the highlighted letters?",
+        "en": "Name the Madd on the highlighted letters.",
         "ar": ""
       },
       "how": [
@@ -4309,7 +4309,7 @@
         }
       ],
       "answer": {
-        "en": "For both cases, Natural Madd, 2 ḥarakāt.",
+        "en": "Both are Natural Madd, 2 ḥarakāt.",
         "ar": ""
       },
       "source": "p. 64; key p. 176",
@@ -4324,7 +4324,7 @@
       "task": "Task 4.6",
       "kind": "tap",
       "prompt": {
-        "en": "Which Madd rule applies to the highlighted letters?",
+        "en": "Name the Madd on the highlighted letters.",
         "ar": ""
       },
       "how": [
@@ -4393,7 +4393,7 @@
         }
       ],
       "answer": {
-        "en": "لِيَزْدَادُوٓا۟: Disconnected Madd or Natural Madd, 4 or 2 ḥarakāt. إِيمَٰنًا and إِيمَٰنِهِمْ: Natural Madd, 2 ḥarakāt.",
+        "en": "لِيَزْدَادُوٓا۟: 4 or 2 ḥarakāt, as Disconnected Madd or as Natural Madd. إِيمَٰنًا and إِيمَٰنِهِمْ: only Natural Madd, 2 ḥarakāt.",
         "ar": ""
       },
       "source": "p. 64; key p. 176",
@@ -4408,13 +4408,13 @@
       "task": "Task 5",
       "kind": "self",
       "prompt": {
-        "en": "The word هُوَ in this āyah can be pronounced in two ways. What are they?",
+        "en": "There are two correct ways to say هُوَ in this āyah. Describe both.",
         "ar": "إِنَّمَآ إِلَٰهُكُمُ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ ۚ وَسِعَ كُلَّ شَىْءٍ عِلْمًا"
       },
       "quran": "20:98",
       "highlight": "هُوَ",
       "answer": {
-        "en": "Stop at هُوَ: the wāw takes Natural Madd (hū, 2 counts). Keep reading: no Madd; the wāw is pronounced with its fatḥah (huwa), as a semi-vowel.",
+        "en": "Stopping on هُوَ: hū, a Natural Madd of 2 counts on the wāw. Reading on: huwa, no Madd; the wāw keeps its fatḥah and is a semi-vowel.",
         "ar": ""
       },
       "source": "p. 64; key p. 176",
@@ -4433,13 +4433,13 @@
       "task": "Task 5",
       "kind": "self",
       "prompt": {
-        "en": "Why is there a difference?",
+        "en": "What makes the two readings differ?",
         "ar": "إِنَّمَآ إِلَٰهُكُمُ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ ۚ وَسِعَ كُلَّ شَىْءٍ عِلْمًا"
       },
       "quran": "20:98",
       "highlight": "هُوَ",
       "answer": {
-        "en": "When you stop, the fatḥah turns into sukūn, and the wāw meets the Madd-letter conditions (wāw sākinah after ḍammah). When you keep reading it has its vowel, so it is not a Madd letter. Revise Chapter 4.",
+        "en": "It depends on the fatḥah. Without it, at a stop, you are left with a wāw sākinah after ḍammah: a Madd letter. With it, reading on, the wāw has a vowel of its own and cannot be one. Chapter 4 has the conditions.",
         "ar": ""
       },
       "source": "p. 64; key p. 176",
@@ -4459,7 +4459,7 @@
       "task": "Challenge",
       "kind": "tap",
       "prompt": {
-        "en": "Highlight each Madd case in these āyāt, including Madd from līn letters, and say how you pronounce it.",
+        "en": "Go through these āyāt and mark each Madd, līn letters too. How do you say each one?",
         "ar": ""
       },
       "how": [
@@ -4595,7 +4595,7 @@
             ]
           ],
           "label": 3,
-          "note": "You stop at the end of the āyah."
+          "note": "The āyah ends here, so you stop."
         },
         {
           "at": [
@@ -4712,7 +4712,7 @@
             ]
           ],
           "label": 3,
-          "note": "You stop at the end of the āyah."
+          "note": "The āyah ends here, so you stop."
         },
         {
           "at": [
@@ -4798,7 +4798,7 @@
             ]
           ],
           "label": 3,
-          "note": "You stop at the end of the āyah."
+          "note": "The āyah ends here, so you stop."
         }
       ],
       "traps": [
@@ -4838,7 +4838,7 @@
       {
         "task": "Task 1",
         "page": 63,
-        "instruction": "Circle all the Madd letters, then recite with Natural Madd of two counts.",
+        "instruction": "Mark the Madd letters, then recite with two counts on each Natural Madd.",
         "optional": false,
         "items": [
           "ch05-e001",
@@ -4848,7 +4848,7 @@
       {
         "task": "Task 2",
         "page": 63,
-        "instruction": "Find and name the three types of Madd in this āyah.",
+        "instruction": "Name the three kinds of Madd in this āyah.",
         "optional": false,
         "items": [
           "ch05-e002"
@@ -4869,7 +4869,7 @@
       {
         "task": "Task 4",
         "page": 64,
-        "instruction": "Which Madd rule applies to the highlighted letters?",
+        "instruction": "Name the Madd on the highlighted letters.",
         "optional": false,
         "items": [
           "ch05-e008",
@@ -4883,7 +4883,7 @@
       {
         "task": "Task 5",
         "page": 64,
-        "instruction": "Two ways to pronounce one word in Sūrah Ṭā-Hā, and why.",
+        "instruction": "One word in Sūrah Ṭā-Hā, two readings: which, and why?",
         "optional": false,
         "items": [
           "ch05-e021",
@@ -4893,7 +4893,7 @@
       {
         "task": "Challenge",
         "page": 64,
-        "instruction": "Highlight every Madd case and say how it is pronounced.",
+        "instruction": "Mark each Madd and say how it sounds.",
         "optional": true,
         "items": [
           "ch05-e027"

@@ -8,7 +8,7 @@
     "subtitle": "Tafkhīm and Tarqīq: the 7 heavy letters, 3 hybrids, and the rules of alif, lām and rā · Book pp. 135-146",
     "coreIdeaLabel": "THE ONE RULE TO REMEMBER",
     "coreIdea": "**7 letters are always heavy** (خُصَّ ضَغْطٍ قِظْ), **3 are hybrid** (ا ل ر), the other 19 are always light. Alif copies the letter before it, lām is light except in the name Allāh, rā is heavy unless one of **4 cases** makes it light.",
-    "coreIdeaNote": "Heavy/light is part of the letter itself: getting it wrong can change the meaning (a clear mistake, Ch 1).",
+    "coreIdeaNote": "Weight belongs to the letter's own sound: mix heavy and light up and the meaning can change (a clear mistake, Ch 1).",
     "sections": [
       {
         "heading": "Three groups of letters",
@@ -64,7 +64,7 @@
                 "ar": "ٱلطَّآمَّةُ",
                 "quran": "79:34",
                 "translit": "aṭ-ṭāmmatu",
-                "caption": "full, highest intensity"
+                "caption": "fullest sound, highest degree"
               }
             ]
           },
@@ -72,7 +72,7 @@
             "type": "callout",
             "tone": "warn",
             "title": "Do not round the lips",
-            "text": "Tafkhīm comes from inside: raise the **back of the tongue** so the mouth is hollow. Rounded lips are the most common beginner mistake."
+            "text": "Tafkhīm is made at the back: lift the **back of the tongue** and leave a hollow space in the mouth. Many beginners round their lips instead."
           }
         ]
       },
@@ -215,8 +215,8 @@
       {
         "exercise": 1,
         "pages": "145",
-        "task": "Choose the correct answer: the letters of tafkhīm are…",
-        "method": "The seven always-heavy letters, plus the one hybrid that is heavy by origin. Lām and alif are light by origin and only turn heavy in context.",
+        "task": "Which letters are the letters of tafkhīm?",
+        "method": "The seven always-heavy letters, plus the one hybrid that starts out heavy. Lām and alif start out light and only turn heavy in context.",
         "example": {
           "ar": "خُصَّ ضَغْطٍ قِظْ",
           "translit": "khuṣṣa ḍaghṭin qiẓ",
@@ -226,7 +226,7 @@
       {
         "exercise": "2 (alif, lām)",
         "pages": "145",
-        "task": "Decide if the highlighted letter is heavy, light, or can be both.",
+        "task": "Is the highlighted letter heavy, light, or possibly both?",
         "method": "Alif: look only at the letter before it. Lām: light unless it is the lām of Allāh after fatḥah or ḍammah.",
         "example": {
           "ar": "سُبْحَٰنَكَ ٱللَّهُمَّ",
@@ -280,8 +280,8 @@
       {
         "exercise": 3,
         "pages": "146",
-        "task": "To pronounce qāla, which mouth shape is correct?",
-        "method": "Heaviness is made inside the mouth (back of the tongue raised, mouth hollow), never by rounding the lips.",
+        "task": "Which mouth shape is right for qāla?",
+        "method": "The weight is made inside (back of the tongue raised, mouth hollow); the lips have no part in it.",
         "example": {
           "ar": "قَالَ",
           "quran": "2:30",
@@ -339,7 +339,7 @@
       },
       "back": {
         "ar": "",
-        "en": "It is an inherent characteristic of the letter: getting it wrong can change the meaning, so it counts as a **clear mistake** (Ch 1)."
+        "en": "Weight belongs to the letter's own sound. Mix heavy and light up and a word can change its meaning, so it counts as a **clear mistake** (Ch 1)."
       },
       "tags": [
         "terms"
@@ -378,7 +378,7 @@
       },
       "back": {
         "ar": "",
-        "en": "خ ص ض غ ط ق ظ, remembered as **خُصَّ ضَغْطٍ قِظْ**. They are always pronounced with tafkhīm."
+        "en": "خ ص ض غ ط ق ظ, remembered as **خُصَّ ضَغْطٍ قِظْ**. Give them tafkhīm every time."
       },
       "tags": [
         "heavy-letters"
@@ -426,11 +426,11 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "Which letters are light, and how should you learn them?"
+        "en": "Which letters are light, and what is the easy way to know them?"
       },
       "back": {
         "ar": "",
-        "en": "The rest of the alphabet (the majority). Learn only the 7 heavy + 3 hybrid letters; every other letter is automatically light."
+        "en": "All the rest, which is most of the alphabet. Memorise the 7 heavy and 3 hybrid letters; whatever is left is light."
       },
       "tags": [
         "light-letters"
@@ -446,11 +446,11 @@
       "step": 1,
       "front": {
         "ar": "",
-        "en": "What is \"disassociating\" letters?"
+        "en": "What does \"disassociating\" letters mean in practice?"
       },
       "back": {
         "ar": "",
-        "en": "Pronouncing each heavy and light letter correctly when they stand side by side, **without one colouring the next**."
+        "en": "Each letter keeps its own weight, even next to an opposite one: **none colours its neighbour**."
       },
       "tags": [
         "disassociating"
@@ -506,11 +506,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "How many degrees of heaviness does the book teach?"
+        "en": "How many degrees of heaviness should you learn first?"
       },
       "back": {
         "ar": "",
-        "en": "**Two** main degrees: least heavy (with kasrah) and heaviest (followed by alif). Strictly there are five, but these two are the most noticeable."
+        "en": "**Two**: least heavy (with kasrah) and heaviest (followed by alif). The full scale has five, but its two ends are the easiest to hear."
       },
       "tags": [
         "degrees"
@@ -529,7 +529,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Make the mouth **hollow** inside: raise the **back of the tongue**, giving a concave tongue, so the sound fills the mouth."
+        "en": "Lift the **back of the tongue** so that it curves like a spoon. The mouth becomes **hollow**, with room for the sound."
       },
       "tags": [
         "mouth"
@@ -568,7 +568,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Heavy.** It becomes light only in **4 cases**; anything outside those four stays heavy."
+        "en": "**Heavy.** Only **4 cases** make it light; if none of them fits, leave it heavy."
       },
       "tags": [
         "ra"
@@ -587,7 +587,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Rā has a **kasrah** -- light regardless of context."
+        "en": "A **kasrah** on the rā itself. Then it is light, whatever stands around it."
       },
       "quran": "7:46",
       "translit": "rijālun",
@@ -609,7 +609,7 @@
       },
       "back": {
         "ar": "",
-        "en": "(1) rā has **sukūn**, (2) the letter before has an **original kasrah** in the same word, (3) the letter after is a **light** letter."
+        "en": "(1) **sukūn** on the rā, (2) an **original kasrah** just before it, inside the word, (3) a **light** letter just after it."
       },
       "tags": [
         "ra",
@@ -625,11 +625,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "Five situations where rā stays heavy?"
+        "en": "When does rā stay heavy? Five situations."
       },
       "back": {
         "ar": "",
-        "en": "(1) fatḥah/ḍammah on it; (2) sukūn after fatḥah/ḍammah; (3) sukūn + heavy letter after it in the same word; (4) sukūn after Hamzat al-Waṣl; (5) stopping, sukūn before it, fatḥah/ḍammah before that."
+        "en": "(1) it has fatḥah/ḍammah; (2) it is sākin after fatḥah/ḍammah; (3) it is sākin and a heavy letter follows inside the word; (4) it is sākin after Hamzat al-Waṣl; (5) you stop on it, with sukūn before it and fatḥah/ḍammah before that."
       },
       "tags": [
         "ra",
@@ -649,7 +649,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Lām is **light in the entire Qurʾān** (like English \"l\" in \"look\") -- with one exception: the Honored Word اللّٰه."
+        "en": "Lām is **light in every word of the Qurʾān** (like the \"l\" in \"leaf\") -- with one exception: the Honored Word اللّٰه."
       },
       "tags": [
         "lam"
@@ -686,11 +686,11 @@
       "step": 2,
       "front": {
         "ar": "",
-        "en": "The 5-step drill for hard heavy/light words?"
+        "en": "The 5-step drill for words that mix heavy and light?"
       },
       "back": {
         "ar": "",
-        "en": "(1) say the target letter alone, (2) it with the next letter, (3) the letter before alone, (4) both parts with a short pause, (5) the whole word with the same sounds."
+        "en": "Build it up: (1) the target letter alone, (2) joined to the letter after it, (3) the letter before by itself, (4) the two halves with a small gap, (5) the whole word, no gap."
       },
       "tags": [
         "disassociating"
@@ -730,7 +730,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Raise the **back of the tongue** so the mouth is hollow and the sound fills it. The lips stay neutral."
+        "en": "Lift the **back of the tongue**: the mouth turns hollow and gives the sound room. The lips stay neutral."
       },
       "tags": [
         "mouth"
@@ -789,7 +789,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Five steps: the letter alone -> with the next letter -> the letter before alone -> both parts with a short pause -> the whole word. Here: heavy kha, light la, heavy qa."
+        "en": "Five steps: the letter alone -> joined to the next letter -> the letter before by itself -> the two halves with a small gap -> the whole word. Here: heavy kha, light la, heavy qa."
       },
       "quran": "2:29",
       "translit": "khalaqa",
@@ -954,7 +954,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Least heavy** -- a heavy letter with **kasrah** sits at the lowest degree, close to a light letter."
+        "en": "**Least heavy** -- with **kasrah** a heavy letter drops to its lowest degree, close to a light letter."
       },
       "quran": "1:7",
       "translit": "ṣirāṭa",
@@ -996,7 +996,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Heaviest** -- ق is followed by alif, the highest degree of fullness."
+        "en": "**Heaviest** -- the alif after ق brings out its fullest sound."
       },
       "quran": "101:1",
       "translit": "al-qāriʿatu",
@@ -1038,7 +1038,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Heavy** -- the letter before it, خ, is one of the seven heavy letters."
+        "en": "**Heavy** -- it copies the letter before it, خ, which is always heavy."
       },
       "quran": "2:9",
       "translit": "yukhādiʿūna",
@@ -1146,7 +1146,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Light** (case 4): the rā gets a temporary sukūn and is preceded by an unvowelled yāʾ."
+        "en": "**Light** (case 4): stopping gives the rā a temporary sukūn, and a yāʾ sākinah stands before it."
       },
       "quran": "2:234",
       "translit": "khabīr",
@@ -1213,7 +1213,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Heavy** (case 5): temporary sukūn, ج before is sākin, and the letter before that (ف) has fatḥah."
+        "en": "**Heavy** (case 5): you stop, so the rā is sākin. The ج before it is sākin too, and the ف before that has fatḥah."
       },
       "quran": "89:1",
       "translit": "wal-fajr",
@@ -1258,7 +1258,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A **light** ل sits between two **heavy** letters (خ, ق); keep the ل light."
+        "en": "The **light** ل has a **heavy** neighbour on each side (خ, ق); do not let them darken the ل."
       },
       "quran": "96:2",
       "translit": "khalaqa",
@@ -1280,7 +1280,7 @@
       },
       "back": {
         "ar": "",
-        "en": "A **heavy** ص is surrounded by **light** letters; keep the ن and ي light."
+        "en": "One **heavy** ص stands among **light** letters; do not let it darken the ن and ي."
       },
       "quran": "2:107",
       "translit": "naṣīrin",
@@ -1302,7 +1302,7 @@
       },
       "back": {
         "ar": "",
-        "en": "You keep **switching** heavy and light: ط and ق heavy, م and ل light."
+        "en": "The weight **changes at every step**: ط and ق heavy, م and ل light."
       },
       "quran": "2:228",
       "translit": "wal-muṭallaqātu",
@@ -1928,11 +1928,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Most common beginner mistake when making a letter heavy?"
+        "en": "Which mistake do beginners often make with heavy letters?"
       },
       "back": {
         "ar": "",
-        "en": "**Rounding the lips.** Tafkhīm is not made with the lips -- keep them unrounded (book example: khayrun)."
+        "en": "**Rounding the lips.** The lips do not make tafkhīm -- keep them relaxed (try it on khayrun)."
       },
       "tags": [
         "caution",
@@ -1948,11 +1948,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Do the alif rules apply to hamzah?"
+        "en": "Does hamzah copy the letter before it, as alif does?"
       },
       "back": {
         "ar": "",
-        "en": "**No.** They apply to alif only. Hamzah is a **light** letter and can never be heavy."
+        "en": "**No.** Only alif does that. Hamzah is a **light** letter, always."
       },
       "tags": [
         "alif",
@@ -2080,11 +2080,11 @@
       "step": 4,
       "front": {
         "ar": "",
-        "en": "Task 1: why is ر listed with the letters of tafkhīm but not ل and ا?"
+        "en": "Task 1: why does ر count as a letter of tafkhīm, but ل and ا do not?"
       },
       "back": {
         "ar": "",
-        "en": "Answer **e** (خُصَّ ضَغْطٍ قِظْ + ر): rā is heavy **by origin** and only light in certain cases; lām and alif are light by origin."
+        "en": "Answer **e** (خُصَّ ضَغْطٍ قِظْ + ر): rā **starts out** heavy and turns light only in certain cases. Lām and alif start out light."
       },
       "tags": [
         "ra",
@@ -2171,7 +2171,7 @@
       },
       "back": {
         "ar": "",
-        "en": "No. Rounded lips are the most common beginner mistake (the book shows it on this word). The fullness comes from the raised back of the tongue."
+        "en": "No. Many beginners do that (the book shows it on this word), but it is wrong. The fullness comes from the raised back of the tongue."
       },
       "quran": "2:54",
       "translit": "khayrun",
@@ -2501,7 +2501,7 @@
       ],
       "step": 1,
       "prompt": {
-        "en": "Which letter is NOT one of the seven heavy letters?",
+        "en": "Which letter does NOT belong to the seven heavy letters?",
         "ar": ""
       },
       "options": [
@@ -2572,7 +2572,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The book recommends studying only the heavy and hybrid groups; any other letter is light.",
+      "explanation": "Ten letters are quick to learn: the heavy and hybrid groups. Any other letter is light.",
       "source": "p. 141"
     },
     {
@@ -2639,7 +2639,7 @@
       ],
       "step": 2,
       "prompt": {
-        "en": "Step 1 of the book's drill for separating heavy and light letters?",
+        "en": "Step 1 of the drill for words that mix heavy and light?",
         "ar": ""
       },
       "options": [
@@ -2657,7 +2657,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Steps: letter alone -> with next letter -> letter before alone -> both parts with a pause -> whole word.",
+      "explanation": "Steps: letter alone -> joined to the next -> letter before by itself -> two halves with a gap -> whole word.",
       "source": "p. 142"
     },
     {
@@ -3037,7 +3037,7 @@
       "quran": "2:106",
       "options": [
         {
-          "en": "Light -- preceded by an unvowelled yāʾ"
+          "en": "Light -- a yāʾ sākinah comes before it"
         },
         {
           "en": "Heavy -- fatḥah on خ"
@@ -3293,7 +3293,7 @@
       ],
       "step": 3,
       "prompt": {
-        "en": "What is the pronunciation challenge in this word?",
+        "en": "What makes this word hard to say well?",
         "ar": "نَصِيرٍ"
       },
       "quran": "2:107",
@@ -3305,14 +3305,14 @@
           "en": "A light letter between two heavy letters"
         },
         {
-          "en": "Constant switching between heavy and light"
+          "en": "The weight changes again and again"
         },
         {
           "en": "No heavy letter at all"
         }
       ],
       "correct": 0,
-      "explanation": "The book uses this word for a heavy letter surrounded by light ones; khalaqa is the opposite case.",
+      "explanation": "This word has one heavy letter with light letters around it. khalaqa is the opposite case.",
       "source": "p. 142"
     },
     {
@@ -3951,7 +3951,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The book's main caution: no lip rounding. Heaviness comes from the raised back of the tongue and a hollow mouth.",
+      "explanation": "Keep the lips out of it: the weight comes from the raised back of the tongue and a hollow mouth.",
       "source": "p. 137"
     },
     {
@@ -3980,7 +3980,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Madd and shaddah have no effect: the alif follows ض and is heavy.",
+      "explanation": "The alif still copies ض, so it is heavy; Madd and shaddah do not matter.",
       "source": "p. 138"
     },
     {
@@ -4008,7 +4008,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "The alif rules apply to alif only; hamzah is a light letter and never heavy.",
+      "explanation": "Alif can change its weight, hamzah cannot: it is light every time.",
       "source": "p. 138"
     },
     {
@@ -4048,7 +4048,7 @@
       ],
       "step": 4,
       "prompt": {
-        "en": "Task 1: according to the book, the letters of tafkhīm are…",
+        "en": "Task 1: which letters are the letters of tafkhīm?",
         "ar": ""
       },
       "options": [
@@ -4066,7 +4066,7 @@
         }
       ],
       "correct": 3,
-      "explanation": "Answer e: the seven + ر, because rā is heavy by origin; lām and alif are light by origin.",
+      "explanation": "Answer e: the seven + ر, because rā starts out heavy; lām and alif start out light.",
       "source": "p. 145"
     },
     {
@@ -4076,7 +4076,7 @@
       ],
       "step": 4,
       "prompt": {
-        "en": "To pronounce this word, which mouth shape is correct?",
+        "en": "Which mouth shape is right for this word?",
         "ar": "قَالَ"
       },
       "quran": "2:30",
@@ -4095,7 +4095,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Task 3, answer a: proper shape = no rounding; the heaviness is made inside the mouth.",
+      "explanation": "Task 3, answer a: the lips stay unrounded; the heaviness is made inside the mouth.",
       "source": "p. 146"
     },
     {
@@ -4473,7 +4473,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Alif follows the letter before it: خ is one of the seven heavy letters, so the alif is heavy.",
+      "explanation": "The alif copies خ, an always-heavy letter, so it is heavy.",
       "source": "p. 138",
       "step": 3
     },
@@ -4529,7 +4529,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Light rāʾ case 1: a rāʾ with kasrah is light regardless of context.",
+      "explanation": "Light rāʾ case 1: a kasrah on the rāʾ makes it light, whatever stands around it.",
       "source": "p. 139",
       "step": 3
     },
@@ -4603,7 +4603,7 @@
           "en": "Heavy -- the rāʾ has a ḍammah"
         },
         {
-          "en": "Light -- temporary sukūn after an unvowelled yāʾ"
+          "en": "Light -- temporary sukūn after a yāʾ sākinah"
         },
         {
           "en": "Heavy -- the خ in the word is heavy"
@@ -4613,7 +4613,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Stopping gives the rāʾ a temporary sukūn; an unvowelled yāʾ comes before it -> light (case 4).",
+      "explanation": "Stopping gives the rāʾ a temporary sukūn, and a yāʾ sākinah comes before it -> light (case 4).",
       "source": "p. 140",
       "step": 3
     },
@@ -4753,7 +4753,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Lām is light in the entire Qurʾān; the only exception is the Honored Word (Allāh).",
+      "explanation": "Lām is light wherever you meet it; the only exception is the Honored Word (Allāh).",
       "source": "p. 141",
       "step": 3
     },
@@ -4937,7 +4937,7 @@
       "prompt": "Is the lām in the Honored Word heavy or light here?",
       "options": [
         {
-          "en": "Light -- lām is a light letter in the entire Qurʾān"
+          "en": "Light -- lām is light in every word of the Qurʾān"
         },
         {
           "en": "Light -- the wāw before it is a light letter"
@@ -4978,7 +4978,7 @@
         }
       ],
       "correct": 3,
-      "explanation": "The Honored Word is the only exception to light lām (p. 141), and only after fatḥah or ḍammah; after the kasrah of بِسْمِ it is light.",
+      "explanation": "Light lām has one exception, the Honored Word (p. 141), and it needs a fatḥah or ḍammah before it; after the kasrah of بِسْمِ the lām is light.",
       "source": "pp. 80-81",
       "step": 3
     },
@@ -5006,7 +5006,7 @@
         }
       ],
       "correct": 3,
-      "explanation": "Alif follows the letter before it (ض, heavy); a Madd or a shaddah has no effect on the rule.",
+      "explanation": "The alif copies the letter before it (ض, heavy); a Madd or a shaddah does not get in the way.",
       "source": "p. 138",
       "step": 4
     },
@@ -5034,7 +5034,7 @@
         }
       ],
       "correct": 2,
-      "explanation": "Alif follows the letter before it; hamzah is a light letter and never heavy, so this alif is light.",
+      "explanation": "The alif copies hamzah, and hamzah is light every time, so this alif is light.",
       "source": "p. 138",
       "step": 4
     },
@@ -5062,7 +5062,7 @@
         }
       ],
       "correct": 1,
-      "explanation": "Light rāʾ case 1: a rāʾ with kasrah is light regardless of the letters around it.",
+      "explanation": "Light rāʾ case 1: with a kasrah the rāʾ is light, whatever letters stand around it.",
       "source": "p. 139",
       "step": 4
     },
@@ -5133,7 +5133,7 @@
       "prompt": "Reading on without stopping, is the rāʾ in the highlighted word heavy or light?",
       "options": [
         {
-          "en": "Light -- temporary sukūn after an unvowelled yāʾ"
+          "en": "Light -- temporary sukūn after a yāʾ sākinah"
         },
         {
           "en": "Heavy -- the rāʾ keeps its ḍammah (tanwīn)"
@@ -5414,12 +5414,12 @@
       "task": "Task 1",
       "kind": "choice",
       "prompt": {
-        "en": "Choose the correct answer; letters of tafkhīm are:",
+        "en": "Which of these are the letters of tafkhīm?",
         "ar": ""
       },
       "how": [
         "Say the seven always-heavy letters from memory.",
-        "Then think of the letters that are only sometimes heavy: which of them is heavy by origin?"
+        "Then think of the letters that are only sometimes heavy: which of them starts out heavy?"
       ],
       "options": [
         {
@@ -5440,7 +5440,7 @@
       ],
       "correct": 4,
       "answer": {
-        "en": "e -- خص ضغظ قط + ر. Rā is originally a heavy letter, unlike lām and alif, which are originally light; in certain cases rā becomes light.",
+        "en": "e -- خص ضغظ قط + ر. Rā starts out heavy and turns light only in certain cases; lām and alif start out light.",
         "ar": ""
       },
       "source": "p. 145; key p. 178",
@@ -5456,7 +5456,7 @@
       "task": "Task 2",
       "kind": "tap",
       "prompt": {
-        "en": "Decide if the highlighted letters should be heavy or light, or can be both.",
+        "en": "Heavy, light, or possibly both? Decide for each highlighted letter.",
         "ar": ""
       },
       "how": [
@@ -5512,7 +5512,7 @@
       "labels": [
         "Heavy (Tafkhīm state)",
         "Light (Tarqīq state)",
-        "Can be both heavy and light"
+        "Heavy or light: both are possible"
       ],
       "labelRules": [
         null,
@@ -5669,7 +5669,7 @@
       "task": "Task 3",
       "kind": "choice",
       "prompt": {
-        "en": "To pronounce the word قَالَ, which mouth shape is the correct one? (a = mouth open, lips not rounded; b = lips rounded forward)",
+        "en": "Which mouth shape is right for the word قَالَ? (a = mouth open, lips not rounded; b = lips rounded forward)",
         "ar": "قَالَ"
       },
       "how": [
@@ -5701,7 +5701,7 @@
       "task": "Challenge",
       "kind": "tap",
       "prompt": {
-        "en": "Study these āyāt and decide which letters are light and which are heavy. Mark the heavy letters.",
+        "en": "Which letters in these āyāt are light and which are heavy? Mark the heavy ones.",
         "ar": ""
       },
       "how": [
@@ -5902,7 +5902,7 @@
       {
         "task": "Task 3",
         "page": 146,
-        "instruction": "The correct mouth shape for one word.",
+        "instruction": "The right mouth shape for one word.",
         "optional": false,
         "items": [
           "ch12-e012"
